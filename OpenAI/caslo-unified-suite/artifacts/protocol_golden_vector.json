@@ -1,0 +1,17 @@
+{
+  "event": {
+    "seq": 16909060,
+    "event_id": 287454020,
+    "cycle": 7,
+    "rule": "SPLIT",
+    "position": 17,
+    "before": 2,
+    "after": 0,
+    "aux_a": 18,
+    "aux_b": 15,
+    "frontier_size": 3,
+    "state_hash32": 2712847316
+  },
+  "frame_hex": "ca5101011a00040302014433221104030201070002001100020012000f000300d4c3b2a1326539c2",
+  "frame_bytes": 40
+}

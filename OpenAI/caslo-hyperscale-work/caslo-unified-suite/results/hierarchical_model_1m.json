@@ -1,0 +1,38 @@
+{
+  "context_tokens": 1048576,
+  "prime_seconds": 0.5608098980001159,
+  "prime_tokens_per_sec": 1869753.0192303832,
+  "generated_token": 82,
+  "generated_char": "R",
+  "retrieval_source": "hierarchy",
+  "recall_distance": 1048576,
+  "retrieval_nodes_touched": 1,
+  "generation_step_seconds": 0.020918617000006634,
+  "schedule": "low_to_high",
+  "commit_metrics": {
+    "rules": 6,
+    "cycles": 6,
+    "touched": 12
+  },
+  "hierarchy": {
+    "tokens": 1048577,
+    "block_size": 256,
+    "fanout": 16,
+    "nodes": 4369,
+    "max_level": 3,
+    "active_roots": 2,
+    "pending_by_level": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "fact_observations": 1,
+    "root_addresses": [
+      "100000010010010100"
+    ],
+    "live_block_tokens": 1
+  },
+  "max_rss_mib": 109.62890625,
+  "stored_tail_tokens": 6
+}

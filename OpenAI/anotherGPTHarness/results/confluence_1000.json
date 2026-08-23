@@ -1,0 +1,15 @@
+{
+  "cases": 1000,
+  "semantic_failures": 0,
+  "seconds": 3.075421637999966,
+  "physical_event_path_diff_cases": 982,
+  "batch_events_mean": 148.069,
+  "sequential_events_mean": 64.425,
+  "partition_events_mean": 104.925,
+  "batch_toggles_mean": 145.906,
+  "sequential_toggles_mean": 168.224,
+  "partition_toggles_mean": 158.406,
+  "sequential_lower_events_fraction": 0.982,
+  "partition_lower_events_fraction": 0.966,
+  "batch_lower_events_fraction": 0.0
+}

@@ -1,0 +1,33 @@
+{
+ "ingested": {
+  "tokens": 100000,
+  "docs": 132,
+  "K": 8,
+  "seconds": 1.05,
+  "tok_per_s": 94794,
+  "rss_mb": 269,
+  "orders": {
+   "1": 13817,
+   "2": 61715,
+   "3": 87372,
+   "4": 94918,
+   "5": 97154,
+   "6": 97869,
+   "7": 98093,
+   "8": 98176
+  }
+ },
+ "steps": 30,
+ "events": 378,
+ "rule_counts": {
+  "INJECT": 116,
+  "CARRY": 104,
+  "SPLIT": 128,
+  "COMMIT": 30
+ },
+ "chain_valid": true,
+ "chain_records": 378,
+ "chain_error": null,
+ "events_per_token": 12.6,
+ "audit_path": "results/generation_audit.ndjson"
+}

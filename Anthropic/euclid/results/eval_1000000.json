@@ -1,0 +1,131 @@
+{
+ "ingest": {
+  "tokens": 1000000,
+  "docs": 972,
+  "K": 8,
+  "seconds": 24.63,
+  "tok_per_s": 40593,
+  "rss_mb": 2244,
+  "orders": {
+   "1": 36352,
+   "2": 416809,
+   "3": 778606,
+   "4": 919046,
+   "5": 961159,
+   "6": 974826,
+   "7": 980020,
+   "8": 982251
+  }
+ },
+ "heldout_new": {
+  "steps": 19997,
+  "top1": 3015,
+  "topk": 5108,
+  "served": 19642,
+  "top1_pct": 15.08,
+  "topk_pct": 25.54,
+  "ambiguous_resolved": 15429,
+  "orders": {
+   "1": 7853,
+   "2": 7641,
+   "3": 2946,
+   "4": 832,
+   "5": 228,
+   "6": 54,
+   "7": 19,
+   "8": 69
+  },
+  "sec": 2.9
+ },
+ "heldout_old": {
+  "steps": 19997,
+  "top1": 904,
+  "topk": 5108,
+  "served": 19642,
+  "top1_pct": 4.52,
+  "topk_pct": 25.54,
+  "ambiguous_resolved": 0,
+  "orders": {
+   "1": 7853,
+   "2": 7641,
+   "3": 2946,
+   "4": 832,
+   "5": 228,
+   "6": 54,
+   "7": 19,
+   "8": 69
+  },
+  "sec": 2.34
+ },
+ "walls": {
+  "old": [
+   {
+    "achieved": 0,
+    "requested": 1000,
+    "law": "old",
+    "seed_at": 1000
+   },
+   {
+    "achieved": 0,
+    "requested": 1000,
+    "law": "old",
+    "seed_at": 5000
+   },
+   {
+    "achieved": 0,
+    "requested": 1000,
+    "law": "old",
+    "seed_at": 20000
+   },
+   {
+    "achieved": 0,
+    "requested": 1000,
+    "law": "old",
+    "seed_at": 50000
+   },
+   {
+    "achieved": 0,
+    "requested": 1000,
+    "law": "old",
+    "seed_at": 100000
+   }
+  ],
+  "new": [
+   {
+    "achieved": 0,
+    "requested": 1000,
+    "law": "new",
+    "seed_at": 1000
+   },
+   {
+    "achieved": 0,
+    "requested": 1000,
+    "law": "new",
+    "seed_at": 5000
+   },
+   {
+    "achieved": 0,
+    "requested": 1000,
+    "law": "new",
+    "seed_at": 20000
+   },
+   {
+    "achieved": 0,
+    "requested": 1000,
+    "law": "new",
+    "seed_at": 50000
+   },
+   {
+    "achieved": 0,
+    "requested": 1000,
+    "law": "new",
+    "seed_at": 100000
+   }
+  ]
+ },
+ "free_run": {
+  "emitted": 200,
+  "requested": 200,
+  "rep4": 0.934
+ }
+}

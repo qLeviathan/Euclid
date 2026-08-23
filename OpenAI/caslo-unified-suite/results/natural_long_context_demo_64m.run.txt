@@ -1,0 +1,19 @@
+{
+  "context_tokens": 64009978,
+  "recall_distance": 64009978,
+  "generated_text": "and of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it, and what is the use of a book, thought Alice,",
+  "exact": true,
+  "physical_replay_exact": true,
+  "hierarchy": {
+    "tokens": 64009978,
+    "templates": 11,
+    "document_instances": 21112,
+    "paragraph_nodes": 1765264,
+    "sentence_nodes": 2877836,
+    "total_nodes": 4664212,
+    "paragraph_anchors": 230,
+    "sentence_anchors": 167,
+    "anchor_len": 31
+  },
+  "out": "/mnt/data/caslo-natural-cascade-work/caslo-hyperscale-work/caslo-unified-suite/results/natural_long_context_demo_64m.json"
+}

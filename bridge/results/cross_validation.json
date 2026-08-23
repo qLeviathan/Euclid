@@ -1,0 +1,424 @@
+{
+ "chain_valid": true,
+ "records": 378,
+ "steps": [
+  {
+   "step": 0,
+   "shells": [
+    7,
+    11,
+    15
+   ],
+   "carries": 2,
+   "splits": 0,
+   "tid": 711,
+   "word": " play",
+   "shells_match": true
+  },
+  {
+   "step": 1,
+   "shells": [
+    2,
+    4,
+    6,
+    8,
+    13,
+    23
+   ],
+   "carries": 4,
+   "splits": 8,
+   "tid": 28922,
+   "word": " deprivation",
+   "shells_match": true
+  },
+  {
+   "step": 2,
+   "shells": [
+    2,
+    7
+   ],
+   "carries": 4,
+   "splits": 1,
+   "tid": 13,
+   "word": ".",
+   "shells_match": true
+  },
+  {
+   "step": 3,
+   "shells": [
+    9,
+    12,
+    14
+   ],
+   "carries": 1,
+   "splits": 0,
+   "tid": 554,
+   "word": " In",
+   "shells_match": true
+  },
+  {
+   "step": 4,
+   "shells": [
+    2,
+    4,
+    8,
+    13
+   ],
+   "carries": 4,
+   "splits": 2,
+   "tid": 257,
+   "word": " a",
+   "shells_match": true
+  },
+  {
+   "step": 5,
+   "shells": [
+    2,
+    6,
+    8,
+    11,
+    18
+   ],
+   "carries": 3,
+   "splits": 4,
+   "tid": 2702,
+   "word": " sold",
+   "shells_match": true
+  },
+  {
+   "step": 6,
+   "shells": [
+    7
+   ],
+   "carries": 0,
+   "splits": 0,
+   "tid": 12,
+   "word": "-",
+   "shells_match": true
+  },
+  {
+   "step": 7,
+   "shells": [
+    2,
+    4,
+    7,
+    10,
+    14
+   ],
+   "carries": 6,
+   "splits": 19,
+   "tid": 448,
+   "word": "out",
+   "shells_match": true
+  },
+  {
+   "step": 8,
+   "shells": [
+    3,
+    5,
+    7,
+    9,
+    12,
+    14,
+    16
+   ],
+   "carries": 7,
+   "splits": 14,
+   "tid": 1561,
+   "word": " talk",
+   "shells_match": true
+  },
+  {
+   "step": 9,
+   "shells": [
+    4,
+    14
+   ],
+   "carries": 1,
+   "splits": 0,
+   "tid": 379,
+   "word": " at",
+   "shells_match": true
+  },
+  {
+   "step": 10,
+   "shells": [
+    2,
+    6,
+    8,
+    13
+   ],
+   "carries": 7,
+   "splits": 0,
+   "tid": 262,
+   "word": " the",
+   "shells_match": true
+  },
+  {
+   "step": 11,
+   "shells": [
+    2,
+    8,
+    11,
+    17,
+    19
+   ],
+   "carries": 2,
+   "splits": 1,
+   "tid": 5888,
+   "word": " library",
+   "shells_match": true
+  },
+  {
+   "step": 12,
+   "shells": [
+    2,
+    4,
+    6
+   ],
+   "carries": 2,
+   "splits": 1,
+   "tid": 11,
+   "word": ",",
+   "shells_match": true
+  },
+  {
+   "step": 13,
+   "shells": [
+    5,
+    7,
+    11,
+    13
+   ],
+   "carries": 2,
+   "splits": 3,
+   "tid": 339,
+   "word": " he",
+   "shells_match": true
+  },
+  {
+   "step": 14,
+   "shells": [
+    4,
+    10,
+    13
+   ],
+   "carries": 4,
+   "splits": 3,
+   "tid": 290,
+   "word": " and",
+   "shells_match": true
+  },
+  {
+   "step": 15,
+   "shells": [
+    2,
+    5,
+    7,
+    14,
+    16,
+    18,
+    21
+   ],
+   "carries": 6,
+   "splits": 7,
+   "tid": 14912,
+   "word": " Krist",
+   "shells_match": true
+  },
+  {
+   "step": 16,
+   "shells": [
+    3,
+    6,
+    10
+   ],
+   "carries": 4,
+   "splits": 4,
+   "tid": 64,
+   "word": "a",
+   "shells_match": true
+  },
+  {
+   "step": 17,
+   "shells": [
+    2,
+    8,
+    10,
+    13
+   ],
+   "carries": 2,
+   "splits": 5,
+   "tid": 309,
+   "word": " T",
+   "shells_match": true
+  },
+  {
+   "step": 18,
+   "shells": [
+    2,
+    5,
+    8,
+    14,
+    16,
+    18
+   ],
+   "carries": 6,
+   "splits": 13,
+   "tid": 3974,
+   "word": "ipp",
+   "shells_match": true
+  },
+  {
+   "step": 19,
+   "shells": [
+    2,
+    4,
+    9,
+    11,
+    14,
+    18
+   ],
+   "carries": 7,
+   "splits": 8,
+   "tid": 3087,
+   "word": "ett",
+   "shells_match": true
+  },
+  {
+   "step": 20,
+   "shells": [
+    2,
+    4,
+    6
+   ],
+   "carries": 3,
+   "splits": 4,
+   "tid": 11,
+   "word": ",",
+   "shells_match": true
+  },
+  {
+   "step": 21,
+   "shells": [
+    18
+   ],
+   "carries": 0,
+   "splits": 0,
+   "tid": 2583,
+   "word": " host",
+   "shells_match": true
+  },
+  {
+   "step": 22,
+   "shells": [
+    3,
+    5,
+    7,
+    9,
+    13
+   ],
+   "carries": 4,
+   "splits": 9,
+   "tid": 286,
+   "word": " of",
+   "shells_match": true
+  },
+  {
+   "step": 23,
+   "shells": [
+    7,
+    11,
+    15
+   ],
+   "carries": 2,
+   "splits": 1,
+   "tid": 711,
+   "word": " play",
+   "shells_match": true
+  },
+  {
+   "step": 24,
+   "shells": [
+    2,
+    4,
+    6,
+    8,
+    13,
+    23
+   ],
+   "carries": 4,
+   "splits": 7,
+   "tid": 28922,
+   "word": " deprivation",
+   "shells_match": true
+  },
+  {
+   "step": 25,
+   "shells": [
+    2,
+    7
+   ],
+   "carries": 1,
+   "splits": 2,
+   "tid": 13,
+   "word": ".",
+   "shells_match": true
+  },
+  {
+   "step": 26,
+   "shells": [
+    9,
+    12,
+    14
+   ],
+   "carries": 4,
+   "splits": 7,
+   "tid": 554,
+   "word": " In",
+   "shells_match": true
+  },
+  {
+   "step": 27,
+   "shells": [
+    2,
+    4,
+    8,
+    13
+   ],
+   "carries": 5,
+   "splits": 3,
+   "tid": 257,
+   "word": " a",
+   "shells_match": true
+  },
+  {
+   "step": 28,
+   "shells": [
+    2,
+    6,
+    8,
+    11,
+    18
+   ],
+   "carries": 5,
+   "splits": 2,
+   "tid": 2702,
+   "word": " sold",
+   "shells_match": true
+  },
+  {
+   "step": 29,
+   "shells": [
+    7
+   ],
+   "carries": 2,
+   "splits": 0,
+   "tid": 12,
+   "word": "-",
+   "shells_match": true
+  }
+ ],
+ "shells_match": "30/30",
+ "reconstructed_text": " play deprivation. In a sold-out talk at the library, he and Krista Tippett, host of play deprivation. In a sold-"
+}

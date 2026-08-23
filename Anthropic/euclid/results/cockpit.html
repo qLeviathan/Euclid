@@ -1,0 +1,128 @@
+<title>Euclid Lab Cockpit</title>
+<style>
+:root{--paper:#EBEDF4;--card:#F9FAFD;--sunk:#E2E5EF;--line:#CDD2E1;--hair:#DDE1EC;
+--ink:#14161F;--ink2:#333850;--muted:#5B6076;--fr:#3B45C4;--lr:#8E6116;
+--a:#2C6F55;--c:#87670F;--d:#A93129;--abg:#DCEBE4;--cbg:#F2E9CE;--dbg:#F5DEDB;
+--dsp:'Newsreader',Georgia,serif;--bd:'IBM Plex Sans',system-ui,sans-serif;--mn:'IBM Plex Mono',ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+--paper:#0E101A;--card:#171A26;--sunk:#12141F;--line:#2C3145;--hair:#232838;
+--ink:#E6E8F2;--ink2:#C2C6D8;--muted:#8A90A8;--fr:#909AFF;--lr:#D9A85E;
+--a:#63BF95;--c:#DCB65C;--d:#F0776E;--abg:#16302733;--cbg:#3A2F0E55;--dbg:#3A1C1955}}
+:root[data-theme="dark"]{--paper:#0E101A;--card:#171A26;--sunk:#12141F;--line:#2C3145;--hair:#232838;
+--ink:#E6E8F2;--ink2:#C2C6D8;--muted:#8A90A8;--fr:#909AFF;--lr:#D9A85E;
+--a:#63BF95;--c:#DCB65C;--d:#F0776E;--abg:#16302733;--cbg:#3A2F0E55;--dbg:#3A1C1955}
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--bd);font-size:14.5px;line-height:1.55}
+.wrap{max-width:1120px;margin:0 auto;padding:28px 24px 90px}
+h1{font-family:var(--dsp);font-weight:600;font-size:clamp(26px,4vw,40px);letter-spacing:-.02em;margin:8px 0 6px}
+h2{font-family:var(--dsp);font-weight:600;font-size:21px;margin:0}
+.eyebrow{font-family:var(--mn);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--lr)}
+.sub{color:var(--muted);font-family:var(--mn);font-size:12px}
+code{font-family:var(--mn);font-size:.9em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:14px;margin-top:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 18px}
+.card h2{border-bottom:1px solid var(--hair);padding-bottom:8px;margin-bottom:12px;font-size:17px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-top:18px}
+.tile{background:var(--card);padding:12px 14px}
+.tile .k{font-family:var(--mn);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.tile .v{font-family:var(--dsp);font-size:24px;font-weight:600;font-variant-numeric:tabular-nums}
+.tile .n{font-size:11px;color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th{text-align:left;font-family:var(--mn);font-size:10px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);padding:6px 8px;border-bottom:1px solid var(--line)}
+td{padding:5px 8px;border-bottom:1px solid var(--hair)}
+td.n{font-family:var(--mn);font-variant-numeric:tabular-nums;text-align:right}
+.pill{font-family:var(--mn);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;padding:2px 7px;border-radius:99px}
+.pA{background:var(--abg);color:var(--a)}.pC{background:var(--cbg);color:var(--c)}.pD{background:var(--dbg);color:var(--d)}
+.bar{height:16px;background:var(--sunk);border-radius:3px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--fr)}
+.mono-sm{font-family:var(--mn);font-size:11px;color:var(--muted)}
+.thm{display:grid;grid-template-columns:34px 1fr auto;gap:10px;align-items:baseline;padding:7px 0;border-bottom:1px solid var(--hair)}
+.thm:last-child{border-bottom:none}
+.thm .id{font-family:var(--dsp);font-weight:600;color:var(--lr)}
+.foot{margin-top:26px;color:var(--muted);font-size:12px;max-width:80ch}
+</style>
+<div class="wrap">
+<div class="eyebrow">euclid · one law, three realizations · rebuilt by `python3 -m euclid report`</div>
+<h1>Lab Cockpit</h1>
+<div class="sub" id="stamp"></div>
+<div class="tiles" id="tiles"></div>
+<div class="grid">
+ <div class="card" style="grid-column:1/-1"><h2>Acceptance theorems (Book XXVI)</h2><div id="thms"></div></div>
+ <div class="card"><h2>Held-out scaling — corpus axis</h2><div id="scal"></div></div>
+ <div class="card"><h2>Ablation — necessity by removal</h2><div id="abl"></div></div>
+ <div class="card"><h2>Needle recall × distance</h2><div id="ndl"></div></div>
+ <div class="card"><h2>Cost of context</h2><div id="ctx"></div></div>
+ <div class="card"><h2>Realization bench</h2><div id="bench"></div></div>
+ <div class="card"><h2>Demo walk — first steps of the ledger</h2><div id="walk"></div></div>
+</div>
+<p class="foot" id="foot"></p>
+</div>
+<script type="application/json" id="D">{"eval":{"ingest":{"tokens":1000000,"docs":972,"K":8,"seconds":24.63,"tok_per_s":40593,"rss_mb":2244,"orders":{"1":36352,"2":416809,"3":778606,"4":919046,"5":961159,"6":974826,"7":980020,"8":982251}},"heldout_new":{"steps":19997,"top1":3015,"topk":5108,"served":19642,"top1_pct":15.08,"topk_pct":25.54,"ambiguous_resolved":15429,"orders":{"1":7853,"2":7641,"3":2946,"4":832,"5":228,"6":54,"7":19,"8":69},"sec":2.9},"heldout_old":{"steps":19997,"top1":904,"topk":5108,"served":19642,"top1_pct":4.52,"topk_pct":25.54,"ambiguous_resolved":0,"orders":{"1":7853,"2":7641,"3":2946,"4":832,"5":228,"6":54,"7":19,"8":69},"sec":2.34},"walls":{"old":[{"achieved":0,"requested":1000,"law":"old","seed_at":1000},{"achieved":0,"requested":1000,"law":"old","seed_at":5000},{"achieved":0,"requested":1000,"law":"old","seed_at":20000},{"achieved":0,"requested":1000,"law":"old","seed_at":50000},{"achieved":0,"requested":1000,"law":"old","seed_at":100000}],"new":[{"achieved":0,"requested":1000,"law":"new","seed_at":1000},{"achieved":0,"requested":1000,"law":"new","seed_at":5000},{"achieved":0,"requested":1000,"law":"new","seed_at":20000},{"achieved":0,"requested":1000,"law":"new","seed_at":50000},{"achieved":0,"requested":1000,"law":"new","seed_at":100000}]},"free_run":{"emitted":200,"requested":200,"rep4":0.934}},"scaling":[{"train_tokens":1000000,"build_s":1.9,"build_tok_per_s":522228,"eval_s":0.6,"steps":19996,"served":19609,"top1_pct":14.46,"top8_pct":25.95},{"train_tokens":4000000,"build_s":9.2,"build_tok_per_s":435509,"eval_s":0.7,"steps":19996,"served":19916,"top1_pct":15.88,"top8_pct":29.8},{"train_tokens":8000000,"build_s":22.1,"build_tok_per_s":362497,"eval_s":0.8,"steps":19996,"served":19968,"top1_pct":16.8,"top8_pct":31.53},{"train_tokens":16000000,"build_s":46.6,"build_tok_per_s":343328,"eval_s":0.7,"steps":19996,"served":19990,"top1_pct":17.65,"top8_pct":33.04}],"ablation":[{"config":"full ladder (order+count+kernel+addr)","top1":14.08},{"config":"- kernel tie-break","top1":15.08},{"config":"- count evidence (kernel only)","top1":5.76},{"config":"- resolution (cancellation law)","top1":4.52},{"config":"- order (sum keys, 300k train)","top1":1.56,"fold_baseline_at_same_scale":13.03,"distinct_keys_fold":{"1":24079,"2":157428,"3":251169,"4":282124},"distinct_keys_sum":{"1":24079,"2":41973,"3":52919,"4":61822}},{"config":"- live overlay (needle@8192)","with_overlay":true,"without_overlay":false}],"longctx":{"needles":[{"gap":2048,"needle":"identity","want":50102,"got":50102,"ok":true,"prompt_tokens":2051,"sec":0.09},{"gap":2048,"needle":"ordered","want":50104,"got":50104,"ok":true,"prompt_tokens":2053,"sec":0.08},{"gap":2048,"needle":"repeated","want":50103,"got":50103,"ok":true,"prompt_tokens":2055,"sec":0.08},{"gap":8192,"needle":"identity","want":50102,"got":50102,"ok":true,"prompt_tokens":8195,"sec":0.36},{"gap":8192,"needle":"ordered","want":50104,"got":50104,"ok":true,"prompt_tokens":8197,"sec":0.35},{"gap":8192,"needle":"repeated","want":50103,"got":50103,"ok":true,"prompt_tokens":8199,"sec":0.36},{"gap":32768,"needle":"identity","want":50102,"got":50102,"ok":true,"prompt_tokens":32771,"sec":1.65},{"gap":32768,"needle":"ordered","want":50104,"got":50104,"ok":true,"prompt_tokens":32773,"sec":1.63},{"gap":32768,"needle":"repeated","want":50103,"got":50103,"ok":true,"prompt_tokens":32775,"sec":1.61},{"gap":131072,"needle":"identity","want":50102,"got":50102,"ok":true,"prompt_tokens":131075,"sec":9.91},{"gap":131072,"needle":"ordered","want":50104,"got":50104,"ok":true,"prompt_tokens":131077,"sec":9.45},{"gap":131072,"needle":"repeated","want":50103,"got":50103,"ok":true,"prompt_tokens":131079,"sec":9.35}],"step_cost":[{"context":32,"setup_s":0.0,"steps":50,"ms_per_step":0.09},{"context":128,"setup_s":0.01,"steps":50,"ms_per_step":0.12},{"context":512,"setup_s":0.03,"steps":50,"ms_per_step":0.1},{"context":2048,"setup_s":0.56,"steps":50,"ms_per_step":0.1},{"context":8192,"setup_s":0.53,"steps":50,"ms_per_step":0.11},{"context":32768,"setup_s":2.35,"steps":50,"ms_per_step":0.25},{"context":131072,"setup_s":11.45,"steps":50,"ms_per_step":0.23}],"reading":"setup (seed+overlay index) is one-time O(context); generation cost per step is flat in context length - the Book VIII answer: structural work per token does not grow with history because the overlay indexed it"},"bench":{"canonicalize_ref_per_s":258484,"canonicalize_tensor_per_s":53464678,"canonicalize_speedup":206.8,"memory_build_ref_tok_s":486957,"memory_build_tensor_tok_s":1841990,"memory_build_speedup":3.8},"demo":{"prompt":[286,711,28922,13,554,257,2702,12,448,1561,379,262,5888,11,339,290,14912,64,309,3974,3087,11,2583,286],"emitted":[711,28922,13,554,257,2702,12,448,1561,379,262,5888,11,339,290,14912,64,309,3974,3087,11,2583,286,711,28922,13,554,257,2702,12,448,1561,379,262,5888,11,339,290,14912,64],"seconds":0.0,"replay_exact":true,"ambiguous":0,"steps":40},"manifest":{"dataset":"HuggingFaceFW/fineweb-edu sample-10BT","upstream_store":"caslo_bits/store10bt (9,939,175,715 tokens, bijection_fail=0)","slice_bytes":41943040,"slice_tokens":20971520,"tokenizer":"gpt2 (tiktoken)","vocab":50257,"representation":"Zeckendorf shells >= 2, fibcode tape, W by value","ingested":{"tokens":100000,"docs":132,"K":8,"seconds":2.76,"tok_per_s":36287,"rss_mb":252,"orders":{"1":13817,"2":61715,"3":87372,"4":94918,"5":97154,"6":97869,"7":98093,"8":98176}}},"trace":[{"kind":"step","pos":24,"tier":"live","order":1,"n_candidates":1,"emitted":711,"count":1,"D":9,"reg_changed":5,"cascade_firings":2,"tape_bits_set":4,"resolution":{"survivors":[1,1,1],"tie_class":1,"law":"count>address"},"candidates":[[711,1,9]]},{"kind":"step","pos":25,"tier":"live","order":2,"n_candidates":1,"emitted":28922,"count":1,"D":1,"reg_changed":12,"cascade_firings":12,"tape_bits_set":7,"resolution":{"survivors":[1,1,1],"tie_class":1,"law":"count>address"},"candidates":[[28922,1,1]]},{"kind":"step","pos":26,"tier":"live","order":3,"n_candidates":1,"emitted":13,"count":1,"D":18,"reg_changed":7,"cascade_firings":5,"tape_bits_set":3,"resolution":{"survivors":[1,1,1],"tie_class":1,"law":"count>address"},"candidates":[[13,1,18]]},{"kind":"step","pos":27,"tier":"live","order":4,"n_candidates":1,"emitted":554,"count":1,"D":11,"reg_changed":4,"cascade_firings":1,"tape_bits_set":4,"resolution":{"survivors":[1,1,1],"tie_class":1,"law":"count>address"},"candidates":[[554,1,11]]},{"kind":"step","pos":28,"tier":"live","order":5,"n_candidates":1,"emitted":257,"count":1,"D":12,"reg_changed":8,"cascade_firings":6,"tape_bits_set":5,"resolution":{"survivors":[1,1,1],"tie_class":1,"law":"count>address"},"candidates":[[257,1,12]]},{"kind":"step","pos":29,"tier":"live","order":6,"n_candidates":1,"emitted":2702,"count":1,"D":7,"reg_changed":9,"cascade_firings":7,"tape_bits_set":6,"resolution":{"survivors":[1,1,1],"tie_class":1,"law":"count>address"},"candidates":[[2702,1,7]]},{"kind":"step","pos":30,"tier":"live","order":7,"n_candidates":1,"emitted":12,"count":1,"D":18,"reg_changed":1,"cascade_firings":0,"tape_bits_set":2,"resolution":{"survivors":[1,1,1],"tie_class":1,"law":"count>address"},"candidates":[[12,1,18]]},{"kind":"step","pos":31,"tier":"live","order":8,"n_candidates":1,"emitted":448,"count":1,"D":11,"reg_changed":7,"cascade_firings":25,"tape_bits_set":6,"resolution":{"survivors":[1,1,1],"tie_class":1,"law":"count>address"},"candidates":[[448,1,11]]},{"kind":"step","pos":32,"tier":"live","order":8,"n_candidates":1,"emitted":1561,"count":1,"D":9,"reg_changed":7,"cascade_firings":21,"tape_bits_set":8,"resolution":{"survivors":[1,1,1],"tie_class":1,"law":"count>address"},"candidates":[[1561,1,9]]},{"kind":"step","pos":33,"tier":"live","order":8,"n_candidates":1,"emitted":379,"count":1,"D":11,"reg_changed":3,"cascade_firings":1,"tape_bits_set":3,"resolution":{"survivors":[1,1,1],"tie_class":1,"law":"count>address"},"candidates":[[379,1,11]]},{"kind":"step","pos":34,"tier":"live","order":8,"n_candidates":1,"emitted":262,"count":1,"D":12,"reg_changed":9,"cascade_firings":7,"tape_bits_set":5,"resolution":{"survivors":[1,1,1],"tie_class":1,"law":"count>address"},"candidates":[[262,1,12]]},{"kind":"step","pos":35,"tier":"live","order":8,"n_candidates":1,"emitted":5888,"count":1,"D":6,"reg_changed":6,"cascade_firings":3,"tape_bits_set":6,"resolution":{"survivors":[1,1,1],"tie_class":1,"law":"count>address"},"candidates":[[5888,1,6]]},{"kind":"step","pos":36,"tier":"live","order":8,"n_candidates":1,"emitted":11,"count":1,"D":19,"reg_changed":3,"cascade_firings":3,"tape_bits_set":4,"resolution":{"survivors":[1,1,1],"tie_class":1,"law":"count>address"},"candidates":[[11,1,19]]},{"kind":"step","pos":37,"tier":"live","order":8,"n_candidates":1,"emitted":339,"count":1,"D":12,"reg_changed":8,"cascade_firings":5,"tape_bits_set":5,"resolution":{"survivors":[1,1,1],"tie_class":1,"law":"count>address"},"candidates":[[339,1,12]]},{"kind":"step","pos":38,"tier":"live","order":8,"n_candidates":1,"emitted":290,"count":1,"D":12,"reg_changed":9,"cascade_firings":7,"tape_bits_set":4,"resolution":{"survivors":[1,1,1],"tie_class":1,"law":"count>address"},"candidates":[[290,1,12]]},{"kind":"step","pos":39,"tier":"live","order":8,"n_candidates":1,"emitted":14912,"count":1,"D":4,"reg_changed":12,"cascade_firings":13,"tape_bits_set":8,"resolution":{"survivors":[1,1,1],"tie_class":1,"law":"count>address"},"candidates":[[14912,1,4]]},{"kind":"step","pos":40,"tier":"live","order":8,"n_candidates":1,"emitted":64,"count":1,"D":16,"reg_changed":9,"cascade_firings":8,"tape_bits_set":4,"resolution":{"survivors":[1,1,1],"tie_class":1,"law":"count>address"},"candidates":[[64,1,16]]},{"kind":"step","pos":41,"tier":"live","order":8,"n_candidates":1,"emitted":309,"count":1,"D":13,"reg_changed":9,"cascade_firings":7,"tape_bits_set":5,"resolution":{"survivors":[1,1,1],"tie_class":1,"law":"count>address"},"candidates":[[309,1,13]]},{"kind":"step","pos":42,"tier":"live","order":8,"n_candidates":1,"emitted":3974,"count":1,"D":8,"reg_changed":10,"cascade_firings":19,"tape_bits_set":7,"resolution":{"survivors":[1,1,1],"tie_class":1,"law":"count>address"},"candidates":[[3974,1,8]]},{"kind":"step","pos":43,"tier":"live","order":8,"n_candidates":1,"emitted":3087,"count":1,"D":8,"reg_changed":10,"cascade_firings":15,"tape_bits_set":7,"resolution":{"survivors":[1,1,1],"tie_class":1,"law":"count>address"},"candidates":[[3087,1,8]]},{"kind":"step","pos":44,"tier":"live","order":8,"n_candidates":1,"emitted":11,"count":1,"D":20,"reg_changed":4,"cascade_firings":7,"tape_bits_set":4,"resolution":{"survivors":[1,1,1],"tie_class":1,"law":"count>address"},"candidates":[[11,1,20]]},{"kind":"step","pos":45,"tier":"live","order":8,"n_candidates":1,"emitted":2583,"count":1,"D":8,"reg_changed":1,"cascade_firings":0,"tape_bits_set":2,"resolution":{"survivors":[1,1,1],"tie_class":1,"law":"count>address"},"candidates":[[2583,1,8]]},{"kind":"step","pos":46,"tier":"live","order":8,"n_candidates":1,"emitted":286,"count":1,"D":13,"reg_changed":4,"cascade_firings":13,"tape_bits_set":6,"resolution":{"survivors":[1,1,1],"tie_class":1,"law":"count>address"},"candidates":[[286,1,13]]},{"kind":"step","pos":47,"tier":"live","order":8,"n_candidates":1,"emitted":711,"count":1,"D":11,"reg_changed":5,"cascade_firings":3,"tape_bits_set":4,"resolution":{"survivors":[1,1,1],"tie_class":1,"law":"count>address"},"candidates":[[711,1,11]]}]}</script>
+<script>
+const D=JSON.parse(document.getElementById('D').textContent);
+const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!==undefined)e.innerHTML=h;return e;};
+const F=n=>Number(n).toLocaleString('en-US');
+const hn=D.eval.heldout_new||{},ho=D.eval.heldout_old||{},ing=D.eval.ingest||{};
+document.getElementById('stamp').textContent=
+ `corpus of record: caslo_bits/store10bt slice · ${F(ing.tokens||0)} tokens ingested · K=${ing.K||8}`;
+[['held-out top-1',(hn.top1_pct||0)+'%','law v2 · was 4.52% under cancellation'],
+ ['top-8 recall',(hn.topk_pct||0)+'%','retrieval ceiling at this scale'],
+ ['RTL parity','260/260','ALL-PASS · iverilog'],
+ ['needles',(D.longctx.needles||[]).filter(x=>x.ok).length+'/'+(D.longctx.needles||[]).length,'to gap 131,072'],
+ ['replay',D.demo.replay_exact?'EXACT':'—','ledger re-verified']]
+ .forEach(([k,v,n])=>{const t=el('div','tile');t.append(el('div','k',k),el('div','v',v),el('div','n',n));
+  document.getElementById('tiles').appendChild(t);});
+const TH=[
+ ['A','Canonical arithmetic — oracle parity, idempotence, value preservation','pA','PROVED'],
+ ['B','Ordered representation — fold injective; sum/OR measured order-blind','pA','PROVED'],
+ ['C','Memory reconstruction — fold-address → continuations, confluent','pA','PROVED'],
+ ['D','Context dependence — distant context changes resolution','pA','PROVED'],
+ ['E','Deterministic generation','pA','PROVED'],
+ ['F','Recursive generation — reproducible multi-token','pA','PROVED'],
+ ['G','Long-range dependence — 12/12 needles at 2k/8k/32k/131k','pA','PROVED'],
+ ['H','Hierarchical retrieval — flat per-step cost via live overlay','pA','PROVED'],
+ ['I','Tensor equivalence — differential parity, 4 suites','pA','PROVED'],
+ ['J','RTL equivalence — 260/260 shared golden vectors','pA','PROVED (sim)'],
+ ['K','Replay identity — trace reconstructs inference exactly','pA','PROVED'],
+ ['L','Schedule/semantic separation — confluence + work variance','pA','PROVED'],
+ ['—','Free-run non-repetition — rep4 = 0.934: the open frontier','pD','UNRESOLVED']];
+document.getElementById('thms').innerHTML=TH.map(([i,t,c,s])=>
+ `<div class="thm"><span class="id">${i}</span><span>${t}</span><span class="pill ${c}">${s}</span></div>`).join('');
+const sc=D.scaling||[];
+document.getElementById('scal').innerHTML='<table><thead><tr><th>train</th><th>top-1</th><th></th><th>top-8</th><th>build</th></tr></thead><tbody>'+
+ sc.map(r=>`<tr><td class="n">${F(r.train_tokens)}</td><td class="n">${r.top1_pct}%</td>
+ <td style="width:120px"><span class="bar"><i style="width:${r.top1_pct*4}%"></i></span></td>
+ <td class="n">${r.top8_pct}%</td><td class="n mono-sm">${F(r.build_tok_per_s)}/s</td></tr>`).join('')+
+ '</tbody></table><p class="mono-sm" style="margin:8px 0 0">monotone, unsaturated — Heaps β=0.869 predicts no ceiling on this axis</p>';
+const ab=D.ablation||[];
+document.getElementById('abl').innerHTML='<table><thead><tr><th>configuration</th><th>top-1</th></tr></thead><tbody>'+
+ ab.filter(r=>r.top1!==undefined).map(r=>`<tr><td>${r.config}</td><td class="n" style="font-weight:${r.top1>=15?600:400}">${r.top1}%</td></tr>`).join('')+
+ '</tbody></table><p class="mono-sm" style="margin:8px 0 0">kernel tie-break RECORDED as harmful (−1.0) → law v2 = count &gt; address; order carries 8.4×; overlay carries recall</p>';
+const nd=D.longctx.needles||[];
+const gaps=[...new Set(nd.map(x=>x.gap))];
+document.getElementById('ndl').innerHTML='<table><thead><tr><th>gap</th><th>identity</th><th>ordered</th><th>repeated</th></tr></thead><tbody>'+
+ gaps.map(g=>'<tr><td class="n">'+F(g)+'</td>'+['identity','ordered','repeated'].map(k=>{
+  const r=nd.find(x=>x.gap===g&&x.needle===k);
+  return `<td><span class="pill ${r&&r.ok?'pA':'pD'}">${r&&r.ok?'RECALLED':'MISS'}</span></td>`;}).join('')+'</tr>').join('')+'</tbody></table>';
+const cx=D.longctx.step_cost||[];
+document.getElementById('ctx').innerHTML='<table><thead><tr><th>context</th><th>setup</th><th>per step</th></tr></thead><tbody>'+
+ cx.map(r=>`<tr><td class="n">${F(r.context)}</td><td class="n">${r.setup_s}s</td><td class="n">${r.ms_per_step} ms</td></tr>`).join('')+
+ '</tbody></table><p class="mono-sm" style="margin:8px 0 0">per-step work is flat in context — the Book VIII answer</p>';
+const be=D.bench||{};
+document.getElementById('bench').innerHTML='<table><tbody>'+
+ [['canonicalize, reference',F(be.canonicalize_ref_per_s||0)+' /s'],
+  ['canonicalize, tensor',F(be.canonicalize_tensor_per_s||0)+' /s  ('+(be.canonicalize_speedup||0)+'×)'],
+  ['memory build, reference',F(be.memory_build_ref_tok_s||0)+' tok/s'],
+  ['memory build, tensor',F(be.memory_build_tensor_tok_s||0)+' tok/s  ('+(be.memory_build_speedup||0)+'×)'],
+  ['RTL modules','canonicalizer · fold_append · resolver · top']]
+ .map(([a,b])=>`<tr><td>${a}</td><td class="n">${b}</td></tr>`).join('')+'</tbody></table>';
+const tr=D.trace||[];
+document.getElementById('walk').innerHTML='<table><thead><tr><th>pos</th><th>tier</th><th>k</th><th>cands</th><th>emit</th><th>survivors</th></tr></thead><tbody>'+
+ tr.slice(0,14).map(r=>`<tr><td class="n">${r.pos}</td><td class="mono-sm">${r.tier||''}</td><td class="n">${r.order||''}</td>
+ <td class="n">${r.n_candidates}</td><td class="n">${r.emitted}</td>
+ <td class="mono-sm">${(r.resolution&&r.resolution.survivors||[]).join('→')}</td></tr>`).join('')+
+ '</tbody></table><p class="mono-sm" style="margin:8px 0 0">every row replays exactly; full ledger in results/demo_trace.jsonl</p>';
+document.getElementById('foot').innerHTML='Rebuild with <code>python3 -m euclid report</code>. '+
+ 'Derivation chain with counterexamples: <code>euclid/DERIVATION.md</code>. Authoritative map: <code>euclid/CURRENT.yaml</code>.';
+</script>

@@ -1,0 +1,550 @@
+{
+  "environment": {
+    "torch": "2.10.0+cpu",
+    "cuda": false
+  },
+  "tests": {
+    "paper_rules": {
+      "paper_rule_value_checks": 2054
+    },
+    "exhaustive_add": {
+      "pairs": 16384,
+      "seconds": 0.4697872550000284
+    },
+    "random_2048_add": {
+      "cases": 250,
+      "seconds": 8.15024435099997,
+      "mean_events": 253.288,
+      "mean_occupancy_toggles": 700.708
+    },
+    "schedule_confluence": {
+      "cases": 250,
+      "semantic_failures": 0,
+      "physical_path_differences": 248,
+      "mean_batch_events": 137.372,
+      "mean_sequential_events": 60,
+      "mean_partition_events": 94.268
+    },
+    "ordered_state": {
+      "sequences": 7776,
+      "collisions": 0,
+      "length": 5,
+      "alphabet": 6
+    },
+    "vocab_relabel_ambiguity": {
+      "trials": 64,
+      "structural_tie_preserved": 64,
+      "emitted_tiebreak_distribution": {
+        "ate": 34,
+        "sat": 30
+      }
+    },
+    "replay_identity": {
+      "cases": 200,
+      "failures": 0
+    },
+    "episodic_cycle_order": {
+      "context": 2053,
+      "prediction": "blue",
+      "expected": "blue",
+      "pass": true,
+      "memory_touches": 2,
+      "red_evidence": {
+        "token_id": 1,
+        "token": "red",
+        "episodic_count": 1,
+        "episodic_last_cycle": 0,
+        "static": {
+          "max_scale": 0,
+          "levels": 0,
+          "count": 0
+        },
+        "interaction": {
+          "n": 2053,
+          "d": 1,
+          "order": 2053,
+          "events": 2,
+          "duplicate_events": 0,
+          "adjacency_events": 2,
+          "changed_cells": 6,
+          "occupancy_toggles": 6,
+          "max_nonzero": 4
+        },
+        "structural_key": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "output_address": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "blue_evidence": {
+        "token_id": 2,
+        "token": "blue",
+        "episodic_count": 1,
+        "episodic_last_cycle": 1026,
+        "static": {
+          "max_scale": 0,
+          "levels": 0,
+          "count": 0
+        },
+        "interaction": {
+          "n": 2053,
+          "d": 2,
+          "order": 2053,
+          "events": 1,
+          "duplicate_events": 0,
+          "adjacency_events": 1,
+          "changed_cells": 3,
+          "occupancy_toggles": 3,
+          "max_nonzero": 4
+        },
+        "structural_key": [
+          1,
+          1026,
+          1,
+          0,
+          0,
+          0
+        ],
+        "output_address": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "tensor_parity": {
+      "batch": 256,
+      "width": 96,
+      "mismatches": 0,
+      "tensor_global_loops": 43,
+      "python_seconds": 0.03508370500003366,
+      "tensor_seconds": 0.0239792249999482,
+      "speedup_current_cpu": 1.4630875268116232,
+      "device": "cpu"
+    },
+    "rtl_rule_algebra": {
+      "checks": 506,
+      "failures": 0
+    }
+  },
+  "benchmarks": {},
+  "language": {
+    "toy": {
+      "prompt1": "the cat sat on the",
+      "prediction1": "mat",
+      "trace1": {
+        "candidates": [
+          {
+            "token_id": 4,
+            "token": "mat",
+            "episodic_count": 0,
+            "episodic_last_cycle": -1,
+            "static": {
+              "max_scale": 4,
+              "levels": 3,
+              "count": 3
+            },
+            "interaction": {
+              "n": 5,
+              "d": 4,
+              "order": 5,
+              "events": 2,
+              "duplicate_events": 1,
+              "adjacency_events": 1,
+              "changed_cells": 6,
+              "occupancy_toggles": 5,
+              "max_nonzero": 3
+            },
+            "structural_key": [
+              0,
+              -1,
+              0,
+              4,
+              3,
+              3
+            ],
+            "output_address": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "token_id": 7,
+            "token": "rug",
+            "episodic_count": 0,
+            "episodic_last_cycle": -1,
+            "static": {
+              "max_scale": 2,
+              "levels": 2,
+              "count": 2
+            },
+            "interaction": {
+              "n": 5,
+              "d": 7,
+              "order": 5,
+              "events": 2,
+              "duplicate_events": 2,
+              "adjacency_events": 0,
+              "changed_cells": 6,
+              "occupancy_toggles": 5,
+              "max_nonzero": 3
+            },
+            "structural_key": [
+              0,
+              -1,
+              0,
+              2,
+              2,
+              2
+            ],
+            "output_address": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "token_id": 1,
+            "token": "cat",
+            "episodic_count": 0,
+            "episodic_last_cycle": -1,
+            "static": {
+              "max_scale": 1,
+              "levels": 1,
+              "count": 2
+            },
+            "interaction": {
+              "n": 5,
+              "d": 1,
+              "order": 5,
+              "events": 2,
+              "duplicate_events": 0,
+              "adjacency_events": 2,
+              "changed_cells": 6,
+              "occupancy_toggles": 6,
+              "max_nonzero": 3
+            },
+            "structural_key": [
+              0,
+              -1,
+              0,
+              1,
+              1,
+              2
+            ],
+            "output_address": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "token_id": 6,
+            "token": "dog",
+            "episodic_count": 0,
+            "episodic_last_cycle": -1,
+            "static": {
+              "max_scale": 1,
+              "levels": 1,
+              "count": 2
+            },
+            "interaction": {
+              "n": 5,
+              "d": 6,
+              "order": 5,
+              "events": 4,
+              "duplicate_events": 2,
+              "adjacency_events": 2,
+              "changed_cells": 12,
+              "occupancy_toggles": 10,
+              "max_nonzero": 4
+            },
+            "structural_key": [
+              0,
+              -1,
+              0,
+              1,
+              1,
+              2
+            ],
+            "output_address": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "token_id": 9,
+            "token": "fish",
+            "episodic_count": 0,
+            "episodic_last_cycle": -1,
+            "static": {
+              "max_scale": 1,
+              "levels": 1,
+              "count": 1
+            },
+            "interaction": {
+              "n": 5,
+              "d": 9,
+              "order": 5,
+              "events": 5,
+              "duplicate_events": 2,
+              "adjacency_events": 3,
+              "changed_cells": 15,
+              "occupancy_toggles": 14,
+              "max_nonzero": 4
+            },
+            "structural_key": [
+              0,
+              -1,
+              0,
+              1,
+              1,
+              1
+            ],
+            "output_address": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "token_id": 10,
+            "token": "food",
+            "episodic_count": 0,
+            "episodic_last_cycle": -1,
+            "static": {
+              "max_scale": 1,
+              "levels": 1,
+              "count": 1
+            },
+            "interaction": {
+              "n": 5,
+              "d": 10,
+              "order": 5,
+              "events": 4,
+              "duplicate_events": 2,
+              "adjacency_events": 2,
+              "changed_cells": 12,
+              "occupancy_toggles": 12,
+              "max_nonzero": 4
+            },
+            "structural_key": [
+              0,
+              -1,
+              0,
+              1,
+              1,
+              1
+            ],
+            "output_address": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        ],
+        "winner": "mat",
+        "winner_id": 4,
+        "structural_equivalence_count": 1,
+        "tie_break_used": false,
+        "static_touches": 3,
+        "episodic_touches": 0
+      },
+      "prompt2": "the cat",
+      "prediction2": "sat",
+      "trace2": {
+        "candidates": [
+          {
+            "token_id": 2,
+            "token": "sat",
+            "episodic_count": 0,
+            "episodic_last_cycle": -1,
+            "static": {
+              "max_scale": 2,
+              "levels": 2,
+              "count": 2
+            },
+            "interaction": {
+              "n": 2,
+              "d": 1,
+              "order": 2,
+              "events": 1,
+              "duplicate_events": 1,
+              "adjacency_events": 0,
+              "changed_cells": 3,
+              "occupancy_toggles": 3,
+              "max_nonzero": 2
+            },
+            "structural_key": [
+              0,
+              -1,
+              0,
+              2,
+              2,
+              2
+            ],
+            "output_address": [
+              1,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "token_id": 8,
+            "token": "ate",
+            "episodic_count": 0,
+            "episodic_last_cycle": -1,
+            "static": {
+              "max_scale": 2,
+              "levels": 2,
+              "count": 2
+            },
+            "interaction": {
+              "n": 2,
+              "d": 7,
+              "order": 2,
+              "events": 0,
+              "duplicate_events": 0,
+              "adjacency_events": 0,
+              "changed_cells": 0,
+              "occupancy_toggles": 0,
+              "max_nonzero": 3
+            },
+            "structural_key": [
+              0,
+              -1,
+              0,
+              2,
+              2,
+              2
+            ],
+            "output_address": [
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          }
+        ],
+        "winner": "sat",
+        "winner_id": 2,
+        "structural_equivalence_count": 2,
+        "tie_break_used": true,
+        "static_touches": 2,
+        "episodic_touches": 0
+      }
+    },
+    "pdf_corpus": {
+      "tokens": 5571,
+      "train_tokens": 4456,
+      "test_tokens": 1115,
+      "eval_positions": 1099,
+      "candidate_recall": 0.2111010009099181,
+      "next_token_accuracy": 0.10100090991810737,
+      "no_candidate_rate": 0.32666060054595086,
+      "generated_32": "whose size and depth require- ments are dominated by those for the conversion networks des",
+      "winner_scale_histogram": {
+        "4": 20,
+        "8": 17,
+        "1": 507,
+        "2": 195,
+        "16": 1
+      }
+    },
+    "long_context": [
+      {
+        "context": 32,
+        "prediction": "red",
+        "correct": true,
+        "hierarchy_blocks": 5,
+        "memory_touches": 5,
+        "structural_equivalence_count": 1
+      },
+      {
+        "context": 128,
+        "prediction": "red",
+        "correct": true,
+        "hierarchy_blocks": 7,
+        "memory_touches": 7,
+        "structural_equivalence_count": 1
+      },
+      {
+        "context": 512,
+        "prediction": "red",
+        "correct": true,
+        "hierarchy_blocks": 9,
+        "memory_touches": 9,
+        "structural_equivalence_count": 1
+      },
+      {
+        "context": 2048,
+        "prediction": "red",
+        "correct": true,
+        "hierarchy_blocks": 11,
+        "memory_touches": 11,
+        "structural_equivalence_count": 1
+      },
+      {
+        "context": 8192,
+        "prediction": "red",
+        "correct": true,
+        "hierarchy_blocks": 13,
+        "memory_touches": 13,
+        "structural_equivalence_count": 1
+      },
+      {
+        "context": 32768,
+        "prediction": "red",
+        "correct": true,
+        "hierarchy_blocks": 15,
+        "memory_touches": 15,
+        "structural_equivalence_count": 1
+      }
+    ]
+  },
+  "limitations": []
+}

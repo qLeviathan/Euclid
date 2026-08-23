@@ -1,0 +1,143 @@
+{
+ "held_out": "\n- XCode and Swift programming is used to develop apps on Apple devices.",
+ "skeleton": [
+  12,
+  7,
+  16,
+  20,
+  13,
+  21,
+  20,
+  13,
+  15,
+  13,
+  16,
+  19,
+  13,
+  19,
+  19,
+  7
+ ],
+ "generated": "\n- They symptoms of rab symptoms of fun the world requires the visual disease.",
+ "tokens": [
+  198,
+  12,
+  1119,
+  7460,
+  286,
+  27998,
+  7460,
+  286,
+  1257,
+  262,
+  995,
+  4433,
+  262,
+  5874,
+  4369,
+  13
+ ],
+ "from_memory": 9,
+ "slots": 14,
+ "novel_bigrams": 4,
+ "notes": [
+  {
+   "want": 16,
+   "got": 16,
+   "source": "memory",
+   "order": 2,
+   "cands": 1346
+  },
+  {
+   "want": 20,
+   "got": 20,
+   "source": "vocab",
+   "order": 3,
+   "cands": 14
+  },
+  {
+   "want": 13,
+   "got": 13,
+   "source": "memory",
+   "order": 1,
+   "cands": 66
+  },
+  {
+   "want": 21,
+   "got": 22,
+   "source": "memory",
+   "order": 2,
+   "cands": 13
+  },
+  {
+   "want": 20,
+   "got": 20,
+   "source": "vocab",
+   "order": 3,
+   "cands": 1
+  },
+  {
+   "want": 13,
+   "got": 13,
+   "source": "memory",
+   "order": 1,
+   "cands": 66
+  },
+  {
+   "want": 15,
+   "got": 16,
+   "source": "memory",
+   "order": 2,
+   "cands": 13
+  },
+  {
+   "want": 13,
+   "got": 13,
+   "source": "vocab",
+   "order": 3,
+   "cands": 1
+  },
+  {
+   "want": 16,
+   "got": 16,
+   "source": "memory",
+   "order": 1,
+   "cands": 8187
+  },
+  {
+   "want": 19,
+   "got": 19,
+   "source": "memory",
+   "order": 2,
+   "cands": 74
+  },
+  {
+   "want": 13,
+   "got": 13,
+   "source": "vocab",
+   "order": 3,
+   "cands": 1
+  },
+  {
+   "want": 19,
+   "got": 19,
+   "source": "memory",
+   "order": 2,
+   "cands": 4
+  },
+  {
+   "want": 19,
+   "got": 19,
+   "source": "vocab",
+   "order": 3,
+   "cands": 1
+  },
+  {
+   "want": 7,
+   "got": 7,
+   "source": "memory",
+   "order": 1,
+   "cands": 89
+  }
+ ]
+}

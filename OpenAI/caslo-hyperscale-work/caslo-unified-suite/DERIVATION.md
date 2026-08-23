@@ -1,0 +1,131 @@
+# CASLO derivation
+
+This file records the construction as definitions, necessities, executable propositions, counterexamples, and consequences.
+
+## 1. Canonical Fibonacci state
+
+**Definition.** A physical CASLO digit vector uses weights `F2=1, F3=2, ...`. A canonical state contains only 0/1 digits and no adjacent 1s.
+
+**Necessity.** The same integer must not possess multiple settled physical forms.
+
+**Construction.** `encode_value` is the mathematical greedy oracle. `caslo_live.Canonicalizer` is the local split/carry relaxation realization.
+
+**Proposition.** Canonicalization preserves value, is idempotent, and agrees with the oracle.
+
+**Demonstration.** `tests/algebra/test_lm_algebra.py` and the earlier frontier randomized suites.
+
+**Counterexample.** Locality is not worst-case bounded. Alternating adversarial occupancy can propagate across almost the entire 2048-node register.
+
+**Consequence.** Sparse/local behavior is a measured regime, not a universal theorem. RTL scheduling must handle long cascades.
+
+## 2. Order is not canonical additive value
+
+**Definition.** A language object has both a physical canonical state/address and an ordered structural coordinate.
+
+**Necessity.** `A+B=B+A`; therefore a pure additive canonical landing cannot distinguish `ABC` from permutations that have the same components.
+
+**Construction.** Small-object `fold_ordered` uses an injective ordered pair coordinate. Corpus memory uses a scalable parent-pointer trie: every observed ordered path receives a stable memory-node ID and Zeckendorf address. The path can be reconstructed exactly from parent pointers.
+
+**Proposition.** Tested permutations remain structurally distinguishable even when physical additive landings collide.
+
+**Demonstration.** `test_theorem_b_ordered_representation` and memory reconstruction tests.
+
+**Counterexample.** Earlier hierarchy experiments showed extensive collisions when only final additive value was retained.
+
+**Consequence.** State, ordered provenance, and associative memory are separate objects. The final physical state is not claimed to losslessly contain arbitrary history by itself.
+
+## 3. Delta mechanics and scheduling
+
+**Definition.** A candidate token is a sparse Fibbinary perturbation `D` applied to canonical state `N`. A legal schedule partitions/orders the active delta positions and settles after each legal phase.
+
+**Necessity.** Equal semantic value can be physically realized through different transient paths.
+
+**Construction.** `compare_schedules` evaluates simultaneous, low-to-high, and high-to-low schedules. The language resolver may use measured logical work as a deterministic tiebreak after structural support.
+
+**Proposition.** Legal tested schedules preserve the same final canonical state while exposing different physical-work proxies.
+
+**Demonstration.** `tests/parity/test_schedule_semantics.py`; historical delta-mechanics sweeps are retained under `legacy/`.
+
+**Counterexample.** Logical activity is not joules. It cannot be promoted to a hardware energy claim without switching/power measurement.
+
+**Consequence.** Semantic resolution and physical realization path are separable. Scheduling is a first-class optimization variable.
+
+## 4. Language memory
+
+**Definition.** Memory is the accumulated ordered relation induced by observed language. The current implementation is an exact ordered context trie with continuation support counts and stable CASLO node addresses.
+
+**Necessity.** Generation requires reachable continuations and exact reconstruction of the context relation used to retrieve them.
+
+**Construction.** Streaming observation updates context nodes without changing prior semantics. Retrieval searches from deepest admitted suffix context toward root fallback.
+
+**Proposition.** Changing relevant context can change the reached node/candidate set; node paths are exactly reconstructible.
+
+**Demonstration.** `tests/memory/`.
+
+**Counterexample.** The current exact suffix depth is bounded by `max_context`. It does not yet prove 2K/8K/128K hierarchical recall.
+
+**Consequence.** The next unresolved proposition is hierarchical memory compression/retrieval that makes distant structure reachable without scanning all tokens.
+
+## 5. Generation law
+
+The currently executable law is:
+
+```
+retrieve(S,M) -> C
+interact(S,c) -> {legal schedule realizations}
+Resolve -> max context compatibility, max structural support,
+           then minimum logical activity/cycles, then token ID
+Commit -> chosen scheduled Fibbinary perturbation
+```
+
+There are no logits or sampling in this reference resolver. Counts are observational support, not normalized probabilities.
+
+**Proposition.** Identical state and memory produce identical continuation and next state.
+
+**Demonstration.** `tests/generation/test_lm_generation.py`.
+
+## 6. Replay
+
+Every generation step records retrieval, all candidate interactions, winner, schedule, low-level physical events, and committed state checksum. Replay re-applies the exact chosen token/schedule and checks every committed hash.
+
+**Proposition.** Replay reproduces the tested committed trajectory exactly.
+
+## 7. Tensor realization
+
+The tensor layer is intentionally the same semantics, not a second model. It uses integer PyTorch tensors for Zeckendorf encode/decode/canonicalization/fold and deterministic resolver parity. Current implementation is `int64`, so its safe Fibonacci width is limited by machine integer range.
+
+**Open work.** Packed multiword bitplanes for arbitrary 2048-wide tensor states and GPU execution on a CUDA-equipped runtime.
+
+## 8. FPGA realization
+
+The live suite already defines framed trace transport, CRC, audit, replay, simulator transport, browser cascade view, and UART shell. `rtl/caslo_lm_canonicalizer.sv` adds a serial semantic canonicalizer derived directly from the local laws. It is written to expose rule firings to the existing trace tap.
+
+**Current limitation.** No HDL compiler or board is present in this runtime; source is not claimed as synthesized/timing-closed. Three-way parity remains incomplete until RTL simulation is executed against shared vectors.
+
+## Single most important unresolved proposition
+
+Can hierarchical CASLO memory retain and retrieve causally relevant distant structure at 2K, 8K, 32K, and 128K contexts with structural work growing materially slower than naive token traversal, while preserving deterministic generation and replay?
+
+
+# Hyperscale hierarchical context construction
+
+## DEFINITION
+A long context is represented actively by a bounded live suffix and a fanout hierarchy of completed span summaries. The append-only source stream remains the reconstruction authority. Sparse ordered relations promoted into a summary retain their source position and exact ordered key.
+
+## NECESSITY
+The prior bounded suffix trie could prove constant local lookup work but could not make a token millions of positions back alter generation unless the relevant structure reappeared inside the bounded suffix. Increasing `max_context` directly would multiply storage/work rather than derive a long-context law.
+
+## CONSTRUCTION
+`HierarchicalContext` folds fixed-size token blocks into level-0 nodes and recursively merges `fanout` adjacent nodes. Pending roots partition completed history. `HierarchicalCASLOModel` keeps only a bounded suffix for local memory and queries promoted context relations when the current query structure addresses one. Bulk prompt priming constructs the exact additive physical landing by confluence; the emitted step uses the ordinary candidate interaction, schedule selection and trace-producing commit.
+
+## PROPOSITION
+For the tested ordered-associative grammar, a relation at the beginning of a context can determine the generated next token after tens of millions of intervening tokens without scanning the intervening history at query time.
+
+## DEMONSTRATION
+The current runtime passed contexts through 67,108,864 tokens. At that scale the fixed-64-fact benchmark built 279,620 hierarchy nodes, had four active level-4 roots, touched four roots to retrieve the target, and resolved the expected token. The integrated `HierarchicalCASLOModel` independently primed 67,108,864 tokens, retained six live-tail tokens, retrieved the same distant relation through four roots, and committed the expected next token through the evidence-grade canonicalizer. Ordered-key reversal remained distinct.
+
+## COUNTEREXAMPLE / LIMIT
+The promoted relation is currently explicit in the synthetic associative grammar. This does not establish that generic natural-language/FineWeb semantics can be summarized into the same sparse relation set, nor does it establish 64M-token held-out language quality. Full evidence tracing for every prompt token is also intentionally not emitted in the bulk Python prime; the semantic landing is constructed by proven additive confluence and low-level dynamics are sampled/differential-tested.
+
+## CONSEQUENCE
+The bounded-suffix theorem is no longer the long-context frontier. The next theorem is generalized hierarchy construction: derive retrieval-relevant relations from natural-language observation itself and prove that distant held-out context changes correct generation while active work remains sublinear in total context.

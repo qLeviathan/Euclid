@@ -1,0 +1,296 @@
+{
+ "memory_tokens": 1000000,
+ "items": 300,
+ "longterm": {
+  "n": 300,
+  "top1": 21,
+  "top1_pct": 7.0,
+  "top8": 42,
+  "top8_pct": 14.0,
+  "served": 291,
+  "tie_rate_pct": 25.8
+ },
+ "overlay": {
+  "n": 300,
+  "top1": 23,
+  "top1_pct": 7.7,
+  "top8": 42,
+  "top8_pct": 14.0,
+  "served": 291,
+  "tie_rate_pct": 23.7
+ },
+ "needles": {
+  "n": 5,
+  "correct": 5
+ },
+ "examples": [
+  {
+   "q": " The Internet of Things is the extension of internet connectivity into physical devices and everyday",
+   "gold": " objects",
+   "pred": " life",
+   "order": 2,
+   "candidates": 1,
+   "tie_class": 1,
+   "correct": false,
+   "top8": [
+    " life"
+   ]
+  },
+  {
+   "q": " Students may find these in Computer Science and Robotics courses grades 7-",
+   "gold": "12",
+   "pred": "8",
+   "order": 2,
+   "candidates": 6,
+   "tie_class": 1,
+   "correct": false,
+   "top8": [
+    "8",
+    " Demon",
+    "13",
+    "40",
+    "year"
+   ]
+  },
+  {
+   "q": " This pilot will be integrated across multiple disciplines by our newly-trained",
+   "gold": " educators",
+   "pred": " group",
+   "order": 2,
+   "candidates": 3,
+   "tie_class": 1,
+   "correct": false,
+   "top8": [
+    " group",
+    " nose",
+    " directors"
+   ]
+  },
+  {
+   "q": " Dual enrollment credit with Ocean County College is",
+   "gold": " available",
+   "pred": " a",
+   "order": 1,
+   "candidates": 1798,
+   "tie_class": 1,
+   "correct": false,
+   "top8": [
+    " a",
+    " the",
+    " not",
+    " to",
+    " an"
+   ]
+  },
+  {
+   "q": "JerseyShoreMaker",
+   "gold": "fest",
+   "pred": null,
+   "order": 0,
+   "candidates": 0,
+   "tie_class": 0,
+   "correct": false,
+   "top8": []
+  },
+  {
+   "q": " Consider all-natural cleaning alternatives to avoid any unexpected incidents with your",
+   "gold": " pet",
+   "pred": " doctor",
+   "order": 2,
+   "candidates": 33,
+   "tie_class": 1,
+   "correct": false,
+   "top8": [
+    " doctor",
+    " counselor",
+    " own",
+    " child",
+    " local"
+   ]
+  },
+  {
+   "q": " If a cat ingests just one or two petals, it could be",
+   "gold": " fatal",
+   "pred": " three",
+   "order": 4,
+   "candidates": 1,
+   "tie_class": 1,
+   "correct": false,
+   "top8": [
+    " three"
+   ]
+  },
+  {
+   "q": " Other poisonous plants include azaleas, aloe vera and daffod",
+   "gold": "ils",
+   "pred": "rome",
+   "order": 1,
+   "candidates": 51,
+   "tie_class": 1,
+   "correct": false,
+   "top8": [
+    "rome",
+    "om",
+    "ys",
+    "h",
+    "al"
+   ]
+  }
+ ],
+ "examples_overlay": [
+  {
+   "q": " The Internet of Things is the extension of internet connectivity into physical devices and everyday",
+   "gold": " objects",
+   "pred": " life",
+   "order": 2,
+   "candidates": 1,
+   "tie_class": 1,
+   "correct": false,
+   "top8": [
+    " life"
+   ]
+  },
+  {
+   "q": " Students may find these in Computer Science and Robotics courses grades 7-",
+   "gold": "12",
+   "pred": "8",
+   "order": 2,
+   "candidates": 6,
+   "tie_class": 1,
+   "correct": false,
+   "top8": [
+    "8",
+    " Demon",
+    "13",
+    "40",
+    "year"
+   ]
+  },
+  {
+   "q": " This pilot will be integrated across multiple disciplines by our newly-trained",
+   "gold": " educators",
+   "pred": " group",
+   "order": 2,
+   "candidates": 3,
+   "tie_class": 1,
+   "correct": false,
+   "top8": [
+    " group",
+    " nose",
+    " directors"
+   ]
+  },
+  {
+   "q": " Dual enrollment credit with Ocean County College is",
+   "gold": " available",
+   "pred": " a",
+   "order": 1,
+   "candidates": 1798,
+   "tie_class": 1,
+   "correct": false,
+   "top8": [
+    " a",
+    " the",
+    " not",
+    " to",
+    " an"
+   ]
+  },
+  {
+   "q": "JerseyShoreMaker",
+   "gold": "fest",
+   "pred": null,
+   "order": 0,
+   "candidates": 0,
+   "tie_class": 0,
+   "correct": false,
+   "top8": []
+  },
+  {
+   "q": " Consider all-natural cleaning alternatives to avoid any unexpected incidents with your",
+   "gold": " pet",
+   "pred": " doctor",
+   "order": 2,
+   "candidates": 33,
+   "tie_class": 1,
+   "correct": false,
+   "top8": [
+    " doctor",
+    " counselor",
+    " own",
+    " child",
+    " local"
+   ]
+  },
+  {
+   "q": " If a cat ingests just one or two petals, it could be",
+   "gold": " fatal",
+   "pred": " three",
+   "order": 4,
+   "candidates": 1,
+   "tie_class": 1,
+   "correct": false,
+   "top8": [
+    " three"
+   ]
+  },
+  {
+   "q": " Other poisonous plants include azaleas, aloe vera and daffod",
+   "gold": "ils",
+   "pred": "rome",
+   "order": 1,
+   "candidates": 51,
+   "tie_class": 1,
+   "correct": false,
+   "top8": [
+    "rome",
+    "om",
+    "ys",
+    "h",
+    "al"
+   ]
+  }
+ ],
+ "needle_examples": [
+  {
+   "head": " A delightful alternative to",
+   "gold": " traditional",
+   "pred": " traditional",
+   "correct": true,
+   "gap": 4000,
+   "order": 4
+  },
+  {
+   "head": "\nUSA does not",
+   "gold": " produces",
+   "pred": " produces",
+   "correct": true,
+   "gap": 4000,
+   "order": 4
+  },
+  {
+   "head": "\nReason is that",
+   "gold": " shoes",
+   "pred": " shoes",
+   "correct": true,
+   "gap": 4000,
+   "order": 4
+  },
+  {
+   "head": " In some cases older",
+   "gold": " children",
+   "pred": " children",
+   "correct": true,
+   "gap": 4000,
+   "order": 4
+  },
+  {
+   "head": "\nPronation",
+   "gold": " effects",
+   "pred": " effects",
+   "correct": true,
+   "gap": 4000,
+   "order": 4
+  }
+ ]
+}

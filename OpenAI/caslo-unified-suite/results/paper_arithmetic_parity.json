@@ -1,0 +1,35 @@
+{
+  "source": "Ahlbach et al. three-pass vs CASLO frontier vs greedy oracle",
+  "rows": [
+    {
+      "width": 32,
+      "trials": 1000,
+      "parity_failures": 0,
+      "paper_mean_windows": 97.169,
+      "paper_mean_rewrites": 7.238,
+      "local_mean_cycles_nonempty": 3.979,
+      "local_mean_rules_nonempty": 8.792,
+      "local_mean_touched_nonempty": 18.175
+    },
+    {
+      "width": 128,
+      "trials": 1000,
+      "parity_failures": 0,
+      "paper_mean_windows": 385.079,
+      "paper_mean_rewrites": 29.77,
+      "local_mean_cycles_nonempty": 6.347,
+      "local_mean_rules_nonempty": 37.09,
+      "local_mean_touched_nonempty": 74.378
+    },
+    {
+      "width": 512,
+      "trials": 1000,
+      "parity_failures": 0,
+      "paper_mean_windows": 1537.529,
+      "paper_mean_rewrites": 118.239,
+      "local_mean_cycles_nonempty": 8.419,
+      "local_mean_rules_nonempty": 147.747,
+      "local_mean_touched_nonempty": 295.855
+    }
+  ]
+}

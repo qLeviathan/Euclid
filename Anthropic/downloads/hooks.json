@@ -1,0 +1,29 @@
+{
+  "_comment": "kimi-code lifecycle hooks. Point KIMI at this via /hooks or the project config. Claude Code: mirror into .claude/settings.json under hooks.PreToolUse.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|bash|shell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 $CLAUDE_PROJECT_DIR/night/gate.py",
+            "description": "decidable admission: closed action space + standing constraints"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit|write|edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 $CLAUDE_PROJECT_DIR/night/ledger.py note AUTO file-touched",
+            "description": "append-only provenance; no digests"
+          }
+        ]
+      }
+    ]
+  }
+}

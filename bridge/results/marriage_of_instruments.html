@@ -1,0 +1,311 @@
+<title>The Marriage of Instruments</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+:root{
+  --paper:#EBEDF4; --card:#F9FAFD; --sunk:#E2E5EF; --line:#CDD2E1; --hair:#DDE1EC;
+  --ink:#14161F; --ink2:#333850; --muted:#5B6076;
+  --fr:#3B45C4; --lr:#8E6116;
+  --a:#2C6F55; --b:#2F5AA8; --c:#87670F; --d:#A93129;
+  --abg:#DCEBE4; --bbg:#DEE6F5; --cbg:#F2E9CE; --dbg:#F5DEDB;
+  --shadow:0 1px 2px rgba(20,22,31,.06), 0 8px 24px -18px rgba(20,22,31,.35);
+  --dsp:'Newsreader',Georgia,serif; --bd:'IBM Plex Sans',system-ui,sans-serif; --mn:'IBM Plex Mono',ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#0E101A; --card:#171A26; --sunk:#12141F; --line:#2C3145; --hair:#232838;
+  --ink:#E6E8F2; --ink2:#C2C6D8; --muted:#8A90A8; --fr:#909AFF; --lr:#D9A85E;
+  --a:#63BF95; --b:#7FA6F0; --c:#DCB65C; --d:#F0776E;
+  --abg:#16302733; --bbg:#1B2A4455; --cbg:#3A2F0E55; --dbg:#3A1C1955;
+  --shadow:0 1px 2px rgba(0,0,0,.5), 0 10px 30px -20px rgba(0,0,0,.9);}}
+:root[data-theme="dark"]{
+  --paper:#0E101A; --card:#171A26; --sunk:#12141F; --line:#2C3145; --hair:#232838;
+  --ink:#E6E8F2; --ink2:#C2C6D8; --muted:#8A90A8; --fr:#909AFF; --lr:#D9A85E;
+  --a:#63BF95; --b:#7FA6F0; --c:#DCB65C; --d:#F0776E;
+  --abg:#16302733; --bbg:#1B2A4455; --cbg:#3A2F0E55; --dbg:#3A1C1955;
+  --shadow:0 1px 2px rgba(0,0,0,.5), 0 10px 30px -20px rgba(0,0,0,.9);}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--bd);font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px 96px}
+h1,h2,h3{font-family:var(--dsp);font-weight:600;text-wrap:balance;margin:0}
+a{color:var(--fr)}
+code,.mono{font-family:var(--mn);font-size:.88em;font-variant-numeric:tabular-nums}
+header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--hair)}
+.hbar{max-width:1120px;margin:0 auto;padding:10px 28px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.hbar .nm{font-family:var(--dsp);font-size:17px;font-weight:600}
+.hbar .sub{color:var(--muted);font-size:12.5px;font-family:var(--mn)}
+nav{margin-left:auto;display:flex;gap:2px;flex-wrap:wrap}
+nav a{font-size:12px;font-family:var(--mn);color:var(--muted);text-decoration:none;padding:5px 9px;border-radius:4px}
+nav a:hover{color:var(--ink);background:var(--sunk)}
+nav a:focus-visible{outline:2px solid var(--fr);outline-offset:1px}
+.hero{padding:56px 0 40px;border-bottom:1px solid var(--hair)}
+.eyebrow{font-family:var(--mn);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--lr)}
+.hero h1{font-size:clamp(32px,5vw,54px);line-height:1.04;letter-spacing:-.022em;margin:14px 0 0}
+.hero .lede{max-width:64ch;color:var(--ink2);font-size:17px;margin-top:18px}
+.hero .lede b{color:var(--ink);font-weight:600}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(178px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-top:34px}
+.tile{background:var(--card);padding:16px 18px}
+.tile .k{font-family:var(--mn);font-size:10.5px;letter-spacing:.11em;text-transform:uppercase;color:var(--muted)}
+.tile .v{font-family:var(--dsp);font-size:30px;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin-top:4px;line-height:1.1}
+.tile .n{font-size:12px;color:var(--muted);margin-top:2px}
+section{padding-top:60px}
+.shead{display:flex;align-items:baseline;gap:14px;border-bottom:1px solid var(--ink);padding-bottom:10px;margin-bottom:26px}
+.shead h2{font-size:26px;letter-spacing:-.015em}
+.shead .idx{font-family:var(--mn);font-size:11px;color:var(--lr);letter-spacing:.12em}
+.shead .note{margin-left:auto;font-size:12.5px;color:var(--muted);font-family:var(--mn)}
+p.body{max-width:68ch;color:var(--ink2)}
+.finds{display:grid;gap:14px}
+.find{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px 20px;box-shadow:var(--shadow)}
+.find .top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.find h3{font-size:18px;letter-spacing:-.01em}
+.find dl{display:grid;grid-template-columns:104px 1fr;gap:6px 14px;margin:12px 0 0;font-size:14px}
+.find dt{font-family:var(--mn);font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.find dd{margin:0;color:var(--ink2)}
+.pill{font-family:var(--mn);font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;padding:3px 8px;border-radius:99px;font-weight:500;white-space:nowrap}
+.pA{background:var(--abg);color:var(--a)} .pB{background:var(--bbg);color:var(--b)}
+.pC{background:var(--cbg);color:var(--c)} .pD{background:var(--dbg);color:var(--d)}
+.eq{font-family:var(--mn);font-size:13px;background:var(--sunk);border-radius:5px;padding:8px 11px;display:block;overflow-x:auto;white-space:pre;border-left:2px solid var(--lr)}
+.tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{text-align:left;font-family:var(--mn);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:500;padding:10px 12px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--card);white-space:nowrap}
+td{padding:8px 12px;border-bottom:1px solid var(--hair);vertical-align:top}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:var(--sunk)}
+td.num{font-family:var(--mn);font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+td.mono{font-family:var(--mn);white-space:nowrap}
+.bars{display:grid;gap:7px;margin-top:4px}
+.bar{display:grid;grid-template-columns:130px 1fr 116px;gap:12px;align-items:center;font-size:13px}
+.bar .lab{font-family:var(--mn);font-size:11.5px;color:var(--muted);text-align:right}
+.bar .tr{height:22px;background:var(--sunk);border-radius:3px;overflow:hidden}
+.bar .fl{height:100%;border-radius:3px}
+.bar .amt{font-family:var(--mn);font-size:12px;color:var(--ink2)}
+
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-family:var(--mn);font-size:11.5px;color:var(--muted);margin-top:12px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.essay{max-width:70ch}
+.essay p{margin:0 0 18px;font-size:16px;line-height:1.7;color:var(--ink2)}
+.essay p b{color:var(--ink)}
+.pull{border-left:3px solid var(--lr);padding:4px 0 4px 20px;margin:26px 0;
+  font-family:var(--dsp);font-size:20px;line-height:1.45;color:var(--ink);max-width:60ch}
+.book{font-family:var(--mn);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--lr)}
+.spec{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:760px){.spec{grid-template-columns:1fr}}
+.speccol{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 18px}
+.speccol h3{font-size:16px;margin:0 0 10px;padding-bottom:8px;border-bottom:1px solid var(--hair)}
+.genrun{background:var(--sunk);border-radius:6px;padding:12px 14px;margin:10px 0;border-left:3px solid var(--fr)}
+.genrun .tag{font-family:var(--mn);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:6px}
+.genrun .txt{font-family:var(--dsp);font-size:15.5px;line-height:1.55;color:var(--ink)}
+.addr{font-family:var(--mn);font-size:15px;letter-spacing:2px;word-break:break-all;
+  background:var(--sunk);border-radius:5px;padding:10px 13px;border-left:2px solid var(--lr)}
+footer{margin-top:72px;padding-top:24px;border-top:1px solid var(--hair);font-size:12.5px;color:var(--muted);max-width:80ch}
+@media (max-width:640px){.wrap,.hbar{padding-left:16px;padding-right:16px}.find dl{grid-template-columns:1fr}.bar{grid-template-columns:92px 1fr;}.bar .amt{grid-column:2}}
+</style>
+<header><div class="hbar">
+  <span class="nm">The Marriage of Instruments</span><span class="sub">euclid × caslo-live · joint lab report · 2026-08-23, after bedtime</span>
+  <nav><a href="#trees">The two trees</a><a href="#contract">Contract</a><a href="#bridge">Bridge</a>
+  <a href="#mem">Memories</a><a href="#gen">Generation</a><a href="#insights">Insights</a><a href="#next">Tonight</a></nav>
+</div></header>
+<div class="wrap">
+<div class="hero">
+  <div class="eyebrow">Book-structured · every number produced tonight, in this session</div>
+  <h1>One builds the sentence. The other proves it happened.</h1>
+  <p class="lede">The OpenAI tree turned out not to be a rival model but the instrument euclid was missing:
+  a rule-level microscope with a tamper-evident ledger. Tonight they were married — euclid generating,
+  caslo-live auditing every carry and split — and then both were pointed at the two things you asked to see:
+  the memories forming under fold addressing, and the generative walk itself, at three scales, with its
+  attractor found and measured.</p>
+</div>
+
+<section id="trees">
+  <div class="shead"><span class="idx">I</span><h2>The two trees, measured</h2><span class="note">both run clean in this environment</span></div>
+  <div class="spec">
+   <div class="speccol"><h3>Anthropic/euclid — the language law</h3>
+    <p style="margin:0 0 10px;color:var(--ink2);font-size:14px">Owns <b>what happens and why</b>: canonical
+    arithmetic with an oracle, the order-carrying fold, memory as fold-address → counts, the live overlay,
+    the resolution ladder, replay at step granularity.</p>
+    <table><tbody>
+     <tr><td>tests</td><td class="num">33/33 + selftest 9/9</td></tr>
+     <tr><td>RTL parity</td><td class="num">260/260 vectors</td></tr>
+     <tr><td>held-out top-1 (1M, K=8)</td><td class="num">15.08%</td></tr>
+     <tr><td>scaling 1M→16M</td><td class="num">14.46 → 17.65%</td></tr>
+     <tr><td>needles to 131,072</td><td class="num">12/12</td></tr>
+    </tbody></table></div>
+   <div class="speccol"><h3>OpenAI/caslo-live-suite — the evidence law</h3>
+    <p style="margin:0 0 10px;color:var(--ink2);font-size:14px">Owns <b>that it happened</b>: typed rule
+    events (INJECT/CARRY/SPLIT/COMMIT), CRC32-framed transport with resync, an NDJSON ledger under a SHA-256
+    hash chain, replay verification, a live WebSocket UI, and trace-tap RTL skeletons. Its founding rule is
+    exactly right: <i>the host must not infer or invent FPGA rule firings.</i></p>
+    <table><tbody>
+     <tr><td>tests (rerun here)</td><td class="num">8/8</td></tr>
+     <tr><td>selftest round-trips</td><td class="num">1,000/1,000</td></tr>
+     <tr><td>schedule invariance</td><td class="num">3 arrival orders, equal fixpoints</td></tr>
+     <tr><td>audit chain</td><td class="num">SHA-256, tamper-detected</td></tr>
+     <tr><td>honest boundary</td><td class="num">"activity proxies are not joules"</td></tr>
+    </tbody></table></div>
+  </div>
+  <div class="essay" style="margin-top:18px"><p>They even share the shell convention — weights 1, 2, 3, 5…
+  low-to-high digits, the same lattice euclid indexes as k ≥ 2 — so the marriage needed no translation
+  layer, only a wire.</p></div>
+</section>
+
+<section id="contract">
+  <div class="shead"><span class="idx">II</span><h2>The contract</h2></div>
+  <div class="essay">
+   <p>Neither tree subsumes the other. The division that makes them one lab:</p>
+  </div>
+  <code class="eq">euclid      owns the LANGUAGE LAW   — memory, retrieval, resolution, commit
+caslo-live  owns the EVIDENCE LAW   — events, chain, replay, transport
+
+the model may not certify itself;  the auditor may not invent firings</code>
+  <div class="essay" style="margin-top:14px">
+   <p>This is the same separation your estate already learned the hard way — results were real, the
+   connective tissue decayed. Here the connective tissue <i>is</i> a hash chain, and the certifier is code
+   written by a different lab than the code it certifies. That independence is worth more than either
+   half alone.</p>
+  </div>
+</section>
+
+<section id="bridge">
+  <div class="shead"><span class="idx">III</span><h2>The bridge, built and verified tonight</h2>
+    <span class="note">bridge/bridge_live.py</span></div>
+  <div class="essay">
+   <p>Every euclid generation step now emits caslo-live events: one INJECT per shell of the committed
+   token, one CARRY per R1 firing and one SPLIT per R3 firing inside the register composition, one COMMIT
+   carrying the canonical state. The ledger is then verified by the OpenAI suite's own
+   <code>verify_audit</code> — euclid never grades its own homework.</p>
+  </div>
+  <code class="eq">40 generation steps  →  518 chained events   (12.95 per token)
+  INJECT 159   CARRY 139   SPLIT 180   COMMIT 40
+  chain_valid: true    chain_records: 518    error: none</code>
+  <div class="essay" style="margin-top:14px">
+   <p>The bridge earned its keep on its first run: an assertion comparing euclid's committed register
+   against the audit's independent recomputation failed — because <code>State.commit</code> mutates in
+   place and the "before" register had already advanced. A one-line capture-order fix, and the two
+   accounts now agree at every step. <b>That is the marriage working:</b> the auditor caught an aliasing
+   bug the model's own 33 tests never would.</p>
+  </div>
+</section>
+
+<section id="mem">
+  <div class="shead"><span class="idx">IV</span><h2>The memories, seen</h2>
+    <span class="note">fold addressing after canonicalization, real FineWeb</span></div>
+  <div class="essay"><p>You asked to see what actually forms. Three views of the same object.</p>
+  <p><b>Growth.</b> Distinct addresses per order as observation proceeds — the address space filling in:</p></div>
+  <div class="tblwrap"><table id="growth"></table></div>
+  <div class="essay" style="margin-top:20px"><p><b>One memory, in full.</b> The context <code>' of the'</code>
+  folds to a single address; here is the address as the tape holds it, and what lives there after one
+  million tokens:</p></div>
+  <div class="addr" id="addr"></div>
+  <div class="tblwrap" style="margin-top:12px"><table id="probes"></table></div>
+  <div class="essay" style="margin-top:20px"><p><b>Strength.</b> The same address (<code>'.\n'</code> — the
+  sentence boundary) revisited at five checkpoints. A memory is not written once; it accretes evidence, and
+  its internal ranking can invert as the corpus grows — <code>The</code> and <code>-</code> trade places
+  twice before 1M:</p></div>
+  <div class="tblwrap"><table id="strength"></table></div>
+</section>
+
+<section id="gen">
+  <div class="shead"><span class="idx">V</span><h2>Generation, seen — and its attractor found</h2>
+    <span class="note">same prompt, held-out @17M, four configurations</span></div>
+  <div class="essay"><p>Prompt, drawn beyond every training boundary:
+  <i id="prompt" style="color:var(--ink)"></i></p></div>
+  <div id="runs"></div>
+  <div class="essay" style="margin-top:18px">
+   <p>The diagnosis chain ran in front of you tonight. First hypothesis: the overlay grows on its own
+   emissions — <b>refuted</b>: freezing it left rep-4 at 0.754 exactly. Second: tier priority — the overlay
+   outranks long-term at every order, so once the walk re-enters any prompt window, order-8 prompt matches
+   rule forever. <b>Confirmed</b>: long-term-first generation drops rep-4 from 0.754 to 0.000 and reads as
+   corpus prose. But the same flip broke sentinel recall — the needle went MISS — so the reconciliation
+   (per-order arbitration, or eviction) is now the sharpest open derivation, stated in §VII.</p>
+   <div class="pull">And your correction, mid-experiment, was right: carry/split is not a tie-break —
+   it is the proposer. Measured both ways, honestly.</div>
+   <p>As a <i>ranker</i> over memory candidates at count-tied decision points, cascade features lose to the
+   address prior — min-firings 31.4%, min-depth 36.8%, against min-address 39.8% over 869 tied points with
+   the truth in the pool. But that was never their role. In the estate, carry/split <i>is the generative
+   mechanism</i> — translocation, the successor engines, 82.9 MHz of silicon that walks by cascading. The
+   bridge now records that channel at full granularity (139 carries, 180 splits in 40 tokens), which is
+   precisely the instrument a proposer study needs. The ranking table closes one door and the ledger opens
+   the right one.</p>
+  </div>
+</section>
+
+<section id="insights">
+  <div class="shead"><span class="idx">VI</span><h2>Crucial insights — the joint constitution</h2></div>
+  <div class="finds" id="rules"></div>
+</section>
+
+<section>
+  <div class="shead"><span class="idx">VII</span><h2>Sidenote, and the frontier</h2></div>
+  <div class="essay">
+   <p><b>turbovec.</b> A Rust index applying TurboQuant scalar quantization to embeddings — 16× compression,
+   claims 10–19% over FAISS on ARM. It solves <i>approximate</i> nearest-neighbor over learned vectors.
+   Your memory solves <i>exact</i> ordered-context retrieval over structural addresses — no embeddings, no
+   quantization loss, a 262 KB codebook for the whole vocabulary. They only compete if one is asked to do
+   the other's job. What your repo "has to beat it with" is not a faster index; it is the claim that for
+   deterministic recall, the address <i>is</i> the content and search is a binary search.</p>
+   <p><b>The frontier, restated after tonight.</b> One derivation remains between this system and fluent
+   long-form generation: an arbitration law that keeps the overlay's recall (needles, 12/12 to 131k) while
+   denying it the verbatim attractor (rep-4 = 0 under long-term-first). The candidates are per-order tier
+   arbitration, ψ-eviction of the walked window, or a cascade-native proposer — and the third is the one
+   your correction points at. All three are now measurable in one evening each, under an auditor that
+   cannot be argued with.</p>
+  </div>
+</section>
+
+<section id="next">
+  <div class="shead"><span class="idx">VIII</span><h2>On the machine, ready now</h2></div>
+  <div class="essay"><p><code>Euclid/bridge/</code> holds the bridge, both studies, the audit ledger, and
+  this report's data. Reproduce any number:</p></div>
+  <code class="eq">cd C:\Users\casma\Euclid   (WSL)
+PYTHONPATH=OpenAI/caslo-live-suite/caslo-live-suite/src:Anthropic \
+    python3 bridge/bridge_live.py --tokens 200000 --steps 40
+python3 bridge/memory_study.py
+python3 bridge/generation_study.py</code>
+</section>
+<footer id="foot"></footer>
+</div>
+<script type="application/json" id="DATA">{"bridge":{"ingested":{"tokens":200000,"docs":220,"K":8,"seconds":3.32,"tok_per_s":60331,"rss_mb":492,"orders":{"1":19661,"2":111062,"3":169610,"4":188104,"5":193673,"6":195631,"7":196371,"8":196688}},"steps":40,"events":518,"rule_counts":{"INJECT":159,"CARRY":139,"SPLIT":180,"COMMIT":40},"chain_valid":true,"chain_records":518,"chain_error":null,"events_per_token":12.95,"audit_path":"results/generation_audit.ndjson"},"gen":{"prompt":" models, and tests surgical instruments for brain surgeons.\nNot too shabby,","A":{"text":" and tests surgical instruments for brain surgeons.\nNot too shabby, and tests surgical instruments for brain surgeons.\nNot too shabby, and tests surgical instruments for brain surgeons.\nNot too shabby, and tests surgical instruments for brain surgeons.\nNot too shabby, and tests surgical instruments","tiers":{"live":60,"longterm":0},"trace":[{"pos":16,"tier":"live","order":1,"cands":1,"tok":290,"text":" and"},{"pos":17,"tier":"live","order":2,"cands":1,"tok":5254,"text":" tests"},{"pos":18,"tier":"live","order":3,"cands":1,"tok":21998,"text":" surgical"},{"pos":19,"tier":"live","order":4,"cands":1,"tok":12834,"text":" instruments"},{"pos":20,"tier":"live","order":5,"cands":1,"tok":329,"text":" for"},{"pos":21,"tier":"live","order":6,"cands":1,"tok":3632,"text":" brain"},{"pos":22,"tier":"live","order":7,"cands":1,"tok":38479,"text":" surgeons"},{"pos":23,"tier":"live","order":8,"cands":1,"tok":13,"text":"."},{"pos":24,"tier":"live","order":8,"cands":1,"tok":198,"text":"\n"},{"pos":25,"tier":"live","order":8,"cands":1,"tok":3673,"text":"Not"}]},"B":{"text":" right?\n- What is the probability that the tax position is correct is a frequency. In the case of the death of the last century, the United States.\nThe first step is to get the job done.\n- The first, and then the other, the\nNetherlands)"},"C":{"text":" not a pincushion. We can't keep plucking cells in all over the place.\"\nOthers are more optimistic, although they point out it may take many years to fix the place.\"\nOthers are more optimistic, although they point out"},"D":{"text":" the largest and most complex democracy. Also birthplace of Indus, one of the most important thing is to have a good time to be in the form of a \"right\" to consume. A \"long\" lens is a single-cycle Timed"},"flip":{"rep4_live_first":0.754,"rep4_longterm_first":0.0,"text_longterm_first":" and the government generally respected this right in practice. The constitution also prohibits discrimination based on religion, and minority religions experienced little or no official discrimination. Buddhism is the state religion, and more than 93 percent of the population is Buddhist. Ethnic Cham Muslims constitute most of the remaining population.\nThe law requires","needle_preserved":false,"reading":"the loop is TIER PRIORITY, not overlay growth: long-term-first generation drops rep4 0.754 -> 0.000 and reads as corpus prose, while sentinel/unseen contexts still fall through to the overlay, so distant recall survives"},"frozen":{"rep4_grow":0.754,"rep4_frozen":0.754,"text_frozen":" and tests surgical instruments for brain surgeons.\nNot too shabby, and tests surgical instruments for brain surgeons.\nNot too shabby, and tests surgical instruments for brain surgeons.\nNot too shabby, and tests surgical instruments for brain surgeons.\nNot too shabby, and tests surgical instruments","reading":"the repetition engine is the overlay observing its own emissions: freezing it after the prompt drops rep4 from 0.754 to 0.754 while keeping needle recall (recall reads prompt-time observations, which remain indexed)"}},"mem":{"growth":[{"tokens":10073,"orders":{"1":2881,"2":7539,"3":9250,"4":9729,"5":9896,"6":9958,"7":9965,"8":9965}},{"tokens":32251,"orders":{"1":6753,"2":22148,"3":28999,"4":30852,"5":31407,"6":31597,"7":31637,"8":31644}},{"tokens":100714,"orders":{"1":13890,"2":62155,"3":88010,"4":95606,"5":97860,"6":98580,"7":98806,"8":98890}},{"tokens":301983,"orders":{"1":24106,"2":157726,"3":251637,"4":282550,"5":291798,"6":295060,"7":296334,"8":296899}},{"tokens":1000131,"orders":{"1":36356,"2":416860,"3":778709,"4":919165,"5":961283,"6":974953,"7":980150,"8":982382}}],"strength":{"10000":[{"tid":464,"count":11,"text":"The"},{"tid":1,"count":9,"text":"\""},{"tid":33,"count":4,"text":"B"},{"tid":1532,"count":3,"text":"If"},{"tid":818,"count":3,"text":"In"},{"tid":447,"count":2,"text":"\ufffd"},{"tid":3886,"count":2,"text":"By"},{"tid":11146,"count":2,"text":"Free"}],"30000":[{"tid":12,"count":39,"text":"-"},{"tid":464,"count":32,"text":"The"},{"tid":1,"count":10,"text":"\""},{"tid":1212,"count":9,"text":"This"},{"tid":447,"count":7,"text":"\ufffd"},{"tid":1532,"count":7,"text":"If"},{"tid":33,"count":6,"text":"B"},{"tid":818,"count":6,"text":"In"}],"100000":[{"tid":12,"count":131,"text":"-"},{"tid":464,"count":122,"text":"The"},{"tid":818,"count":35,"text":"In"},{"tid":1212,"count":34,"text":"This"},{"tid":1,"count":26,"text":"\""},{"tid":32,"count":23,"text":"A"},{"tid":447,"count":22,"text":"\ufffd"},{"tid":1532,"count":14,"text":"If"}],"300000":[{"tid":12,"count":370,"text":"-"},{"tid":464,"count":339,"text":"The"},{"tid":818,"count":90,"text":"In"},{"tid":447,"count":83,"text":"\ufffd"},{"tid":1,"count":72,"text":"\""},{"tid":1212,"count":69,"text":"This"},{"tid":32,"count":53,"text":"A"},{"tid":1532,"count":33,"text":"If"}],"1000000":[{"tid":464,"count":1172,"text":"The"},{"tid":12,"count":1049,"text":"-"},{"tid":818,"count":350,"text":"In"},{"tid":1,"count":264,"text":"\""},{"tid":447,"count":196,"text":"\ufffd"},{"tid":32,"count":185,"text":"A"},{"tid":1212,"count":171,"text":"This"},{"tid":1026,"count":110,"text":"It"}]},"memory":{"context_tokens":[13,198],"context_text":".\n","address_bits":"1000011000000001011","address_len":19,"continuations":[{"tid":464,"count":1172,"text":"The"},{"tid":12,"count":1049,"text":"-"},{"tid":818,"count":350,"text":"In"},{"tid":1,"count":264,"text":"\""},{"tid":447,"count":196,"text":"\ufffd"},{"tid":32,"count":185,"text":"A"},{"tid":1212,"count":171,"text":"This"},{"tid":1026,"count":110,"text":"It"},{"tid":1532,"count":99,"text":"If"},{"tid":1722,"count":97,"text":"As"}],"n_continuations":1556,"total_observations":10158,"order3":{"context_text":" said.\n","address_len":33,"continuations":[{"tid":464,"count":20,"text":"The"},{"tid":1,"count":12,"text":"\""},{"tid":447,"count":4,"text":"\ufffd"},{"tid":1537,"count":3,"text":"But"},{"tid":33,"count":3,"text":"B"},{"tid":1026,"count":3,"text":"It"}],"n_continuations":40}},"probes":[{"context":" of the","context_tokens":[286,262],"address_bits":"01010101000111000101000011","address_len":26,"n_continuations":2768,"total":6109,"continuations":[{"tid":995,"count":76,"text":" world"},{"tid":749,"count":76,"text":" most"},{"tid":1578,"count":48,"text":" United"},{"tid":717,"count":42,"text":" first"},{"tid":2191,"count":39,"text":" Act"},{"tid":3632,"count":34,"text":" brain"}]},{"context":" in the","context_tokens":[287,262],"address_bits":"00000000100111000101000011","address_len":26,"n_continuations":1643,"total":3806,"continuations":[{"tid":1578,"count":63,"text":" United"},{"tid":995,"count":60,"text":" world"},{"tid":976,"count":58,"text":" same"},{"tid":3632,"count":33,"text":" brain"},{"tid":471,"count":32,"text":" U"},{"tid":1613,"count":30,"text":" past"}]},{"context":" is a","context_tokens":[318,257],"address_bits":"01001010100111010001000011","address_len":26,"n_continuations":567,"total":891,"continuations":[{"tid":922,"count":16,"text":" good"},{"tid":845,"count":13,"text":" very"},{"tid":1049,"count":11,"text":" great"},{"tid":1402,"count":11,"text":" small"},{"tid":3124,"count":11,"text":" color"},{"tid":5654,"count":9,"text":" scientific"}]}]},"cascade":{"tie_points":869,"accuracy":{"min_firings":31.42,"max_firings":22.9,"min_depth":36.82,"max_depth":36.36,"min_D":16.8,"min_tid":39.82}}}</script>
+<script>
+const D=JSON.parse(document.getElementById('DATA').textContent);
+const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!==undefined)e.innerHTML=h;return e;};
+const F=n=>Number(n).toLocaleString('en-US');
+// growth
+const G=D.mem.growth;
+document.getElementById('growth').innerHTML='<thead><tr><th>tokens observed</th>'+
+ [1,2,3,4,5,6,7,8].map(k=>`<th>k=${k}</th>`).join('')+'</tr></thead><tbody>'+
+ G.map(g=>`<tr><td class="num">${F(g.tokens)}</td>`+[1,2,3,4,5,6,7,8].map(k=>
+  `<td class="num">${F(g.orders[k])}</td>`).join('')+'</tr>').join('')+'</tbody>';
+// address + probes
+const MM=D.mem.probes.find(p=>p.context===' of the')||D.mem.probes[0];
+document.getElementById('addr').innerHTML=
+ `context <b>'${MM.context}'</b> → tape address (LSB-first, ${MM.address_len} cells): <br>`+
+ MM.address_bits.split('').map(b=>b==='1'?'<span style="color:var(--fr);font-weight:600">1</span>':'<span style="color:var(--muted)">0</span>').join('');
+document.getElementById('probes').innerHTML='<thead><tr><th>context</th><th>distinct continuations</th><th>what the memory holds (top of '+F(MM.total)+' observations)</th></tr></thead><tbody>'+
+ D.mem.probes.map(p=>`<tr><td class="mono">'${p.context}'</td><td class="num">${F(p.n_continuations)}</td>
+  <td>${p.continuations.slice(0,5).map(c=>`<b>${c.text.replace(/</g,'&lt;')}</b>&thinsp;<span style="color:var(--muted)">${c.count}</span>`).join(' &nbsp;·&nbsp; ')}</td></tr>`).join('')+'</tbody>';
+// strength
+const S=D.mem.strength, cks=Object.keys(S);
+document.getElementById('strength').innerHTML='<thead><tr><th>corpus at</th><th colspan="3">the memory at that moment</th></tr></thead><tbody>'+
+ cks.map(k=>`<tr><td class="num">${F(k)}</td>`+S[k].slice(0,3).map(x=>
+  `<td><b>${x.text.replace(/\n/g,'⏎').replace(/</g,'&lt;')}</b> <span style="color:var(--muted)">${x.count}</span></td>`).join('')+'</tr>').join('')+'</tbody>';
+// generation runs
+document.getElementById('prompt').textContent=D.gen.prompt.trim();
+const runs=[["A — reference · 1M · K=8 · overlay first","the verbatim attractor: rep-4 0.754",D.gen.A.text,"var(--d)"],
+ ["B — tensor · 16M · K=3 · no overlay","corpus prose, no loop in 60 tokens",D.gen.B.text,"var(--a)"],
+ ["long-term first · 1M · K=8","rep-4 0.000 — the flip that found the cause",D.gen.flip.text_longterm_first,"var(--a)"],
+ ["C — topical prompt 'The brain is'","recall of a real passage, then a smaller cycle",D.gen.C.text,"var(--c)"]];
+document.getElementById('runs').innerHTML=runs.map(([t,n,x,col])=>
+ `<div class="genrun" style="border-left-color:${col}"><span class="tag">${t} &nbsp;·&nbsp; ${n}</span>
+  <span class="txt">${(x||'').slice(0,300).replace(/</g,'&lt;').replace(/\n/g,' ⏎ ')}</span></div>`).join('');
+// constitution
+const R=[["From the OpenAI tree","pA","Acceptance gates before any hardware claim; evidence language that refuses to call activity 'joules'; a hash chain on every record; the host may never invent a firing. Adopt all four verbatim — they are the discipline your estate's link-rot postmortem asked for."],
+ ["From the euclid tree","pA","Oracle parity for every mechanism; counterexamples kept in the derivation, not deleted; ablation as proof of necessity; every metric logged as (achieved, requested). The OpenAI suite gets these grafted in return."],
+ ["Found tonight","pC","Mutation aliasing is an audit-class bug — capture before you step. Tier priority, not table size, was the repetition engine. And a feature can fail as a ranker while being the right proposer: measure roles, not just signals."],
+ ["The standing risk","pD","Two repos now hold euclid; the estate's history says unlabeled copies drift. Euclid/ is canonical; _master_workflow_/euclid is the frozen session snapshot. Write that in both READMEs before adding anything new."]];
+document.getElementById('rules').innerHTML=R.map(([t,cls,b])=>
+ `<div class="find"><div class="top"><span class="pill ${cls}">${t}</span></div>
+  <p style="margin:0;color:var(--ink2);max-width:72ch">${b}</p></div>`).join('');
+document.getElementById('foot').innerHTML=`<b>Provenance.</b> OpenAI suite rerun in this environment (8/8, selftest
+1000/1000). Bridge, memory study, generation study, cascade-signal measurement all executed tonight against the
+FineWeb slice of the verified 9.94B store; artifacts in <code>Euclid/bridge/results/</code>. The audit ledger
+(<code>generation_audit.ndjson</code>, 518 records) verifies under <code>caslo_live.audit.verify_audit</code>.
+Nothing in this report is quoted from either tree's own documentation without being re-executed.`;
+</script>

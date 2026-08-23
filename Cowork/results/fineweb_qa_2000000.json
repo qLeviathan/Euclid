@@ -1,0 +1,468 @@
+{
+ "memory_tokens": 2000000,
+ "items": 300,
+ "longterm": {
+  "n": 300,
+  "top1": 23,
+  "top1_pct": 7.7,
+  "top8": 52,
+  "top8_pct": 17.3,
+  "served": 298,
+  "tie_rate_pct": 24.2
+ },
+ "overlay": {
+  "n": 300,
+  "top1": 25,
+  "top1_pct": 8.3,
+  "top8": 51,
+  "top8_pct": 17.0,
+  "served": 298,
+  "tie_rate_pct": 23.5
+ },
+ "needles": {
+  "n": 5,
+  "correct": 5
+ },
+ "examples": [
+  {
+   "q": " The Internet of Things is the extension of internet connectivity into physical devices and everyday",
+   "gold": " objects",
+   "pred": " life",
+   "order": 2,
+   "candidates": 3,
+   "tie_class": 3,
+   "correct": false,
+   "top8": [
+    " life",
+    " words",
+    " living"
+   ]
+  },
+  {
+   "q": " Students may find these in Computer Science and Robotics courses grades 7-",
+   "gold": "12",
+   "pred": "8",
+   "order": 2,
+   "candidates": 12,
+   "tie_class": 1,
+   "correct": false,
+   "top8": [
+    "8",
+    "13",
+    "year",
+    "foot",
+    " Demon"
+   ]
+  },
+  {
+   "q": " This pilot will be integrated across multiple disciplines by our newly-trained",
+   "gold": " educators",
+   "pred": " group",
+   "order": 2,
+   "candidates": 4,
+   "tie_class": 1,
+   "correct": false,
+   "top8": [
+    " group",
+    ".",
+    " nose",
+    " directors"
+   ]
+  },
+  {
+   "q": " Dual enrollment credit with Ocean County College is",
+   "gold": " available",
+   "pred": " the",
+   "order": 2,
+   "candidates": 1,
+   "tie_class": 1,
+   "correct": false,
+   "top8": [
+    " the"
+   ]
+  },
+  {
+   "q": "JerseyShoreMaker",
+   "gold": "fest",
+   "pred": null,
+   "order": 0,
+   "candidates": 0,
+   "tie_class": 0,
+   "correct": false,
+   "top8": []
+  },
+  {
+   "q": " Consider all-natural cleaning alternatives to avoid any unexpected incidents with your",
+   "gold": " pet",
+   "pred": " doctor",
+   "order": 2,
+   "candidates": 52,
+   "tie_class": 1,
+   "correct": false,
+   "top8": [
+    " doctor",
+    " child",
+    " counselor",
+    " own",
+    "\n"
+   ]
+  },
+  {
+   "q": " If a cat ingests just one or two petals, it could be",
+   "gold": " fatal",
+   "pred": " that",
+   "order": 4,
+   "candidates": 4,
+   "tie_class": 1,
+   "correct": false,
+   "top8": [
+    " that",
+    " the",
+    " but",
+    " three"
+   ]
+  },
+  {
+   "q": " Other poisonous plants include azaleas, aloe vera and daffod",
+   "gold": "ils",
+   "pred": "il",
+   "order": 4,
+   "candidates": 1,
+   "tie_class": 1,
+   "correct": false,
+   "top8": [
+    "il"
+   ]
+  }
+ ],
+ "examples_overlay": [
+  {
+   "q": " The Internet of Things is the extension of internet connectivity into physical devices and everyday",
+   "gold": " objects",
+   "pred": " life",
+   "order": 2,
+   "candidates": 3,
+   "tie_class": 3,
+   "correct": false,
+   "top8": [
+    " life",
+    " words",
+    " living"
+   ]
+  },
+  {
+   "q": " Students may find these in Computer Science and Robotics courses grades 7-",
+   "gold": "12",
+   "pred": "8",
+   "order": 2,
+   "candidates": 12,
+   "tie_class": 1,
+   "correct": false,
+   "top8": [
+    "8",
+    "13",
+    "year",
+    "foot",
+    " Demon"
+   ]
+  },
+  {
+   "q": " This pilot will be integrated across multiple disciplines by our newly-trained",
+   "gold": " educators",
+   "pred": " group",
+   "order": 2,
+   "candidates": 4,
+   "tie_class": 1,
+   "correct": false,
+   "top8": [
+    " group",
+    ".",
+    " nose",
+    " directors"
+   ]
+  },
+  {
+   "q": " Dual enrollment credit with Ocean County College is",
+   "gold": " available",
+   "pred": " the",
+   "order": 2,
+   "candidates": 1,
+   "tie_class": 1,
+   "correct": false,
+   "top8": [
+    " the"
+   ]
+  },
+  {
+   "q": "JerseyShoreMaker",
+   "gold": "fest",
+   "pred": null,
+   "order": 0,
+   "candidates": 0,
+   "tie_class": 0,
+   "correct": false,
+   "top8": []
+  },
+  {
+   "q": " Consider all-natural cleaning alternatives to avoid any unexpected incidents with your",
+   "gold": " pet",
+   "pred": " doctor",
+   "order": 2,
+   "candidates": 52,
+   "tie_class": 1,
+   "correct": false,
+   "top8": [
+    " doctor",
+    " child",
+    " counselor",
+    " own",
+    "\n"
+   ]
+  },
+  {
+   "q": " If a cat ingests just one or two petals, it could be",
+   "gold": " fatal",
+   "pred": " that",
+   "order": 4,
+   "candidates": 4,
+   "tie_class": 1,
+   "correct": false,
+   "top8": [
+    " that",
+    " the",
+    " but",
+    " three"
+   ]
+  },
+  {
+   "q": " Other poisonous plants include azaleas, aloe vera and daffod",
+   "gold": "ils",
+   "pred": "il",
+   "order": 4,
+   "candidates": 1,
+   "tie_class": 1,
+   "correct": false,
+   "top8": [
+    "il"
+   ]
+  }
+ ],
+ "needle_examples": [
+  {
+   "head": " A delightful alternative to",
+   "gold": " traditional",
+   "pred": " traditional",
+   "correct": true,
+   "gap": 4000,
+   "order": 4
+  },
+  {
+   "head": "\nUSA does not",
+   "gold": " produces",
+   "pred": " produces",
+   "correct": true,
+   "gap": 4000,
+   "order": 4
+  },
+  {
+   "head": "\nReason is that",
+   "gold": " shoes",
+   "pred": " shoes",
+   "correct": true,
+   "gap": 4000,
+   "order": 4
+  },
+  {
+   "head": " In some cases older",
+   "gold": " children",
+   "pred": " children",
+   "correct": true,
+   "gap": 4000,
+   "order": 4
+  },
+  {
+   "head": "\nPronation",
+   "gold": " effects",
+   "pred": " effects",
+   "correct": true,
+   "gap": 4000,
+   "order": 4
+  }
+ ],
+ "examples_correct": [
+  {
+   "q": " Correcting repeating motion, such as wheels, fences, and aircraft prope",
+   "gold": "llers",
+   "pred": "llers",
+   "order": 1,
+   "candidates": 1,
+   "tie_class": 1,
+   "top8": [
+    "llers"
+   ],
+   "correct": true
+  },
+  {
+   "q": " It is strange, because the math behind it has been around for a long",
+   "gold": " time",
+   "pred": " time",
+   "order": 3,
+   "candidates": 4,
+   "tie_class": 1,
+   "top8": [
+    " time",
+    " period",
+    "-",
+    " wait"
+   ],
+   "correct": true
+  },
+  {
+   "q": " Scientists first described the existence of microplastics in the 1970",
+   "gold": "s",
+   "pred": "s",
+   "order": 3,
+   "candidates": 3,
+   "tie_class": 1,
+   "top8": [
+    "s",
+    "'s",
+    "\ufffd"
+   ],
+   "correct": true
+  },
+  {
+   "q": " Another study also found high levels of microplastics in treated tap",
+   "gold": " water",
+   "pred": " water",
+   "order": 1,
+   "candidates": 18,
+   "tie_class": 1,
+   "top8": [
+    " water",
+    ".",
+    " the",
+    "et",
+    "ering"
+   ],
+   "correct": true
+  },
+  {
+   "q": " But as Costill et",
+   "gold": " al",
+   "pred": " al",
+   "order": 1,
+   "candidates": 33,
+   "tie_class": 1,
+   "top8": [
+    " al",
+    ".",
+    "iology",
+    " seq",
+    " de"
+   ],
+   "correct": true
+  },
+  {
+   "q": " But the damage may be evident when you're sore the next",
+   "gold": " day",
+   "pred": " day",
+   "order": 2,
+   "candidates": 94,
+   "tie_class": 1,
+   "top8": [
+    " day",
+    " few",
+    " decade",
+    " step",
+    " generation"
+   ],
+   "correct": true
+  }
+ ],
+ "examples_wrong": [
+  {
+   "q": " The Internet of Things is the extension of internet connectivity into physical devices and everyday",
+   "gold": " objects",
+   "pred": " life",
+   "order": 2,
+   "candidates": 3,
+   "tie_class": 3,
+   "top8": [
+    " life",
+    " words",
+    " living"
+   ],
+   "correct": false
+  },
+  {
+   "q": " Students may find these in Computer Science and Robotics courses grades 7-",
+   "gold": "12",
+   "pred": "8",
+   "order": 2,
+   "candidates": 12,
+   "tie_class": 1,
+   "top8": [
+    "8",
+    "13",
+    "year",
+    "foot",
+    " Demon"
+   ],
+   "correct": false
+  },
+  {
+   "q": " This pilot will be integrated across multiple disciplines by our newly-trained",
+   "gold": " educators",
+   "pred": " group",
+   "order": 2,
+   "candidates": 4,
+   "tie_class": 1,
+   "top8": [
+    " group",
+    ".",
+    " nose",
+    " directors"
+   ],
+   "correct": false
+  },
+  {
+   "q": " Dual enrollment credit with Ocean County College is",
+   "gold": " available",
+   "pred": " the",
+   "order": 2,
+   "candidates": 1,
+   "tie_class": 1,
+   "top8": [
+    " the"
+   ],
+   "correct": false
+  },
+  {
+   "q": "JerseyShoreMaker",
+   "gold": "fest",
+   "pred": null,
+   "order": 0,
+   "candidates": 0,
+   "tie_class": 0,
+   "top8": [],
+   "correct": false
+  },
+  {
+   "q": " Consider all-natural cleaning alternatives to avoid any unexpected incidents with your",
+   "gold": " pet",
+   "pred": " doctor",
+   "order": 2,
+   "candidates": 52,
+   "tie_class": 1,
+   "top8": [
+    " doctor",
+    " child",
+    " counselor",
+    " own",
+    "\n"
+   ],
+   "correct": false
+  }
+ ]
+}

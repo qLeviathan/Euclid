@@ -1,0 +1,10 @@
+{
+  "batch": 64,
+  "width": 2048,
+  "python_seconds": 1.9357116850000011,
+  "tensor_seconds": 0.2118782369999508,
+  "speedup": 9.135962769977413,
+  "parity_mismatches": 0,
+  "loops": 310,
+  "device": "cpu"
+}

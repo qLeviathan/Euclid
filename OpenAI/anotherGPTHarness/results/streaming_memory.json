@@ -1,0 +1,47 @@
+{
+  "cases": [
+    {
+      "chunk_size": 1,
+      "equal": true,
+      "tokens_observed": 3999,
+      "keys": 14704
+    },
+    {
+      "chunk_size": 3,
+      "equal": true,
+      "tokens_observed": 3999,
+      "keys": 14704
+    },
+    {
+      "chunk_size": 7,
+      "equal": true,
+      "tokens_observed": 3999,
+      "keys": 14704
+    },
+    {
+      "chunk_size": 31,
+      "equal": true,
+      "tokens_observed": 3999,
+      "keys": 14704
+    },
+    {
+      "chunk_size": 128,
+      "equal": true,
+      "tokens_observed": 3999,
+      "keys": 14704
+    },
+    {
+      "chunk_size": 511,
+      "equal": true,
+      "tokens_observed": 3999,
+      "keys": 14704
+    },
+    {
+      "chunk_size": 1024,
+      "equal": true,
+      "tokens_observed": 3999,
+      "keys": 14704
+    }
+  ],
+  "all_equal": true
+}

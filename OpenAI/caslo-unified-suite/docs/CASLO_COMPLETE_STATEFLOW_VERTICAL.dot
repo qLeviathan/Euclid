@@ -1,0 +1,117 @@
+digraph CASLO {
+  graph [rankdir=TB, bgcolor="white", pad="0.25", nodesep="0.28", ranksep="0.55", fontname="Arial", labelloc="t", label="CASLO Complete Stateflow — software, memory, inference, physical fabric, and FPGA"];
+  node [shape=box, style="rounded,filled", fillcolor="#f7f7f7", color="#555555", fontname="Arial", fontsize=10, margin="0.12,0.08"];
+  edge [color="#666666", arrowsize=0.7, fontname="Arial", fontsize=8];
+
+  subgraph cluster_obs { label="1. Observation / corpus"; color="#b8c2cc";
+    corpus [label="Corpus
+FineWeb row / document / Gutenberg / docs"];
+    reader [label="iter_documents / source reader"];
+    raw [label="raw text"];
+    tok [label="ExactLexicalTokenizer
+fit → encode → decode"];
+    prep [label="prepare_document"];
+    pdoc [label="PreparedDocument
+token_ids + token_texts + spans"];
+    corpus -> reader -> raw; raw -> tok -> pdoc; raw -> prep -> pdoc;
+  }
+
+  subgraph cluster_mem { label="2. Language memory"; color="#b8c2cc";
+    observe [label="NaturalHierarchyMemory.observe_document"];
+    dnode [label="DocumentNode
+Zeck address"];
+    pnode [label="ParagraphNode
+ordered anchor + parent"];
+    snode [label="SentenceNode
+ordered anchor + parent"];
+    aidx [label="anchor_index
+anchor → source node IDs"];
+    ngram [label="CompactNGramMemory.observe
+local control only"];
+    pdoc -> observe; observe -> dnode -> pnode -> snode; observe -> aidx; pdoc -> ngram;
+  }
+
+  subgraph cluster_state { label="3. Active state"; color="#b8c2cc";
+    obsmodel [label="NaturalHierarchicalCASLOModel.observe_document"];
+    pval [label="total_physical_value"];
+    enc [label="encode(value)"];
+    N [label="canonical Fibbinary N"];
+    tail [label="bounded live tail"];
+    pdoc -> obsmodel; obsmodel -> pval -> enc -> N; obsmodel -> tail;
+  }
+
+  subgraph cluster_inf { label="4. Retrieval / inference"; color="#b8c2cc";
+    prompt [label="prompt
+Alice was beginning to get very tired of sitting by her sister on the bank, "];
+    qenc [label="tokenizer.encode(prompt)"];
+    hlookup [label="lookup_anchor"];
+    llookup [label="local.retrieve"];
+    hcand [label="hierarchy candidate
+AND: depth 31"];
+    lcand [label="local candidates
+NOT / `: depth 2"];
+    merge [label="candidate merge"];
+    interact [label="interact_candidate"];
+    sched [label="compare_schedules
+SIM / LOW→HIGH / HIGH→LOW"];
+    ci [label="CandidateInteraction
+state + cost + schedule"];
+    resolver [label="resolve
+structural total order"];
+    winner [label="winner\nand\nZeck 101000"];
+    prompt -> qenc; qenc -> hlookup -> hcand -> merge; qenc -> llookup -> lcand -> merge;
+    N -> interact; merge -> interact -> sched -> ci -> resolver -> winner;
+  }
+
+  subgraph cluster_phys { label="5. Physical realization"; color="#b8c2cc";
+    commit [label="_commit(token, schedule)"];
+    inject [label="Canonicalizer.inject_positions
+P35 + P37"];
+    frontier [label="_settle_parallel
+SPLIT / CARRY frontier"];
+    N2 [label="canonical N'"];
+    events [label="TraceEvent stream
+INJECT / SPLIT / CARRY / COMMIT"];
+    winner -> commit -> inject -> frontier -> N2; frontier -> events;
+  }
+
+  subgraph cluster_parity { label="6. Independent parity"; color="#b8c2cc";
+    ahl [label="Ahlbach three-pass
+finite-window arithmetic"];
+    tensor [label="integer tensor realization
+packed state ops"];
+    gold [label="shared golden vectors"];
+    parity [label="semantic parity assertions"];
+    N -> ahl; winner -> ahl; ahl -> parity; N2 -> parity; gold -> tensor -> parity;
+  }
+
+  subgraph cluster_fpga { label="7. RTL / FPGA"; color="#b8c2cc";
+    rtlres [label="caslo_lm_candidate_resolver.sv"];
+    rtlcan [label="caslo_lm_canonicalizer.sv"];
+    tap [label="trace tap → FIFO → CRC UART"];
+    serial [label="SerialDevice / protocol parser"];
+    hwpar [label="FPGA trace parity"];
+    winner -> rtlres -> rtlcan -> tap -> serial -> hwpar; gold -> rtlcan; N2 -> hwpar;
+  }
+
+  subgraph cluster_out { label="8. Outputs / proof surface"; color="#b8c2cc";
+    text [label="emitted token / text
+and of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no …"];
+    ledger [label="generation ledger / audit"];
+    replay [label="exact replay"];
+    viz [label="CASLO State Cascade
+semantic + physical synchronized"];
+    N2 -> text; text -> qenc [label="recursive generation"];
+    events -> ledger -> replay; events -> viz; ci -> viz; hlookup -> viz; hwpar -> viz;
+  }
+
+  ex [shape=note, fillcolor="#fffbea", label="MEASURED EXAMPLE
+64,009,978 context tokens
+source token 0 → query end
+paragraph node 2 (Zeck 100)
+first winner: AND
+activity 22 | 4 cycles | 4 rules | 8 touched
+80/80 continuation tokens exact
+physical replay exact"];
+  hlookup -> ex [style=dashed]; ex -> viz [style=dashed];
+}

@@ -1,0 +1,307 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="650" viewBox="0 0 1400 650">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#222}.small{font-size:13px}.mid{font-size:16px}.title{font-size:24px;font-weight:700}.axis{stroke:#bbb;stroke-width:1}.flow{stroke:#555;stroke-width:2;fill:none}.node{stroke:#333;stroke-width:1.5}.win{stroke:#111;stroke-width:3}</style>
+<text x="30" y="38" class="title">CASLO State Cascade — measured first token after 8M-token recall</text>
+<text x="30" y="67" class="mid">Prompt: Alice was beginning to get very tired of sitting by her sister on the bank, </text>
+<text x="30" y="91" class="mid">Source distance: 8,000,960 lexical tokens</text>
+<rect x="30" y="125" width="420" height="470" rx="12" fill="#f8f8f8" stroke="#111111" stroke-width="3"/>
+<text x="48" y="157" class="title">&#x27;and&#x27;</text>
+<text x="48" y="183" class="small">hierarchy · depth 31 · support 38</text>
+<text x="48" y="205" class="small">schedule simultaneous · activity 18 · cycles 3 · rules 3 · touched 7</text>
+<line x1="62.0" y1="247" x2="62.0" y2="512" class="axis"/>
+<text x="62.0" y="530" class="small" text-anchor="middle">F32</text>
+<line x1="101.6" y1="247" x2="101.6" y2="512" class="axis"/>
+<text x="101.6" y="530" class="small" text-anchor="middle">F33</text>
+<line x1="141.1" y1="247" x2="141.1" y2="512" class="axis"/>
+<text x="141.1" y="530" class="small" text-anchor="middle">F34</text>
+<line x1="180.7" y1="247" x2="180.7" y2="512" class="axis"/>
+<text x="180.7" y="530" class="small" text-anchor="middle">F35</text>
+<line x1="220.2" y1="247" x2="220.2" y2="512" class="axis"/>
+<text x="220.2" y="530" class="small" text-anchor="middle">F36</text>
+<line x1="259.8" y1="247" x2="259.8" y2="512" class="axis"/>
+<text x="259.8" y="530" class="small" text-anchor="middle">F37</text>
+<line x1="299.3" y1="247" x2="299.3" y2="512" class="axis"/>
+<text x="299.3" y="530" class="small" text-anchor="middle">F38</text>
+<line x1="338.9" y1="247" x2="338.9" y2="512" class="axis"/>
+<text x="338.9" y="530" class="small" text-anchor="middle">F39</text>
+<line x1="378.4" y1="247" x2="378.4" y2="512" class="axis"/>
+<text x="378.4" y="530" class="small" text-anchor="middle">F40</text>
+<line x1="418.0" y1="247" x2="418.0" y2="512" class="axis"/>
+<text x="418.0" y="530" class="small" text-anchor="middle">F41</text>
+<line x1="62" y1="247.0" x2="418" y2="247.0" class="axis"/>
+<text x="54" y="251.0" class="small" text-anchor="end">c0</text>
+<line x1="62" y1="335.3" x2="418" y2="335.3" class="axis"/>
+<text x="54" y="339.3" class="small" text-anchor="end">c1</text>
+<line x1="62" y1="423.7" x2="418" y2="423.7" class="axis"/>
+<text x="54" y="427.7" class="small" text-anchor="end">c2</text>
+<line x1="62" y1="512.0" x2="418" y2="512.0" class="axis"/>
+<text x="54" y="516.0" class="small" text-anchor="end">c3</text>
+<circle cx="259.8" cy="247.0" r="7" fill="#222" class="node"/>
+<text x="270.8" y="240.0" class="small">INJECT</text>
+<circle cx="338.9" cy="247.0" r="7" fill="#222" class="node"/>
+<text x="349.9" y="240.0" class="small">INJECT</text>
+<circle cx="338.9" cy="335.3" r="9" fill="#666" class="node"/>
+<text x="349.9" y="328.3" class="small">SPLIT</text>
+<path d="M 338.9 343.3 L 259.8 415.7" class="flow"/>
+<path d="M 338.9 343.3 L 378.4 415.7" class="flow"/>
+<circle cx="259.8" cy="423.7" r="9" fill="#666" class="node"/>
+<text x="270.8" y="416.7" class="small">SPLIT</text>
+<path d="M 259.8 431.7 L 180.7 504.0" class="flow"/>
+<path d="M 259.8 431.7 L 299.3 504.0" class="flow"/>
+<circle cx="180.7" cy="512.0" r="9" fill="#666" class="node"/>
+<text x="191.7" y="505.0" class="small">SPLIT</text>
+<path d="M 180.7 520.0 L 101.6 504.0" class="flow"/>
+<path d="M 180.7 520.0 L 220.2 504.0" class="flow"/>
+<text x="48" y="555" class="mid">Zeck positions: [35, 37]</text>
+<text x="48" y="583" class="mid" font-weight="700">WINNER — exact distant hierarchy continuation</text>
+<rect x="480" y="125" width="420" height="470" rx="12" fill="#f8f8f8" stroke="#999999" stroke-width="1.5"/>
+<text x="498" y="157" class="title">&#x27;not&#x27;</text>
+<text x="498" y="183" class="small">local · depth 2 · support 15</text>
+<text x="498" y="205" class="small">schedule simultaneous · activity 54 · cycles 7 · rules 10 · touched 23</text>
+<line x1="512.0" y1="247" x2="512.0" y2="512" class="axis"/>
+<text x="512.0" y="530" class="small" text-anchor="middle">F33</text>
+<line x1="526.2" y1="247" x2="526.2" y2="512" class="axis"/>
+<text x="526.2" y="530" class="small" text-anchor="middle">F34</text>
+<line x1="540.5" y1="247" x2="540.5" y2="512" class="axis"/>
+<text x="540.5" y="530" class="small" text-anchor="middle">F35</text>
+<line x1="554.7" y1="247" x2="554.7" y2="512" class="axis"/>
+<text x="554.7" y="530" class="small" text-anchor="middle">F36</text>
+<line x1="569.0" y1="247" x2="569.0" y2="512" class="axis"/>
+<text x="569.0" y="530" class="small" text-anchor="middle">F37</text>
+<line x1="583.2" y1="247" x2="583.2" y2="512" class="axis"/>
+<text x="583.2" y="530" class="small" text-anchor="middle">F38</text>
+<line x1="597.4" y1="247" x2="597.4" y2="512" class="axis"/>
+<text x="597.4" y="530" class="small" text-anchor="middle">F39</text>
+<line x1="611.7" y1="247" x2="611.7" y2="512" class="axis"/>
+<text x="611.7" y="530" class="small" text-anchor="middle">F40</text>
+<line x1="625.9" y1="247" x2="625.9" y2="512" class="axis"/>
+<text x="625.9" y="530" class="small" text-anchor="middle">F41</text>
+<line x1="640.2" y1="247" x2="640.2" y2="512" class="axis"/>
+<text x="640.2" y="530" class="small" text-anchor="middle">F42</text>
+<line x1="654.4" y1="247" x2="654.4" y2="512" class="axis"/>
+<text x="654.4" y="530" class="small" text-anchor="middle">F43</text>
+<line x1="668.6" y1="247" x2="668.6" y2="512" class="axis"/>
+<text x="668.6" y="530" class="small" text-anchor="middle">F44</text>
+<line x1="682.9" y1="247" x2="682.9" y2="512" class="axis"/>
+<text x="682.9" y="530" class="small" text-anchor="middle">F45</text>
+<line x1="697.1" y1="247" x2="697.1" y2="512" class="axis"/>
+<text x="697.1" y="530" class="small" text-anchor="middle">F46</text>
+<line x1="711.4" y1="247" x2="711.4" y2="512" class="axis"/>
+<text x="711.4" y="530" class="small" text-anchor="middle">F47</text>
+<line x1="725.6" y1="247" x2="725.6" y2="512" class="axis"/>
+<text x="725.6" y="530" class="small" text-anchor="middle">F48</text>
+<line x1="739.8" y1="247" x2="739.8" y2="512" class="axis"/>
+<text x="739.8" y="530" class="small" text-anchor="middle">F49</text>
+<line x1="754.1" y1="247" x2="754.1" y2="512" class="axis"/>
+<text x="754.1" y="530" class="small" text-anchor="middle">F50</text>
+<line x1="768.3" y1="247" x2="768.3" y2="512" class="axis"/>
+<text x="768.3" y="530" class="small" text-anchor="middle">F51</text>
+<line x1="782.6" y1="247" x2="782.6" y2="512" class="axis"/>
+<text x="782.6" y="530" class="small" text-anchor="middle">F52</text>
+<line x1="796.8" y1="247" x2="796.8" y2="512" class="axis"/>
+<text x="796.8" y="530" class="small" text-anchor="middle">F53</text>
+<line x1="811.0" y1="247" x2="811.0" y2="512" class="axis"/>
+<text x="811.0" y="530" class="small" text-anchor="middle">F54</text>
+<line x1="825.3" y1="247" x2="825.3" y2="512" class="axis"/>
+<text x="825.3" y="530" class="small" text-anchor="middle">F55</text>
+<line x1="839.5" y1="247" x2="839.5" y2="512" class="axis"/>
+<text x="839.5" y="530" class="small" text-anchor="middle">F56</text>
+<line x1="853.8" y1="247" x2="853.8" y2="512" class="axis"/>
+<text x="853.8" y="530" class="small" text-anchor="middle">F57</text>
+<line x1="868.0" y1="247" x2="868.0" y2="512" class="axis"/>
+<text x="868.0" y="530" class="small" text-anchor="middle">F58</text>
+<line x1="512" y1="247.0" x2="868" y2="247.0" class="axis"/>
+<text x="504" y="251.0" class="small" text-anchor="end">c0</text>
+<line x1="512" y1="284.9" x2="868" y2="284.9" class="axis"/>
+<text x="504" y="288.9" class="small" text-anchor="end">c1</text>
+<line x1="512" y1="322.7" x2="868" y2="322.7" class="axis"/>
+<text x="504" y="326.7" class="small" text-anchor="end">c2</text>
+<line x1="512" y1="360.6" x2="868" y2="360.6" class="axis"/>
+<text x="504" y="364.6" class="small" text-anchor="end">c3</text>
+<line x1="512" y1="398.4" x2="868" y2="398.4" class="axis"/>
+<text x="504" y="402.4" class="small" text-anchor="end">c4</text>
+<line x1="512" y1="436.3" x2="868" y2="436.3" class="axis"/>
+<text x="504" y="440.3" class="small" text-anchor="end">c5</text>
+<line x1="512" y1="474.1" x2="868" y2="474.1" class="axis"/>
+<text x="504" y="478.1" class="small" text-anchor="end">c6</text>
+<line x1="512" y1="512.0" x2="868" y2="512.0" class="axis"/>
+<text x="504" y="516.0" class="small" text-anchor="end">c7</text>
+<circle cx="526.2" cy="247.0" r="7" fill="#222" class="node"/>
+<text x="537.2" y="240.0" class="small">INJECT</text>
+<circle cx="569.0" cy="247.0" r="7" fill="#222" class="node"/>
+<text x="580.0" y="240.0" class="small">INJECT</text>
+<circle cx="611.7" cy="247.0" r="7" fill="#222" class="node"/>
+<text x="622.7" y="240.0" class="small">INJECT</text>
+<circle cx="668.6" cy="247.0" r="7" fill="#222" class="node"/>
+<text x="679.6" y="240.0" class="small">INJECT</text>
+<circle cx="526.2" cy="284.9" r="9" fill="#666" class="node"/>
+<text x="537.2" y="277.9" class="small">CARRY</text>
+<path d="M 526.2 292.9 L 540.5 314.7" class="flow"/>
+<path d="M 526.2 292.9 L 554.7 314.7" class="flow"/>
+<circle cx="597.4" cy="284.9" r="9" fill="#666" class="node"/>
+<text x="608.4" y="277.9" class="small">CARRY</text>
+<path d="M 597.4 292.9 L 611.7 314.7" class="flow"/>
+<path d="M 597.4 292.9 L 625.9 314.7" class="flow"/>
+<circle cx="654.4" cy="284.9" r="9" fill="#666" class="node"/>
+<text x="665.4" y="277.9" class="small">CARRY</text>
+<path d="M 654.4 292.9 L 668.6 314.7" class="flow"/>
+<path d="M 654.4 292.9 L 682.9 314.7" class="flow"/>
+<circle cx="554.7" cy="322.7" r="9" fill="#666" class="node"/>
+<text x="565.7" y="315.7" class="small">CARRY</text>
+<path d="M 554.7 330.7 L 569.0 352.6" class="flow"/>
+<path d="M 554.7 330.7 L 583.2 352.6" class="flow"/>
+<circle cx="682.9" cy="322.7" r="9" fill="#666" class="node"/>
+<text x="693.9" y="315.7" class="small">CARRY</text>
+<path d="M 682.9 330.7 L 697.1 352.6" class="flow"/>
+<path d="M 682.9 330.7 L 711.4 352.6" class="flow"/>
+<circle cx="711.4" cy="360.6" r="9" fill="#666" class="node"/>
+<text x="722.4" y="353.6" class="small">CARRY</text>
+<path d="M 711.4 368.6 L 725.6 390.4" class="flow"/>
+<path d="M 711.4 368.6 L 739.8 390.4" class="flow"/>
+<circle cx="739.8" cy="398.4" r="9" fill="#666" class="node"/>
+<text x="750.8" y="391.4" class="small">CARRY</text>
+<path d="M 739.8 406.4 L 754.1 428.3" class="flow"/>
+<path d="M 739.8 406.4 L 768.3 428.3" class="flow"/>
+<circle cx="768.3" cy="436.3" r="9" fill="#666" class="node"/>
+<text x="779.3" y="429.3" class="small">CARRY</text>
+<path d="M 768.3 444.3 L 782.6 466.1" class="flow"/>
+<path d="M 768.3 444.3 L 796.8 466.1" class="flow"/>
+<circle cx="796.8" cy="474.1" r="9" fill="#666" class="node"/>
+<text x="807.8" y="467.1" class="small">CARRY</text>
+<path d="M 796.8 482.1 L 811.0 504.0" class="flow"/>
+<path d="M 796.8 482.1 L 825.3 504.0" class="flow"/>
+<circle cx="825.3" cy="512.0" r="9" fill="#666" class="node"/>
+<text x="836.3" y="505.0" class="small">CARRY</text>
+<path d="M 825.3 520.0 L 839.5 504.0" class="flow"/>
+<path d="M 825.3 520.0 L 853.8 504.0" class="flow"/>
+<text x="498" y="555" class="mid">Zeck positions: [32, 35, 38, 42]</text>
+<rect x="930" y="125" width="420" height="470" rx="12" fill="#f8f8f8" stroke="#999999" stroke-width="1.5"/>
+<text x="948" y="157" class="title">&#x27;`&#x27;</text>
+<text x="948" y="183" class="small">local · depth 2 · support 10</text>
+<text x="948" y="205" class="small">schedule low_to_high · activity 56 · cycles 10 · rules 10 · touched 21</text>
+<line x1="962.0" y1="247" x2="962.0" y2="512" class="axis"/>
+<text x="962.0" y="530" class="small" text-anchor="middle">F33</text>
+<line x1="976.2" y1="247" x2="976.2" y2="512" class="axis"/>
+<text x="976.2" y="530" class="small" text-anchor="middle">F34</text>
+<line x1="990.5" y1="247" x2="990.5" y2="512" class="axis"/>
+<text x="990.5" y="530" class="small" text-anchor="middle">F35</text>
+<line x1="1004.7" y1="247" x2="1004.7" y2="512" class="axis"/>
+<text x="1004.7" y="530" class="small" text-anchor="middle">F36</text>
+<line x1="1019.0" y1="247" x2="1019.0" y2="512" class="axis"/>
+<text x="1019.0" y="530" class="small" text-anchor="middle">F37</text>
+<line x1="1033.2" y1="247" x2="1033.2" y2="512" class="axis"/>
+<text x="1033.2" y="530" class="small" text-anchor="middle">F38</text>
+<line x1="1047.4" y1="247" x2="1047.4" y2="512" class="axis"/>
+<text x="1047.4" y="530" class="small" text-anchor="middle">F39</text>
+<line x1="1061.7" y1="247" x2="1061.7" y2="512" class="axis"/>
+<text x="1061.7" y="530" class="small" text-anchor="middle">F40</text>
+<line x1="1075.9" y1="247" x2="1075.9" y2="512" class="axis"/>
+<text x="1075.9" y="530" class="small" text-anchor="middle">F41</text>
+<line x1="1090.2" y1="247" x2="1090.2" y2="512" class="axis"/>
+<text x="1090.2" y="530" class="small" text-anchor="middle">F42</text>
+<line x1="1104.4" y1="247" x2="1104.4" y2="512" class="axis"/>
+<text x="1104.4" y="530" class="small" text-anchor="middle">F43</text>
+<line x1="1118.6" y1="247" x2="1118.6" y2="512" class="axis"/>
+<text x="1118.6" y="530" class="small" text-anchor="middle">F44</text>
+<line x1="1132.9" y1="247" x2="1132.9" y2="512" class="axis"/>
+<text x="1132.9" y="530" class="small" text-anchor="middle">F45</text>
+<line x1="1147.1" y1="247" x2="1147.1" y2="512" class="axis"/>
+<text x="1147.1" y="530" class="small" text-anchor="middle">F46</text>
+<line x1="1161.4" y1="247" x2="1161.4" y2="512" class="axis"/>
+<text x="1161.4" y="530" class="small" text-anchor="middle">F47</text>
+<line x1="1175.6" y1="247" x2="1175.6" y2="512" class="axis"/>
+<text x="1175.6" y="530" class="small" text-anchor="middle">F48</text>
+<line x1="1189.8" y1="247" x2="1189.8" y2="512" class="axis"/>
+<text x="1189.8" y="530" class="small" text-anchor="middle">F49</text>
+<line x1="1204.1" y1="247" x2="1204.1" y2="512" class="axis"/>
+<text x="1204.1" y="530" class="small" text-anchor="middle">F50</text>
+<line x1="1218.3" y1="247" x2="1218.3" y2="512" class="axis"/>
+<text x="1218.3" y="530" class="small" text-anchor="middle">F51</text>
+<line x1="1232.6" y1="247" x2="1232.6" y2="512" class="axis"/>
+<text x="1232.6" y="530" class="small" text-anchor="middle">F52</text>
+<line x1="1246.8" y1="247" x2="1246.8" y2="512" class="axis"/>
+<text x="1246.8" y="530" class="small" text-anchor="middle">F53</text>
+<line x1="1261.0" y1="247" x2="1261.0" y2="512" class="axis"/>
+<text x="1261.0" y="530" class="small" text-anchor="middle">F54</text>
+<line x1="1275.3" y1="247" x2="1275.3" y2="512" class="axis"/>
+<text x="1275.3" y="530" class="small" text-anchor="middle">F55</text>
+<line x1="1289.5" y1="247" x2="1289.5" y2="512" class="axis"/>
+<text x="1289.5" y="530" class="small" text-anchor="middle">F56</text>
+<line x1="1303.8" y1="247" x2="1303.8" y2="512" class="axis"/>
+<text x="1303.8" y="530" class="small" text-anchor="middle">F57</text>
+<line x1="1318.0" y1="247" x2="1318.0" y2="512" class="axis"/>
+<text x="1318.0" y="530" class="small" text-anchor="middle">F58</text>
+<line x1="962" y1="247.0" x2="1318" y2="247.0" class="axis"/>
+<text x="954" y="251.0" class="small" text-anchor="end">c0</text>
+<line x1="962" y1="273.5" x2="1318" y2="273.5" class="axis"/>
+<text x="954" y="277.5" class="small" text-anchor="end">c1</text>
+<line x1="962" y1="300.0" x2="1318" y2="300.0" class="axis"/>
+<text x="954" y="304.0" class="small" text-anchor="end">c2</text>
+<line x1="962" y1="326.5" x2="1318" y2="326.5" class="axis"/>
+<text x="954" y="330.5" class="small" text-anchor="end">c3</text>
+<line x1="962" y1="353.0" x2="1318" y2="353.0" class="axis"/>
+<text x="954" y="357.0" class="small" text-anchor="end">c4</text>
+<line x1="962" y1="379.5" x2="1318" y2="379.5" class="axis"/>
+<text x="954" y="383.5" class="small" text-anchor="end">c5</text>
+<line x1="962" y1="406.0" x2="1318" y2="406.0" class="axis"/>
+<text x="954" y="410.0" class="small" text-anchor="end">c6</text>
+<line x1="962" y1="432.5" x2="1318" y2="432.5" class="axis"/>
+<text x="954" y="436.5" class="small" text-anchor="end">c7</text>
+<line x1="962" y1="459.0" x2="1318" y2="459.0" class="axis"/>
+<text x="954" y="463.0" class="small" text-anchor="end">c8</text>
+<line x1="962" y1="485.5" x2="1318" y2="485.5" class="axis"/>
+<text x="954" y="489.5" class="small" text-anchor="end">c9</text>
+<line x1="962" y1="512.0" x2="1318" y2="512.0" class="axis"/>
+<text x="954" y="516.0" class="small" text-anchor="end">c10</text>
+<circle cx="976.2" cy="247.0" r="7" fill="#222" class="node"/>
+<text x="987.2" y="240.0" class="small">INJECT</text>
+<circle cx="976.2" cy="273.5" r="9" fill="#666" class="node"/>
+<text x="987.2" y="266.5" class="small">CARRY</text>
+<path d="M 976.2 281.5 L 990.5 292.0" class="flow"/>
+<path d="M 976.2 281.5 L 1004.7 292.0" class="flow"/>
+<circle cx="1019.0" cy="247.0" r="7" fill="#222" class="node"/>
+<text x="1030.0" y="240.0" class="small">INJECT</text>
+<circle cx="1004.7" cy="273.5" r="9" fill="#666" class="node"/>
+<text x="1015.7" y="266.5" class="small">CARRY</text>
+<path d="M 1004.7 281.5 L 1019.0 292.0" class="flow"/>
+<path d="M 1004.7 281.5 L 1033.2 292.0" class="flow"/>
+<circle cx="1033.2" cy="300.0" r="9" fill="#666" class="node"/>
+<text x="1044.2" y="293.0" class="small">CARRY</text>
+<path d="M 1033.2 308.0 L 1047.4 318.5" class="flow"/>
+<path d="M 1033.2 308.0 L 1061.7 318.5" class="flow"/>
+<circle cx="1047.4" cy="247.0" r="7" fill="#222" class="node"/>
+<text x="1058.4" y="240.0" class="small">INJECT</text>
+<circle cx="1047.4" cy="273.5" r="9" fill="#666" class="node"/>
+<text x="1058.4" y="266.5" class="small">CARRY</text>
+<path d="M 1047.4 281.5 L 1061.7 292.0" class="flow"/>
+<path d="M 1047.4 281.5 L 1075.9 292.0" class="flow"/>
+<circle cx="1132.9" cy="247.0" r="7" fill="#222" class="node"/>
+<text x="1143.9" y="240.0" class="small">INJECT</text>
+<circle cx="1132.9" cy="273.5" r="9" fill="#666" class="node"/>
+<text x="1143.9" y="266.5" class="small">CARRY</text>
+<path d="M 1132.9 281.5 L 1147.1 292.0" class="flow"/>
+<path d="M 1132.9 281.5 L 1161.4 292.0" class="flow"/>
+<circle cx="1161.4" cy="300.0" r="9" fill="#666" class="node"/>
+<text x="1172.4" y="293.0" class="small">CARRY</text>
+<path d="M 1161.4 308.0 L 1175.6 318.5" class="flow"/>
+<path d="M 1161.4 308.0 L 1189.8 318.5" class="flow"/>
+<circle cx="1189.8" cy="326.5" r="9" fill="#666" class="node"/>
+<text x="1200.8" y="319.5" class="small">CARRY</text>
+<path d="M 1189.8 334.5 L 1204.1 345.0" class="flow"/>
+<path d="M 1189.8 334.5 L 1218.3 345.0" class="flow"/>
+<circle cx="1218.3" cy="353.0" r="9" fill="#666" class="node"/>
+<text x="1229.3" y="346.0" class="small">CARRY</text>
+<path d="M 1218.3 361.0 L 1232.6 371.5" class="flow"/>
+<path d="M 1218.3 361.0 L 1246.8 371.5" class="flow"/>
+<circle cx="1246.8" cy="379.5" r="9" fill="#666" class="node"/>
+<text x="1257.8" y="372.5" class="small">CARRY</text>
+<path d="M 1246.8 387.5 L 1261.0 398.0" class="flow"/>
+<path d="M 1246.8 387.5 L 1275.3 398.0" class="flow"/>
+<circle cx="1275.3" cy="406.0" r="9" fill="#666" class="node"/>
+<text x="1286.3" y="399.0" class="small">CARRY</text>
+<path d="M 1275.3 414.0 L 1289.5 424.5" class="flow"/>
+<path d="M 1275.3 414.0 L 1303.8 424.5" class="flow"/>
+<circle cx="1175.6" cy="247.0" r="7" fill="#222" class="node"/>
+<text x="1186.6" y="240.0" class="small">INJECT</text>
+<text x="948" y="555" class="mid">Zeck positions: [32, 35, 37, 43, 46]</text>
+</svg>

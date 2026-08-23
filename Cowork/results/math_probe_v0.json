@@ -1,0 +1,79 @@
+{
+ "train_lines": 36,
+ "train_tokens": 662,
+ "holdout": [
+  17,
+  23,
+  31
+ ],
+ "rows": [
+  {
+   "k": 17,
+   "question": "F(17)+F(18)=",
+   "expected": "F(19).",
+   "memory": {
+    "text": "F(17)+F(",
+    "correct": false
+   },
+   "fabric": {
+    "text": "F(19).",
+    "correct": true,
+    "carries": 1,
+    "splits": 0,
+    "gates_exact": true
+   },
+   "combined": {
+    "text": "F(19).",
+    "correct": true,
+    "novel_6gram": true
+   }
+  },
+  {
+   "k": 23,
+   "question": "F(23)+F(24)=",
+   "expected": "F(25).",
+   "memory": {
+    "text": "F(23)+F(",
+    "correct": false
+   },
+   "fabric": {
+    "text": "F(25).",
+    "correct": true,
+    "carries": 1,
+    "splits": 0,
+    "gates_exact": true
+   },
+   "combined": {
+    "text": "F(25).",
+    "correct": true,
+    "novel_6gram": true
+   }
+  },
+  {
+   "k": 31,
+   "question": "F(31)+F(32)=",
+   "expected": "F(33).",
+   "memory": {
+    "text": "F(31)+F(",
+    "correct": false
+   },
+   "fabric": {
+    "text": "F(33).",
+    "correct": true,
+    "carries": 1,
+    "splits": 0,
+    "gates_exact": true
+   },
+   "combined": {
+    "text": "F(33).",
+    "correct": true,
+    "novel_6gram": true
+   }
+  }
+ ],
+ "score": {
+  "memory": 0,
+  "fabric": 3,
+  "combined": 3
+ }
+}

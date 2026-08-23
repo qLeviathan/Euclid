@@ -1,0 +1,194 @@
+{
+  "input": {
+    "characters": 590,
+    "utf8_bytes": 590,
+    "tokens_including_bos_eos": 592,
+    "distinct_byte_values": 33
+  },
+  "proofs": {
+    "utf8_roundtrip_exact": true,
+    "all_258_symbol_addresses_canonical_and_reversible": true,
+    "all_258_symbol_addresses_unique": true,
+    "all_context_pack_roundtrips_exact": true
+  },
+  "token_register": {
+    "zeck_register_width": 12,
+    "binary_register_width": 9,
+    "zeck_to_binary_width_ratio": 1.3333333333333333,
+    "avg_zeck_active_ones": 3.402027027027027,
+    "avg_binary_active_ones": 3.5929054054054053,
+    "avg_zeck_active_fraction": 0.28350225225225223,
+    "avg_binary_active_fraction": 0.3992117117117117,
+    "avg_zeck_flips_per_transition": 3.6216216216216215,
+    "avg_binary_flips_per_transition": 2.8783783783783785,
+    "zeck_to_binary_flip_ratio": 1.2582159624413145,
+    "max_zeck_flips_per_transition": 8,
+    "max_binary_flips_per_transition": 6
+  },
+  "context_state": [
+    {
+      "context_tokens": 1,
+      "max_binary_bits": 9,
+      "max_zeck_digits": 12,
+      "zeck_to_binary_width_ratio": 1.3333333333333333,
+      "avg_zeck_active_ones": 3.402027027027027,
+      "avg_zeck_active_fraction": 0.28350225225225256,
+      "avg_binary_active_ones": 3.77027027027027,
+      "avg_binary_active_fraction": 0.4189189189189212,
+      "avg_zeck_transition_flips": 3.6216216216216215,
+      "avg_binary_transition_flips": 2.949324324324324,
+      "zeck_to_binary_flip_ratio": 1.2279495990836198,
+      "max_zeck_transition_flips": 8,
+      "max_binary_transition_flips": 6,
+      "exact_roundtrip": true
+    },
+    {
+      "context_tokens": 4,
+      "max_binary_bits": 33,
+      "max_zeck_digits": 46,
+      "zeck_to_binary_width_ratio": 1.393939393939394,
+      "avg_zeck_active_ones": 12.849662162162161,
+      "avg_zeck_active_fraction": 0.2793404817861346,
+      "avg_binary_active_ones": 15.714527027027026,
+      "avg_binary_active_fraction": 0.4761977886977899,
+      "avg_zeck_transition_flips": 17.7347972972973,
+      "avg_binary_transition_flips": 15.005067567567568,
+      "zeck_to_binary_flip_ratio": 1.1819205223460543,
+      "max_zeck_transition_flips": 29,
+      "max_binary_transition_flips": 22,
+      "exact_roundtrip": true
+    },
+    {
+      "context_tokens": 8,
+      "max_binary_bits": 65,
+      "max_zeck_digits": 93,
+      "zeck_to_binary_width_ratio": 1.4307692307692308,
+      "avg_zeck_active_ones": 24.91216216216216,
+      "avg_zeck_active_fraction": 0.2678727114210991,
+      "avg_binary_active_ones": 32.060810810810814,
+      "avg_binary_active_fraction": 0.49324324324324326,
+      "avg_zeck_transition_flips": 35.38682432432432,
+      "avg_binary_transition_flips": 31.22804054054054,
+      "zeck_to_binary_flip_ratio": 1.1331746632768973,
+      "max_zeck_transition_flips": 49,
+      "max_binary_transition_flips": 44,
+      "exact_roundtrip": true
+    },
+    {
+      "context_tokens": 16,
+      "max_binary_bits": 129,
+      "max_zeck_digits": 185,
+      "zeck_to_binary_width_ratio": 1.434108527131783,
+      "avg_zeck_active_ones": 50.5304054054054,
+      "avg_zeck_active_fraction": 0.2731373265157048,
+      "avg_binary_active_ones": 63.25,
+      "avg_binary_active_fraction": 0.4903100775193801,
+      "avg_zeck_transition_flips": 71.91385135135135,
+      "avg_binary_transition_flips": 63.3429054054054,
+      "zeck_to_binary_flip_ratio": 1.1353102749406652,
+      "max_zeck_transition_flips": 93,
+      "max_binary_transition_flips": 85,
+      "exact_roundtrip": true
+    },
+    {
+      "context_tokens": 32,
+      "max_binary_bits": 257,
+      "max_zeck_digits": 370,
+      "zeck_to_binary_width_ratio": 1.4396887159533074,
+      "avg_zeck_active_ones": 99.5016891891892,
+      "avg_zeck_active_fraction": 0.26892348429510593,
+      "avg_binary_active_ones": 124.42398648648648,
+      "avg_binary_active_fraction": 0.4841400252392475,
+      "avg_zeck_transition_flips": 142.63513513513513,
+      "avg_binary_transition_flips": 124.84628378378379,
+      "zeck_to_binary_flip_ratio": 1.1424860301181181,
+      "max_zeck_transition_flips": 176,
+      "max_binary_transition_flips": 150,
+      "exact_roundtrip": true
+    }
+  ],
+  "generation": {
+    "prompt": "Alice ",
+    "continuation": "she could be worth the bank, and of a book her sister on the bank, and of a book her sister on the bank, and of a book her sister on the bank, and of a book her",
+    "steps": 160,
+    "trace_head": [
+      {
+        "step": 0,
+        "context_order": 4,
+        "count": 1,
+        "token": 115
+      },
+      {
+        "step": 1,
+        "context_order": 4,
+        "count": 1,
+        "token": 104
+      },
+      {
+        "step": 2,
+        "context_order": 4,
+        "count": 1,
+        "token": 101
+      },
+      {
+        "step": 3,
+        "context_order": 4,
+        "count": 3,
+        "token": 32
+      },
+      {
+        "step": 4,
+        "context_order": 4,
+        "count": 1,
+        "token": 99
+      },
+      {
+        "step": 5,
+        "context_order": 4,
+        "count": 1,
+        "token": 111
+      },
+      {
+        "step": 6,
+        "context_order": 4,
+        "count": 1,
+        "token": 117
+      },
+      {
+        "step": 7,
+        "context_order": 4,
+        "count": 1,
+        "token": 108
+      },
+      {
+        "step": 8,
+        "context_order": 4,
+        "count": 1,
+        "token": 100
+      },
+      {
+        "step": 9,
+        "context_order": 4,
+        "count": 1,
+        "token": 32
+      },
+      {
+        "step": 10,
+        "context_order": 4,
+        "count": 1,
+        "token": 98
+      },
+      {
+        "step": 11,
+        "context_order": 4,
+        "count": 1,
+        "token": 101
+      }
+    ]
+  },
+  "interpretation": {
+    "flip_count": "activity proxy only; many flips can occur in one FPGA clock",
+    "cycle_count": "must come from dependency depth / scheduled RTL, not flip count",
+    "context_packer": "exact positional reference baseline; intentionally not claimed as the final phi-native fold"
+  }
+}

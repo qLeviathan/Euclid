@@ -1,0 +1,26 @@
+[
+  {
+    "name": "train_start",
+    "requested": 32,
+    "actual": 32,
+    "text": "cholas pippenger abstract. we study the problem of addition and subtraction using the ze ckendorf repre- sentation of integers. we show that both operations can be pe rformed in",
+    "stop_reason": null,
+    "tie_break_steps": 0
+  },
+  {
+    "name": "train_mid",
+    "requested": 32,
+    "actual": 32,
+    "text": "\u2019 s, obtained from the zeckendorf representations of the numbers to be added by add ing the digits in each position independently. this sequence will in general not be the",
+    "stop_reason": null,
+    "tie_break_steps": 0
+  },
+  {
+    "name": "heldout_boundary",
+    "requested": 32,
+    "actual": 0,
+    "text": "",
+    "stop_reason": "no_candidates",
+    "tie_break_steps": 0
+  }
+]

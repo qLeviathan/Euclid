@@ -1,0 +1,1437 @@
+CASLO LONG-CONTEXT LANGUAGE MODEL
+EUCLIDEAN CONSTRUCTION + FINEWEB + TENSOR + FPGA REALIZATION
+
+Work directly inside the existing CASLO repository.
+
+Construct the complete model.
+
+The work is to proceed as a mathematical construction whose propositions become executable software, tensor kernels, tests, and FPGA modules.
+
+The final system must demonstrate one language-generating law expressed at three realization levels:
+
+    MATHEMATICAL REFERENCE
+            ≡
+    INTEGER TENSOR REALIZATION
+            ≡
+    FPGA REALIZATION
+
+FineWeb supplies the language observations from which memory is constructed.
+
+CASLO supplies the representation, composition, context, memory relation, retrieval relation, continuation interaction, resolution law, and recursive generation process.
+
+The tensor realization accelerates the same operations over many states and candidates simultaneously.
+
+The FPGA realization implements the same primitive transitions physically.
+
+The objective is therefore not three models.
+
+It is one model with three exactly comparable realizations.
+
+════════════════════════════════════════════════════════════
+BOOK I — THE OBJECT TO BE CONSTRUCTED
+════════════════════════════════════════════════════════════
+
+We seek a deterministic language system
+
+    G(S_t, M) = (y_{t+1}, S_{t+1})
+
+where
+
+    S_t      is the current canonical language state,
+    M        is structured language memory derived from corpus observations,
+    y_{t+1}  is the resolved continuation,
+    S_{t+1}  is the canonical state after its incorporation.
+
+Repeated application gives
+
+    S_0
+      ─G→ (y1,S1)
+      ─G→ (y2,S2)
+      ─G→ ...
+      ─G→ (yn,Sn).
+
+The full construction is
+
+    FineWeb text
+        ↓
+    deterministic token sequence
+        ↓
+    CASLO token addresses
+        ↓
+    ordered state construction
+        ↓
+    hierarchical language objects
+        ↓
+    CASLO memory
+        ↓
+    current context state
+        ↓
+    candidate retrieval
+        ↓
+    candidate interaction
+        ↓
+    structural resolution
+        ↓
+    emitted token
+        ↓
+    state commit
+        ↓
+    recursion.
+
+Every box must have:
+
+    mathematical definition
+    reference implementation
+    invariant tests
+    tensor realization where applicable
+    FPGA realization where applicable
+    trace representation
+    measured cost.
+
+════════════════════════════════════════════════════════════
+BOOK II — THE FIBONACCI COORDINATE SYSTEM
+════════════════════════════════════════════════════════════
+
+Definition 1.
+
+Let
+
+    F2 = 1
+    F3 = 2
+    F{k+1} = Fk + F{k-1}.
+
+For occupancy vector
+
+    Z = (z2,z3,...,zn)
+
+define
+
+    V(Z) = Σ zk Fk.
+
+Definition 2.
+
+A canonical CASLO state satisfies
+
+    zk ∈ {0,1}
+
+and
+
+    zk zk+1 = 0.
+
+Construct the authoritative functions
+
+    value(Z)
+    encode_value(n)
+    canonicalize(Z)
+    validate(Z).
+
+Proposition 1 — Value Preservation
+
+For every admitted state Z,
+
+    V(canonicalize(Z)) = V(Z).
+
+Proposition 2 — Canonical Idempotence
+
+    Can(Can(Z)) = Can(Z).
+
+Proposition 3 — Canonical Uniqueness
+
+Equal values produce equal canonical Zeckendorf representations.
+
+Implement a simple mathematical oracle and a local recurrence/rewrite realization.
+
+Require agreement between them.
+
+The local recurrence realization is the computational mechanism of interest.
+
+Keep its intermediate transitions.
+
+A transition is not merely
+
+    input → output.
+
+It is
+
+    input
+    → active rewrite
+    → propagation
+    → canonical state.
+
+Record
+
+    active positions
+    changed bits
+    split events
+    propagation distance
+    cycle depth
+    transient occupancy.
+
+════════════════════════════════════════════════════════════
+BOOK III — LANGUAGE OBJECTS
+════════════════════════════════════════════════════════════
+
+Definition 3.
+
+A language object is an ordered symbolic object possessing a CASLO representation.
+
+Construct initially:
+
+    TokenObject
+    SequenceObject
+    SentenceObject
+    ParagraphObject
+    DocumentObject.
+
+Each object possesses coordinates sufficient to describe:
+
+    symbolic identity
+    CASLO address
+    position
+    order
+    hierarchy level
+    N
+    D
+    cycle.
+
+Use the existing CASLO state concepts as the initial coordinate system:
+
+    address
+    n
+    d
+    order
+    level
+    cycle.
+
+Do not assume these coordinates are sufficient.
+
+Prove sufficiency experimentally.
+
+════════════════════════════════════════════════════════════
+BOOK IV — ORDER
+════════════════════════════════════════════════════════════
+
+Proposition 4.
+
+A language state must distinguish histories whose ordering changes their linguistic meaning.
+
+Construct:
+
+    [A,B,C] → S_ABC
+    [A,C,B] → S_ACB
+    [B,A,C] → S_BAC.
+
+Determine whether
+
+    S_ABC,
+    S_ACB,
+    S_BAC
+
+remain distinguishable.
+
+Extend this test to randomized permutations and repeated symbols.
+
+Measure:
+
+    raw sequences
+    unique resulting states
+    collision classes
+    maximum collision multiplicity.
+
+When a collision appears, identify exactly what information was lost.
+
+Then introduce the minimum additional structural coordinate necessary to distinguish the required histories.
+
+Thus the state representation is derived rather than assumed.
+
+════════════════════════════════════════════════════════════
+BOOK V — ORDERED COMPOSITION
+════════════════════════════════════════════════════════════
+
+Definition 4.
+
+Construct the authoritative ordered composition
+
+    Fold(A,B;n,d,o).
+
+Its executable form is
+
+    fold_ordered(left,right,n,d,order).
+
+The operation must expose its realization path.
+
+Record:
+
+    left state
+    right state
+    N
+    D
+    order
+    initial active bits
+    local transformations
+    propagation
+    final active bits
+    resulting canonical state
+    cycles
+    logical activity.
+
+Use it recursively:
+
+    tokens
+        ↓
+    sequences
+        ↓
+    sentences
+        ↓
+    paragraphs
+        ↓
+    documents.
+
+Proposition 5.
+
+Higher language objects are compositions of lower objects under a reproducible ordered law.
+
+Test explicitly which of the following hold:
+
+    associativity
+    directional symmetry
+    value preservation
+    schedule confluence
+    hierarchy preservation.
+
+State each result separately.
+
+════════════════════════════════════════════════════════════
+BOOK VI — FINEWEB AS OBSERVATION
+════════════════════════════════════════════════════════════
+
+FineWeb is the principal language corpus for this construction.
+
+First inspect the repository for existing FineWeb shards, preprocessing code, tokenizer artifacts, token streams, and CASLO address conversions.
+
+Build one canonical corpus pipeline:
+
+    FineWeb shard
+        ↓
+    document
+        ↓
+    deterministic text normalization
+        ↓
+    deterministic tokenizer
+        ↓
+    token IDs
+        ↓
+    CASLO addresses
+        ↓
+    ordered sequence
+        ↓
+    sentence/paragraph/document hierarchy
+        ↓
+    memory construction.
+
+Create a corpus manifest recording enough provenance to reproduce every experiment:
+
+    dataset source/revision
+    shard identity
+    document ranges
+    tokenizer identity
+    vocabulary size
+    tokens processed
+    train/development/evaluation partition
+    CASLO representation width
+    hierarchy configuration.
+
+Corpus construction must be streaming.
+
+Do not require the entire FineWeb corpus to reside in memory.
+
+The fundamental ingestion primitive is:
+
+    observe(sequence,M) → M'.
+
+This should permit:
+
+    one document
+    one shard
+    many shards
+    continuing corpus growth
+
+without changing the semantics of already stored observations.
+
+════════════════════════════════════════════════════════════
+BOOK VII — LANGUAGE MEMORY
+════════════════════════════════════════════════════════════
+
+Definition 5.
+
+Language memory M is the accumulated structural relation induced by observed ordered language.
+
+Construct memory at multiple scales:
+
+    token relation
+    sequence relation
+    sentence relation
+    paragraph relation
+    document relation.
+
+For a context state S define
+
+    R(S,M)
+
+as the set of memory structures reachable from S.
+
+Then define candidate continuation set
+
+    C(S,M).
+
+The implementation must expose the route:
+
+    current state
+        ↓
+    memory address
+        ↓
+    touched memory structures
+        ↓
+    candidate continuation addresses.
+
+Measure:
+
+    total memory objects
+    active memory objects
+    memory objects touched per query
+    candidate count
+    hierarchy levels visited
+    structural collisions.
+
+Derive the storage structure from the CASLO address relations.
+
+A flat exact-prefix baseline may exist for comparison.
+
+The model memory itself must preserve and exploit the CASLO structure.
+
+════════════════════════════════════════════════════════════
+BOOK VIII — CONTEXT
+════════════════════════════════════════════════════════════
+
+Definition 6.
+
+Context is the recursively constructed state of the language observed before generation time.
+
+For tokens
+
+    x1,...,xt
+
+construct
+
+    S_t = Context(x1,...,xt).
+
+Investigate both:
+
+    flat ordered accumulation
+
+and
+
+    hierarchical accumulation.
+
+The hierarchical construction should permit something of the form
+
+    live token state
+    live sentence state
+    live paragraph state
+    live document state
+    long-term memory references.
+
+Establish experimentally what information must remain active and what can be represented by higher-level structure.
+
+Measure context lengths:
+
+    32
+    128
+    512
+    2,048
+    8,192
+    32,768
+    131,072
+
+and continue where resources permit.
+
+For every scale record:
+
+    token count
+    representational width
+    active bits
+    changed bits
+    hierarchy nodes
+    active hierarchy nodes
+    memory touched
+    candidate count
+    interaction count
+    normalization work
+    latency.
+
+The question being answered is:
+
+    How does structural work scale with context?
+
+════════════════════════════════════════════════════════════
+BOOK IX — RETRIEVAL
+════════════════════════════════════════════════════════════
+
+Proposition 6.
+
+Relevant past structure must alter the set of reachable continuations.
+
+Implement
+
+    retrieve(S,M) → C.
+
+Use hierarchy to search from coarse structure toward finer structure.
+
+Produce an inspectable retrieval path:
+
+    query/context state
+        ↓
+    hierarchy addresses
+        ↓
+    matched memory regions
+        ↓
+    candidate structures
+        ↓
+    candidate tokens.
+
+Test distant recall directly.
+
+Construct contexts where an observation at position p determines an answer at position p+k for increasingly large k.
+
+Test:
+
+    identity recall
+    ordered recall
+    key/value association
+    repeated-symbol disambiguation
+    nested hierarchy
+    cross-sentence relation
+    cross-paragraph relation
+    document-level relation.
+
+A successful long-context result requires the distant observation to change the generated continuation.
+
+════════════════════════════════════════════════════════════
+BOOK X — CANDIDATE INTERACTION
+════════════════════════════════════════════════════════════
+
+Definition 7.
+
+For current state S and candidate c define candidate interaction
+
+    I(S,c).
+
+Start from the natural CASLO construction
+
+    I(S,c)
+      =
+    Can(
+        Fold(
+            S,
+            state(c);
+            n_c,
+            d_c,
+            o_c
+        )
+    ).
+
+Preserve the complete interaction path.
+
+Each candidate produces a record containing:
+
+    token
+    token address
+    current context address
+    relevant hierarchy addresses
+    N
+    D
+    order
+    cycle
+    fold path
+    changed bits
+    split/carry activity
+    normalization depth
+    resulting state.
+
+This converts generation into a set of explicit structural alternatives.
+
+════════════════════════════════════════════════════════════
+BOOK XI — RESOLUTION
+════════════════════════════════════════════════════════════
+
+Definition 8.
+
+Given state S and candidate set C, generation requires a structural order
+
+    ≺_S
+
+over candidates.
+
+Derive this relation from measurable CASLO relationships.
+
+Investigate:
+
+    exact memory compatibility
+    order compatibility
+    position compatibility
+    hierarchy compatibility
+    recurrence compatibility
+    forward continuation consistency
+    backward consistency
+    N relation
+    D relation
+    active-shell relation
+    state-change requirement
+    collision class
+    canonicalization path.
+
+Construct the simplest sufficient ordering.
+
+Prefer a sequence of structural distinctions:
+
+    C0
+      ↓ relation 1
+    C1
+      ↓ relation 2
+    C2
+      ↓ relation 3
+    ...
+      ↓
+    survivor.
+
+Define
+
+    Resolve(S,C) = c*
+
+when c* is the uniquely determined continuation under the current relation.
+
+If equivalence remains between several candidates, preserve that fact in the trace and derive the next necessary contextual relation.
+
+This proposition is the central language-model proposition.
+
+The implementation must make the resulting law explicit as mathematics and code.
+
+════════════════════════════════════════════════════════════
+BOOK XII — GENERATION
+════════════════════════════════════════════════════════════
+
+Define
+
+    G(S_t,M)
+      =
+    (y_{t+1},S_{t+1})
+
+where
+
+    C_t       = retrieve(S_t,M)
+    I_t       = {I(S_t,c) : c ∈ C_t}
+    y_{t+1}   = Resolve(S_t,I_t)
+    S_{t+1}   = Commit(S_t,y_{t+1}).
+
+Implement one authoritative public operation:
+
+    generate_step(state,memory).
+
+Then define
+
+    generate(prompt,max_new_tokens)
+
+solely by recursive application of generate_step.
+
+Every emitted token must therefore possess a causal derivation.
+
+════════════════════════════════════════════════════════════
+BOOK XIII — TENSOR REALIZATION
+════════════════════════════════════════════════════════════
+
+Now construct a tensor realization T of the same model.
+
+Its purpose is computational parallelism.
+
+Its semantics must equal the reference implementation.
+
+Represent batches of CASLO states using packed integer bit planes.
+
+For example derive a representation resembling
+
+    state batch
+        [batch, words]
+
+where each machine word stores a contiguous region of fibbinary occupancy.
+
+For candidate evaluation permit
+
+    [batch, candidates, words].
+
+Use integer tensor operations for:
+
+    masks
+    shifts
+    comparisons
+    gather
+    scatter
+    indexed memory lookup
+    active-position detection
+    candidate filtering
+    batched fold operations
+    batched canonicalization steps.
+
+Use available GPU tensor infrastructure to obtain corpus-scale throughput.
+
+Design the tensor representation so sparse active-state measurements remain visible.
+
+Create equivalents:
+
+    canonicalize_tensor
+    fold_tensor
+    retrieve_tensor
+    interact_tensor
+    resolve_tensor
+    generate_step_tensor.
+
+For every operation O prove by differential testing:
+
+    O_reference(x) = O_tensor(x).
+
+Test random states, adversarial states, corpus states, and large batches.
+
+Measure separately:
+
+    useful state transitions
+    tensor elements processed
+    packed words processed
+    memory traffic
+    candidate parallelism
+    wall-clock throughput.
+
+The tensor realization is therefore a parallel realization of CASLO algebra.
+
+════════════════════════════════════════════════════════════
+BOOK XIV — FINEWEB TENSOR PIPELINE
+════════════════════════════════════════════════════════════
+
+Use the tensor realization to accelerate FineWeb construction.
+
+Build a streaming batch pipeline:
+
+    shard reader
+        ↓
+    tokenizer batch
+        ↓
+    token ID tensors
+        ↓
+    batched Zeckendorf conversion
+        ↓
+    ordered CASLO sequence tensors
+        ↓
+    hierarchy construction
+        ↓
+    memory update batches.
+
+Tune:
+
+    batch size
+    sequence length
+    packed word width
+    transfer size
+    pinned-host buffers where useful
+    asynchronous ingest
+    memory layout
+    candidate batch width.
+
+Benchmark them.
+
+Choose configurations by measured throughput and memory use.
+
+Preserve identical resulting CASLO memory independent of batching strategy.
+
+Thus if corpus observations are partitioned into legal batches
+
+    B1,...,Bn,
+
+the final semantic memory should agree with the defined sequential construction wherever the memory law predicts confluence.
+
+Test this proposition.
+
+════════════════════════════════════════════════════════════
+BOOK XV — FPGA REALIZATION
+════════════════════════════════════════════════════════════
+
+Now construct FPGA realization H of the same primitive algebra.
+
+Begin from the smallest repeated operations appearing in the reference traces.
+
+Derive modules such as:
+
+    fib_address
+    local_split
+    local_push
+    canonicalizer
+    ordered_fold
+    state_register
+    candidate_interact
+    candidate_resolve
+    scheduler
+    trace/output interface.
+
+Use the actual CASLO recurrence rules to derive combinational and sequential logic.
+
+For every module document:
+
+    inputs
+    outputs
+    state
+    local recurrence
+    LUT truth relation
+    registers
+    expected pipeline stage
+    expected cycles.
+
+The hardware specification arises from the mathematical operator.
+
+For example:
+
+    mathematical local rewrite
+            ↓
+    Boolean relation
+            ↓
+    LUT realization
+            ↓
+    registered pipeline transition.
+
+Produce synthesizable RTL for the core arithmetic.
+
+Start with software/RTL simulation parity.
+
+Then target the FPGA hardware already supported by the repository.
+
+Keep target-specific constraints separate from semantic RTL.
+
+════════════════════════════════════════════════════════════
+BOOK XVI — FPGA PIPELINING
+════════════════════════════════════════════════════════════
+
+Derive a pipeline from dependency structure.
+
+Investigate a staged form such as
+
+    Stage A:
+        input/injection detection
+
+    Stage B:
+        local split/propagation
+
+    Stage C:
+        opposite-direction normalization
+
+    Stage D:
+        canonical validation/commit
+
+but allow the proven dependency graph to determine the final stages.
+
+For every clock record which state transitions become possible.
+
+Count:
+
+    LUT activity
+    FF/register updates
+    bits toggled
+    propagation cycles
+    candidate lanes
+    memory accesses
+    pipeline occupancy.
+
+Distinguish:
+
+    allocated hardware
+    logically active hardware
+    measured physical power.
+
+Do not equate them.
+
+Create logical activity metrics first.
+
+Attach actual power measurements later when hardware measurement exists.
+
+════════════════════════════════════════════════════════════
+BOOK XVII — SCHEDULING
+════════════════════════════════════════════════════════════
+
+The semantic result and physical realization path are separate mathematical objects.
+
+For total delta D compare:
+
+    D=m
+
+with
+
+    D=1 + D=1 + ... + D=1.
+
+Also enumerate legal partitions
+
+    D = d1 + d2 + ... + dk
+
+and legal schedules.
+
+For each compare:
+
+    final canonical state
+    intermediate states
+    changed bits
+    propagation events
+    maximum simultaneous activity
+    total activity
+    cycle depth.
+
+Use this to derive FPGA scheduling policy.
+
+The scheduler should seek lower physical work subject to preservation of the semantic final state.
+
+Thus optimization occurs over realization paths while semantic state remains invariant.
+
+════════════════════════════════════════════════════════════
+BOOK XVIII — THREE-WAY EQUIVALENCE
+════════════════════════════════════════════════════════════
+
+Establish the central engineering theorem:
+
+For admitted input x,
+
+    Reference(x)
+        =
+    Tensor(x)
+        =
+    RTL(x).
+
+Test this at multiple levels:
+
+    canonicalization
+    ordered fold
+    complete state step
+    candidate interaction
+    resolution
+    generated token
+    resulting state.
+
+Create shared golden vectors generated from the mathematical oracle.
+
+Then run:
+
+    Python reference
+    tensor implementation
+    RTL simulation
+
+against exactly the same vectors.
+
+Later add physical FPGA capture as a fourth realization:
+
+    Reference
+       =
+    Tensor
+       =
+    RTL simulation
+       =
+    FPGA trace.
+
+Any divergence identifies the exact proposition that has failed.
+
+════════════════════════════════════════════════════════════
+BOOK XIX — LANGUAGE EVALUATION
+════════════════════════════════════════════════════════════
+
+Construct a progression of increasingly difficult propositions.
+
+A. Exact continuation
+
+    observed context → known continuation.
+
+B. Ambiguous local continuation
+
+    the cat → {sat, ate}
+
+requiring additional context.
+
+C. Multi-sentence continuation.
+
+D. Distant recall.
+
+E. Ordered distant recall.
+
+F. Repeated entity disambiguation.
+
+G. Paragraph-level dependency.
+
+H. Document-level dependency.
+
+I. Held-out FineWeb next-token continuation.
+
+J. Free autoregressive generation.
+
+Measure separately:
+
+    retrieval recall
+    candidate-set size
+    resolved next-token accuracy
+    top-k candidate inclusion
+    generation repetition
+    state collisions
+    order collisions
+    hierarchy collisions
+    context dependence.
+
+A generation error should be classified by stage:
+
+    representation failure
+    memory failure
+    retrieval failure
+    interaction failure
+    resolution failure
+    commit failure.
+
+This is essential.
+
+Do not permit a single metric to hide the mechanism responsible.
+
+════════════════════════════════════════════════════════════
+BOOK XX — ABLATION AS PROOF
+════════════════════════════════════════════════════════════
+
+For every structural coordinate or operation determine its necessity by removing it and repeating the experiment.
+
+Examples:
+
+    address only
+    + order
+    + position
+    + N/D
+    + cycle
+    + sentence hierarchy
+    + paragraph hierarchy
+    + document hierarchy.
+
+Measure the change in:
+
+    collision rate
+    retrieval
+    resolution
+    accuracy
+    structural work.
+
+The result should show which pieces of CASLO carry which computational responsibilities.
+
+This converts architectural intuition into evidence.
+
+════════════════════════════════════════════════════════════
+BOOK XXI — SCALING EXPERIMENT
+════════════════════════════════════════════════════════════
+
+Scale along three independent axes.
+
+Corpus scale:
+
+    10K tokens
+    100K
+    1M
+    10M
+    larger FineWeb subsets as practical.
+
+Context scale:
+
+    32
+    128
+    512
+    2K
+    8K
+    32K
+    128K
+    larger where practical.
+
+Candidate scale:
+
+    small
+    medium
+    large retrieval sets.
+
+For each produce scaling tables for:
+
+    reference CPU
+    tensor accelerator
+    RTL simulation where practical
+    FPGA where practical.
+
+Track:
+
+    tokens/sec
+    candidates/sec
+    active bits/token
+    changed bits/token
+    memory touches/token
+    canonical rewrite events/token
+    cycles/token
+    memory footprint
+    context-scaling slope.
+
+The objective is to discover what quantity actually governs CASLO computational cost.
+
+════════════════════════════════════════════════════════════
+BOOK XXII — REPLAY
+════════════════════════════════════════════════════════════
+
+Every meaningful operation emits an append-only proof trace.
+
+A generation trace should be sufficient to reconstruct:
+
+    source context
+    retrieved memory
+    candidate states
+    candidate interactions
+    structural distinctions
+    survivor
+    emitted token
+    committed state.
+
+Define
+
+    Replay(trace) = result.
+
+Require exact equality.
+
+The trace schema must work across:
+
+    reference execution
+    tensor execution
+    RTL execution
+    FPGA capture
+
+so that the same conceptual transition can be compared across realization layers.
+
+════════════════════════════════════════════════════════════
+BOOK XXIII — SOFTWARE ARCHITECTURE
+════════════════════════════════════════════════════════════
+
+Create one authoritative implementation tree approximately:
+
+    caslo_lm/
+        README.md
+        CURRENT.yaml
+        DERIVATION.md
+
+        algebra/
+            fibonacci.py
+            zeckendorf.py
+            state.py
+            fold.py
+
+        corpus/
+            fineweb.py
+            tokenizer.py
+            hierarchy.py
+
+        memory/
+            store.py
+            retrieve.py
+
+        generation/
+            interact.py
+            resolve.py
+            model.py
+
+        tensor/
+            state.py
+            canonical.py
+            fold.py
+            memory.py
+            generation.py
+
+        rtl/
+            canonicalizer.sv
+            fold.sv
+            resolver.sv
+            top.sv
+
+        trace/
+            schema.py
+            ledger.py
+            replay.py
+
+        tests/
+            algebra/
+            memory/
+            generation/
+            tensor/
+            rtl/
+            parity/
+            long_context/
+
+        experiments/
+            fineweb_ingest.py
+            generation.py
+            long_context.py
+            scaling.py
+            scheduling.py
+            ablation.py
+
+        results/
+
+Keep files small enough that each has one mathematical responsibility.
+
+Create CURRENT.yaml establishing exactly which implementations are authoritative.
+
+════════════════════════════════════════════════════════════
+BOOK XXIV — DERIVATION DOCUMENT
+════════════════════════════════════════════════════════════
+
+Maintain:
+
+    caslo_lm/DERIVATION.md
+
+as a Euclidean development.
+
+For every mechanism write:
+
+    DEFINITION
+
+    NECESSITY
+
+    CONSTRUCTION
+
+    PROPOSITION
+
+    DEMONSTRATION
+
+    COUNTEREXAMPLE
+
+    CONSEQUENCE.
+
+Example:
+
+    Definition:
+        ordered state
+
+    Necessity:
+        canonical value alone allowed ABC and ACB to collide.
+
+    Construction:
+        introduce order coordinate o.
+
+    Proposition:
+        permutations relevant to language remain distinguishable.
+
+    Demonstration:
+        randomized permutation test.
+
+    Consequence:
+        order becomes part of the canonical language state.
+
+The final architecture must therefore be understandable as a chain of necessary constructions.
+
+════════════════════════════════════════════════════════════
+BOOK XXV — EXECUTION ORDER
+════════════════════════════════════════════════════════════
+
+Perform the construction in dependency order:
+
+    1. inspect existing relevant CASLO implementations
+
+    2. establish authoritative algebra
+
+    3. prove canonical arithmetic
+
+    4. construct ordered language state
+
+    5. prove sequence distinction
+
+    6. construct FineWeb streaming ingestion
+
+    7. construct hierarchical memory
+
+    8. construct retrieval
+
+    9. construct candidate interaction
+
+    10. derive resolution law
+
+    11. construct recursive generation
+
+    12. establish toy language behavior
+
+    13. establish held-out FineWeb behavior
+
+    14. tensorize the proven operations
+
+    15. establish reference/tensor equality
+
+    16. run long-context experiments
+
+    17. derive RTL from the primitive algebra
+
+    18. establish reference/tensor/RTL equality
+
+    19. synthesize the FPGA core
+
+    20. measure schedules and logical activity
+
+    21. run scaling experiments
+
+    22. document the complete derived architecture.
+
+When a proposition fails, remain at that proposition.
+
+Identify the smallest missing definition.
+
+Modify it.
+
+Repeat its proof.
+
+Then continue forward.
+
+════════════════════════════════════════════════════════════
+BOOK XXVI — ACCEPTANCE THEOREMS
+════════════════════════════════════════════════════════════
+
+The build is complete only when the following statements have executable evidence.
+
+THEOREM A — Canonical arithmetic
+
+    value preservation
+    canonicality
+    idempotence
+    oracle parity.
+
+THEOREM B — Ordered representation
+
+    linguistically distinct tested sequences remain structurally distinguishable to the required degree.
+
+THEOREM C — Memory reconstruction
+
+    observed structure produces retrievable continuation relations.
+
+THEOREM D — Context dependence
+
+    changing relevant context changes retrieval/resolution.
+
+THEOREM E — Deterministic generation
+
+    identical state + memory yields identical continuation and next state.
+
+THEOREM F — Recursive generation
+
+    repeated G produces reproducible multi-token language.
+
+THEOREM G — Long-range dependence
+
+    distant observations can change correct generation at 2K, 8K, and progressively larger tested contexts.
+
+THEOREM H — Hierarchical retrieval
+
+    relevant distant information can be reached without necessarily traversing every previous token.
+
+THEOREM I — Tensor equivalence
+
+    reference and integer tensor realizations produce identical semantic results.
+
+THEOREM J — RTL equivalence
+
+    reference, tensor, and RTL realizations produce identical tested state transitions.
+
+THEOREM K — Replay identity
+
+    trace reconstruction exactly reproduces inference.
+
+THEOREM L — Schedule/semantic separation
+
+    tested legal realization schedules preserve semantic state while exposing measurable physical-work differences where the algebra predicts confluence.
+
+Each theorem must link directly to executable tests and measured results.
+
+════════════════════════════════════════════════════════════
+BOOK XXVII — FINAL EXECUTABLE SYSTEM
+════════════════════════════════════════════════════════════
+
+Provide one top-level command that performs a meaningful complete demonstration:
+
+    FineWeb sample
+        ↓
+    memory construction
+        ↓
+    model initialization
+        ↓
+    long-context prompt
+        ↓
+    retrieval
+        ↓
+    structural resolution
+        ↓
+    autoregressive generation
+        ↓
+    exact replay
+        ↓
+    metrics.
+
+Also provide separate commands for:
+
+    tests
+    FineWeb ingestion
+    tensor benchmark
+    long-context benchmark
+    RTL parity
+    FPGA build.
+
+The README should make the complete system runnable without reconstructing development history.
+
+════════════════════════════════════════════════════════════
+BOOK XXVIII — FINAL REPORT
+════════════════════════════════════════════════════════════
+
+After executing the build, report the system as a proof.
+
+Return:
+
+    DEFINITIONS ESTABLISHED
+
+    PROPOSITIONS PROVED BY TEST
+
+    PROPOSITIONS CURRENTLY SUPPORTED BY MEASUREMENT
+
+    COUNTEREXAMPLES FOUND
+
+    FINAL STATE REPRESENTATION
+
+    FINAL MEMORY LAW
+
+    FINAL RETRIEVAL LAW
+
+    FINAL GENERATION LAW
+
+    FINEWEB TOKENS INGESTED
+
+    LONGEST VERIFIED CONTEXT
+
+    HELD-OUT LANGUAGE RESULTS
+
+    CPU REFERENCE PERFORMANCE
+
+    TENSOR PERFORMANCE
+
+    FPGA/RTL STATUS
+
+    THREE-WAY PARITY STATUS
+
+    LOGICAL ACTIVITY RESULTS
+
+    SCHEDULE RESULTS
+
+    EXACT COMMANDS TO REPRODUCE
+
+    SINGLE MOST IMPORTANT UNRESOLVED PROPOSITION.
+
+Do not finish with an architectural proposal.
+
+Leave the repository containing the executable model, tests, experiment outputs, derivation, tensor realization, and FPGA realization reached during this run.
+
+Construct it now.

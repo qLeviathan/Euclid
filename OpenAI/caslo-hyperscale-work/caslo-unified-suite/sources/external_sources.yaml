@@ -1,0 +1,40 @@
+primary_papers:
+  - id: ahlbach_usatine_frougny_pippenger_2013
+    title: Efficient Algorithms for Zeckendorf Arithmetic
+    authors:
+      - Connor Ahlbach
+      - Jeremy Usatine
+      - Christiane Frougny
+      - Nicholas Pippenger
+    arxiv: https://arxiv.org/abs/1207.4497
+    role: primary_standard_zeckendorf_addition_hardware_reference
+    used_for:
+      - three_pass_unsigned_addition
+      - bounded_window_rewrite_rules
+      - combinational_size_depth_target
+  - id: frougny_pelantova_svobodova_2011
+    title: Parallel addition in non-standard numeration systems
+    arxiv: https://arxiv.org/abs/1102.5683
+    role: parallel_redundant_digit_research_reference
+    used_for:
+      - future_parallel_phi_addition_comparison
+public_github_references:
+  - repo: ad-si/RosettaGit
+    url: https://github.com/ad-si/RosettaGit
+    path: content/tasks/zeckendorf_arithmetic.md
+    relation: implementation_chrestomathy_explicitly_links_ahlbach_paper
+    authority: external_reference_only
+    vendored: false
+  - repo: Anuj-Attri/zeckendorf-experiments
+    url: https://github.com/Anuj-Attri/zeckendorf-experiments
+    relation: neighboring_phi_basis_arithmetic_experiments
+    authority: external_reference_only
+    vendored: false
+  - repo: Anuj-Attri/zeckendorf-verifier
+    url: https://github.com/Anuj-Attri/zeckendorf-verifier
+    relation: neighboring_rust_websocket_verification_harness
+    authority: external_reference_only
+    vendored: false
+notes:
+  - No official author-maintained GitHub repository for the 2013 Ahlbach paper was identified in the searches performed for this build.
+  - External code is not copied into authoritative CASLO modules; concepts/examples are independently reimplemented and differential-tested.

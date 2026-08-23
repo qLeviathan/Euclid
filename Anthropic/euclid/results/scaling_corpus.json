@@ -1,0 +1,42 @@
+[
+ {
+  "train_tokens": 1000000,
+  "build_s": 1.9,
+  "build_tok_per_s": 522228,
+  "eval_s": 0.6,
+  "steps": 19996,
+  "served": 19609,
+  "top1_pct": 14.46,
+  "top8_pct": 25.95
+ },
+ {
+  "train_tokens": 4000000,
+  "build_s": 9.2,
+  "build_tok_per_s": 435509,
+  "eval_s": 0.7,
+  "steps": 19996,
+  "served": 19916,
+  "top1_pct": 15.88,
+  "top8_pct": 29.8
+ },
+ {
+  "train_tokens": 8000000,
+  "build_s": 22.1,
+  "build_tok_per_s": 362497,
+  "eval_s": 0.8,
+  "steps": 19996,
+  "served": 19968,
+  "top1_pct": 16.8,
+  "top8_pct": 31.53
+ },
+ {
+  "train_tokens": 16000000,
+  "build_s": 46.6,
+  "build_tok_per_s": 343328,
+  "eval_s": 0.7,
+  "steps": 19996,
+  "served": 19990,
+  "top1_pct": 17.65,
+  "top8_pct": 33.04
+ }
+]

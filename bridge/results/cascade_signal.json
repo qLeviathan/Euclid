@@ -1,0 +1,11 @@
+{
+ "tie_points": 869,
+ "accuracy": {
+  "min_firings": 31.42,
+  "max_firings": 22.9,
+  "min_depth": 36.82,
+  "max_depth": 36.36,
+  "min_D": 16.8,
+  "min_tid": 39.82
+ }
+}

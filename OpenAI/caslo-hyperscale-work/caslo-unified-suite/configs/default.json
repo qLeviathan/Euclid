@@ -1,0 +1,8 @@
+{
+  "fabric_width": 2048,
+  "uart_baud": 3000000,
+  "temporal_base": 32,
+  "temporal_stride": 24,
+  "trace": {"crc": "CRC32", "host_audit_chain": "SHA-256"},
+  "energy_label": "activity_proxy_only_until_rtl_power_validation"
+}

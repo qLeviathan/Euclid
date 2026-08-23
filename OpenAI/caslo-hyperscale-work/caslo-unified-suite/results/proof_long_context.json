@@ -1,0 +1,29 @@
+{
+  "rows": [
+    {
+      "tokens": 34,
+      "memory_nodes": 237,
+      "seconds": 0.000344202000178484,
+      "nodes_per_token": 6.970588235294118
+    },
+    {
+      "tokens": 130,
+      "memory_nodes": 1005,
+      "seconds": 0.001474520999863671,
+      "nodes_per_token": 7.730769230769231
+    },
+    {
+      "tokens": 514,
+      "memory_nodes": 2057,
+      "seconds": 0.006336545999829468,
+      "nodes_per_token": 4.001945525291829
+    },
+    {
+      "tokens": 2050,
+      "memory_nodes": 2057,
+      "seconds": 0.01012142199988375,
+      "nodes_per_token": 1.0034146341463415
+    }
+  ],
+  "note": "Synthetic structural-scaling benchmark; not FineWeb language quality."
+}

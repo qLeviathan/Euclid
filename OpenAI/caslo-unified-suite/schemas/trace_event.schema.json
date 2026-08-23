@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CASLO Trace Event",
+  "type": "object",
+  "required": ["seq","event_id","cycle","rule","position","before","after","frontier_size","state_hash32"],
+  "properties": {
+    "seq": {"type":"integer","minimum":0}, "event_id": {"type":"integer","minimum":0},
+    "cycle": {"type":"integer","minimum":0},
+    "rule": {"enum":["INJECT","SPLIT","CARRY","COMMIT","ERROR"]},
+    "position": {"type":"integer","minimum":0,"maximum":65535},
+    "before": {"type":"integer","minimum":0,"maximum":255}, "after": {"type":"integer","minimum":0,"maximum":255},
+    "aux_a": {"type":"integer","minimum":0,"maximum":65535}, "aux_b": {"type":"integer","minimum":0,"maximum":65535},
+    "frontier_size": {"type":"integer","minimum":0,"maximum":65535},
+    "state_hash32": {"type":"integer","minimum":0,"maximum":4294967295}
+  }
+}

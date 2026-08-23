@@ -1,0 +1,44 @@
+project: CASLO Unified Language Runtime
+version: 0.4.0
+authoritative:
+  mathematical_reference:
+    zeckendorf: src/caslo_lm/algebra/zeckendorf.py
+    zeckendorf_three_pass_add: src/caslo_lm/algebra/ahlbach_three_pass.py
+    ordered_fold: src/caslo_lm/algebra/fold.py
+    language_memory: src/caslo_lm/memory/store.py
+    hierarchical_context: src/caslo_lm/memory/hierarchical.py
+    retrieval: src/caslo_lm/memory/retrieve.py
+    candidate_interaction: src/caslo_lm/generation/interact.py
+    resolution: src/caslo_lm/generation/resolve.py
+    generation: src/caslo_lm/generation/model.py
+    hierarchical_generation: src/caslo_lm/generation/long_model.py
+    replay: src/caslo_lm/trace/replay.py
+  tensor:
+    state: src/caslo_lm/tensor/state.py
+    canonicalization: src/caslo_lm/tensor/canonical.py
+    fold: src/caslo_lm/tensor/fold.py
+    resolution: src/caslo_lm/tensor/generation.py
+  physical_reference:
+    canonicalizer_sim: src/caslo_live/canonicalizer.py
+    hyperscale_metrics_canonicalizer: src/caslo_lm/algebra/sparse_metrics.py
+    scheduler_sim: src/caslo_live/scheduler.py
+    trace_protocol: src/caslo_live/protocol.py
+    live_runtime: src/caslo_live/runtime.py
+    rtl_core: rtl/caslo_lm_canonicalizer.sv
+    rtl_trace: rtl/caslo_trace_tap.sv
+    rtl_uart: rtl/caslo_uart_trace_tx.sv
+status:
+  reference_tests: 29_passed_current_runtime
+  tensor_tests: executable_cpu_int64
+  live_simulator: executable
+  uart_host: implemented_requires_pyserial
+  rtl_source: implemented_uncompiled_in_current_runtime
+  physical_fpga: requires_board_bitstream_and_capture
+  fineweb: pipeline_implemented_no_shard_present_in_runtime
+  longest_verified_context: 67108864_tokens_synthetic_ordered_associative
+  hyperscale_context: integrated_model_and_component_benchmarks_passed
+open_proposition: generalized hierarchical retrieval on held-out FineWeb without explicit associative markers
+
+sources:
+  primary_zeckendorf_arithmetic: docs/ZECKENDORF_SOURCE_MAP.md
+  paper_algorithm_parity: results/paper_arithmetic_parity.json

@@ -1,0 +1,116 @@
+{
+ "corpus": 20971520,
+ "fabric": [
+  {
+   "B": 16,
+   "steps": 512,
+   "deposits": 8192,
+   "tok_per_s": 30231,
+   "sec": 0.27,
+   "carries_per_tok": 4.126,
+   "splits_per_tok": 2.604,
+   "boundary_b0": 2618,
+   "boundary_b1": 1409,
+   "gates": {
+    "f_rail": true,
+    "l_rail": true,
+    "focus": true,
+    "all": true
+   }
+  },
+  {
+   "B": 256,
+   "steps": 512,
+   "deposits": 131072,
+   "tok_per_s": 229538,
+   "sec": 0.57,
+   "carries_per_tok": 4.136,
+   "splits_per_tok": 2.633,
+   "boundary_b0": 40418,
+   "boundary_b1": 23015,
+   "gates": {
+    "f_rail": true,
+    "l_rail": true,
+    "focus": true,
+    "all": true
+   }
+  },
+  {
+   "B": 1024,
+   "steps": 512,
+   "deposits": 524288,
+   "tok_per_s": 571093,
+   "sec": 0.92,
+   "carries_per_tok": 4.146,
+   "splits_per_tok": 2.643,
+   "boundary_b0": 163575,
+   "boundary_b1": 92865,
+   "gates": {
+    "f_rail": true,
+    "l_rail": true,
+    "focus": true,
+    "all": true
+   }
+  },
+  {
+   "B": 4096,
+   "steps": 512,
+   "deposits": 2097152,
+   "tok_per_s": 1052936,
+   "sec": 1.99,
+   "carries_per_tok": 4.15,
+   "splits_per_tok": 2.651,
+   "boundary_b0": 655339,
+   "boundary_b1": 372733,
+   "gates": {
+    "f_rail": true,
+    "l_rail": true,
+    "focus": true,
+    "all": true
+   }
+  },
+  {
+   "B": 16384,
+   "steps": 512,
+   "deposits": 8388608,
+   "tok_per_s": 1228122,
+   "sec": 6.83,
+   "carries_per_tok": 4.147,
+   "splits_per_tok": 2.648,
+   "boundary_b0": 2618333,
+   "boundary_b1": 1488192,
+   "gates": {
+    "f_rail": true,
+    "l_rail": true,
+    "focus": true,
+    "all": true
+   }
+  }
+ ],
+ "walks": [
+  {
+   "B": 16,
+   "steps": 64,
+   "emitted": 1024,
+   "walks_tok_per_s": 6564,
+   "sec": 0.16,
+   "gates_all": true
+  },
+  {
+   "B": 128,
+   "steps": 64,
+   "emitted": 8192,
+   "walks_tok_per_s": 8227,
+   "sec": 1.0,
+   "gates_all": true
+  },
+  {
+   "B": 1024,
+   "steps": 64,
+   "emitted": 65536,
+   "walks_tok_per_s": 8913,
+   "sec": 7.35,
+   "gates_all": true
+  }
+ ]
+}

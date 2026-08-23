@@ -1,0 +1,62 @@
+{
+  "experiment": "CASLO hierarchical hyperscale context",
+  "note": "Synthetic ordered distant-recall benchmark using Alice bytes as filler; measures structural scaling, not FineWeb language quality.",
+  "block_size": 256,
+  "fanout": 16,
+  "facts_per_context": 16384,
+  "rows": [
+    {
+      "context_tokens": 67108864,
+      "ingest_seconds": 17.806229830999996,
+      "ingest_tokens_per_sec": 3768841.840015224,
+      "max_rss_mib": 217.140625,
+      "hierarchy_nodes": 279620,
+      "hierarchy_max_level": 4,
+      "active_context_roots": 4,
+      "pending_by_level": [
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "facts": 16384,
+      "recall_correct": true,
+      "ordered_reverse_collision": false,
+      "recall_distance_tokens": 67108864,
+      "retrieval_nodes_touched": 4,
+      "retrieval_levels_touched": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "retrieval_ns": 48832,
+      "context_to_retrieval_work_ratio": 16777216.0,
+      "canonical_physical_width": 79,
+      "canonical_active_bits": 20,
+      "resolved_token": 82,
+      "resolved_character": "R",
+      "candidate_best_schedule": "high_to_low",
+      "candidate_activity_proxy": 31,
+      "candidate_cycles": 5,
+      "candidate_rules": 5,
+      "candidate_touched": 12,
+      "physical_sample_tokens": 256,
+      "physical_sample_seconds": 0.09379093100005775,
+      "physical_tokens_per_sec": 2729.474985165062,
+      "physical_avg_rules_per_token": 6.27734375,
+      "physical_avg_cycles_per_token": 3.828125,
+      "physical_avg_touched_per_token": 11.21875,
+      "physical_avg_changed_bits_per_token": 6.6171875,
+      "physical_max_parallel_frontier": 4,
+      "paper_sample_tokens": 64,
+      "paper_seconds": 0.0057052180000027874,
+      "paper_avg_windows_per_token": 242.0,
+      "paper_avg_rewrites_per_token": 4.75,
+      "paper_frontier_parity": true,
+      "worker_wall_seconds": 18.756234594000034
+    }
+  ],
+  "growth_summary": {}
+}

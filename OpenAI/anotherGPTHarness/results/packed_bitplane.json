@@ -1,0 +1,11 @@
+{
+  "states": 1024,
+  "width": 2048,
+  "roundtrip_mismatched_bits": 0,
+  "dense_int64_bytes": 16777216,
+  "packed_bytes": 262144,
+  "packing_reduction_x": 64.0,
+  "two_bitplane_raw_add_mismatches": 0,
+  "raw_low_plane_ones": 541730,
+  "raw_high_plane_ones": 48741
+}

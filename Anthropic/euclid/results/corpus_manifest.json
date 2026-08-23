@@ -1,0 +1,27 @@
+{
+ "dataset": "HuggingFaceFW/fineweb-edu sample-10BT",
+ "upstream_store": "caslo_bits/store10bt (9,939,175,715 tokens, bijection_fail=0)",
+ "slice_bytes": 41943040,
+ "slice_tokens": 20971520,
+ "tokenizer": "gpt2 (tiktoken)",
+ "vocab": 50257,
+ "representation": "Zeckendorf shells >= 2, fibcode tape, W by value",
+ "ingested": {
+  "tokens": 100000,
+  "docs": 132,
+  "K": 8,
+  "seconds": 2.76,
+  "tok_per_s": 36287,
+  "rss_mb": 252,
+  "orders": {
+   "1": 13817,
+   "2": 61715,
+   "3": 87372,
+   "4": 94918,
+   "5": 97154,
+   "6": 97869,
+   "7": 98093,
+   "8": 98176
+  }
+ }
+}

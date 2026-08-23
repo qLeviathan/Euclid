@@ -1,0 +1,23 @@
+# CURRENT — which implementations are authoritative (Book XXIII)
+authoritative:
+  algebra:      euclid/algebra/{fibonacci,zeckendorf,fold,schedule,state}.py
+  corpus:       euclid/corpus/{store,tokenizer,hierarchy}.py
+  memory:       euclid/memory/{store,retrieve}.py       # reference (dict)
+  memory_scale: euclid/tensor/memory.py                 # hash-free, parity-tested
+  generation:   euclid/generation/{interact,resolve,model}.py
+  resolution_law: "specificity > count > address (v2; kernel kept as counterexample, see DERIVATION.md §6)"
+  tensor:       euclid/tensor/{state,canonical,fold,memory}.py
+  rtl:          euclid/rtl/{canonicalizer,fold_append,resolver,top}.sv
+  trace:        euclid/trace/{schema,ledger,replay}.py
+  tests:        euclid/tests/  (33 pytest cases + `python3 -m euclid selftest`)
+supersedes:
+  - research_loop/rounds/round_005 champion_harness ctx_bag accumulation (order-blind; measured)
+  - the v1 kernel tie-break in resolve (harmful on held-out; measured)
+corpus_of_record: caslo_bits/store10bt (slice via euclid/scripts/make_slice.sh)
+status_2026-08-23:
+  tests: 33/33 pass, selftest 9/9
+  rtl_parity: 260/260 vectors ALL-PASS (iverilog)
+  heldout_top1_1M_K8: 15.08%
+  scaling_top1: {1M: 14.46, 4M: 15.88, 8M: 16.80, 16M: 17.65}
+  needles: 12/12 to gap 131072
+  unresolved: free-run repetition (rep4 0.934) — DERIVATION.md §10

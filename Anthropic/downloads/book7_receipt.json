@@ -1,0 +1,162 @@
+{
+  "book": "VII",
+  "subject": "fibbinary dark channel as single-flip detector",
+  "basis": "F_1 = F_2 = 1; word read max-index LEFT, floor F_2 RIGHT",
+  "census": [
+    {
+      "width": 3,
+      "admissible": 5,
+      "total_ones": 5,
+      "flips_total": 15,
+      "constraint_caught": 5,
+      "rate": "1/3"
+    },
+    {
+      "width": 4,
+      "admissible": 8,
+      "total_ones": 10,
+      "flips_total": 32,
+      "constraint_caught": 12,
+      "rate": "3/8"
+    },
+    {
+      "width": 5,
+      "admissible": 13,
+      "total_ones": 20,
+      "flips_total": 65,
+      "constraint_caught": 25,
+      "rate": "5/13"
+    },
+    {
+      "width": 6,
+      "admissible": 21,
+      "total_ones": 38,
+      "flips_total": 126,
+      "constraint_caught": 50,
+      "rate": "25/63"
+    },
+    {
+      "width": 7,
+      "admissible": 34,
+      "total_ones": 71,
+      "flips_total": 238,
+      "constraint_caught": 96,
+      "rate": "48/119"
+    },
+    {
+      "width": 8,
+      "admissible": 55,
+      "total_ones": 130,
+      "flips_total": 440,
+      "constraint_caught": 180,
+      "rate": "9/22"
+    },
+    {
+      "width": 9,
+      "admissible": 89,
+      "total_ones": 235,
+      "flips_total": 801,
+      "constraint_caught": 331,
+      "rate": "331/801"
+    },
+    {
+      "width": 10,
+      "admissible": 144,
+      "total_ones": 420,
+      "flips_total": 1440,
+      "constraint_caught": 600,
+      "rate": "5/12"
+    },
+    {
+      "width": 11,
+      "admissible": 233,
+      "total_ones": 744,
+      "flips_total": 2563,
+      "constraint_caught": 1075,
+      "rate": "1075/2563"
+    },
+    {
+      "width": 12,
+      "admissible": 377,
+      "total_ones": 1308,
+      "flips_total": 4524,
+      "constraint_caught": 1908,
+      "rate": "159/377"
+    }
+  ],
+  "selection": [
+    {
+      "width": 6,
+      "alphabet": 16,
+      "spare": 5,
+      "flips_total": 96,
+      "lex_first_caught": 46,
+      "lex_first_silent": 50,
+      "best_caught": 64,
+      "worst_caught": 40,
+      "exhaustive": true,
+      "subsets_searched": 20349
+    },
+    {
+      "width": 5,
+      "alphabet": 8,
+      "spare": 5,
+      "flips_total": 40,
+      "lex_first_caught": 20,
+      "lex_first_silent": 20,
+      "best_caught": 34,
+      "worst_caught": 16,
+      "exhaustive": true,
+      "subsets_searched": 1287
+    },
+    {
+      "width": 7,
+      "alphabet": 16,
+      "spare": 18,
+      "flips_total": 112,
+      "lex_first_caught": 62,
+      "lex_first_silent": 50,
+      "best_caught": null,
+      "worst_caught": null,
+      "exhaustive": false,
+      "subsets_searched": 2203961430
+    },
+    {
+      "width": 8,
+      "alphabet": 16,
+      "spare": 39,
+      "flips_total": 128,
+      "lex_first_caught": 78,
+      "lex_first_silent": 50,
+      "best_caught": null,
+      "worst_caught": null,
+      "exhaustive": false,
+      "subsets_searched": 29749251314475
+    },
+    {
+      "width": 4,
+      "alphabet": 4,
+      "spare": 4,
+      "flips_total": 16,
+      "lex_first_caught": 10,
+      "lex_first_silent": 6,
+      "best_caught": 16,
+      "worst_caught": 8,
+      "exhaustive": true,
+      "subsets_searched": 70
+    },
+    {
+      "width": 3,
+      "alphabet": 4,
+      "spare": 1,
+      "flips_total": 12,
+      "lex_first_caught": 6,
+      "lex_first_silent": 6,
+      "best_caught": 8,
+      "worst_caught": 4,
+      "exhaustive": true,
+      "subsets_searched": 5
+    }
+  ],
+  "verification": "exhaustive; no sampling, no floating point, no hashing"
+}

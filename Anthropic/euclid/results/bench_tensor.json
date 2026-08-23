@@ -1,0 +1,8 @@
+{
+ "canonicalize_ref_per_s": 258484,
+ "canonicalize_tensor_per_s": 53464678,
+ "canonicalize_speedup": 206.8,
+ "memory_build_ref_tok_s": 486957,
+ "memory_build_tensor_tok_s": 1841990,
+ "memory_build_speedup": 3.8
+}

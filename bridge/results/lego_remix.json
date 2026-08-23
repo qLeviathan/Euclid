@@ -1,0 +1,98 @@
+{
+ "original": {
+  "tokens": [
+   383,
+   6802,
+   25107,
+   465,
+   717,
+   3656,
+   287,
+   24977,
+   13
+  ],
+  "text": " The artist divorced his first wife in 1949.",
+  "skeleton": [
+   14,
+   20,
+   22,
+   14,
+   15,
+   18,
+   13,
+   22,
+   7
+  ],
+  "tiers": [
+   "DIST6",
+   "RESO",
+   "DIST8",
+   "LOCK",
+   "DIST3",
+   "DIST5",
+   "DIST9",
+   "DIST15"
+  ]
+ },
+ "remixes": [
+  {
+   "rotation": 1,
+   "tokens": [
+    389,
+    9260,
+    18252,
+    393,
+    737,
+    3513,
+    286,
+    19435,
+    12
+   ],
+   "text": " are soil Learning or). treatment of insects-",
+   "skeleton_identical": true,
+   "bigrams": 8,
+   "bigrams_not_in_corpus": 5,
+   "sequence_in_corpus": false
+  },
+  {
+   "rotation": 2,
+   "tokens": [
+    393,
+    9013,
+    19435,
+    416,
+    743,
+    2910,
+    290,
+    20901,
+    14
+   ],
+   "text": " or foods insects by may blood and nutrients/",
+   "skeleton_identical": true,
+   "bigrams": 8,
+   "bigrams_not_in_corpus": 3,
+   "sequence_in_corpus": false
+  },
+  {
+   "rotation": 5,
+   "tokens": [
+    422,
+    7150,
+    20296,
+    423,
+    618,
+    2974,
+    318,
+    19700,
+    18
+   ],
+   "text": " from trees organisms have when levels is calcium3",
+   "skeleton_identical": true,
+   "bigrams": 8,
+   "bigrams_not_in_corpus": 2,
+   "sequence_in_corpus": false
+  }
+ ],
+ "corpus_tokens": 20971520,
+ "law": "same skeleton => same coupling tiers; different words => never-seen sequence"
+}

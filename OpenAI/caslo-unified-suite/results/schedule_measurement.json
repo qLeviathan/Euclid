@@ -1,0 +1,9 @@
+{
+  "trials": 2000,
+  "semantic_mismatches": 0,
+  "cost_diff_fraction": 0.7775,
+  "mean_activity_spread": 4.6685,
+  "max_activity_spread": 51,
+  "mean_cycle_spread": 1.995,
+  "max_cycle_spread": 15
+}

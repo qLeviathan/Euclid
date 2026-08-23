@@ -1,0 +1,40 @@
+[
+ {
+  "config": "full ladder (order+count+kernel+addr)",
+  "top1": 14.08
+ },
+ {
+  "config": "- kernel tie-break",
+  "top1": 15.08
+ },
+ {
+  "config": "- count evidence (kernel only)",
+  "top1": 5.76
+ },
+ {
+  "config": "- resolution (cancellation law)",
+  "top1": 4.52
+ },
+ {
+  "config": "- order (sum keys, 300k train)",
+  "top1": 1.56,
+  "fold_baseline_at_same_scale": 13.03,
+  "distinct_keys_fold": {
+   "1": 24079,
+   "2": 157428,
+   "3": 251169,
+   "4": 282124
+  },
+  "distinct_keys_sum": {
+   "1": 24079,
+   "2": 41973,
+   "3": 52919,
+   "4": 61822
+  }
+ },
+ {
+  "config": "- live overlay (needle@8192)",
+  "with_overlay": true,
+  "without_overlay": false
+ }
+]

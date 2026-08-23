@@ -1,0 +1,157 @@
+{
+ "needles": [
+  {
+   "gap": 2048,
+   "needle": "identity",
+   "want": 50102,
+   "got": 50102,
+   "ok": true,
+   "prompt_tokens": 2051,
+   "sec": 0.09
+  },
+  {
+   "gap": 2048,
+   "needle": "ordered",
+   "want": 50104,
+   "got": 50104,
+   "ok": true,
+   "prompt_tokens": 2053,
+   "sec": 0.08
+  },
+  {
+   "gap": 2048,
+   "needle": "repeated",
+   "want": 50103,
+   "got": 50103,
+   "ok": true,
+   "prompt_tokens": 2055,
+   "sec": 0.08
+  },
+  {
+   "gap": 8192,
+   "needle": "identity",
+   "want": 50102,
+   "got": 50102,
+   "ok": true,
+   "prompt_tokens": 8195,
+   "sec": 0.36
+  },
+  {
+   "gap": 8192,
+   "needle": "ordered",
+   "want": 50104,
+   "got": 50104,
+   "ok": true,
+   "prompt_tokens": 8197,
+   "sec": 0.35
+  },
+  {
+   "gap": 8192,
+   "needle": "repeated",
+   "want": 50103,
+   "got": 50103,
+   "ok": true,
+   "prompt_tokens": 8199,
+   "sec": 0.36
+  },
+  {
+   "gap": 32768,
+   "needle": "identity",
+   "want": 50102,
+   "got": 50102,
+   "ok": true,
+   "prompt_tokens": 32771,
+   "sec": 1.65
+  },
+  {
+   "gap": 32768,
+   "needle": "ordered",
+   "want": 50104,
+   "got": 50104,
+   "ok": true,
+   "prompt_tokens": 32773,
+   "sec": 1.63
+  },
+  {
+   "gap": 32768,
+   "needle": "repeated",
+   "want": 50103,
+   "got": 50103,
+   "ok": true,
+   "prompt_tokens": 32775,
+   "sec": 1.61
+  },
+  {
+   "gap": 131072,
+   "needle": "identity",
+   "want": 50102,
+   "got": 50102,
+   "ok": true,
+   "prompt_tokens": 131075,
+   "sec": 9.91
+  },
+  {
+   "gap": 131072,
+   "needle": "ordered",
+   "want": 50104,
+   "got": 50104,
+   "ok": true,
+   "prompt_tokens": 131077,
+   "sec": 9.45
+  },
+  {
+   "gap": 131072,
+   "needle": "repeated",
+   "want": 50103,
+   "got": 50103,
+   "ok": true,
+   "prompt_tokens": 131079,
+   "sec": 9.35
+  }
+ ],
+ "step_cost": [
+  {
+   "context": 32,
+   "setup_s": 0.0,
+   "steps": 50,
+   "ms_per_step": 0.09
+  },
+  {
+   "context": 128,
+   "setup_s": 0.01,
+   "steps": 50,
+   "ms_per_step": 0.12
+  },
+  {
+   "context": 512,
+   "setup_s": 0.03,
+   "steps": 50,
+   "ms_per_step": 0.1
+  },
+  {
+   "context": 2048,
+   "setup_s": 0.56,
+   "steps": 50,
+   "ms_per_step": 0.1
+  },
+  {
+   "context": 8192,
+   "setup_s": 0.53,
+   "steps": 50,
+   "ms_per_step": 0.11
+  },
+  {
+   "context": 32768,
+   "setup_s": 2.35,
+   "steps": 50,
+   "ms_per_step": 0.25
+  },
+  {
+   "context": 131072,
+   "setup_s": 11.45,
+   "steps": 50,
+   "ms_per_step": 0.23
+  }
+ ],
+ "reading": "setup (seed+overlay index) is one-time O(context); generation cost per step is flat in context length - the Book VIII answer: structural work per token does not grow with history because the overlay indexed it"
+}

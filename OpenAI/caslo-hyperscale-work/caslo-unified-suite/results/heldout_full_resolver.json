@@ -1,0 +1,10 @@
+{
+  "train_tokens": 473,
+  "heldout_tokens": 119,
+  "resolved": 119,
+  "top1": 0.3277310924369748,
+  "top5": 0.42857142857142855,
+  "mean_candidates": 4.201680672268908,
+  "max_context": 8,
+  "evaluation": "teacher-forced full CASLO resolver; current fabric advanced with true held-out token after each prediction"
+}
