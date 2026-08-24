@@ -1,0 +1,16 @@
+# Colorlight 5A-75B V7.0 — LFE5U-25F, CABGA256.
+# Pins from the chubby75 hardware notes for V7.0. VERIFY against the silkscreen
+# revision on the board in hand before flashing: V6.1 uses CABGA381 and a
+# different map.
+LOCATE COMP "clk"          SITE "P6";     # 25 MHz oscillator
+IOBUF  PORT "clk"          IO_TYPE=LVCMOS33;
+FREQUENCY PORT "clk" 25 MHZ;
+
+LOCATE COMP "led"          SITE "P11";    # DATA_LED-, active low
+IOBUF  PORT "led"          IO_TYPE=LVCMOS33 DRIVE=8;
+
+# No UART pin is documented for this board. The HUB75 "E" control line is a
+# buffered output that is idle when no panel is attached, so it is borrowed
+# here for the report channel. Change this one line to use a different pin.
+LOCATE COMP "uart_tx_pin"  SITE "F15";    # HUB75 E
+IOBUF  PORT "uart_tx_pin"  IO_TYPE=LVCMOS33 DRIVE=8;

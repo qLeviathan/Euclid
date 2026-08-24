@@ -1,0 +1,25 @@
+{
+ "note": "identical rows required; bytes and latency are the only things allowed to differ",
+ "rows": [
+  {
+   "N": 16000000,
+   "entries": 25953958,
+   "raw_bytes": 415263328,
+   "packed_bytes": 154474308,
+   "raw_bytes_per_token": 25.95,
+   "packed_bytes_per_token": 9.65,
+   "compression_x": 2.69,
+   "raw_bits_per_entry": 128.0,
+   "packed_bits_per_entry": 47.61,
+   "build_s": 42.1,
+   "compress_s": 1.7,
+   "queries": 19996,
+   "row_mismatches": 0,
+   "raw_p50_us": 2146.3,
+   "raw_p99_us": 9741.2,
+   "packed_p50_us": 100.2,
+   "packed_p99_us": 3936.2,
+   "speedup_p50": 21.42
+  }
+ ]
+}

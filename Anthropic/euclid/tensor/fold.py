@@ -6,10 +6,22 @@ two uint64 planes (lo, hi)."""
 import numpy as np
 from ..algebra.fold import fibcode
 
+VOCAB_DECLARED = 50257
+
 _CODE = None
-def code_tables(vocab=50257):
+def code_tables(vocab=VOCAB_DECLARED):
+    """Codes for the DECLARED vocabulary, not for whatever ids happened to be
+    in the first array seen.
+
+    COUNTEREXAMPLE KEPT (Book XXIV discipline): the cache was previously sized
+    from the first caller's max id. Training on a small slice whose max id is
+    50251 and then folding a held-out window containing id 50255 indexed past
+    the end of the table. The bug is invisible at large N because the training
+    slice then contains the whole vocabulary. The table is now sized to the
+    declared vocabulary and grown, never shrunk."""
     global _CODE
-    if _CODE is None:
+    vocab = max(int(vocab), VOCAB_DECLARED)
+    if _CODE is None or len(_CODE[0]) < vocab:
         bits = np.zeros(vocab, dtype=np.uint64)
         ln = np.zeros(vocab, dtype=np.uint8)
         for t in range(vocab):

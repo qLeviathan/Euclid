@@ -1,0 +1,860 @@
+{
+ "stages": {
+  "env": {
+   "host": "vm",
+   "system": "Linux-6.18.44-fc-v21-x86_64-with-glibc2.39",
+   "python": "3.11.15",
+   "numpy": "2.4.4",
+   "cores": 2,
+   "mem_total_mb": 8023,
+   "cgroup_limit_mb": 8796093022207,
+   "disk_free_gb": 28.0,
+   "rss_now_mb": 28,
+   "instruments": {
+    "nvidia_smi": "ABSENT \u2014 no CUDA device on this host; every memory figure below is resident-set from getrusage, not GPU memory",
+    "yosys": "Yosys 0.33 (git sha1 2584903a060)",
+    "nextpnr": "\"nextpnr-ecp5\" -- Next Generation Place and Route (Version 0.6-3build5)",
+    "ecppack": "present",
+    "iverilog": "Icarus Verilog version 12.0 (stable) ()",
+    "go": "go version go1.24.7 linux/amd64",
+    "openFPGALoader": "ABSENT \u2014 flashing must happen on the machine with the board"
+   },
+   "corpus": {
+    "path": "/tmp/mw/corpus/slice800m.bits",
+    "bytes": 838860800,
+    "tokens": 419430400
+   },
+   "_seconds": 3.19,
+   "_rss_mb": 28
+  },
+  "dof": {
+   "tokens": 8000000,
+   "distinct_ids_used": 47795,
+   "vocab_declared": 50256,
+   "weight": {
+    "min": 1,
+    "max": 11,
+    "mean": 4.4764,
+    "median": 4.0,
+    "p99": 8.0
+   },
+   "address": {
+    "min": 2,
+    "max": 24,
+    "mean": 15.3495,
+    "median": 15.0,
+    "p99": 23.0
+   },
+   "fibcode_bits": {
+    "min": 2,
+    "max": 24,
+    "mean": 15.3495,
+    "median": 15.0,
+    "p99": 23.0
+   },
+   "distinct_addresses_used": 47795,
+   "register_width": 45,
+   "capacity": {
+    "11": {
+     "canonical_words": 233,
+     "base2_words": 2048,
+     "canonical_fraction": 0.11377,
+     "bits_of_address": 7.864
+    },
+    "16": {
+     "canonical_words": 2584,
+     "base2_words": 65536,
+     "canonical_fraction": 0.039429,
+     "bits_of_address": 11.335
+    },
+    "23": {
+     "canonical_words": 75025,
+     "base2_words": 8388608,
+     "canonical_fraction": 0.008944,
+     "bits_of_address": 16.195
+    },
+    "24": {
+     "canonical_words": 121393,
+     "base2_words": 16777216,
+     "canonical_fraction": 0.007236,
+     "bits_of_address": 16.889
+    },
+    "32": {
+     "canonical_words": 5702887,
+     "base2_words": 4294967296,
+     "canonical_fraction": 0.001328,
+     "bits_of_address": 22.443
+    },
+    "45": {
+     "canonical_words": 2971215073,
+     "base2_words": 35184372088832,
+     "canonical_fraction": 8.4e-05,
+     "bits_of_address": 31.468
+    },
+    "64": {
+     "canonical_words": 27777890035288,
+     "base2_words": 18446744073709551616,
+     "canonical_fraction": 2e-06,
+     "bits_of_address": 44.659
+    }
+   },
+   "used_of_capacity": {
+    "distinct_token_words": 47795,
+    "capacity_at_W45": 2971215073,
+    "fraction": 1.608601155612137e-05,
+    "note": "a token id occupies one canonical word; the corpus uses 47,795 of the 2,971,215,073 words a 45-cell register can hold"
+   },
+   "max_address_per_token": 24,
+   "free_cells_at_W45": {
+    "mean": 40.524,
+    "min": 34
+   },
+   "reading": "A token lights 4.48 cells on average and at most 11; its address reaches shell 24 at most. So 21 cells of a 45-wide register are never addressed by any single token, and 40.5 cells rest untouched on an average token.",
+   "_seconds": 2.62,
+   "_rss_mb": 363
+  },
+  "context": {
+   "rows": [
+    {
+     "context": 512,
+     "tape_bits": 7569,
+     "tape_set_bits": 2735,
+     "bits_per_token": 14.7832,
+     "set_bits_per_token": 5.3418,
+     "density": 0.3613,
+     "distinct_addresses": {
+      "1": 249,
+      "2": 441,
+      "3": 482,
+      "8": 505
+     },
+     "addresses_per_token": {
+      "1": 0.4863,
+      "2": 0.8613,
+      "3": 0.9414,
+      "8": 0.9863
+     },
+     "shell_of_tape": 10903,
+     "roundtrip_exact": true,
+     "fold_ms": 1.34,
+     "unfold_ms": 1.68,
+     "unfold_tokens_per_s": 304492
+    },
+    {
+     "context": 2048,
+     "tape_bits": 31167,
+     "tape_set_bits": 11051,
+     "bits_per_token": 15.2183,
+     "set_bits_per_token": 5.396,
+     "density": 0.3546,
+     "distinct_addresses": {
+      "1": 906,
+      "2": 1820,
+      "3": 1991,
+      "8": 2041
+     },
+     "addresses_per_token": {
+      "1": 0.4424,
+      "2": 0.8887,
+      "3": 0.9722,
+      "8": 0.9966
+     },
+     "shell_of_tape": 44894,
+     "roundtrip_exact": true,
+     "fold_ms": 4.66,
+     "unfold_ms": 20.17,
+     "unfold_tokens_per_s": 101532
+    },
+    {
+     "context": 8192,
+     "tape_bits": 125402,
+     "tape_set_bits": 44739,
+     "bits_per_token": 15.3079,
+     "set_bits_per_token": 5.4613,
+     "density": 0.3568,
+     "distinct_addresses": {
+      "1": 2421,
+      "2": 6193,
+      "3": 7584,
+      "8": 8170
+     },
+     "addresses_per_token": {
+      "1": 0.2955,
+      "2": 0.756,
+      "3": 0.9258,
+      "8": 0.9973
+     },
+     "shell_of_tape": 180632,
+     "roundtrip_exact": true,
+     "fold_ms": 25.92,
+     "unfold_ms": 232.94,
+     "unfold_tokens_per_s": 35167
+    },
+    {
+     "context": 32768,
+     "tape_bits": 500726,
+     "tape_set_bits": 178614,
+     "bits_per_token": 15.2809,
+     "set_bits_per_token": 5.4509,
+     "density": 0.3567,
+     "distinct_addresses": {
+      "1": 6844,
+      "2": 22561,
+      "3": 29578,
+      "8": 32470
+     },
+     "addresses_per_token": {
+      "1": 0.2089,
+      "2": 0.6885,
+      "3": 0.9026,
+      "8": 0.9909
+     },
+     "shell_of_tape": 721256,
+     "roundtrip_exact": true,
+     "fold_ms": 242.08,
+     "unfold_ms": 3357.61,
+     "unfold_tokens_per_s": 9759
+    },
+    {
+     "context": 131072,
+     "tape_bits": 2010292,
+     "tape_set_bits": 715890,
+     "bits_per_token": 15.3373,
+     "set_bits_per_token": 5.4618,
+     "density": 0.3561,
+     "distinct_addresses": {
+      "1": 16057,
+      "2": 78227,
+      "3": 113879,
+      "8": 130119
+     },
+     "addresses_per_token": {
+      "1": 0.1225,
+      "2": 0.5968,
+      "3": 0.8688,
+      "8": 0.9927
+     },
+     "shell_of_tape": null,
+     "roundtrip_exact": true,
+     "fold_ms": 3559.41,
+     "unfold_ms": 52082.36,
+     "unfold_tokens_per_s": 2516
+    },
+    {
+     "context": 262144,
+     "tape_bits": 4017689,
+     "tape_set_bits": 1434034,
+     "bits_per_token": 15.3263,
+     "set_bits_per_token": 5.4704,
+     "density": 0.3569,
+     "distinct_addresses": {
+      "1": 22626,
+      "2": 140483,
+      "3": 220502,
+      "8": 259923
+     },
+     "addresses_per_token": {
+      "1": 0.0863,
+      "2": 0.5359,
+      "3": 0.8411,
+      "8": 0.9915
+     },
+     "shell_of_tape": null,
+     "roundtrip_exact": true,
+     "fold_ms": 14322.38,
+     "unfold_ms": 200601.34,
+     "unfold_tokens_per_s": 1306
+    }
+   ],
+   "law": "bits_per_token is flat across three orders of magnitude of context because the fold is append-only: the tape is the concatenation of the codes and nothing re-encodes. What grows is the number of DISTINCT order-k addresses, and that growth is what a long-context budget has to cover.",
+   "_seconds": 276.99,
+   "_rss_mb": 101
+  },
+  "uart": {
+   "sampled_tokens": 20000,
+   "cell_bits": 6,
+   "event_bits": 7,
+   "crossover_cells": 7.5,
+   "measured_churn_cells": 7.481,
+   "sparse_beats_state": true,
+   "firings_per_token": 6.7835,
+   "cycles_per_token": 7.7835,
+   "disciplines": {
+    "tape_replay": {
+     "bits_per_token": 15.3094,
+     "lossless": true,
+     "what": "the token's fibcode; the receiver replays R1 and R3",
+     "bytes_per_token": 1.9137
+    },
+    "max_steps": {
+     "bits_per_token": 8.0,
+     "lossless": false,
+     "what": "one byte per token, the settled top shell",
+     "bytes_per_token": 1.0
+    },
+    "sparse_delta": {
+     "bits_per_token": 44.8839,
+     "lossless": true,
+     "what": "6 bits per changed cell",
+     "bytes_per_token": 5.6105
+    },
+    "full_state": {
+     "bits_per_token": 45.0,
+     "lossless": true,
+     "what": "the whole register, every token",
+     "bytes_per_token": 5.625
+    },
+    "all_steps": {
+     "bits_per_token": 47.4845,
+     "lossless": true,
+     "what": "7 bits per rule firing",
+     "bytes_per_token": 5.9356
+    }
+   },
+   "ladder": [
+    {
+     "divisor": 2,
+     "baud": 12500000,
+     "bytes_per_s": 1250000,
+     "exact": true,
+     "shell": 30,
+     "tape_replay_tok_per_s": 653184.9,
+     "tape_replay_us_per_token": 1.531,
+     "max_steps_tok_per_s": 1250000.0,
+     "max_steps_us_per_token": 0.8,
+     "sparse_delta_tok_per_s": 222796.5,
+     "sparse_delta_us_per_token": 4.488,
+     "full_state_tok_per_s": 222222.2,
+     "full_state_us_per_token": 4.5,
+     "all_steps_tok_per_s": 210593.7,
+     "all_steps_us_per_token": 4.748
+    },
+    {
+     "divisor": 4,
+     "baud": 6250000,
+     "bytes_per_s": 625000,
+     "exact": true,
+     "shell": 29,
+     "tape_replay_tok_per_s": 326592.5,
+     "tape_replay_us_per_token": 3.062,
+     "max_steps_tok_per_s": 625000.0,
+     "max_steps_us_per_token": 1.6,
+     "sparse_delta_tok_per_s": 111398.3,
+     "sparse_delta_us_per_token": 8.977,
+     "full_state_tok_per_s": 111111.1,
+     "full_state_us_per_token": 9.0,
+     "all_steps_tok_per_s": 105296.9,
+     "all_steps_us_per_token": 9.497
+    },
+    {
+     "divisor": 8,
+     "baud": 3125000,
+     "bytes_per_s": 312500,
+     "exact": true,
+     "shell": 27,
+     "tape_replay_tok_per_s": 163296.2,
+     "tape_replay_us_per_token": 6.124,
+     "max_steps_tok_per_s": 312500.0,
+     "max_steps_us_per_token": 3.2,
+     "sparse_delta_tok_per_s": 55699.1,
+     "sparse_delta_us_per_token": 17.954,
+     "full_state_tok_per_s": 55555.6,
+     "full_state_us_per_token": 18.0,
+     "all_steps_tok_per_s": 52648.4,
+     "all_steps_us_per_token": 18.994
+    },
+    {
+     "divisor": 16,
+     "baud": 1562500,
+     "bytes_per_s": 156250,
+     "exact": true,
+     "shell": 26,
+     "tape_replay_tok_per_s": 81648.1,
+     "tape_replay_us_per_token": 12.248,
+     "max_steps_tok_per_s": 156250.0,
+     "max_steps_us_per_token": 6.4,
+     "sparse_delta_tok_per_s": 27849.6,
+     "sparse_delta_us_per_token": 35.907,
+     "full_state_tok_per_s": 27777.8,
+     "full_state_us_per_token": 36.0,
+     "all_steps_tok_per_s": 26324.2,
+     "all_steps_us_per_token": 37.988
+    },
+    {
+     "divisor": 32,
+     "baud": 781250,
+     "bytes_per_s": 78125,
+     "exact": true,
+     "shell": 25,
+     "tape_replay_tok_per_s": 40824.1,
+     "tape_replay_us_per_token": 24.495,
+     "max_steps_tok_per_s": 78125.0,
+     "max_steps_us_per_token": 12.8,
+     "sparse_delta_tok_per_s": 13924.8,
+     "sparse_delta_us_per_token": 71.814,
+     "full_state_tok_per_s": 13888.9,
+     "full_state_us_per_token": 72.0,
+     "all_steps_tok_per_s": 13162.1,
+     "all_steps_us_per_token": 75.976
+    },
+    {
+     "divisor": 64,
+     "baud": 390625,
+     "bytes_per_s": 39062,
+     "exact": true,
+     "shell": 23,
+     "tape_replay_tok_per_s": 20412.0,
+     "tape_replay_us_per_token": 48.991,
+     "max_steps_tok_per_s": 39062.5,
+     "max_steps_us_per_token": 25.6,
+     "sparse_delta_tok_per_s": 6962.4,
+     "sparse_delta_us_per_token": 143.629,
+     "full_state_tok_per_s": 6944.4,
+     "full_state_us_per_token": 144.0,
+     "all_steps_tok_per_s": 6581.1,
+     "all_steps_us_per_token": 151.951
+    },
+    {
+     "divisor": 128,
+     "baud": 195312,
+     "bytes_per_s": 19531,
+     "exact": false,
+     "shell": 22,
+     "tape_replay_tok_per_s": 10206.0,
+     "tape_replay_us_per_token": 97.981,
+     "max_steps_tok_per_s": 19531.2,
+     "max_steps_us_per_token": 51.2,
+     "sparse_delta_tok_per_s": 3481.2,
+     "sparse_delta_us_per_token": 287.258,
+     "full_state_tok_per_s": 3472.2,
+     "full_state_us_per_token": 288.0,
+     "all_steps_tok_per_s": 3290.5,
+     "all_steps_us_per_token": 303.903
+    },
+    {
+     "divisor": 217,
+     "baud": 115207,
+     "bytes_per_s": 11521,
+     "exact": false,
+     "shell": 21,
+     "tape_replay_tok_per_s": 6020.1,
+     "tape_replay_us_per_token": 166.109,
+     "max_steps_tok_per_s": 11520.7,
+     "max_steps_us_per_token": 86.8,
+     "sparse_delta_tok_per_s": 2053.4,
+     "sparse_delta_us_per_token": 486.991,
+     "full_state_tok_per_s": 2048.1,
+     "full_state_us_per_token": 488.25,
+     "all_steps_tok_per_s": 1941.0,
+     "all_steps_us_per_token": 515.21
+    },
+    {
+     "divisor": 256,
+     "baud": 97656,
+     "bytes_per_s": 9766,
+     "exact": false,
+     "shell": 20,
+     "tape_replay_tok_per_s": 5103.0,
+     "tape_replay_us_per_token": 195.963,
+     "max_steps_tok_per_s": 9765.6,
+     "max_steps_us_per_token": 102.4,
+     "sparse_delta_tok_per_s": 1740.6,
+     "sparse_delta_us_per_token": 574.515,
+     "full_state_tok_per_s": 1736.1,
+     "full_state_us_per_token": 576.0,
+     "all_steps_tok_per_s": 1645.3,
+     "all_steps_us_per_token": 607.805
+    }
+   ],
+   "fabric": {
+    "clock_hz": 25000000,
+    "tokens_per_s": 3211922.7,
+    "shell": 32
+   },
+   "link_at_12_5M": {
+    "tokens_per_s": 653184.9,
+    "shell": 29
+   },
+   "gap_shells": 3,
+   "gap_quoted_as": 4,
+   "reading": "Measured churn is 7.48 cells per token against a crossover of 7.5, so naming changed cells and sending the whole register cost within a few percent of each other \u2014 the sparse discipline is real but it is not the win. The win is TAPE REPLAY at 1.91 bytes per token, because a receiver holding R1 and R3 recomputes everything else. At 12.5 Mbaud that is 653,185 tokens/s against a fabric that settles 3,211,923 tokens/s: a gap of 3 shells, quoted as 4.",
+   "_seconds": 0.99,
+   "_rss_mb": 29
+  },
+  "fpga": {
+   "part": "ECP5 LFE5U-25F, 24,288 LUT4",
+   "rows": [
+    {
+     "lanes": 8,
+     "shell": 6,
+     "luts": 2271,
+     "luts_per_lane": 283.9,
+     "utilisation_pct": 9.4,
+     "ffs": 484,
+     "block_rams": 0,
+     "fmax_mhz": 66.58,
+     "timing": "PASS",
+     "margin_pct": 166.3,
+     "aggregate_at_fmax": 532.6,
+     "aggregate_at_25mhz": 200.0
+    },
+    {
+     "lanes": 13,
+     "shell": 7,
+     "luts": 3701,
+     "luts_per_lane": 284.7,
+     "utilisation_pct": 15.2,
+     "ffs": 730,
+     "block_rams": 0,
+     "fmax_mhz": 60.76,
+     "timing": "PASS",
+     "margin_pct": 143.0,
+     "aggregate_at_fmax": 789.9,
+     "aggregate_at_25mhz": 325.0
+    },
+    {
+     "lanes": 21,
+     "shell": 8,
+     "luts": 6022,
+     "luts_per_lane": 286.8,
+     "utilisation_pct": 24.8,
+     "ffs": 1123,
+     "block_rams": 0,
+     "fmax_mhz": 56.41,
+     "timing": "PASS",
+     "margin_pct": 125.6,
+     "aggregate_at_fmax": 1184.6,
+     "aggregate_at_25mhz": 525.0
+    },
+    {
+     "lanes": 34,
+     "shell": 9,
+     "luts": 9653,
+     "luts_per_lane": 283.9,
+     "utilisation_pct": 39.7,
+     "ffs": 1761,
+     "block_rams": 0,
+     "fmax_mhz": 38.68,
+     "timing": "PASS",
+     "margin_pct": 54.7,
+     "aggregate_at_fmax": 1315.1,
+     "aggregate_at_25mhz": 850.0
+    },
+    {
+     "lanes": 55,
+     "shell": 10,
+     "luts": 15166,
+     "luts_per_lane": 275.7,
+     "utilisation_pct": 62.4,
+     "ffs": 2790,
+     "block_rams": 0,
+     "fmax_mhz": 26.34,
+     "timing": "PASS",
+     "margin_pct": 5.4,
+     "aggregate_at_fmax": 1448.7,
+     "aggregate_at_25mhz": 1375.0
+    }
+   ],
+   "marginal": [
+    {
+     "from_lanes": 8,
+     "to_lanes": 13,
+     "lanes_pct": 62.5,
+     "fmax_pct": -8.7,
+     "aggregate_pct": 48.3
+    },
+    {
+     "from_lanes": 13,
+     "to_lanes": 21,
+     "lanes_pct": 61.5,
+     "fmax_pct": -7.2,
+     "aggregate_pct": 50.0
+    },
+    {
+     "from_lanes": 21,
+     "to_lanes": 34,
+     "lanes_pct": 61.9,
+     "fmax_pct": -31.4,
+     "aggregate_pct": 11.0
+    },
+    {
+     "from_lanes": 34,
+     "to_lanes": 55,
+     "lanes_pct": 61.8,
+     "fmax_pct": -31.9,
+     "aggregate_pct": 10.2
+    }
+   ],
+   "best_aggregate": {
+    "lanes": 55,
+    "shell": 10,
+    "luts": 15166,
+    "luts_per_lane": 275.7,
+    "utilisation_pct": 62.4,
+    "ffs": 2790,
+    "block_rams": 0,
+    "fmax_mhz": 26.34,
+    "timing": "PASS",
+    "margin_pct": 5.4,
+    "aggregate_at_fmax": 1448.7,
+    "aggregate_at_25mhz": 1375.0
+   },
+   "reading": "Fmax FALLS as lanes rise, in every build here and in every prior build in the estate. Aggregate throughput still rises, because lanes multiply faster than the clock falls \u2014 until they stop. The critical path is the completion reduction across lanes, not the canonicalizer.",
+   "_seconds": 0.0,
+   "_rss_mb": 28
+  },
+  "qa": {
+   "train_tokens": 1003520,
+   "turns": 12,
+   "exchange": [
+    {
+     "turn": 0,
+     "user_tokens": 40,
+     "reply_tokens": 24,
+     "user_text": " Click to enlarge\nStep 3: Locate center of the final circle (point\nO) by Dividing distance AB in a half.\nDraw new circle",
+     "reply_text": "point\nO) by Dividing distance AB in a half.\nDraw new circle with radius R2=OA",
+     "context_tokens": 64,
+     "tape_bits": 939,
+     "bits_per_token": 14.672,
+     "mean_candidates": 1.0,
+     "mean_order": 6.83,
+     "rule_firings": 169,
+     "firings_per_reply_token": 7.042,
+     "cells_changed": 177,
+     "cells_changed_per_reply_token": 7.375,
+     "register_lit": 7,
+     "register_free_cells": 38,
+     "reconstruction_exact": true,
+     "ms_per_reply_token": 0.089
+    },
+    {
+     "turn": 1,
+     "user_tokens": 40,
+     "reply_tokens": 24,
+     "user_text": "see Fig.6)\nFig. 6 Click to enlarge\nThe result matches perfectly Leonardo's drawing:\nFig. 7 Superimposed image of Fig.6 a",
+     "reply_text": "\nFig. 7 Superimposed image of Fig.6 and\nReturn to the main article:\nFig. 7 Super",
+     "context_tokens": 128,
+     "tape_bits": 1882,
+     "bits_per_token": 14.703,
+     "mean_candidates": 1.08,
+     "mean_order": 5.79,
+     "rule_firings": 144,
+     "firings_per_reply_token": 6.0,
+     "cells_changed": 162,
+     "cells_changed_per_reply_token": 6.75,
+     "register_lit": 5,
+     "register_free_cells": 40,
+     "reconstruction_exact": true,
+     "ms_per_reply_token": 0.092
+    },
+    {
+     "turn": 2,
+     "user_tokens": 40,
+     "reply_tokens": 24,
+     "user_text": "\nFibonacci Numbers in Nature & the GoldenEnglish form of the name of the Christian evangelist, author of the first gospe",
+     "reply_text": " University.6 and\nReturn to the main article:\nFig. 7 Super\nFibonacci Numbers in Nature",
+     "context_tokens": 192,
+     "tape_bits": 2839,
+     "bits_per_token": 14.786,
+     "mean_candidates": 1.29,
+     "mean_order": 6.46,
+     "rule_firings": 158,
+     "firings_per_reply_token": 6.583,
+     "cells_changed": 154,
+     "cells_changed_per_reply_token": 6.417,
+     "register_lit": 5,
+     "register_free_cells": 40,
+     "reconstruction_exact": true,
+     "ms_per_reply_token": 0.09
+    },
+    {
+     "turn": 3,
+     "user_tokens": 40,
+     "reply_tokens": 24,
+     "user_text": " name Mattathia, meaning \u2018gift of God\u2019, which is fairly common in the Old Testament, being rendered in the Authorized Ve",
+     "reply_text": ", which is fairly common in the Old Testament, being rendered in the Authorized Version in a number of different forms:",
+     "context_tokens": 256,
+     "tape_bits": 3784,
+     "bits_per_token": 14.781,
+     "mean_candidates": 8.46,
+     "mean_order": 6.54,
+     "rule_firings": 171,
+     "firings_per_reply_token": 7.125,
+     "cells_changed": 165,
+     "cells_changed_per_reply_token": 6.875,
+     "register_lit": 6,
+     "register_free_cells": 39,
+     "reconstruction_exact": true,
+     "ms_per_reply_token": 0.096
+    },
+    {
+     "turn": 4,
+     "user_tokens": 40,
+     "reply_tokens": 24,
+     "user_text": "(i)ah, Mattatha(h), Mattithiah, Mattathias, and so on. In the Authorized Version, the evangelist is regularly referred t",
+     "reply_text": " main article:\nFig. 7 Super\nFibonacci Numbers in Nature & the GoldenEnglish form of the name",
+     "context_tokens": 320,
+     "tape_bits": 4702,
+     "bits_per_token": 14.694,
+     "mean_candidates": 1.5,
+     "mean_order": 6.83,
+     "rule_firings": 162,
+     "firings_per_reply_token": 6.75,
+     "cells_changed": 193,
+     "cells_changed_per_reply_token": 8.042,
+     "register_lit": 7,
+     "register_free_cells": 38,
+     "reconstruction_exact": true,
+     "ms_per_reply_token": 0.113
+    },
+    {
+     "turn": 5,
+     "user_tokens": 40,
+     "reply_tokens": 24,
+     "user_text": " apostle chosen to replace Judas Iscariot is distinguished as Matthias. A related name from the same Hebrew roots, but r",
+     "reply_text": " a number of different forms:(i)ah, Mattatha(h), Mattithiah, Mattathias,",
+     "context_tokens": 384,
+     "tape_bits": 5647,
+     "bits_per_token": 14.706,
+     "mean_candidates": 11.21,
+     "mean_order": 6.58,
+     "rule_firings": 125,
+     "firings_per_reply_token": 5.208,
+     "cells_changed": 160,
+     "cells_changed_per_reply_token": 6.667,
+     "register_lit": 11,
+     "register_free_cells": 34,
+     "reconstruction_exact": true,
+     "ms_per_reply_token": 0.09
+    },
+    {
+     "turn": 6,
+     "user_tokens": 40,
+     "reply_tokens": 24,
+     "user_text": " particularly popular since the 1970s.2. Name of school/organisation:\n3. Event / activity title:\n5. Event or activity de",
+     "reply_text": " radius R2=OA (point\nO) by Dividing distance AB in a half.\nDraw new circle",
+     "context_tokens": 448,
+     "tape_bits": 6555,
+     "bits_per_token": 14.632,
+     "mean_candidates": 1.04,
+     "mean_order": 6.83,
+     "rule_firings": 167,
+     "firings_per_reply_token": 6.958,
+     "cells_changed": 159,
+     "cells_changed_per_reply_token": 6.625,
+     "register_lit": 10,
+     "register_free_cells": 35,
+     "reconstruction_exact": true,
+     "ms_per_reply_token": 0.098
+    },
+    {
+     "turn": 7,
+     "user_tokens": 40,
+     "reply_tokens": 24,
+     "user_text": " our local industrial museum children will be taking part in workshops linked to the invention of the 'Makey Makey'. Wit",
+     "reply_text": ", Mattathias, and so on. In the Authorized Version, the evangelist is regularly referred to as Matthew",
+     "context_tokens": 512,
+     "tape_bits": 7555,
+     "bits_per_token": 14.756,
+     "mean_candidates": 1.96,
+     "mean_order": 6.54,
+     "rule_firings": 151,
+     "firings_per_reply_token": 6.292,
+     "cells_changed": 171,
+     "cells_changed_per_reply_token": 7.125,
+     "register_lit": 9,
+     "register_free_cells": 36,
+     "reconstruction_exact": true,
+     "ms_per_reply_token": 0.097
+    },
+    {
+     "turn": 8,
+     "user_tokens": 40,
+     "reply_tokens": 24,
+     "user_text": " some for the school and our local museum is also purchasing some. Linked to the workshops the year 6 in class will be d",
+     "reply_text": " the main article:\nFig. 7 Super\nFibonacci Numbers in Nature & the GoldenEnglish form of the",
+     "context_tokens": 576,
+     "tape_bits": 8526,
+     "bits_per_token": 14.802,
+     "mean_candidates": 1.92,
+     "mean_order": 6.58,
+     "rule_firings": 178,
+     "firings_per_reply_token": 7.417,
+     "cells_changed": 182,
+     "cells_changed_per_reply_token": 7.583,
+     "register_lit": 7,
+     "register_free_cells": 38,
+     "reconstruction_exact": true,
+     "ms_per_reply_token": 0.103
+    },
+    {
+     "turn": 9,
+     "user_tokens": 40,
+     "reply_tokens": 24,
+     "user_text": " the museum. Alongside this workshop/projects will be mini-projects across the whole school linked to innovation and inv",
+     "reply_text": " with radius R2=OA (point\nO) by Dividing distance AB in a half.\nDraw new",
+     "context_tokens": 640,
+     "tape_bits": 9472,
+     "bits_per_token": 14.8,
+     "mean_candidates": 1.29,
+     "mean_order": 6.58,
+     "rule_firings": 181,
+     "firings_per_reply_token": 7.542,
+     "cells_changed": 176,
+     "cells_changed_per_reply_token": 7.333,
+     "register_lit": 9,
+     "register_free_cells": 36,
+     "reconstruction_exact": true,
+     "ms_per_reply_token": 0.103
+    },
+    {
+     "turn": 10,
+     "user_tokens": 40,
+     "reply_tokens": 24,
+     "user_text": " date and time:\nMonday, 18 March, 2013 - 09:00 to Friday, 22 March, 2013 - 15:15\n11. Venue of the event/activity:France ",
+     "reply_text": " and\nReturn to the main article:\nFig. 7 Super\nFibonacci Numbers in Nature & the Golden",
+     "context_tokens": 704,
+     "tape_bits": 10394,
+     "bits_per_token": 14.764,
+     "mean_candidates": 1.62,
+     "mean_order": 6.54,
+     "rule_firings": 144,
+     "firings_per_reply_token": 6.0,
+     "cells_changed": 189,
+     "cells_changed_per_reply_token": 7.875,
+     "register_lit": 8,
+     "register_free_cells": 37,
+     "reconstruction_exact": true,
+     "ms_per_reply_token": 0.094
+    },
+    {
+     "turn": 11,
+     "user_tokens": 40,
+     "reply_tokens": 24,
+     "user_text": "\nDiplomatic relations between France and Afghanistan were established in 1922, with the creation, the same year, of the ",
+     "reply_text": ", Mattathias, and so on. In the Authorized Version, the evangelist is regularly referred to as Matthew",
+     "context_tokens": 768,
+     "tape_bits": 11371,
+     "bits_per_token": 14.806,
+     "mean_candidates": 1.92,
+     "mean_order": 6.54,
+     "rule_firings": 140,
+     "firings_per_reply_token": 5.833,
+     "cells_changed": 186,
+     "cells_changed_per_reply_token": 7.75,
+     "register_lit": 8,
+     "register_free_cells": 37,
+     "reconstruction_exact": true,
+     "ms_per_reply_token": 0.096
+    }
+   ],
+   "every_turn_reconstructed": true,
+   "final_tape_bits": 11371,
+   "final_context": 768,
+   "bits_per_token": 14.806,
+   "_seconds": 16.54,
+   "_rss_mb": 2304
+  }
+ },
+ "written_utc": "2026-08-24T02:12:15Z"
+}
