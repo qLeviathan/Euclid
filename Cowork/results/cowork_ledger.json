@@ -274,7 +274,7 @@
    "sampled_tokens": 20000,
    "cell_bits": 6,
    "event_bits": 7,
-   "crossover_cells": 7.5,
+   "crossover_cells": 10.667,
    "measured_churn_cells": 7.481,
    "sparse_beats_state": true,
    "firings_per_token": 6.7835,
@@ -299,10 +299,10 @@
      "bytes_per_token": 5.6105
     },
     "full_state": {
-     "bits_per_token": 45.0,
+     "bits_per_token": 64.0,
      "lossless": true,
      "what": "the whole register, every token",
-     "bytes_per_token": 5.625
+     "bytes_per_token": 8.0
     },
     "all_steps": {
      "bits_per_token": 47.4845,
@@ -324,8 +324,8 @@
      "max_steps_us_per_token": 0.8,
      "sparse_delta_tok_per_s": 222796.5,
      "sparse_delta_us_per_token": 4.488,
-     "full_state_tok_per_s": 222222.2,
-     "full_state_us_per_token": 4.5,
+     "full_state_tok_per_s": 156250.0,
+     "full_state_us_per_token": 6.4,
      "all_steps_tok_per_s": 210593.7,
      "all_steps_us_per_token": 4.748
     },
@@ -341,8 +341,8 @@
      "max_steps_us_per_token": 1.6,
      "sparse_delta_tok_per_s": 111398.3,
      "sparse_delta_us_per_token": 8.977,
-     "full_state_tok_per_s": 111111.1,
-     "full_state_us_per_token": 9.0,
+     "full_state_tok_per_s": 78125.0,
+     "full_state_us_per_token": 12.8,
      "all_steps_tok_per_s": 105296.9,
      "all_steps_us_per_token": 9.497
     },
@@ -358,8 +358,8 @@
      "max_steps_us_per_token": 3.2,
      "sparse_delta_tok_per_s": 55699.1,
      "sparse_delta_us_per_token": 17.954,
-     "full_state_tok_per_s": 55555.6,
-     "full_state_us_per_token": 18.0,
+     "full_state_tok_per_s": 39062.5,
+     "full_state_us_per_token": 25.6,
      "all_steps_tok_per_s": 52648.4,
      "all_steps_us_per_token": 18.994
     },
@@ -375,8 +375,8 @@
      "max_steps_us_per_token": 6.4,
      "sparse_delta_tok_per_s": 27849.6,
      "sparse_delta_us_per_token": 35.907,
-     "full_state_tok_per_s": 27777.8,
-     "full_state_us_per_token": 36.0,
+     "full_state_tok_per_s": 19531.2,
+     "full_state_us_per_token": 51.2,
      "all_steps_tok_per_s": 26324.2,
      "all_steps_us_per_token": 37.988
     },
@@ -392,8 +392,8 @@
      "max_steps_us_per_token": 12.8,
      "sparse_delta_tok_per_s": 13924.8,
      "sparse_delta_us_per_token": 71.814,
-     "full_state_tok_per_s": 13888.9,
-     "full_state_us_per_token": 72.0,
+     "full_state_tok_per_s": 9765.6,
+     "full_state_us_per_token": 102.4,
      "all_steps_tok_per_s": 13162.1,
      "all_steps_us_per_token": 75.976
     },
@@ -409,8 +409,8 @@
      "max_steps_us_per_token": 25.6,
      "sparse_delta_tok_per_s": 6962.4,
      "sparse_delta_us_per_token": 143.629,
-     "full_state_tok_per_s": 6944.4,
-     "full_state_us_per_token": 144.0,
+     "full_state_tok_per_s": 4882.8,
+     "full_state_us_per_token": 204.8,
      "all_steps_tok_per_s": 6581.1,
      "all_steps_us_per_token": 151.951
     },
@@ -426,8 +426,8 @@
      "max_steps_us_per_token": 51.2,
      "sparse_delta_tok_per_s": 3481.2,
      "sparse_delta_us_per_token": 287.258,
-     "full_state_tok_per_s": 3472.2,
-     "full_state_us_per_token": 288.0,
+     "full_state_tok_per_s": 2441.4,
+     "full_state_us_per_token": 409.6,
      "all_steps_tok_per_s": 3290.5,
      "all_steps_us_per_token": 303.903
     },
@@ -443,8 +443,8 @@
      "max_steps_us_per_token": 86.8,
      "sparse_delta_tok_per_s": 2053.4,
      "sparse_delta_us_per_token": 486.991,
-     "full_state_tok_per_s": 2048.1,
-     "full_state_us_per_token": 488.25,
+     "full_state_tok_per_s": 1440.1,
+     "full_state_us_per_token": 694.4,
      "all_steps_tok_per_s": 1941.0,
      "all_steps_us_per_token": 515.21
     },
@@ -460,8 +460,8 @@
      "max_steps_us_per_token": 102.4,
      "sparse_delta_tok_per_s": 1740.6,
      "sparse_delta_us_per_token": 574.515,
-     "full_state_tok_per_s": 1736.1,
-     "full_state_us_per_token": 576.0,
+     "full_state_tok_per_s": 1220.7,
+     "full_state_us_per_token": 819.2,
      "all_steps_tok_per_s": 1645.3,
      "all_steps_us_per_token": 607.805
     }
@@ -477,8 +477,8 @@
    },
    "gap_shells": 3,
    "gap_quoted_as": 4,
-   "reading": "Measured churn is 7.48 cells per token against a crossover of 7.5, so naming changed cells and sending the whole register cost within a few percent of each other \u2014 the sparse discipline is real but it is not the win. The win is TAPE REPLAY at 1.91 bytes per token, because a receiver holding R1 and R3 recomputes everything else. At 12.5 Mbaud that is 653,185 tokens/s against a fabric that settles 3,211,923 tokens/s: a gap of 3 shells, quoted as 4.",
-   "_seconds": 0.99,
+   "reading": "Measured churn is 7.48 cells per token against a crossover of 10.7, so naming changed cells and sending the whole register cost within a few percent of each other \u2014 the sparse discipline is real but it is not the win. The win is TAPE REPLAY at 1.91 bytes per token, because a receiver holding R1 and R3 recomputes everything else. At 12.5 Mbaud that is 653,185 tokens/s against a fabric that settles 3,211,923 tokens/s: a gap of 3 shells, quoted as 4.",
+   "_seconds": 1.94,
    "_rss_mb": 29
   },
   "fpga": {
@@ -623,9 +623,9 @@
      "cells_changed": 177,
      "cells_changed_per_reply_token": 7.375,
      "register_lit": 7,
-     "register_free_cells": 38,
+     "register_free_cells": 57,
      "reconstruction_exact": true,
-     "ms_per_reply_token": 0.089
+     "ms_per_reply_token": 0.133
     },
     {
      "turn": 1,
@@ -643,9 +643,9 @@
      "cells_changed": 162,
      "cells_changed_per_reply_token": 6.75,
      "register_lit": 5,
-     "register_free_cells": 40,
+     "register_free_cells": 59,
      "reconstruction_exact": true,
-     "ms_per_reply_token": 0.092
+     "ms_per_reply_token": 0.137
     },
     {
      "turn": 2,
@@ -663,9 +663,9 @@
      "cells_changed": 154,
      "cells_changed_per_reply_token": 6.417,
      "register_lit": 5,
-     "register_free_cells": 40,
+     "register_free_cells": 59,
      "reconstruction_exact": true,
-     "ms_per_reply_token": 0.09
+     "ms_per_reply_token": 0.108
     },
     {
      "turn": 3,
@@ -683,9 +683,9 @@
      "cells_changed": 165,
      "cells_changed_per_reply_token": 6.875,
      "register_lit": 6,
-     "register_free_cells": 39,
+     "register_free_cells": 58,
      "reconstruction_exact": true,
-     "ms_per_reply_token": 0.096
+     "ms_per_reply_token": 0.115
     },
     {
      "turn": 4,
@@ -703,9 +703,9 @@
      "cells_changed": 193,
      "cells_changed_per_reply_token": 8.042,
      "register_lit": 7,
-     "register_free_cells": 38,
+     "register_free_cells": 57,
      "reconstruction_exact": true,
-     "ms_per_reply_token": 0.113
+     "ms_per_reply_token": 0.118
     },
     {
      "turn": 5,
@@ -723,9 +723,9 @@
      "cells_changed": 160,
      "cells_changed_per_reply_token": 6.667,
      "register_lit": 11,
-     "register_free_cells": 34,
+     "register_free_cells": 53,
      "reconstruction_exact": true,
-     "ms_per_reply_token": 0.09
+     "ms_per_reply_token": 0.116
     },
     {
      "turn": 6,
@@ -743,9 +743,9 @@
      "cells_changed": 159,
      "cells_changed_per_reply_token": 6.625,
      "register_lit": 10,
-     "register_free_cells": 35,
+     "register_free_cells": 54,
      "reconstruction_exact": true,
-     "ms_per_reply_token": 0.098
+     "ms_per_reply_token": 0.115
     },
     {
      "turn": 7,
@@ -763,9 +763,9 @@
      "cells_changed": 171,
      "cells_changed_per_reply_token": 7.125,
      "register_lit": 9,
-     "register_free_cells": 36,
+     "register_free_cells": 55,
      "reconstruction_exact": true,
-     "ms_per_reply_token": 0.097
+     "ms_per_reply_token": 0.135
     },
     {
      "turn": 8,
@@ -783,9 +783,9 @@
      "cells_changed": 182,
      "cells_changed_per_reply_token": 7.583,
      "register_lit": 7,
-     "register_free_cells": 38,
+     "register_free_cells": 57,
      "reconstruction_exact": true,
-     "ms_per_reply_token": 0.103
+     "ms_per_reply_token": 0.131
     },
     {
      "turn": 9,
@@ -803,9 +803,9 @@
      "cells_changed": 176,
      "cells_changed_per_reply_token": 7.333,
      "register_lit": 9,
-     "register_free_cells": 36,
+     "register_free_cells": 55,
      "reconstruction_exact": true,
-     "ms_per_reply_token": 0.103
+     "ms_per_reply_token": 0.117
     },
     {
      "turn": 10,
@@ -823,9 +823,9 @@
      "cells_changed": 189,
      "cells_changed_per_reply_token": 7.875,
      "register_lit": 8,
-     "register_free_cells": 37,
+     "register_free_cells": 56,
      "reconstruction_exact": true,
-     "ms_per_reply_token": 0.094
+     "ms_per_reply_token": 0.113
     },
     {
      "turn": 11,
@@ -843,18 +843,18 @@
      "cells_changed": 186,
      "cells_changed_per_reply_token": 7.75,
      "register_lit": 8,
-     "register_free_cells": 37,
+     "register_free_cells": 56,
      "reconstruction_exact": true,
-     "ms_per_reply_token": 0.096
+     "ms_per_reply_token": 0.126
     }
    ],
    "every_turn_reconstructed": true,
    "final_tape_bits": 11371,
    "final_context": 768,
    "bits_per_token": 14.806,
-   "_seconds": 16.54,
-   "_rss_mb": 2304
+   "_seconds": 26.14,
+   "_rss_mb": 2305
   }
  },
- "written_utc": "2026-08-24T02:12:15Z"
+ "written_utc": "2026-08-24T21:18:56Z"
 }

@@ -1,0 +1,110 @@
+{
+ "rows": [
+  {
+   "N": 999728,
+   "build_s": 4.7,
+   "rss_mb": 281,
+   "stored": 793422,
+   "states": 131879,
+   "intern_hits": 661543,
+   "reuse": 0.834,
+   "found": "18/20",
+   "touched_mean": 197,
+   "touched_p90": 606,
+   "touched_v0_mean": 1052,
+   "occurrences_mean": 0.9,
+   "rare": {
+    "n": 20,
+    "found": 16,
+    "touched_mean": 47,
+    "touched_p90": 76,
+    "rho": 5.93e-05
+   },
+   "rho": 0.00025,
+   "flat_scan_equivalent": 999728,
+   "memory": {
+    "packed_bytes": 1999456,
+    "node_bytes": 15868440,
+    "posting_bytes": 1526376,
+    "para_id_bytes": 3052752,
+    "total": 22447024,
+    "naive_duplication": 9997280
+   }
+  },
+  {
+   "N": 3997912,
+   "build_s": 18.0,
+   "rss_mb": 926,
+   "stored": 3138506,
+   "states": 409104,
+   "intern_hits": 2729402,
+   "reuse": 0.87,
+   "found": "19/20",
+   "touched_mean": 3856,
+   "touched_p90": 6035,
+   "touched_v0_mean": 8796,
+   "occurrences_mean": 0.9,
+   "rare": {
+    "n": 20,
+    "found": 17,
+    "touched_mean": 51,
+    "touched_p90": 50,
+    "rho": 1.65e-05
+   },
+   "rho": 0.00123,
+   "flat_scan_equivalent": 3997912,
+   "memory": {
+    "packed_bytes": 7995824,
+    "node_bytes": 62770120,
+    "posting_bytes": 6117884,
+    "para_id_bytes": 12235768,
+    "total": 89119596,
+    "naive_duplication": 39979120
+   }
+  },
+  {
+   "N": 15997412,
+   "build_s": 101.2,
+   "rss_mb": 3360,
+   "stored": 12652963,
+   "states": 1266540,
+   "intern_hits": 11386423,
+   "reuse": 0.9,
+   "found": "19/20",
+   "touched_mean": 21534,
+   "touched_p90": 87868,
+   "touched_v0_mean": 43065,
+   "occurrences_mean": 1.1,
+   "rare": {
+    "n": 20,
+    "found": 16,
+    "touched_mean": 65,
+    "touched_p90": 109,
+    "rho": 5.2e-06
+   },
+   "rho": 0.0017,
+   "flat_scan_equivalent": 15997412,
+   "memory": {
+    "packed_bytes": 31994824,
+    "node_bytes": 253059260,
+    "posting_bytes": 24495012,
+    "para_id_bytes": 48990024,
+    "total": 358539120,
+    "naive_duplication": 159974120
+   }
+  }
+ ],
+ "verdict": {
+  "stored_growth": 15.9,
+  "find_all_growth": 109.3,
+  "occurrence_growth": 1.2,
+  "find_all_note": "occurrences of the common spans grew only 1.2x, so the 109x is dominated by intersection cost over common-token postings, not by the task: the common-span route needs a finer posting (bigram or topic overlay) \u2014 the open item, kept. The rare-fact route is the confirmed claim.",
+  "rare_touched_growth": 1.4,
+  "rare_rho_falls": true,
+  "statement": "reaching a SPECIFIC distant fact: touched went 47 -> 65 while stored grew 15.9x \u2014 activation density 5.93e-05 -> 5.2e-06",
+  "counterexamples_kept": [
+   "route_v0 sig saturation (38x)",
+   "route_v1 common-token intersection (109x)"
+  ]
+ }
+}

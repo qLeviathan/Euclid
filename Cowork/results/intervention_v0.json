@@ -1,0 +1,617 @@
+{
+ "train_tokens": 2000000,
+ "gaps": [
+  128,
+  512,
+  2048
+ ],
+ "pairs_per_gap": 12,
+ "aggregate": {
+  "128": {
+   "pairs": 12,
+   "flip_rate": 1.0,
+   "either_correct": 1.0,
+   "served_live_A": 12,
+   "served_live_B": 12,
+   "control_named_box": 0,
+   "control_flip_without_overlay": 0
+  },
+  "512": {
+   "pairs": 12,
+   "flip_rate": 1.0,
+   "either_correct": 1.0,
+   "served_live_A": 12,
+   "served_live_B": 12,
+   "control_named_box": 0,
+   "control_flip_without_overlay": 0
+  },
+  "2048": {
+   "pairs": 12,
+   "flip_rate": 1.0,
+   "either_correct": 1.0,
+   "served_live_A": 12,
+   "served_live_B": 12,
+   "control_named_box": 0,
+   "control_flip_without_overlay": 0
+  }
+ },
+ "rows": [
+  {
+   "gap": 128,
+   "agent": "Alice",
+   "object": "red key",
+   "answer_A": " A. Click",
+   "answer_B": " B. Click",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", author of",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 128,
+   "agent": "Marcus",
+   "object": "gold coin",
+   "answer_A": " A. near",
+   "answer_B": " B. near",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", with white",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 128,
+   "agent": "Elena",
+   "object": "small map",
+   "answer_A": " A. one",
+   "answer_B": " B. one",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", and the",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 128,
+   "agent": "David",
+   "object": "old letter",
+   "answer_A": " A.ase",
+   "answer_B": " B.ase",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", and was",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 128,
+   "agent": "Sofia",
+   "object": "silver ring",
+   "answer_A": " A. for",
+   "answer_B": " B. for",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", a practice",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 128,
+   "agent": "James",
+   "object": "glass vial",
+   "answer_A": " A. be",
+   "answer_B": " B. be",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", of course",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 128,
+   "agent": "Nadia",
+   "object": "iron nail",
+   "answer_A": " A. be",
+   "answer_B": " B. be",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", the community",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 128,
+   "agent": "Victor",
+   "object": "blue stone",
+   "answer_A": " A. cool",
+   "answer_B": " B. cool",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", or your",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 128,
+   "agent": "Grace",
+   "object": "torn note",
+   "answer_A": " A. special",
+   "answer_B": " B. special",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", the New",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 128,
+   "agent": "Henry",
+   "object": "brass bell",
+   "answer_A": " A. Fox",
+   "answer_B": " B. Fox",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", and was",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 128,
+   "agent": "Irene",
+   "object": "green seed",
+   "answer_A": " A. etc",
+   "answer_B": " B. etc",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", a month",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 128,
+   "agent": "Oscar",
+   "object": "black pawn",
+   "answer_A": " A. shall",
+   "answer_B": " B. shall",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", the popular",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 512,
+   "agent": "Alice",
+   "object": "red key",
+   "answer_A": " A. fish",
+   "answer_B": " B. fish",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", and 6",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 512,
+   "agent": "Marcus",
+   "object": "gold coin",
+   "answer_A": " A. that",
+   "answer_B": " B. that",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", I will",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 512,
+   "agent": "Elena",
+   "object": "small map",
+   "answer_A": " A. Reuters",
+   "answer_B": " B. Reuters",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", and would",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 512,
+   "agent": "David",
+   "object": "old letter",
+   "answer_A": " A. cache",
+   "answer_B": " B. cache",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", but I",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 512,
+   "agent": "Sofia",
+   "object": "silver ring",
+   "answer_A": " A. program",
+   "answer_B": " B. program",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ",000 dams",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 512,
+   "agent": "James",
+   "object": "glass vial",
+   "answer_A": " A. conveyed",
+   "answer_B": " B. conveyed",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", and the",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 512,
+   "agent": "Nadia",
+   "object": "iron nail",
+   "answer_A": " A. in",
+   "answer_B": " B. in",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", the more",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 512,
+   "agent": "Victor",
+   "object": "blue stone",
+   "answer_A": " A. which",
+   "answer_B": " B. which",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", and maybe",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 512,
+   "agent": "Grace",
+   "object": "torn note",
+   "answer_A": " A. is",
+   "answer_B": " B. is",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", but the",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 512,
+   "agent": "Henry",
+   "object": "brass bell",
+   "answer_A": " A. who",
+   "answer_B": " B. who",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", though a",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 512,
+   "agent": "Irene",
+   "object": "green seed",
+   "answer_A": " A..",
+   "answer_B": " B..",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", as one",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 512,
+   "agent": "Oscar",
+   "object": "black pawn",
+   "answer_A": " A.ity",
+   "answer_B": " B.ity",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", and was",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 2048,
+   "agent": "Alice",
+   "object": "red key",
+   "answer_A": " A. every",
+   "answer_B": " B. every",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", and the",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 2048,
+   "agent": "Marcus",
+   "object": "gold coin",
+   "answer_A": " A. these",
+   "answer_B": " B. these",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", and,",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 2048,
+   "agent": "Elena",
+   "object": "small map",
+   "answer_A": " A. capacity",
+   "answer_B": " B. capacity",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", and the",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 2048,
+   "agent": "David",
+   "object": "old letter",
+   "answer_A": " A. be",
+   "answer_B": " B. be",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", the original",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 2048,
+   "agent": "Sofia",
+   "object": "silver ring",
+   "answer_A": " A. department",
+   "answer_B": " B. department",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", and Hybrid",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 2048,
+   "agent": "James",
+   "object": "glass vial",
+   "answer_A": " A. a",
+   "answer_B": " B. a",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", the researcher",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 2048,
+   "agent": "Nadia",
+   "object": "iron nail",
+   "answer_A": " A. worldwide",
+   "answer_B": " B. worldwide",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": "score and into",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 2048,
+   "agent": "Victor",
+   "object": "blue stone",
+   "answer_A": " A. classical",
+   "answer_B": " B. classical",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", the TV",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 2048,
+   "agent": "Grace",
+   "object": "torn note",
+   "answer_A": " A.?",
+   "answer_B": " B.?",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ". And these",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 2048,
+   "agent": "Henry",
+   "object": "brass bell",
+   "answer_A": " A. linked",
+   "answer_B": " B. linked",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", and",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 2048,
+   "agent": "Irene",
+   "object": "green seed",
+   "answer_A": " A. have",
+   "answer_B": " B. have",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ", and the",
+   "control_overlay_off_flip": false
+  },
+  {
+   "gap": 2048,
+   "agent": "Oscar",
+   "object": "black pawn",
+   "answer_A": " A. from",
+   "answer_B": " B. from",
+   "flip": true,
+   "tier_A": [
+    "live"
+   ],
+   "tier_B": [
+    "live"
+   ],
+   "control_no_fact": ",\nthe",
+   "control_overlay_off_flip": false
+  }
+ ],
+ "reading": "a flip served from the live tier, absent in both controls, is the distant token causing the emission through the machine's own state \u2014 the M-1 gate"
+}

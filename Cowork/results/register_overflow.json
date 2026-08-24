@@ -1,0 +1,59 @@
+{
+ "corpus": "/mnt/c/Users/casma/Euclid/Cowork/../Anthropic/euclid/results/slice40m.bits",
+ "tokens": 8000000,
+ "seconds": 171.8,
+ "tokens_per_s": 46556,
+ "peak_shell_ever": 52,
+ "min_safe_width": 51,
+ "mean_top_shell": 49.796,
+ "p99_top_shell": 52.0,
+ "mean_occupancy": 13.958,
+ "max_occupancy": 24,
+ "mean_firings_per_token": 0.0,
+ "max_firings_single_token": 0,
+ "candidates": [
+  {
+   "W": 24,
+   "register_shells": "2..25",
+   "first_overflow_token": 33,
+   "safe_over_full_run": false,
+   "margin_shells": -27
+  },
+  {
+   "W": 32,
+   "register_shells": "2..33",
+   "first_overflow_token": 1495,
+   "safe_over_full_run": false,
+   "margin_shells": -19
+  },
+  {
+   "W": 45,
+   "register_shells": "2..46",
+   "first_overflow_token": 610209,
+   "safe_over_full_run": false,
+   "margin_shells": -6
+  },
+  {
+   "W": 64,
+   "register_shells": "2..65",
+   "first_overflow_token": null,
+   "safe_over_full_run": true,
+   "margin_shells": 13
+  },
+  {
+   "W": 89,
+   "register_shells": "2..90",
+   "first_overflow_token": null,
+   "safe_over_full_run": true,
+   "margin_shells": 38
+  },
+  {
+   "W": 144,
+   "register_shells": "2..145",
+   "first_overflow_token": null,
+   "safe_over_full_run": true,
+   "margin_shells": 93
+  }
+ ],
+ "reading": "Peak settled shell over 8,000,000 tokens was 52 (register needs >= 51 cells to never drop a bit on this run). Occupancy stayed low (mean 14.0, max 24) \u2014 width is not bounded by HOW MANY cells are lit at once, it's bounded by HOW HIGH a single carry chain can climb. That number only grows with more tokens; it is not self-limiting, so any fixed W is a bet that a longer run won't beat it. 'Always use a larger register' is the correct instinct \u2014 the question is how much larger, which is what the candidates table prices in real LUTs (see width_sweep.sh)."
+}

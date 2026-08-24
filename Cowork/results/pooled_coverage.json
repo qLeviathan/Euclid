@@ -1,0 +1,43 @@
+{
+ "train_tokens": 2000000,
+ "held_steps": 19995,
+ "K": 4,
+ "exact_ladder_misses_at_order2plus": 6241,
+ "miss_rate": 0.3121,
+ "pool_vocab": {
+  "1": 23,
+  "2": 250,
+  "3": 1510
+ },
+ "build_s": 74.0,
+ "depths": {
+  "1": {
+   "rescued": 6241,
+   "rescue_rate": 1.0,
+   "gold_in_rescued": 1834,
+   "gold_rate_of_missed": 0.2939,
+   "gold_top1_of_missed": 0.0702,
+   "mean_candidates": 82.9,
+   "p90_candidates": 195.0
+  },
+  "2": {
+   "rescued": 6194,
+   "rescue_rate": 0.9925,
+   "gold_in_rescued": 882,
+   "gold_rate_of_missed": 0.1413,
+   "gold_top1_of_missed": 0.053,
+   "mean_candidates": 23.9,
+   "p90_candidates": 49.0
+  },
+  "3": {
+   "rescued": 5320,
+   "rescue_rate": 0.8524,
+   "gold_in_rescued": 797,
+   "gold_rate_of_missed": 0.1277,
+   "gold_top1_of_missed": 0.0487,
+   "mean_candidates": 17.7,
+   "p90_candidates": 43.0
+  }
+ },
+ "reading": "rescue_rate is how often a fall-to-unigram context finds a defined continuation under the pooled key; gold_rate is how often the right answer is in that set. The price is mean_candidates \u2014 precision spent for coverage."
+}

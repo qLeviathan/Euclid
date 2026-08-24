@@ -39,7 +39,12 @@ LEDGER = os.path.join(OUT, "cowork_ledger.json")
 CORPUS = "/tmp/mw/corpus/slice800m.bits"
 if not os.path.exists(CORPUS):
     CORPUS = os.path.join(ROOT, "euclid", "results", "slice40m.bits")
-W_REG = 45                      # register width in shells, SHELL_LO..SHELL_LO+W-1
+W_REG = 64                      # register width in shells, SHELL_LO..SHELL_LO+W-1
+# W=64, not 45: the settled accumulator's top shell grows ~log_phi(tokens)
+# (measured on real corpus: 1M->48, 8M->52), so 45 overflows at token 610,209.
+# 64 clears 8M with 13 shells of margin (~4e9-token horizon) and matches the
+# width the golden vectors were generated at. Overflow is an ERROR, never a
+# silent drop — the ceiling-audit rule.
 CLK = 25_000_000                # the board's only external clock
 
 def stamp(**kw):
@@ -263,8 +268,9 @@ def stage_qa(train_tokens=1_000_000, turns=12):
             res = settle(encode_value(y + 1) + live)
             reg = 0
             for k in res["shells"]:
-                if k - SHELL_LO < W_REG:
-                    reg |= 1 << (k - SHELL_LO)
+                assert k - SHELL_LO < W_REG, (
+                    f"register overflow: settled shell {k} exceeds W={W_REG}")
+                reg |= 1 << (k - SHELL_LO)
             fired += res["carries"] + res["splits"]
             changed += bin(before ^ reg).count("1")
             reply.append(y)
@@ -336,8 +342,10 @@ def stage_uart(qa=None):
         res = settle(sh + live)
         reg = 0
         for k in res["shells"]:
-            if k - SHELL_LO < W_REG:
-                reg |= 1 << (k - SHELL_LO)
+            assert k - SHELL_LO < W_REG, (
+                f"register overflow: settled shell {k} exceeds W={W_REG}; "
+                "widen the register — never drop a bit silently")
+            reg |= 1 << (k - SHELL_LO)
         all_events += res["carries"] + res["splits"]
         delta_cells += bin(before ^ reg).count("1")
         code_bits += fibcode(t)[1]

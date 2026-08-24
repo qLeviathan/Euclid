@@ -1,0 +1,63 @@
+{
+ "provenance": "run by Marc's local Claude Code session on leviathan (WSL), 2026-08-24; scripts committed: Cowork/register_overflow_v0.py, fpga/colorlight/width_sweep.sh; numbers transcribed from that session's output",
+ "overflow": {
+  "growth": "peak settled shell grows ~log_phi(tokens): 1M->48, 8M->52 (8x tokens -> +4 shells)",
+  "first_overflow_token": {
+   "24": 33,
+   "32": 1495,
+   "45": 610209,
+   "64": null,
+   "89": null,
+   "144": null
+  },
+  "margin_shells_at_8M": {
+   "64": 13,
+   "89": 38,
+   "144": 93
+  },
+  "defect": "cowork_harness qa/uart accumulate loop guarded `if k-SHELL_LO < W_REG` with no else: shells >= 47 silently dropped after token ~610k. Fixed this session: W=64 + hard assert.",
+  "horizon_W64": "~4e9 tokens before shell 65 at log-phi growth"
+ },
+ "width_sweep_lanes1": {
+  "rows": [
+   {
+    "W": 24,
+    "luts": 156,
+    "fmax": 126.17
+   },
+   {
+    "W": 32,
+    "luts": 235,
+    "fmax": 103.63
+   },
+   {
+    "W": 45,
+    "luts": 254,
+    "fmax": 85.83
+   },
+   {
+    "W": 64,
+    "luts": 409,
+    "fmax": 66.44
+   },
+   {
+    "W": 89,
+    "luts": 473,
+    "fmax": 46.15
+   },
+   {
+    "W": 128,
+    "luts": 813,
+    "fmax": 36.54
+   },
+   {
+    "W": 144,
+    "luts": 853,
+    "fmax": 22.76
+   }
+  ],
+  "reading": "priority-encoder depth grows with W; Fmax falls with width independently of lanes; single-lane ceiling between 128 and 144 at 25 MHz on this part",
+  "toolchain_note": "matched /opt/oss-cad-suite (yosys 0.45 + nextpnr 0.7) required on leviathan; distro yosys 0.9 and nextpnr disagree on JSON schema"
+ },
+ "decision": "W = 64 everywhere in the LM core: clears the 8M stress with 13 shells to spare, ~4B-token horizon, 166% timing margin at 25 MHz, and the 260 golden vectors were generated at W=64 already"
+}

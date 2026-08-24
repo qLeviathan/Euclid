@@ -1,0 +1,16 @@
+{
+ "tokens": 262144,
+ "packed_bits": 4017689,
+ "fold_s": 18.839,
+ "full_forward_decode_s": 260.983,
+ "last16_bigint_ms": 0.137,
+ "cursor_convert_s": 4.076,
+ "last16_cursor_us": 392.4,
+ "pop_or_append_us": 15.02,
+ "full_vs_cursor_ratio": 665159.0,
+ "fold_s_upgraded": 4.495,
+ "full_forward_decode_s_upgraded": 4.528,
+ "fold_speedup": 4.2,
+ "decode_speedup": 57.6,
+ "state_cache_verified": true
+}

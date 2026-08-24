@@ -31,12 +31,28 @@ $(BUILD)/$(TOP).bit: $(BUILD)/$(TOP).config
 	ecppack --compress $< $@
 
 sim:
+	@mkdir -p $(BUILD)
 	iverilog -g2012 -o $(BUILD)/sim.vvp ../../rtl/canonicalizer.sv uart_tx.sv \
 	  selftest_top.sv tb_selftest.sv -s tb_selftest && vvp $(BUILD)/sim.vvp
+
+vectors:
+	python3 make_vectors.py 45
+
+# capacity study: make fabric LANES=34  (real PnR, its own constraints file)
+LANES ?= 34
+fabric:
+	@mkdir -p $(BUILD)
+	yosys -p "read_verilog -sv ../../rtl/canonicalizer.sv fabric.sv fabric_top.sv; \
+	          chparam -set W 45 -set LANES $(LANES) fabric_top; \
+	          hierarchy -top fabric_top; \
+	          synth_ecp5 -json $(BUILD)/fab$(LANES).json" | tee $(BUILD)/fab$(LANES).synth.log
+	nextpnr-ecp5 --$(DEVICE) --package $(PACKAGE) --speed $(SPEED) \
+	  --json $(BUILD)/fab$(LANES).json --lpf fabric_top.lpf \
+	  --textcfg $(BUILD)/fab$(LANES).config --freq 25 2>&1 | tee $(BUILD)/fab$(LANES).pnr.log
 
 flash: $(BUILD)/$(TOP).bit
 	openFPGALoader -c ft232 -m $<
 
 clean:
 	rm -rf $(BUILD)
-.PHONY: all sim flash clean
+.PHONY: all sim vectors fabric flash clean

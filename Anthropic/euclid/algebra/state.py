@@ -18,9 +18,15 @@ from .fold import append_token, fold_ordered
 
 class State:
     __slots__ = ("tape_bits", "tape_len", "register", "n_tokens", "recent")
-    RECENT = 16                              # sliding window for high-order keys
+    # AUTHORITY: the packed frame sequence (self.tape_*) is the state of
+    # record; rewind.last_k recovers any suffix from it directly. `recent`
+    # is a bounded CACHE of that suffix kept for key-building speed, and
+    # verify_recent() proves cache and authority agree.
+    RECENT = 16                              # default cache depth for high-order keys
 
-    def __init__(self):
+    def __init__(self, recent=None):
+        if recent is not None:
+            self.RECENT = int(recent)        # per-instance override, no ceiling
         self.tape_bits = 0; self.tape_len = 0
         self.register = 0
         self.n_tokens = 0
@@ -58,3 +64,10 @@ class State:
         if len(self.recent) < k:
             return None
         return fold_ordered(self.recent[-k:])
+
+    def verify_recent(self):
+        """Cache == authority: the last |recent| tokens decoded straight from
+        the packed sequence equal the cached list."""
+        from .rewind import last_k
+        got = last_k(self.tape_bits, self.tape_len, len(self.recent))
+        return got == list(self.recent)

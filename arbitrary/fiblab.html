@@ -1,0 +1,1533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FIBLAB — deterministic integer-only LM · the bitstream is the model</title>
+<!-- One file. No network, no font CDN, no float in the model path. -->
+<style>
+:root{
+  --bg:#0b0e14; --bg2:#0d1119; --ink:#d8d2c2; --dim:#7a8194;
+  --brass:#c8a24b; --rust:#c85a4b; --verd:#5aa87f; --cool:#5b7fa8;
+  --line:rgba(200,162,75,.26); --panel:rgba(19,24,35,.62);
+  --mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace;
+  --serif:Georgia,'Iowan Old Style','Times New Roman',serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--ink);font:13px/1.5 var(--mono);
+  -webkit-font-smoothing:antialiased}
+a{color:var(--brass)}
+h1{font:italic normal 23px/1.15 var(--serif)}
+h2{font:italic normal 19px/1.2 var(--serif);margin-bottom:2px}
+h3{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--brass);
+  font-weight:normal;margin:18px 0 8px}
+p{max-width:74ch}
+b{font-weight:normal;color:var(--brass)}
+em{font-style:normal;color:var(--ink)}
+button,input,textarea,select{font:inherit;color:var(--ink)}
+:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+
+/* ───────── chrome ───────── */
+#top{position:sticky;top:0;z-index:20;background:var(--bg);
+  border-bottom:1px solid var(--line)}
+#brow{display:flex;justify-content:space-between;align-items:flex-end;
+  gap:18px;padding:13px 22px 9px;flex-wrap:wrap}
+.eyebrow{font-size:10px;letter-spacing:.32em;color:var(--brass);margin-bottom:5px}
+.eyebrow b{color:var(--dim);letter-spacing:.08em;margin-left:10px;text-transform:uppercase}
+#verdict{font-size:10.5px;letter-spacing:.2em;padding:3px 9px;border-radius:2px;
+  border:1px solid var(--verd);color:var(--verd);white-space:nowrap}
+#verdict.bad{border-color:var(--rust);color:var(--rust)}
+#hstats{display:flex;gap:17px;font-size:11px;color:var(--dim);flex-wrap:wrap}
+#hstats em{color:var(--ink)}
+
+/* the signature: a scrubbable strip of the live model */
+#ribbonwrap{padding:0 22px 9px}
+#ribbon{display:block;width:100%;height:34px;cursor:crosshair;
+  border:1px solid var(--line);border-radius:2px;background:var(--bg2)}
+#rlabels{display:flex;justify-content:space-between;font-size:9.5px;
+  letter-spacing:.16em;color:var(--dim);margin-top:4px;text-transform:uppercase}
+
+/* ───────── layout ───────── */
+#shell{display:grid;grid-template-columns:186px 1fr;align-items:start}
+#rail{position:sticky;top:132px;padding:20px 0 20px 22px;
+  display:flex;flex-direction:column;gap:1px}
+#rail a{display:flex;gap:9px;text-decoration:none;color:var(--dim);
+  font-size:11px;padding:4px 8px 4px 0;border-left:2px solid transparent;padding-left:9px}
+#rail a i{font-style:normal;color:var(--brass);width:26px;letter-spacing:.08em}
+#rail a:hover{color:var(--ink)}
+#rail a.on{color:var(--ink);border-left-color:var(--brass)}
+#rail .rnote{font-size:10px;color:var(--dim);margin-top:14px;padding-left:9px;
+  line-height:1.55;max-width:150px}
+main{padding:20px 26px 90px;min-width:0}
+section.book{padding-top:8px;margin-bottom:46px;scroll-margin-top:140px}
+.bhead{border-bottom:1px solid var(--line);padding-bottom:9px;margin-bottom:16px;
+  display:flex;justify-content:space-between;align-items:flex-end;gap:14px;flex-wrap:wrap}
+.bhead .bk{font-size:10px;letter-spacing:.32em;color:var(--brass)}
+.bhead .bmeta{font-size:10.5px;color:var(--dim)}
+
+/* ───────── euclid blocks ───────── */
+.eu{border-left:2px solid var(--line);padding:2px 0 2px 13px;margin:9px 0;
+  max-width:82ch}
+.eu .lab{font-size:9.5px;letter-spacing:.26em;color:var(--brass);
+  text-transform:uppercase;margin-right:9px}
+.eu.pf{border-left-color:rgba(122,129,148,.35);color:var(--dim);font-size:12px}
+.eu.pf .lab{color:var(--dim)}
+.qed{color:var(--verd)}
+.badge{font-size:9.5px;letter-spacing:.14em;border:1px solid var(--verd);
+  color:var(--verd);border-radius:2px;padding:1px 6px;margin-left:8px;white-space:nowrap}
+.badge.bad{border-color:var(--rust);color:var(--rust)}
+.badge.wait{border-color:var(--dim);color:var(--dim)}
+
+/* ───────── panels & controls ───────── */
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:1fr 1fr}
+.g3{grid-template-columns:repeat(3,1fr)}
+.card{border:1px solid var(--line);border-radius:2px;background:var(--panel);
+  padding:11px 13px;min-width:0}
+.card h4{font-size:9.5px;letter-spacing:.26em;text-transform:uppercase;
+  color:var(--brass);font-weight:normal;margin-bottom:8px;
+  display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.card h4 span{letter-spacing:.04em;color:var(--dim);text-transform:none;font-size:10px}
+.ctl{display:flex;gap:11px;align-items:center;flex-wrap:wrap;margin:10px 0}
+.ctl label{font-size:10px;letter-spacing:.16em;color:var(--dim);text-transform:uppercase}
+button{background:none;border:1px solid var(--line);border-radius:2px;
+  color:var(--brass);font-size:10px;letter-spacing:.14em;text-transform:uppercase;
+  padding:5px 11px;cursor:pointer}
+button:hover{border-color:var(--brass)}
+button.primary{background:var(--brass);border-color:var(--brass);color:var(--bg)}
+button:disabled{opacity:.4;cursor:default}
+button.tog{color:var(--dim)} button.tog.on{color:var(--brass);border-color:var(--brass)}
+input[type=range]{-webkit-appearance:none;appearance:none;height:2px;width:150px;
+  background:linear-gradient(90deg,var(--dim),var(--brass));outline:none}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:12px;height:12px;
+  border-radius:50%;background:var(--brass);border:2px solid var(--bg);cursor:pointer}
+input[type=range]::-moz-range-thumb{width:11px;height:11px;border-radius:50%;
+  background:var(--brass);border:2px solid var(--bg);cursor:pointer}
+input[type=text],input[type=number],textarea,select{background:var(--bg2);
+  border:1px solid var(--line);border-radius:2px;padding:5px 8px}
+textarea{width:100%;resize:vertical;line-height:1.55}
+.num{color:var(--brass);min-width:44px;display:inline-block}
+
+/* ───────── register lens ───────── */
+.lens{display:flex;flex-wrap:wrap;gap:5px 7px}
+.reg{display:flex;flex-direction:column;align-items:center;gap:1px}
+.reg b{color:var(--ink);font-size:12px;height:14px}
+.reg i{font-style:normal;font-size:10px;letter-spacing:.07em;color:var(--dim)}
+.reg i s{text-decoration:none;color:var(--brass)}
+.reg u{text-decoration:none;font-size:9px;height:11px;color:var(--verd)}
+.reg.bad b,.reg.bad i,.reg.bad i s,.reg.bad u{color:var(--rust)}
+#codextbl{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:3px}
+#codextbl button{display:flex;gap:7px;align-items:center;font-size:10.5px;
+  letter-spacing:0;text-transform:none;color:var(--dim);border-color:transparent;padding:2px 4px}
+#codextbl button b{color:var(--ink);width:10px;text-align:center}
+#codextbl button:hover{border-color:var(--line);color:var(--ink)}
+
+/* ───────── bars / tables ───────── */
+.bars{display:flex;flex-direction:column;gap:3px;margin-top:6px}
+.bar{display:grid;grid-template-columns:74px 1fr 52px;gap:8px;align-items:center;
+  font-size:10.5px;color:var(--dim)}
+.bar .tr{height:9px;background:rgba(122,129,148,.14);border-radius:1px;position:relative}
+.bar .fl{position:absolute;inset:0 auto 0 0;background:var(--brass);border-radius:1px}
+.bar .fl.b{background:var(--cool)}
+.bar .vv{text-align:right;color:var(--ink)}
+table{border-collapse:collapse;width:100%;font-size:11px}
+th{font-weight:normal;font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--dim);text-align:left;padding:4px 8px 4px 0;border-bottom:1px solid var(--line)}
+td{padding:3px 8px 3px 0;border-bottom:1px dotted rgba(122,129,148,.18);vertical-align:top}
+td.n{color:var(--brass);text-align:right;padding-right:14px}
+.hot{color:var(--rust)}
+pre{font-size:10.5px;line-height:1.5;color:var(--dim);white-space:pre-wrap;
+  word-break:break-word;overflow-x:auto}
+
+/* ───────── adder ───────── */
+#zrows{display:grid;grid-template-columns:52px repeat(9,1fr);gap:3px;margin-top:4px}
+.zc{border:1px solid var(--line);border-radius:2px;padding:5px 2px;text-align:center;
+  background:var(--bg2)}
+.zc.on{border-color:var(--brass);background:rgba(200,162,75,.13)}
+.zc.two{border-color:var(--rust);background:rgba(200,90,75,.16)}
+.zc .dg{font-size:15px;color:var(--ink)}
+.zc .fi{font-size:8.5px;color:var(--dim);letter-spacing:.04em}
+.zlab{font-size:10px;color:var(--dim);text-align:right;padding-right:6px;align-self:center;
+  letter-spacing:.12em;text-transform:uppercase}
+#ztrace{max-height:150px;overflow-y:auto;margin-top:9px}
+
+/* ───────── inference ───────── */
+#feed{border:1px solid var(--line);border-radius:2px;background:var(--bg2);
+  padding:13px 15px;min-height:120px;max-height:340px;overflow-y:auto}
+.turn{margin-bottom:15px}
+.tlabel{font-size:9.5px;letter-spacing:.24em;color:var(--brass)}
+.turn.rx .tlabel{color:var(--dim)}
+.decoded{font:italic 16px/1.45 var(--serif);margin:4px 0 6px;color:var(--ink)}
+#tracetbl{max-height:220px;overflow-y:auto;margin-top:9px}
+
+/* ───────── fabric ───────── */
+#mesh,#atlas{width:100%;height:auto;display:block}
+#wordcv{width:100%;height:290px;display:block;border:1px solid var(--line);
+  border-radius:2px;background:var(--bg2)}
+.node{cursor:pointer}
+.legend{display:flex;gap:16px;font-size:10px;color:var(--dim);margin-top:8px;flex-wrap:wrap}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:1px;margin-right:5px;
+  vertical-align:-1px}
+
+/* ───────── identities ───────── */
+.ids{columns:2;column-gap:16px}
+.idl{break-inside:avoid;border:1px solid var(--line);border-radius:2px;
+  padding:8px 10px;margin-bottom:10px;background:var(--panel)}
+.idl .nm{font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);
+  display:flex;justify-content:space-between;gap:8px;align-items:baseline;margin-bottom:5px}
+.idl .fm{font-size:12.5px;color:var(--ink);line-height:1.7}
+.idl .rg{font-size:10px;color:var(--dim);margin-top:4px}
+sub,sup{font-size:.72em}
+
+/* ───────── status bar ───────── */
+#status{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--bg);
+  border-top:1px solid var(--line);padding:7px 22px;display:flex;gap:20px;
+  font-size:10.5px;color:var(--dim);flex-wrap:wrap;align-items:center}
+#status em{color:var(--ink)}
+#status .k{letter-spacing:.2em;text-transform:uppercase;font-size:9.5px;color:var(--brass)}
+
+@media(max-width:940px){
+  #shell{grid-template-columns:1fr}
+  #rail{position:static;flex-direction:row;flex-wrap:wrap;padding:12px 22px 0}
+  #rail a{border-left:none;border-bottom:2px solid transparent;padding:3px 0}
+  #rail a.on{border-left:none;border-bottom-color:var(--brass)}
+  #rail .rnote{display:none}
+  .g2,.g3{grid-template-columns:1fr}
+  .ids{columns:1}
+  #zrows{grid-template-columns:44px repeat(9,1fr)}
+}
+</style>
+</head>
+<body>
+<div id="top">
+  <div id="brow">
+    <div>
+      <div class="eyebrow">0000110 0010001 0010010 0010101 0000001 0000010
+        <b>deterministic · integer-only · one file</b></div>
+      <h1>FIBLAB — the bitstream <span style="color:var(--brass)">is</span> the model</h1>
+    </div>
+    <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap">
+      <span id="verdict" class="wait">BOOTING</span>
+      <div id="hstats"></div>
+    </div>
+  </div>
+  <div id="ribbonwrap">
+    <canvas id="ribbon" aria-label="live map of the compiled bitstream"></canvas>
+    <div id="rlabels">
+      <span id="rl3">dividers drawn to scale · click to inspect that offset</span>
+      <span id="rcrc">crc —</span>
+    </div>
+  </div>
+</div>
+
+<div id="shell">
+<nav id="rail">
+  <a href="#b1"><i>I</i>Register</a>
+  <a href="#b2"><i>II</i>Adder</a>
+  <a href="#b3"><i>III</i>Bitstream</a>
+  <a href="#b4"><i>IV</i>Inference</a>
+  <a href="#b5"><i>V</i>Fabric</a>
+  <a href="#b6"><i>VI</i>Identities</a>
+  <a href="#b7"><i>VII</i>Colophon</a>
+  <div class="rnote">Every claim on this page is re-checked in your browser at load.
+    A failed check turns the verdict red and stays red.</div>
+</nav>
+
+<main>
+
+<!-- ═══════════════ BOOK I ═══════════════ -->
+<section class="book" id="b1">
+  <div class="bhead">
+    <div><div class="bk">BOOK I</div><h2>The register</h2></div>
+    <div class="bmeta">seven bits · no adjacent ones · thirty-four words</div>
+  </div>
+
+  <div class="eu"><span class="lab">Def 1</span>The <b>alphabet</b> Σ is the 34 glyphs
+    <em>· A…Z . , ? ! ' - ␄</em>, indexed 0…33. ␄ = 33 ends a run.</div>
+  <div class="eu"><span class="lab">Def 2</span>A <b>register</b> is w ∈ {0,1}<sup>7</sup>.
+    Positions run k = 8…2 left to right and carry weight F<sub>k</sub>;
+    F<sub>2</sub>…F<sub>8</sub> = 1 2 3 5 8 13 21. <b>VAL</b>(w) = Σ w<sub>k</sub>F<sub>k</sub>.</div>
+  <div class="eu"><span class="lab">Def 3</span><b>ACT</b>(w) counts set bits.
+    <b>GAPS</b>(w) lists differences of consecutive set positions.
+    <b>L</b>, <b>T</b> count zeros before the first and after the last set bit.</div>
+  <div class="eu"><span class="lab">Post I</span>|w| = 7.</div>
+  <div class="eu"><span class="lab">Post II</span>The substring 11 does not occur in w.</div>
+
+  <div class="eu"><span class="lab">Prop 1</span>VAL is a bijection from canonical registers onto
+    {0…33}, and the count of canonical registers is F<sub>9</sub> = 34.
+    <span class="badge wait" id="p1a">—</span></div>
+  <div class="eu pf"><span class="lab">Proof</span>Let W(n) be the canonical words of length n.
+    A canonical word starts 0 or 10, so W(n) = 0·W(n−1) ∪ 10·W(n−2), disjoint;
+    |W(0)| = 1, |W(1)| = 2, hence |W(n)| = F<sub>n+2</sub> and |W(7)| = 34.
+    Greedy descent gives existence, Zeckendorf uniqueness gives injectivity; a bijection between
+    two sets of size 34 is onto. <em>Checked here two ways:</em> greedy image and structural
+    growth are compared as sets, byte-exact. <span class="qed">Q.E.D.</span></div>
+
+  <div class="eu"><span class="lab">Prop 2</span>The census by weight is
+    #{w : ACT(w) = m} = C(8−m, m) = <em>1 7 15 10 1</em>.
+    <span class="badge wait" id="p2a">—</span></div>
+  <div class="eu"><span class="lab">Prop 3</span>If ACT(w) ≥ 1 then L + ΣGAPS + T = 6.
+    <span class="badge wait" id="p3a">—</span></div>
+  <div class="eu"><span class="lab">Prop 4</span>Registers u, v <b>seam</b> — the stream u⌢v contains 11
+    across the join — exactly when T(u) = 0 and L(v) = 0.
+    <span class="badge wait" id="p4a">—</span></div>
+  <div class="eu"><span class="lab">Porism</span>Post I and Post II are decidable in one pass, so every
+    token receives exactly one verdict: <em>OK</em>, <em>ADJ</em> (contains 11),
+    or <em>WIDTH</em> (not seven bits). There is no fourth outcome and no repair path.</div>
+
+  <h3>Codex — the read-only glyph ROM</h3>
+  <div class="grid g2">
+    <div class="card">
+      <h4>34 registers <span id="codexnote">click to append</span></h4>
+      <div id="codextbl"></div>
+    </div>
+    <div class="card">
+      <h4>Census by weight <span>C(8−m, m)</span></h4>
+      <div class="bars" id="censusbars"></div>
+      <h4 style="margin-top:14px">Seam <span>register frame vs stream frame</span></h4>
+      <div id="seamdemo"></div>
+    </div>
+  </div>
+
+  <h3>Workbench</h3>
+  <div class="card">
+    <textarea id="wb" rows="2" spellcheck="false"
+      placeholder="type text to encode — or paste 01-registers to validate"></textarea>
+    <div id="wbout" class="lens" style="margin-top:9px"></div>
+    <div id="wbnote" style="font-size:11px;color:var(--dim);margin-top:7px"></div>
+  </div>
+</section>
+
+<!-- ═══════════════ BOOK II ═══════════════ -->
+<section class="book" id="b2">
+  <div class="bhead">
+    <div><div class="bk">BOOK II</div><h2>The adder</h2></div>
+    <div class="bmeta">one rewrite machine · used by the atlas and by the model</div>
+  </div>
+
+  <div class="eu"><span class="lab">Def 4</span>A <b>superposition</b> d is a vector of non-negative
+    digit counts over shells F<sub>2</sub>, F<sub>3</sub>, …. Its <b>value</b> is Σ d<sub>i</sub>F<sub>i</sub>.
+    To add a and b, set d<sub>i</sub> = a<sub>i</sub> + b<sub>i</sub> and carry nothing.</div>
+  <div class="eu"><span class="lab">Def 5</span>Two rewrites, applied to the highest eligible shell:<br>
+    <b>SPLIT</b> 2F<sub>i</sub> → F<sub>i+1</sub> + F<sub>i−2</sub> (i ≥ 4);
+    2F<sub>3</sub> → F<sub>4</sub> + F<sub>2</sub>; 2F<sub>2</sub> → F<sub>3</sub>.<br>
+    <b>MERGE</b> F<sub>i</sub> + F<sub>i+1</sub> → F<sub>i+2</sub>.</div>
+
+  <div class="eu"><span class="lab">Prop 5</span>Every rewrite preserves the value.
+    <span class="badge wait" id="p5a">—</span></div>
+  <div class="eu pf"><span class="lab">Proof</span>Each rule is an instance of F<sub>i+1</sub> = F<sub>i</sub> + F<sub>i−1</sub>
+    read once or twice; 2F<sub>i</sub> = F<sub>i</sub> + F<sub>i−1</sub> + F<sub>i−2</sub> = F<sub>i+1</sub> + F<sub>i−2</sub>.
+    <span class="qed">Q.E.D.</span></div>
+
+  <div class="eu"><span class="lab">Prop 6</span>The rewriting halts.
+    <span class="badge wait" id="p6a">—</span></div>
+  <div class="eu pf"><span class="lab">Proof</span>Take Θ(d) = (Σ i·d<sub>i</sub>, d<sub>3</sub>) ordered
+    lexicographically in ℕ². SPLIT at i ≥ 4 changes Σ i·d<sub>i</sub> by (i+1)+(i−2)−2i = −1;
+    at i = 2 by 3−4 = −1; MERGE at i by (i+2)−(2i+1) = 1−i ≤ −1. The one neutral rule,
+    SPLIT at i = 3, leaves Σ i·d<sub>i</sub> fixed and lowers d<sub>3</sub> by 2. So Θ strictly
+    descends on a well-founded order. <span class="qed">Q.E.D.</span></div>
+
+  <div class="eu"><span class="lab">Prop 7</span>The halting state is the canonical Zeckendorf form of a + b.
+    <span class="badge wait" id="p7a">—</span></div>
+  <div class="eu pf"><span class="lab">Proof</span>Halting means no d<sub>i</sub> ≥ 2 and no adjacent pair,
+    i.e. a set of non-consecutive shells with the right value — which by Prop 1's uniqueness is
+    <em>the</em> Zeckendorf form. Prop 5 fixes the value at a + b.
+    Verified here exhaustively over every ordered pair in a bounded square.
+    <span class="qed">Q.E.D.</span></div>
+
+  <div class="eu"><span class="lab">Cor 1</span>Rewrite count is a cycle count. The adder in Book IV is
+    this machine; its steps are billed to the same budget as fetches.</div>
+
+  <div class="ctl">
+    <label for="sN">n</label><input type="range" id="sN" min="0" max="88" value="12">
+    <span class="num" id="vN">12</span>
+    <label for="sD">d</label><input type="range" id="sD" min="1" max="88" value="12">
+    <span class="num" id="vD">12</span>
+    <button id="stepBtn">Step</button>
+    <button id="runBtn" class="primary">Run to canonical</button>
+    <button id="resetBtn">Reset</button>
+  </div>
+
+  <div class="grid g2">
+    <div class="card">
+      <h4>Superposition <span id="zval">—</span></h4>
+      <div id="zrows"></div>
+      <div id="ztrace"></div>
+    </div>
+    <div class="card">
+      <h4>Class atlas <span>class(n) → class(n+d)</span></h4>
+      <svg id="atlas" viewBox="0 0 560 300" role="img" aria-label="class transition graph"></svg>
+      <div class="legend">
+        <span><i style="background:var(--brass)"></i>E — empty floor</span>
+        <span><i style="background:var(--cool)"></i>A2·r — chain at F₂</span>
+        <span><i style="background:var(--verd)"></i>A3·r — chain at F₃</span>
+      </div>
+      <h4 style="margin-top:12px">Rewrite census <span>transitions at cost s</span></h4>
+      <div class="bars" id="rwbars"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ BOOK III ═══════════════ -->
+<section class="book" id="b3">
+  <div class="bhead">
+    <div><div class="bk">BOOK III</div><h2>The bitstream</h2></div>
+    <div class="bmeta">compile · hash · poke</div>
+  </div>
+
+  <div class="eu"><span class="lab">Def 6</span>A <b>bitstream</b> B is a finite byte string laid out as
+    HDR ⌢ CODEX ⌢ T<sub>0</sub> ⌢ T<sub>1</sub> ⌢ … ⌢ T<sub>k</sub>. Tile T<sub>o</sub> holds
+    34<sup>o</sup> rows of 34 unsigned 4-bit weights, direct-mapped: the row address is the context
+    read as a base-34 numeral. No hashing, therefore no collisions.</div>
+  <div class="eu"><span class="lab">Def 7</span>The <b>model</b> M(B) is the map from context to next
+    symbol given by: probe T<sub>k</sub>, T<sub>k−1</sub>, … and take the first row whose weights are
+    not all zero; select from that row alone. Selection is argmax with ties to the lower
+    index, or a walk of the integer cumulative sum against r = xorshift32(seed) mod Σrow.</div>
+  <div class="eu"><span class="lab">Post III</span>The inference path reads B, the prompt and the seed.
+    It reads no clock, no corpus, no float, and no entropy source.</div>
+
+  <div class="eu"><span class="lab">Prop 8 · Determinism</span>For fixed (B, prompt, seed) the token
+    stream is the same on every run. <span class="badge wait" id="p8a">—</span></div>
+  <div class="eu pf"><span class="lab">Proof</span>Every operation on the path is a total function
+    ℤ<sup>n</sup> → ℤ<sup>m</sup> — table index, nibble read, integer add, compare, xorshift —
+    over a finite state initialised from (B, prompt, seed) by Post III. A composition of total
+    functions on a fixed input is a value, not a process. <em>Checked here by running twice and
+    comparing FNV-1a of the token stream.</em> <span class="qed">Q.E.D.</span></div>
+
+  <div class="eu"><span class="lab">Prop 9 · Output canonicity</span>Every register the machine emits
+    satisfies Post I and Post II. <span class="badge wait" id="p9a">—</span></div>
+  <div class="eu pf"><span class="lab">Proof</span>The output port emits CODEX[s] and nothing else.
+    CODEX ⊂ canonical, checked for all 34 entries at boot; the image of a subset is a subset.
+    Nothing filters the output — the invariant is in the wiring.
+    <span class="qed">Q.E.D.</span></div>
+
+  <div class="eu"><span class="lab">Prop 10 · Identity</span>The model has no parameters outside B.
+    Any change to a reachable nibble is a change to M. <span class="badge wait" id="p10a">—</span></div>
+  <div class="eu pf"><span class="lab">Proof</span>By Def 7 selection depends on the probed row and
+    on nothing else, so altering a weight in a reachable row alters the score vector there.
+    <em>Checked here by poking the exact nibble the last run read and re-running:</em> the CRC moves
+    and so does the stream. Retraining is therefore not an operation on a running model; it is
+    writing a different B. <span class="qed">Q.E.D.</span></div>
+
+  <div class="ctl">
+    <label for="ordSel">Order</label>
+    <select id="ordSel"><option value="2">2 — 20 KB</option><option value="3" selected>3 — 688 KB</option></select>
+    <button id="compileBtn" class="primary">Compile bitstream</button>
+    <button id="pokeBtn">Poke last-read nibble</button>
+    <button id="restoreBtn">Restore</button>
+  </div>
+
+  <div class="grid g2">
+    <div class="card">
+      <h4>Resource estimate <span>modelled, not synthesised</span></h4>
+      <table id="restbl"></table>
+    </div>
+    <div class="card">
+      <h4>Bitstream window <span id="hexaddr">—</span></h4>
+      <div class="ctl" style="margin:0 0 8px">
+        <label for="hexSel">Region</label>
+        <select id="hexSel">
+          <option value="0">HDR + CODEX</option>
+          <option value="1">T0 — unigram</option>
+          <option value="2">T1 — bigram</option>
+          <option value="3">T2 — trigram</option>
+          <option value="4">T3 — quadgram</option>
+          <option value="5" selected>last-read row</option>
+        </select>
+      </div>
+      <pre id="hexdump"></pre>
+    </div>
+  </div>
+
+  <h3>Corpus — the only input to the compiler</h3>
+  <div class="card">
+    <textarea id="corpus" rows="6" spellcheck="false"></textarea>
+    <div style="font-size:11px;color:var(--dim);margin-top:7px">
+      Edit and recompile to write a different model. The corpus is read by the compiler and
+      never by the inference path.</div>
+  </div>
+</section>
+<!-- ═══════════════ BOOK IV ═══════════════ -->
+<section class="book" id="b4">
+  <div class="bhead">
+    <div><div class="bk">BOOK IV</div><h2>Inference</h2></div>
+    <div class="bmeta">prompt in registers · answer in registers · nothing float in between</div>
+  </div>
+
+  <div class="eu"><span class="lab">Def 8</span>The <b>cycle model</b>: one cycle per nibble fetched
+    (34 per row probe), one per rewrite step in the accumulator, one per cumulative-sum compare.
+    Fetch width is a design choice; the count below is the serial figure, so divide by your lane
+    count for the pipelined one.</div>
+  <div class="eu"><span class="lab">Cor 2</span>Because the accumulator is Book II's rewrite machine,
+    switching the ALU between <em>ZECK</em> and <em>NATIVE</em> must not change a single token.
+    <span class="badge wait" id="c2a">—</span></div>
+
+  <div class="ctl">
+    <input type="text" id="prompt" value="THE MODEL IS " size="26" spellcheck="false"
+      aria-label="prompt">
+    <label for="seed">Seed</label><input type="number" id="seed" value="2026" style="width:88px">
+    <label for="ntok">Tokens</label><input type="number" id="ntok" value="140" style="width:70px">
+    <button id="modeBtn" class="tog">Argmax</button>
+    <button id="aluBtn" class="tog on">Zeck ALU</button>
+    <button id="runInf" class="primary">Run</button>
+    <button id="twiceBtn">Run twice, compare</button>
+    <span id="modenote" style="font-size:10.5px;color:var(--dim)"></span>
+  </div>
+
+  <div id="feed"></div>
+
+  <div class="grid g2" style="margin-top:14px">
+    <div class="card">
+      <h4>Per-token trace <span>what the fabric actually did</span></h4>
+      <div id="tracetbl"></div>
+    </div>
+    <div class="card">
+      <h4>Budget <span>per run</span></h4>
+      <table id="budget"></table>
+      <h4 style="margin-top:14px">Backoff level used <span>escape order</span></h4>
+      <div class="bars" id="lvlbars"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ BOOK V ═══════════════ -->
+<section class="book" id="b5">
+  <div class="bhead">
+    <div><div class="bk">BOOK V</div><h2>Fabric</h2></div>
+    <div class="bmeta">where the tiles sit · in what order they are scanned</div>
+  </div>
+
+  <div class="eu"><span class="lab">Def 9</span>A <b>mesh</b> of shells: ring s carries an n-gon of nodes,
+    each node holding an index i and its address Z(i). A <b>lane</b> joins i to i + F<sub>k</sub>
+    exactly when shell k is absent from Z(i) and its neighbours k−1, k+1 are absent too — that is,
+    when one shell can be added without leaving canonical form.</div>
+  <div class="eu"><span class="lab">Def 10</span>A <b>confluence</b> is a node in the top decile by
+    distinct outgoing lanes. Routing prefers confluences: a lane taken there is a pure shell
+    insertion, so it costs zero rewrites — the address changes without the adder running.</div>
+  <div class="eu"><span class="lab">Def 11</span>The scan order of tile rows is the <b>Fibonacci word</b>
+    S<sub>n</sub> = S<sub>n−1</sub>⌢S<sub>n−2</sub>, S<sub>1</sub> = 1, S<sub>2</sub> = 0, drawn as a
+    turtle path: advance one unit, and on a 0 turn left or right by parity of position.</div>
+  <div class="eu"><span class="lab">Remark</span>The path below is coloured by what is actually in your
+    compiled bitstream: lit where the tile row carries weight, dim where it is still zero. Most of a
+    trained model is empty. That is what an untrained region looks like.</div>
+
+  <div class="grid g2">
+    <div class="card">
+      <h4>Mesh <span id="meshnote">click a node</span></h4>
+      <div class="ctl" style="margin:0 0 6px">
+        <label for="ngon">n-gon</label><input type="range" id="ngon" min="3" max="9" value="5">
+        <span class="num" id="vNgon">5</span>
+        <label for="shells">Shells</label><input type="range" id="shells" min="2" max="6" value="4">
+        <span class="num" id="vShells">4</span>
+      </div>
+      <svg id="mesh" viewBox="0 0 520 520" role="img" aria-label="shell mesh with Fibonacci lanes"></svg>
+      <div id="nodeinfo" style="font-size:11px;color:var(--dim);margin-top:6px;min-height:34px"></div>
+    </div>
+    <div class="card">
+      <h4>Fibonacci-word scan <span id="wordnote">—</span></h4>
+      <div class="ctl" style="margin:0 0 6px">
+        <label for="wordN">S<sub>n</sub></label>
+        <input type="range" id="wordN" min="8" max="23" value="19">
+        <span class="num" id="vWordN">19</span>
+        <button id="wordRedraw">Redraw</button>
+      </div>
+      <canvas id="wordcv"></canvas>
+      <div class="legend">
+        <span><i style="background:var(--brass)"></i>row carries weight</span>
+        <span><i style="background:#2a3040"></i>row is zero</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ BOOK VI ═══════════════ -->
+<section class="book" id="b6">
+  <div class="bhead">
+    <div><div class="bk">BOOK VI</div><h2>Identities</h2></div>
+    <div class="bmeta">Koshy × Knuth · verified in ℤ with BigInt · <span id="idcount">—</span></div>
+  </div>
+
+  <div class="eu"><span class="lab">Remark</span>An identity is a circuit you did not have to build.
+    F<sub>2n</sub> = F<sub>n</sub>L<sub>n</sub> replaces a loop with one multiply; the circle product
+    replaces multiplication with index addition. Every line below is asserted numerically over the
+    range shown, in exact integers — φ, ψ and √5 stay symbolic in ℤ[φ] and are never floated.</div>
+
+  <div class="ids" id="idlist"></div>
+
+  <div class="eu"><span class="lab">Close</span><b>Conservation.</b> Every (−1)<sup>n</sup> above is
+    det Q<sup>n</sup> compounding; L<sub>n</sub>² − 5F<sub>n</sub>² = 4(−1)<sup>n</sup> is its scalar
+    shadow. <b>Descent.</b> Products fall to index sums, sums telescope to endpoints.
+    <b>Two-seed pinning.</b> Both sides satisfy x<sub>k+2</sub> = x<sub>k+1</sub> + x<sub>k</sub> in
+    every free index; agreement at two seeds pins the whole rail — which is why an assertion over a
+    finite window is a proof and not a sample.</div>
+</section>
+
+<!-- ═══════════════ BOOK VII ═══════════════ -->
+<section class="book" id="b7">
+  <div class="bhead">
+    <div><div class="bk">BOOK VII</div><h2>Colophon</h2></div>
+    <div class="bmeta">what came from where</div>
+  </div>
+  <div class="grid g2">
+    <div class="card">
+      <h4>Provenance</h4>
+      <table>
+        <tr><td>Book I</td><td class="n">←</td><td>fibbinary-register-link-gv · frontloaded</td></tr>
+        <tr><td>Book II</td><td class="n">←</td><td>zeck_state_atlas</td></tr>
+        <tr><td>Book III–IV</td><td class="n">←</td><td>register link, rebuilt on a local bitstream
+          instead of a remote endpoint</td></tr>
+        <tr><td>Book V</td><td class="n">←</td><td>ZeckendorfMesh · fibonacci-word-fractal</td></tr>
+        <tr><td>Book VI</td><td class="n">←</td><td>koshy_knuth_sheet</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h4>What changed in the merge</h4>
+      <table>
+        <tr><td>Link</td><td>The terminal no longer calls a remote model. It runs the compiled
+          bitstream in this page, so the determinism claim is testable rather than asserted.</td></tr>
+        <tr><td>Adder</td><td>The atlas rewrite machine became the model's accumulator. One adder
+          serves both, and the ALU toggle proves they agree.</td></tr>
+        <tr><td>Fractal</td><td>The Fibonacci word became the tile scan order, coloured by real
+          occupancy of the compiled tile.</td></tr>
+        <tr><td>Sheet</td><td>Identities are asserted at load in BigInt rather than typeset. The
+          badge counts what passed.</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="eu" style="margin-top:16px"><span class="lab">Limits</span>The cycle and BRAM figures are a
+    model, not a synthesis report — no placement, no timing closure, no I/O. The language model is a
+    direct-mapped n-gram over 34 glyphs: it is honest about being small, and it is the smallest thing
+    that makes the identity claim testable. Nothing here is a claim about transformer inference.</div>
+  <div class="eu"><span class="lab">Finis</span>Which was to be demonstrated.</div>
+</section>
+
+</main>
+</div>
+
+<div id="status">
+  <span class="k">Model</span><span id="stModel">—</span>
+  <span class="k">Bits</span><span id="stBits">—</span>
+  <span class="k">Cycles/token</span><span id="stCyc">—</span>
+  <span class="k">Rewrites</span><span id="stRw">—</span>
+  <span class="k">Asserted</span><span id="stAss">—</span>
+  <span class="k">Float ops</span><span id="stFloat"><em>0</em></span>
+</div>
+<script>
+(() => {
+"use strict";
+const $ = id => document.getElementById(id);
+const el = (t,c) => { const e = document.createElement(t); if (c) e.className = c; return e; };
+
+/* ══════════ BOOK I — register ══════════ */
+const FV = [21,13,8,5,3,2,1];                    // F8 … F2, max left
+const GLYPHS = " ABCDEFGHIJKLMNOPQRSTUVWXYZ.,?!'-\u2404";
+const A = 34, EOT = 33;
+const enc = v => { let b = ""; for (const f of FV) { if (f <= v) { b += "1"; v -= f; } else b += "0"; } return b; };
+const CODEX = Array.from({length:A}, (_,i) => enc(i));
+const CODE = {}, CHAR = {};
+CODEX.forEach((w,i) => { CODE[GLYPHS[i]] = w; CHAR[w] = GLYPHS[i]; });
+const ordinal = ch => { const i = GLYPHS.indexOf(ch); return i < 0 ? 0 : i; };
+
+/* GEN II — structural growth: W(n) = 0·W(n−1) ∪ 10·W(n−2) */
+const Wg = n => n === 0 ? [""] : n === 1 ? ["0","1"]
+  : [...Wg(n-1).map(s => "0"+s), ...Wg(n-2).map(s => "10"+s)];
+
+const analyze = tok => {
+  const ks = []; for (let i = 0; i < 7; i++) if (tok[i] === "1") ks.push(8-i);
+  const ACT = ks.length, gaps = [];
+  for (let i = 1; i < ks.length; i++) gaps.push(ks[i-1] - ks[i]);
+  const L = ACT ? 8 - ks[0] : 7, T = ACT ? ks[ks.length-1] - 2 : 7;
+  const p3 = ACT === 0 ? L === 7 : L + gaps.reduce((a,b)=>a+b,0) + T === 6;
+  return { ACT, gaps, L, T, p3, ks };
+};
+const check = tok => {
+  if (!/^[01]{7}$/.test(tok)) return { ch:"?", ok:false, kind:"WIDTH" };
+  if (tok.includes("11"))     return { ch:"?", ok:false, kind:"ADJ" };
+  const v = [...tok].reduce((a,c,i) => a + (c === "1") * FV[i], 0);
+  return { ch: GLYPHS[v], ok:true, v };
+};
+const tokenize = s => s.replace(/[`*_#>]/g," ").trim().split(/\s+/).filter(Boolean);
+const isRaw = s => /^[01\s`]*$/.test(s) && /[01]{7}/.test(s);
+const encodeText = t => {
+  const out = [], dropped = [];
+  for (const raw of t.toUpperCase()) {
+    const ch = (raw === "\n" || raw === "\t") ? " " : raw;
+    if (ch in CODE) out.push(CODE[ch]); else dropped.push(raw);
+  }
+  return { tokens: out, dropped };
+};
+
+/* ══════════ BOOK II — rewrite adder ══════════ */
+const LO = 2, HI = 27;                            // every shift stays under 32
+const F = [0,1,1]; while (F.length <= HI+4) F.push(F[F.length-1] + F[F.length-2]);
+const zmask = n => { let m = 0, k = HI; while (n > 0) { while (F[k] > n) k--; m |= (1<<k); n -= F[k]; k--; } return m; };
+const zval  = m => { let v = 0; for (let i = LO; i <= HI+3; i++) if ((m>>>i)&1) v += F[i]; return v; };
+const zbits = m => { const s = []; for (let i = HI+3; i >= LO; i--) if ((m>>>i)&1) s.push(i); return s; };
+
+const superpose = (a,b) => {
+  const d = new Array(HI+5).fill(0), ma = zmask(a), mb = zmask(b);
+  for (let i = LO; i <= HI; i++) d[i] = ((ma>>>i)&1) + ((mb>>>i)&1);
+  return d;
+};
+/* one rewrite at the highest eligible shell; null when canonical */
+const stepOnce = d => {
+  for (let i = HI+1; i >= LO; i--) {
+    if (d[i] >= 2) {
+      d[i] -= 2; d[i+1] += 1;
+      if (i >= 4) { d[i-2] += 1; return { t:"split", i }; }
+      if (i === 3) { d[2] += 1; return { t:"split", i, floor:true }; }
+      return { t:"split", i, floor:true };
+    }
+    if (d[i] >= 1 && d[i+1] >= 1) { d[i] -= 1; d[i+1] -= 1; d[i+2] += 1; return { t:"merge", i }; }
+  }
+  return null;
+};
+function zeckAdd(a,b) {
+  const d = superpose(a,b);
+  let steps = 0, splits = 0, merges = 0, guard = 100000;
+  for (;;) {
+    const e = stepOnce(d); if (!e) break;
+    steps++; e.t === "split" ? splits++ : merges++;
+    if (--guard <= 0) throw new Error("no termination");
+  }
+  let m = 0;
+  for (let i = LO; i <= HI+3; i++) { if (d[i] > 1) throw new Error("digit > 1"); if (d[i]) m |= (1<<i); }
+  return { mask:m, val:zval(m), steps, splits, merges };
+}
+
+/* class of a state: E, A2·r, A3·r  (floor mechanics, width 9, 0…88) */
+function classOf(n) {
+  const m = zmask(n), has = i => (m>>>i)&1;
+  if (!has(2) && !has(3)) return "E";
+  const base = has(2) ? 2 : 3;
+  let r = 1, i = base;
+  while (has(i+2)) { r++; i += 2; }
+  return (base === 2 ? "A2·" : "A3·") + r;
+}
+const CLASSES = ["E","A2·1","A2·2","A2·3","A2·4","A2·5","A3·1","A3·2","A3·3","A3·4"];
+
+/* ══════════ BOOK III — bitstream ══════════ */
+const HDR = 32, OFF_CODEX = HDR, OFF_T0 = OFF_CODEX + A;
+const OFF = [OFF_T0, OFF_T0 + 17, OFF_T0 + 17 + ((A*A)>>1),
+             OFF_T0 + 17 + ((A*A)>>1) + ((A*A*A)>>1)];
+const bsLen = order => OFF[order] + ((Math.pow(A,order)*A) >> 1);
+const packNib = (bs,base,i,v) => { const p = base + (i>>1);
+  if (i & 1) bs[p] = (bs[p] & 0xF0) | (v & 15); else bs[p] = (bs[p] & 0x0F) | ((v & 15) << 4); };
+const readNib = (bs,base,i) => { const p = base + (i>>1); return (i & 1) ? (bs[p] & 15) : (bs[p] >> 4); };
+
+function compile(corpus, order) {
+  const bs = new Uint8Array(bsLen(order));
+  "FIBLAB".split("").forEach((c,i) => bs[i] = c.charCodeAt(0));
+  bs[6] = 1; bs[7] = order; bs[8] = A; bs[9] = 7; bs[10] = EOT;
+  for (let i = 0; i < A; i++) bs[OFF_CODEX + i] = parseInt(CODEX[i], 2);
+  const seq = [...corpus.toUpperCase()].map(c => ordinal((c === "\n" || c === "\t") ? " " : c));
+  for (let o = 0; o <= order; o++) {
+    const rows = Math.pow(A,o), t = new Int32Array(rows * A);
+    const ctx = new Array(o).fill(0);
+    for (const s of seq) {
+      let r = 0; for (const c of ctx) r = r * A + c;
+      t[r*A + s]++;
+      if (o) { ctx.shift(); ctx.push(s); }
+    }
+    for (let r = 0; r < rows; r++) {
+      let mx = 0; for (let s = 0; s < A; s++) if (t[r*A+s] > mx) mx = t[r*A+s];
+      if (!mx) continue;
+      for (let s = 0; s < A; s++) { const c = t[r*A+s];
+        packNib(bs, OFF[o], r*A + s, c ? Math.max(1, Math.min(15, Math.ceil(15*c/mx))) : 0); }
+    }
+  }
+  return bs;
+}
+
+const xorshift = s => () => { s ^= s<<13; s >>>= 0; s ^= s>>>17; s ^= s<<5; s >>>= 0; return s; };
+
+/* reads B, prompt, seed. Nothing else. */
+function infer(bs, promptIds, seed, maxTok, mode, useZeck) {
+  const order = bs[7];
+  const rng = xorshift((seed >>> 0) || 1);
+  const ctx = promptIds.slice(), out = [], trace = [];
+  let cycles = 0, rewrites = 0, probes = 0, lastRead = null;
+  const add = (x,y) => { if (!useZeck) return x + y;
+    const r = zeckAdd(x,y); rewrites += r.steps; cycles += r.steps; return r.val; };
+  for (let t = 0; t < maxTok; t++) {
+    let lvl = -1, row = null, tot = 0, addr = 0;
+    for (let o = order; o >= 0; o--) {
+      const tail = ctx.slice(ctx.length - o); while (tail.length < o) tail.unshift(0);
+      let r = 0; for (const c of tail) r = r * A + c;
+      const v = new Array(A);
+      for (let s = 0; s < A; s++) v[s] = readNib(bs, OFF[o], r*A + s);
+      cycles += A; probes++;
+      let s0 = 0; for (let s = 0; s < A; s++) s0 = add(s0, v[s]);
+      if (s0 > 0) { lvl = o; row = v; tot = s0; addr = r; break; }
+    }
+    if (lvl < 0) break;
+    let pick = 0;
+    if (mode === "argmax") { let best = -1; for (let s = 0; s < A; s++) if (row[s] > best) { best = row[s]; pick = s; } }
+    else { let x = rng() % tot; for (let s = 0; s < A; s++) { x -= row[s]; if (x < 0) { pick = s; break; } } }
+    cycles += A;
+    lastRead = { lvl, addr, pick, nibIndex: addr*A + pick, base: OFF[lvl],
+      rowByte: OFF[lvl] + ((addr*A) >> 1) };
+    trace.push({ t, lvl, addr, tot, pick, w: row[pick] });
+    out.push(pick);
+    if (pick === EOT) break;
+    ctx.push(pick);
+  }
+  return { out, cycles, rewrites, probes, trace, lastRead };
+}
+
+const fnv = arr => { let h = 0x811c9dc5>>>0;
+  for (const b of arr) { h ^= b & 255; h = Math.imul(h, 0x01000193) >>> 0; } return h>>>0; };
+const crc32 = (() => { const T = new Uint32Array(256);
+  for (let i = 0; i < 256; i++) { let c = i; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c>>>1) : c>>>1; T[i] = c>>>0; }
+  return u8 => { let c = 0xFFFFFFFF; for (let i = 0; i < u8.length; i++) c = T[(c ^ u8[i]) & 255] ^ (c>>>8); return (c ^ 0xFFFFFFFF)>>>0; };
+})();
+const hex32 = n => n.toString(16).padStart(8,"0");
+
+/* ══════════ BOOK VI — identities, exact in ℤ ══════════ */
+const IDS = (() => {
+  const FB = [0n,1n]; for (let i = 2; i <= 90; i++) FB.push(FB[i-1] + FB[i-2]);
+  const LB = [2n,1n]; for (let i = 2; i <= 90; i++) LB.push(LB[i-1] + LB[i-2]);
+  const f = n => n >= 0 ? FB[n] : (n % 2 === 0 ? -FB[-n] : FB[-n]);
+  const l = n => n >= 0 ? LB[n] : (n % 2 === 0 ? LB[-n] : -LB[-n]);
+  const sg = n => (n % 2 === 0 ? 1n : -1n);
+  const gcd = (a,b) => b ? gcd(b, a % b) : a;
+  const zm = (x,y) => [x[0]*y[0] + x[1]*y[1], x[0]*y[1] + x[1]*y[0] + x[1]*y[1]];
+  const zp = (x,n) => { let r = [1n,0n]; for (let i = 0; i < n; i++) r = zm(r,x); return r; };
+  const mm = (P,Q2) => [[P[0][0]*Q2[0][0]+P[0][1]*Q2[1][0], P[0][0]*Q2[0][1]+P[0][1]*Q2[1][1]],
+                        [P[1][0]*Q2[0][0]+P[1][1]*Q2[1][0], P[1][0]*Q2[0][1]+P[1][1]*Q2[1][1]]];
+  const mp = (P,n) => { let R = [[1n,0n],[0n,1n]]; for (let i = 0; i < n; i++) R = mm(R,P); return R; };
+  const Qm = [[1n,1n],[1n,0n]];
+  const zset = n => { const S = []; let k = FB.length-1, r = BigInt(n);
+    while (r > 0n) { while (FB[k] > r) k--; S.push(k); r -= FB[k]; k--; } return S; };
+  const circ = (a,b) => { let s = 0n; for (const i of zset(a)) for (const j of zset(b)) s += FB[i+j]; return Number(s); };
+  const all = (lo,hi,p) => { for (let n = lo; n <= hi; n++) if (!p(n)) return false; return true; };
+  const C = (n,k) => { let r = 1n; for (let i = 0; i < k; i++) r = r * BigInt(n-i) / BigInt(i+1); return r; };
+  const G = [];
+  const P = (grp,nm,fm,rg,fn) => G.push({ grp, nm, fm, rg, fn });
+
+  P("Rails","recurrence","F<sub>k+2</sub> = F<sub>k+1</sub> + F<sub>k</sub> &nbsp; L<sub>k+2</sub> = L<sub>k+1</sub> + L<sub>k</sub>","k ≤ 80",
+    () => all(0,80,k => f(k+2) === f(k+1)+f(k) && l(k+2) === l(k+1)+l(k)));
+  P("Rails","Q-matrix","Q<sup>n</sup> = [[F<sub>n+1</sub>, F<sub>n</sub>],[F<sub>n</sub>, F<sub>n−1</sub>]]","n ≤ 60",
+    () => all(1,60,n => { const M = mp(Qm,n); return M[0][0]===f(n+1)&&M[0][1]===f(n)&&M[1][0]===f(n)&&M[1][1]===f(n-1); }));
+  P("Rails","trace &amp; determinant","tr Q<sup>n</sup> = L<sub>n</sub> &nbsp; det Q<sup>n</sup> = (−1)<sup>n</sup>","n ≤ 60",
+    () => all(1,60,n => { const M = mp(Qm,n); return M[0][0]+M[1][1]===l(n) && M[0][0]*M[1][1]-M[0][1]*M[1][0]===sg(n); }));
+  P("Rails","addition","F<sub>m+n</sub> = F<sub>m</sub>F<sub>n+1</sub> + F<sub>m−1</sub>F<sub>n</sub>","m,n ≤ 40",
+    () => all(1,40,m => all(1,40,n => f(m+n) === f(m)*f(n+1)+f(m-1)*f(n))));
+  P("Rails","ℤ[φ] pins","φ<sup>n</sup> = F<sub>n−1</sub> + F<sub>n</sub>φ &nbsp; ψ<sup>n</sup> = F<sub>n+1</sub> − F<sub>n</sub>φ","n ≤ 60",
+    () => all(1,60,n => { const a = zp([0n,1n],n), b = zp([1n,-1n],n);
+      return a[0]===f(n-1)&&a[1]===f(n)&&b[0]===f(n+1)&&b[1]===-f(n); }));
+  P("Rails","negative index","F<sub>−n</sub> = (−1)<sup>n+1</sup>F<sub>n</sub> &nbsp; L<sub>−n</sub> = (−1)<sup>n</sup>L<sub>n</sub>","n ≤ 60",
+    () => all(1,60,n => f(-n) === sg(n+1)*f(n) && l(-n) === sg(n)*l(n)));
+  P("Rails","divisibility","gcd(F<sub>m</sub>,F<sub>n</sub>) = F<sub>gcd(m,n)</sub> &nbsp; m | n ⟺ F<sub>m</sub> | F<sub>n</sub>","m,n ≤ 30",
+    () => all(1,30,m => all(1,30,n => gcd(f(m),f(n)) === f(Number(gcd(BigInt(m),BigInt(n))))))
+       && all(3,24,m => all(3,24,n => ((n % m === 0) === (f(n) % f(m) === 0n)))));
+
+  P("Determinants","Vajda","F<sub>n+i</sub>F<sub>n+j</sub> − F<sub>n</sub>F<sub>n+i+j</sub> = (−1)<sup>n</sup>F<sub>i</sub>F<sub>j</sub>","n ≤ 30, i,j ≤ 12",
+    () => all(1,30,n => all(0,12,i => all(0,12,j => f(n+i)*f(n+j)-f(n)*f(n+i+j) === sg(n)*f(i)*f(j)))));
+  P("Determinants","Catalan","F<sub>n</sub>² − F<sub>n+r</sub>F<sub>n−r</sub> = (−1)<sup>n−r</sup>F<sub>r</sub>²","n ≤ 40, r ≤ 2",
+    () => all(2,40,n => all(0,2,r => f(n)**2n - f(n+r)*f(n-r) === sg(n-r)*f(r)**2n)));
+  P("Determinants","Cassini","F<sub>n+1</sub>F<sub>n−1</sub> − F<sub>n</sub>² = (−1)<sup>n</sup>","n ≤ 60",
+    () => all(1,60,n => f(n+1)*f(n-1) - f(n)**2n === sg(n)));
+  P("Determinants","d'Ocagne","F<sub>m</sub>F<sub>n+1</sub> − F<sub>m+1</sub>F<sub>n</sub> = (−1)<sup>n</sup>F<sub>m−n</sub>","m,n ≤ 40",
+    () => all(1,40,m => all(1,40,n => f(m)*f(n+1)-f(m+1)*f(n) === sg(n)*f(m-n))));
+  P("Determinants","Lucas–Cassini","L<sub>n</sub>² − L<sub>n+1</sub>L<sub>n−1</sub> = 5(−1)<sup>n</sup>","n ≤ 60",
+    () => all(1,60,n => l(n)**2n - l(n+1)*l(n-1) === 5n*sg(n)));
+  P("Determinants","Gelin–Cesàro","F<sub>n−2</sub>F<sub>n−1</sub>F<sub>n+1</sub>F<sub>n+2</sub> = F<sub>n</sub><sup>4</sup> − 1","n ≤ 40",
+    () => all(2,40,n => f(n-2)*f(n-1)*f(n+1)*f(n+2) === f(n)**4n - 1n));
+
+  P("Product to sum","5F<sub>m</sub>F<sub>n</sub>","5F<sub>m</sub>F<sub>n</sub> = L<sub>m+n</sub> − (−1)<sup>n</sup>L<sub>m−n</sub>","m,n ≤ 40",
+    () => all(1,40,m => all(1,40,n => 5n*f(m)*f(n) === l(m+n)-sg(n)*l(m-n))));
+  P("Product to sum","L<sub>m</sub>L<sub>n</sub>","L<sub>m</sub>L<sub>n</sub> = L<sub>m+n</sub> + (−1)<sup>n</sup>L<sub>m−n</sub>","m,n ≤ 40",
+    () => all(1,40,m => all(1,40,n => l(m)*l(n) === l(m+n)+sg(n)*l(m-n))));
+  P("Product to sum","mixed","F<sub>m</sub>L<sub>n</sub> = F<sub>m+n</sub> + (−1)<sup>n</sup>F<sub>m−n</sub> &nbsp; L<sub>m</sub>F<sub>n</sub> = F<sub>m+n</sub> − (−1)<sup>n</sup>F<sub>m−n</sub>","m,n ≤ 40",
+    () => all(1,40,m => all(1,40,n => f(m)*l(n) === f(m+n)+sg(n)*f(m-n) && l(m)*f(n) === f(m+n)-sg(n)*f(m-n))));
+  P("Product to sum","inverse pair","2F<sub>m+n</sub> = F<sub>m</sub>L<sub>n</sub> + L<sub>m</sub>F<sub>n</sub> &nbsp; 2L<sub>m+n</sub> = L<sub>m</sub>L<sub>n</sub> + 5F<sub>m</sub>F<sub>n</sub>","m,n ≤ 40",
+    () => all(1,40,m => all(1,40,n => 2n*f(m+n) === f(m)*l(n)+l(m)*f(n) && 2n*l(m+n) === l(m)*l(n)+5n*f(m)*f(n))));
+  P("Product to sum","doubling","F<sub>2n</sub> = F<sub>n</sub>L<sub>n</sub> &nbsp; L<sub>2n</sub> = L<sub>n</sub>² − 2(−1)<sup>n</sup>","n ≤ 40",
+    () => all(0,40,n => f(2*n) === f(n)*l(n) && l(2*n) === l(n)**2n - 2n*sg(n)));
+  P("Product to sum","conservation","L<sub>n</sub>² − 5F<sub>n</sub>² = 4(−1)<sup>n</sup>","n ≤ 60",
+    () => all(0,60,n => l(n)**2n - 5n*f(n)**2n === 4n*sg(n)));
+  P("Product to sum","squares","F<sub>n</sub>² + F<sub>n+1</sub>² = F<sub>2n+1</sub> &nbsp; F<sub>n+1</sub>² − F<sub>n−1</sub>² = F<sub>2n</sub>","n ≤ 40",
+    () => all(1,40,n => f(n)**2n + f(n+1)**2n === f(2*n+1) && f(n+1)**2n - f(n-1)**2n === f(2*n)));
+
+  P("Ledger","partial sums","ΣF<sub>k</sub> = F<sub>n+2</sub> − 1 &nbsp; ΣL<sub>k</sub> = L<sub>n+2</sub> − 1","n ≤ 60",
+    () => all(1,60,n => { let a = 0n, b = 0n;
+      for (let k = 1; k <= n; k++) a += f(k);
+      for (let k = 0; k <= n; k++) b += l(k);
+      return a === f(n+2)-1n && b === l(n+2)-1n; }));
+  P("Ledger","squares &amp; weights","ΣF<sub>k</sub>² = F<sub>n</sub>F<sub>n+1</sub> &nbsp; ΣkF<sub>k</sub> = nF<sub>n+2</sub> − F<sub>n+3</sub> + 2","n ≤ 50",
+    () => all(1,50,n => { let a = 0n, b = 0n;
+      for (let k = 1; k <= n; k++) { a += f(k)**2n; b += BigInt(k)*f(k); }
+      return a === f(n)*f(n+1) && b === BigInt(n)*f(n+2)-f(n+3)+2n; }));
+  P("Ledger","convolution","5ΣF<sub>k</sub>F<sub>n−k</sub> = nL<sub>n</sub> − F<sub>n</sub>","n ≤ 50",
+    () => all(1,50,n => { let s = 0n; for (let k = 0; k <= n; k++) s += f(k)*f(n-k);
+      return 5n*s === BigInt(n)*l(n)-f(n); }));
+  P("Ledger","binomial transform","Σ C(n,k)F<sub>m+k</sub> = F<sub>m+2n</sub>","n ≤ 20, m ≤ 10",
+    () => all(0,20,n => all(0,10,m => { let s = 0n; for (let k = 0; k <= n; k++) s += C(n,k)*f(m+k);
+      return s === f(m+2*n); })));
+
+  P("Circle product","index law","F<sub>i</sub> ∘ F<sub>j</sub> = F<sub>i+j</sub>","i,j ≤ 14",
+    () => { for (let i = 2; i <= 14; i++) for (let j = 2; j <= 14; j++)
+      if (circ(Number(FB[i]), Number(FB[j])) !== Number(FB[i+j])) return false; return true; });
+  P("Circle product","associativity","(a ∘ b) ∘ c = a ∘ (b ∘ c)","a,b ≤ 45, c ≤ 12",
+    () => { for (let a = 1; a <= 45; a++) for (let b = 1; b <= 45; b++) for (let c = 1; c <= 12; c++)
+      if (circ(circ(a,b),c) !== circ(a,circ(b,c))) return false; return true; });
+  P("Circle product","shift is ×φ","S ↦ S+1 on indices equals multiplication by φ in ℤ[φ]","n ≤ 60",
+    () => { for (let n = 1; n <= 60; n++) {
+      let a = [0n,0n]; for (const k of zset(n)) a = [a[0]+f(k-1), a[1]+f(k)];
+      let b = [0n,0n]; for (const k of zset(n)) b = [b[0]+f(k), b[1]+f(k+1)];
+      const c = zm(a,[0n,1n]); if (c[0] !== b[0] || c[1] !== b[1]) return false; } return true; });
+  return G;
+})();
+/* ══════════ state ══════════ */
+const DEFAULT_CORPUS = `THE BITSTREAM IS THE MODEL. THE MODEL IS THE BITSTREAM. THERE IS NO THIRD THING.
+NO WEIGHT LIVES OUTSIDE THE FABRIC. A WEIGHT THAT IS NOT IN THE BITSTREAM IS NOT A WEIGHT.
+EVERY REGISTER IS CANONICAL. NO ELEVEN APPEARS IN A CANONICAL REGISTER.
+THE ADDER REWRITES UNTIL NOTHING CAN BE REWRITTEN. WHAT REMAINS IS THE ANSWER.
+A SPLIT TAKES TWO SHELLS AND MAKES TWO SHELLS. A MERGE TAKES TWO SHELLS AND MAKES ONE.
+THE VALUE IS CONSERVED BY EVERY REWRITE. ONLY THE SHAPE OF THE SUM CHANGES.
+THE MACHINE HOLDS NO FLOAT. THE MACHINE HOLDS NO CLOCK. THE MACHINE HOLDS ONLY INTEGERS.
+SAME BITSTREAM, SAME PROMPT, SAME SEED, SAME TOKENS. THIS IS THE ONLY PROMISE THE LAB MAKES.
+TO RETRAIN IS TO WRITE A NEW BITSTREAM. THERE IS NO OTHER WAY TO CHANGE THE MODEL.
+FLIP ONE NIBBLE AND YOU HAVE A DIFFERENT MODEL. THE HASH WILL TELL YOU SO.
+A TILE IS A TABLE. A TABLE IS A LOOKUP. A LOOKUP IS ONE CYCLE.
+THE CONTEXT ADDRESSES THE TILE. THE TILE ANSWERS WITH THIRTY FOUR NIBBLES.
+THIRTY FOUR IS A FIBONACCI NUMBER. THE ALPHABET WAS CHOSEN TO CLOSE THE COUNT.
+SEVEN BITS, NO ADJACENT ONES, THIRTY FOUR WORDS. THE CODEX IS EXACTLY FULL.
+THE CODEX IS READ ONLY. THE OUTPUT PORT EMITS CODEX WORDS AND NOTHING ELSE.
+BECAUSE THE PORT EMITS ONLY CODEX WORDS, EVERY EMITTED WORD IS CANONICAL BY CONSTRUCTION.
+NOTHING FILTERS THE OUTPUT. THE INVARIANT IS IN THE WIRING.
+THE SEAM IS WHERE ONE REGISTER ENDS IN ONE AND THE NEXT BEGINS IN ONE.
+A SEAM IS LEGAL IN THE STREAM AND ILLEGAL IN THE REGISTER. KNOW WHICH FRAME YOU ARE IN.
+THE SPACE REGISTER IS ALL ZERO. THE SPACE REGISTER BREAKS EVERY SEAM.
+GREEDY DESCENT AND STRUCTURAL GROWTH PRODUCE THE SAME THIRTY FOUR WORDS.
+TWO GENERATORS AGREEING IS BETTER THAN ONE GENERATOR ASSERTING.
+THE CENSUS IS ONE, SEVEN, FIFTEEN, TEN, ONE. IT IS A ROW OF BINOMIALS IN DISGUISE.
+THE GAP LAW SAYS LEAD PLUS GAPS PLUS TAIL IS SIX. IT HOLDS FOR EVERY ACTIVE WORD.
+DETERMINISM IS NOT A FEATURE. DETERMINISM IS THE ABSENCE OF EVERYTHING ELSE.
+IF YOU CANNOT NAME THE STATE, YOU CANNOT PROMISE THE OUTPUT.
+COUNT THE CYCLES. COUNT THE REWRITES. COUNT THE BITS. THEN YOU HAVE A BUDGET.
+THE FABRIC IS A MESH OF SHELLS. THE SHELLS ARE INDEXED BY FIBONACCI ADDRESSES.
+A CONFLUENCE IS A NODE WHERE TWO FIBONACCI LANES MEET. ROUTE THROUGH CONFLUENCES.
+THE FIBONACCI WORD DECIDES THE SCAN ORDER. THE WORD IS ITS OWN PREFIX FOREVER.
+EACH WORD IS THE PREVIOUS WORD FOLLOWED BY THE ONE BEFORE IT. THAT IS THE WHOLE RULE.
+IDENTITIES ARE NOT DECORATION. AN IDENTITY IS A CIRCUIT YOU DID NOT HAVE TO BUILD.
+CASSINI IS A DETERMINANT. THE SIGN IS THE DETERMINANT OF THE MATRIX COMPOUNDED.
+DOUBLING COSTS ONE MULTIPLY BECAUSE THE INDEX FOLDS. FOLD THE INDEX, NOT THE NUMBER.
+PRODUCT BECOMES SUM WHEN THE INDEX DOES THE WORK.
+TWO SEEDS PIN THE WHOLE RAIL. AGREE AT TWO POINTS AND YOU AGREE EVERYWHERE.
+ASSERT IS THE PROOF. IF THE ASSERTION FAILS, THE PAGE IS WRONG AND SAYS SO.
+FAIL CLOSED. A LAB THAT HIDES A FAILURE IS NOT A LAB.
+READ THE HEADER. THE HEADER SAYS HOW WIDE, HOW MANY, AND HOW HEAVY.
+BACKOFF IS A SHIFT. SIXTEEN, FOUR, ONE. POWERS OF TWO COST NOTHING IN SILICON.
+THE ACCUMULATOR IS THE SAME REWRITE MACHINE THAT ADDS THE ADDRESSES.
+ONE ADDER SERVES THE ATLAS AND THE MODEL. THAT IS WHY THE LAB IS ONE PAGE.
+A MODEL YOU CAN HASH IS A MODEL YOU CAN SHIP.
+A MODEL YOU CAN DIFF IS A MODEL YOU CAN AUDIT.
+THE PROMPT IS ENCODED BEFORE IT ENTERS. THE ANSWER IS DECODED AFTER IT LEAVES.
+INSIDE THE FABRIC THERE IS NO TEXT. THERE ARE ONLY INDICES AND NIBBLES.
+LANGUAGE IS WHAT THE OBSERVER CALLS THE STREAM. THE MACHINE CALLS IT ADDRESSES.
+WHEN THE END MARKER APPEARS, THE RUN IS OVER. THE MARKER IS THIRTY THREE.
+THE LAST WORD OF EVERY PROOF IS THE SAME. WHICH WAS TO BE DEMONSTRATED.`;
+let BS = null, BS0 = null, ORDER = 3, CRC = 0, LAST = null, DIRTY = false;
+let MODE = "sample", ALU = true;
+const FAULTS = [];
+const mark = (id, ok, txt) => { const b = $(id); if (!b) return;
+  b.className = "badge" + (ok ? "" : " bad"); b.textContent = txt; if (!ok) FAULTS.push(id); };
+
+/* ══════════ boot self-check ══════════ */
+function boot() {
+  const g1 = CODEX;
+  mark("p1a", new Set(g1).size === A && g1.every(w => w.length === 7 && !w.includes("11"))
+    && (() => { const g2 = Wg(7); return g2.length === A &&
+      [...g1].sort().join("|") === [...g2].sort().join("|"); })(),
+    "GEN I ≡ GEN II · 34/34");
+
+  const cen = [0,0,0,0,0]; g1.forEach(w => cen[analyze(w).ACT]++);
+  mark("p2a", cen.join() === "1,7,15,10,1", "census " + cen.join(" "));
+  mark("p3a", g1.every(w => analyze(w).p3), "34/34 words");
+
+  let seamOk = true;
+  for (const u of g1) for (const v of g1) {
+    const pred = analyze(u).T === 0 && analyze(v).L === 0;
+    if (pred !== (u + v).includes("11")) { seamOk = false; break; }
+  }
+  mark("p4a", seamOk, "1156/1156 pairs");
+
+  /* adder */
+  let bad = 0, maxS = 0, N = 0;
+  for (let a = 0; a <= 144; a++) for (let b = 0; b <= 144; b++) {
+    const r = zeckAdd(a,b); N++;
+    if (r.val !== a + b || r.mask !== zmask(a + b)) bad++;
+    if (r.steps > maxS) maxS = r.steps;
+  }
+  mark("p5a", bad === 0, "value held · " + N.toLocaleString() + " pairs");
+  mark("p6a", bad === 0, "halts · max " + maxS + " rewrites");
+  mark("p7a", bad === 0, "canonical · " + N.toLocaleString() + " pairs");
+
+  /* identities */
+  let pass = 0;
+  for (const it of IDS) { try { it.ok = !!it.fn(); } catch (e) { it.ok = false; } if (it.ok) pass++; }
+  $("idcount").textContent = pass + "/" + IDS.length + " asserted";
+  $("stAss").innerHTML = "<em>" + pass + "/" + IDS.length + "</em>";
+  if (pass !== IDS.length) FAULTS.push("identities");
+  return { maxS };
+}
+
+/* ══════════ Book I render ══════════ */
+const bitsHTML = tok => tok.replace(/[^01]/g,"·").replace(/1/g,"<s>1</s>");
+function lens(tokens, results, ticks) {
+  const box = el("div","lens");
+  tokens.forEach((tok,i) => {
+    const r = results[i], d = el("div","reg" + (r.ok ? "" : " bad"));
+    d.innerHTML = `<b>${r.ch === " " ? "·" : (r.ch || "?")}</b><i>${bitsHTML(tok)}</i>`
+      + (ticks ? `<u>${r.ok ? "✓" : "✕"}</u>` : "");
+    box.appendChild(d);
+  });
+  return box;
+}
+function renderCodex() {
+  const t = $("codextbl");
+  for (let i = 0; i < A; i++) {
+    const b = el("button");
+    b.innerHTML = `<b>${GLYPHS[i] === " " ? "·" : GLYPHS[i]}</b>${CODEX[i]}`;
+    b.title = "index " + i;
+    b.addEventListener("click", () => {
+      const w = $("wb"); w.value = (w.value ? w.value.trimEnd() + " " : "") + CODEX[i];
+      w.dispatchEvent(new Event("input")); w.focus();
+    });
+    t.appendChild(b);
+  }
+  const cen = [0,0,0,0,0]; CODEX.forEach(w => cen[analyze(w).ACT]++);
+  const mx = Math.max(...cen);
+  $("censusbars").innerHTML = cen.map((c,m) =>
+    `<div class="bar"><span>ACT = ${m}</span><span class="tr"><span class="fl"
+      style="width:${(100*c/mx).toFixed(1)}%"></span></span><span class="vv">${c}</span></div>`).join("");
+
+  const pairs = [["A","U"],["A","·U"]];
+  $("seamdemo").innerHTML = pairs.map(([a,b]) => {
+    const s = [...a + b].map(c => CODE[c] || CODE[" "]).join("");
+    const n = (s.match(/11/g) || []).length;
+    return `<div style="font-size:11px;margin:3px 0"><b>${a}${b}</b>
+      &nbsp;<span style="color:var(--dim)">${s}</span>
+      &nbsp;seam 11s <em style="color:${n ? "var(--brass)" : "var(--verd)"}">${n}</em></div>`;
+  }).join("") + `<div style="font-size:11px;color:var(--dim);margin-top:6px">
+    A seam is legal in the stream and impossible in a register. The all-zero space register breaks
+    every seam.</div>`;
+}
+$("wb").addEventListener("input", () => {
+  const out = $("wbout"), note = $("wbnote"), v = $("wb").value;
+  out.replaceChildren(); note.textContent = ""; note.style.color = "var(--dim)";
+  if (!v.trim()) return;
+  if (isRaw(v)) {
+    const toks = tokenize(v), res = toks.map(check);
+    out.replaceChildren(lens(toks,res,true));
+    const bad = res.filter(r => !r.ok);
+    let seams = 0;
+    for (let i = 1; i < toks.length; i++) if (/1$/.test(toks[i-1]) && /^1/.test(toks[i])) seams++;
+    note.textContent = bad.length
+      ? `${bad.length} violation${bad.length>1?"s":""}: ${bad.map(r=>r.kind).join(" ")}`
+      : `canonical — ${toks.length} registers, seam 11s ${seams}`;
+    if (bad.length) note.style.color = "var(--rust)";
+  } else {
+    const { tokens, dropped } = encodeText(v);
+    out.replaceChildren(lens(tokens, tokens.map(check), false));
+    note.textContent = `${tokens.length} registers`
+      + (dropped.length ? ` — dropped ${dropped.length} unsupported` : "");
+  }
+});
+
+/* ══════════ Book II render ══════════ */
+let zD = null, zN = 8, zDd = 21, zSteps = [];
+function zReset() {
+  zN = +$("sN").value; zDd = +$("sD").value;
+  $("vN").textContent = zN; $("vD").textContent = zDd;
+  zD = superpose(zN, zDd); zSteps = [];
+  drawZ(); traceZ();
+}
+function drawZ() {
+  const g = $("zrows"); g.innerHTML = "";
+  const lab = el("div","zlab"); lab.textContent = "shell"; g.appendChild(lab);
+  for (let i = 10; i >= 2; i--) {
+    const c = el("div","zc"); const d = zD[i] || 0;
+    if (d === 1) c.classList.add("on"); if (d >= 2) c.classList.add("two");
+    c.innerHTML = `<div class="dg">${d}</div><div class="fi">F<sub>${i}</sub>=${F[i]}</div>`;
+    g.appendChild(c);
+  }
+  let v = 0; for (let i = LO; i <= HI+3; i++) v += (zD[i]||0) * F[i];
+  const canon = !zD.some((x,i) => i >= LO && (x >= 2 || (x >= 1 && (zD[i+1]||0) >= 1)));
+  $("zval").innerHTML = `Σ dᵢFᵢ = <em style="color:var(--brass)">${v}</em>`
+    + ` · ${zN} + ${zDd} = ${zN+zDd}`
+    + (canon ? ` · <span style="color:var(--verd)">canonical</span>`
+             : ` · <span style="color:var(--rust)">not canonical</span>`);
+}
+function traceZ() {
+  const box = $("ztrace");
+  if (!zSteps.length) { box.innerHTML = `<div style="font-size:11px;color:var(--dim);margin-top:8px">
+    No rewrite yet. Step, or run to canonical.</div>`; return; }
+  box.innerHTML = `<table><thead><tr><th>#</th><th>rule</th><th>shell</th><th>value</th></tr></thead><tbody>`
+    + zSteps.map((s,i) => `<tr><td class="n">${i+1}</td>
+      <td style="color:${s.t==="split"?"var(--rust)":"var(--cool)"}">${s.t.toUpperCase()}</td>
+      <td>F<sub>${s.i}</sub></td><td class="n">${s.v}</td></tr>`).join("")
+    + `</tbody></table>`;
+  box.scrollTop = box.scrollHeight;
+}
+$("stepBtn").addEventListener("click", () => {
+  const e = stepOnce(zD);
+  if (e) { let v = 0; for (let i = LO; i <= HI+3; i++) v += (zD[i]||0)*F[i];
+    zSteps.push({ ...e, v }); }
+  drawZ(); traceZ();
+});
+$("runBtn").addEventListener("click", () => {
+  let guard = 5000;
+  for (;;) { const e = stepOnce(zD); if (!e) break;
+    let v = 0; for (let i = LO; i <= HI+3; i++) v += (zD[i]||0)*F[i];
+    zSteps.push({ ...e, v }); if (--guard <= 0) break; }
+  drawZ(); traceZ();
+});
+$("resetBtn").addEventListener("click", zReset);
+$("sN").addEventListener("input", zReset);
+$("sD").addEventListener("input", () => { zReset(); atlas(); });
+
+function atlas() {
+  const d = +$("sD").value;
+  const M = {}, pop = {}, rw = {};
+  for (const c of CLASSES) { pop[c] = 0; M[c] = {}; for (const t of CLASSES) M[c][t] = 0; }
+  let total = 0, maxS = 0;
+  for (let n = 0; n + d <= 88; n++) {
+    const a = classOf(n), b = classOf(n + d);
+    if (!(a in M) || !(b in M)) continue;
+    M[a][b]++; pop[a]++; total++;
+    const s = zeckAdd(n,d).steps; rw[s] = (rw[s]||0) + 1; if (s > maxS) maxS = s;
+  }
+  const S = $("atlas"); S.innerHTML = "";
+  const NS = "http://www.w3.org/2000/svg";
+  const add = (t,at) => { const e = document.createElementNS(NS,t);
+    for (const k in at) e.setAttribute(k, at[k]); S.appendChild(e); return e; };
+  const L = 62, TP = 44, cw = (560 - L - 8) / CLASSES.length, ch = (300 - TP - 14) / CLASSES.length;
+  const col = c => c === "E" ? "#c8a24b" : c[1] === "2" ? "#5b7fa8" : "#5aa87f";
+  CLASSES.forEach((c,j) => {
+    const t = add("text",{ x: L + cw*j + cw/2, y: TP - 22, "font-size":8.5, fill: col(c),
+      "text-anchor":"middle", "font-family":"ui-monospace,monospace" }); t.textContent = c;
+    const p = add("text",{ x: L + cw*j + cw/2, y: TP - 11, "font-size":8, fill:"#7a8194",
+      "text-anchor":"middle", "font-family":"ui-monospace,monospace" }); p.textContent = pop[c];
+  });
+  CLASSES.forEach((a,i) => {
+    const t = add("text",{ x: L - 7, y: TP + ch*i + ch/2 + 3, "font-size":8.5, fill: col(a),
+      "text-anchor":"end", "font-family":"ui-monospace,monospace" }); t.textContent = a;
+    CLASSES.forEach((b,j) => {
+      const v = M[a][b], f = pop[a] ? v/pop[a] : 0;
+      add("rect",{ x: L + cw*j + 1, y: TP + ch*i + 1, width: cw-2, height: ch-2, rx:1,
+        fill: v ? col(b) : "#141924", "fill-opacity": v ? (0.16 + 0.78*f).toFixed(3) : 1,
+        stroke:"rgba(200,162,75,.12)" });
+      if (v) { const t2 = add("text",{ x: L + cw*j + cw/2, y: TP + ch*i + ch/2 + 3,
+        "font-size":8, fill:"#0b0e14", "text-anchor":"middle",
+        "font-family":"ui-monospace,monospace" }); t2.textContent = v; }
+    });
+  });
+  const cap = add("text",{ x: 0, y: 12, "font-size":9, fill:"#7a8194",
+    "font-family":"ui-monospace,monospace" });
+  cap.textContent = `d = ${d} · ${total} transitions · rows source, columns landing`;
+
+  const ks = Object.keys(rw).map(Number).sort((a,b)=>a-b);
+  const mx = Math.max(...ks.map(k => rw[k]), 1);
+  $("rwbars").innerHTML = ks.map(k =>
+    `<div class="bar"><span>${k} rewrite${k===1?"":"s"}</span><span class="tr"><span class="fl"
+      style="width:${(100*rw[k]/mx).toFixed(1)}%"></span></span><span class="vv">${rw[k]}</span></div>`
+  ).join("");
+}
+
+/* ══════════ Book III — bitstream ══════════ */
+const REGIONS = () => [
+  { n:"HDR + CODEX", a:0, b:OFF[0] },
+  { n:"T0 unigram", a:OFF[0], b:OFF[1] },
+  { n:"T1 bigram", a:OFF[1], b:OFF[2] },
+  { n:"T2 trigram", a:OFF[2], b:ORDER >= 3 ? OFF[3] : BS.length },
+  ...(ORDER >= 3 ? [{ n:"T3 quadgram", a:OFF[3], b:BS.length }] : [])
+];
+function doCompile() {
+  ORDER = +$("ordSel").value;
+  BS = compile($("corpus").value, ORDER);
+  BS0 = BS.slice(); CRC = crc32(BS); DIRTY = false; LAST = null;
+  $("rl3").textContent = ORDER >= 3 ? "T3 — quadgram tile" : "— (order 2)";
+  refreshBitstream();
+  drawWord();
+}
+function refreshBitstream() {
+  $("rcrc").textContent = "crc " + hex32(CRC) + (DIRTY ? " · poked" : "");
+  $("stModel").innerHTML = `<em>order ${ORDER}</em> · crc ${hex32(CRC)}${DIRTY ? " <span style='color:var(--rust)'>poked</span>" : ""}`;
+  $("stBits").innerHTML = `<em>${(BS.length*8).toLocaleString()}</em>`;
+  resTable(); drawRibbon(); hexdump();
+  const canon = CODEX.every((w,i) => { const b = BS[OFF_CODEX+i].toString(2).padStart(7,"0");
+    return b === w && !b.includes("11"); });
+  mark("p9a", canon, "codex ROM 34/34 canonical");
+  $("hstats").innerHTML =
+    `<span>order <em>${ORDER}</em></span><span>bytes <em>${BS.length.toLocaleString()}</em></span>`
+    + `<span>crc <em>${hex32(CRC)}</em></span>`;
+}
+function resTable() {
+  const rows = REGIONS().map(r => {
+    const bits = (r.b - r.a) * 8;
+    return `<tr><td>${r.n}</td><td class="n">${(r.b-r.a).toLocaleString()} B</td>
+      <td class="n">${bits.toLocaleString()} b</td>
+      <td class="n">${(bits/36864).toFixed(bits/36864 < 1 ? 2 : 1)}</td></tr>`;
+  }).join("");
+  const bits = BS.length * 8;
+  $("restbl").innerHTML = `<thead><tr><th>region</th><th>bytes</th><th>bits</th>
+    <th>BRAM36</th></tr></thead><tbody>${rows}
+    <tr><td><b>total</b></td><td class="n">${BS.length.toLocaleString()} B</td>
+      <td class="n">${bits.toLocaleString()} b</td>
+      <td class="n">${Math.ceil(bits/36864)}</td></tr>
+    <tr><td>DSP slices</td><td class="n">0</td><td colspan="2">no multiply on the path</td></tr>
+    <tr><td>float ops</td><td class="n">0</td><td colspan="2">by construction</td></tr>
+    </tbody>`;
+}
+function drawRibbon() {
+  const cv = $("ribbon"), dpr = devicePixelRatio || 1;
+  const w = cv.clientWidth || 800, h = 34;
+  cv.width = w * dpr; cv.height = h * dpr;
+  const cx = cv.getContext("2d"); cx.setTransform(dpr,0,0,dpr,0,0);
+  cx.fillStyle = "#0d1119"; cx.fillRect(0,0,w,h);
+  const n = BS.length, step = n / w;
+  for (let x = 0; x < w; x++) {
+    const a = Math.floor(x*step), b = Math.max(a+1, Math.floor((x+1)*step));
+    let sum = 0, cnt = 0;
+    const stride = Math.max(1, Math.floor((b-a)/64));
+    for (let i = a; i < b; i += stride) { sum += (BS[i]>>4) + (BS[i]&15); cnt += 2; }
+    const v = cnt ? sum / (cnt*15) : 0;
+    if (v > 0) {
+      cx.fillStyle = `rgba(200,162,75,${(0.16 + 0.84*Math.min(1,v*2.4)).toFixed(3)})`;
+      const bh = Math.max(2, Math.round(h * Math.min(1, 0.25 + v*1.8)));
+      cx.fillRect(x, h-bh, 1, bh);
+    } else { cx.fillStyle = "rgba(122,129,148,.13)"; cx.fillRect(x, h-2, 1, 2); }
+  }
+  cx.strokeStyle = "rgba(200,162,75,.35)"; cx.lineWidth = 1;
+  cx.font = "9px ui-monospace,monospace"; cx.textBaseline = "top";
+  for (const r of REGIONS()) {
+    const x = Math.round(r.a/n*w) + 0.5, x2 = Math.round(r.b/n*w);
+    cx.beginPath(); cx.moveTo(x,0); cx.lineTo(x,h); cx.stroke();
+    const nm = r.n.split(" ")[0];
+    if (x2 - x > nm.length * 5.6 + 9) {
+      cx.fillStyle = "rgba(216,210,194,.62)"; cx.fillText(nm, x + 4, 2);
+    }
+  }
+  if (LAST && LAST.lastRead) {
+    const off = LAST.lastRead.base + (LAST.lastRead.nibIndex >> 1);
+    const x = Math.round(off/n*w);
+    cx.fillStyle = "#c85a4b"; cx.fillRect(Math.max(0,x-1), 0, 2, h);
+  }
+}
+$("ribbon").addEventListener("click", ev => {
+  const r = ev.currentTarget.getBoundingClientRect();
+  const frac = (ev.clientX - r.left) / r.width;
+  hexdump(Math.floor(frac * BS.length));
+});
+function hexdump(forceOff) {
+  let off;
+  if (typeof forceOff === "number") off = forceOff;
+  else {
+    const sel = +$("hexSel").value;
+    if (sel === 5) off = (LAST && LAST.lastRead)
+      ? LAST.lastRead.rowByte         /* start of the row the last token actually read */
+      : OFF[1];                       /* nothing read yet — show the dense bigram tile */
+    else off = [0, OFF[0], OFF[1], OFF[2], ORDER >= 3 ? OFF[3] : OFF[2]][Math.min(sel,4)];
+  }
+  if (!Number.isFinite(off)) off = OFF[1];
+  off = Math.max(0, Math.min(BS.length - 16, off));
+  const lines = [];
+  const hotByte = LAST && LAST.lastRead ? LAST.lastRead.base + (LAST.lastRead.nibIndex >> 1) : -1;
+  for (let r = 0; r < 12; r++) {
+    const a = off + r*16; if (a >= BS.length) break;
+    let hx = "", as = "";
+    for (let i = 0; i < 16; i++) {
+      const p = a + i;
+      const v = p < BS.length ? BS[p] : 0;
+      const s = p < BS.length ? v.toString(16).padStart(2,"0") : "  ";
+      hx += (p === hotByte ? `<span class="hot">${s}</span>` : s) + (i === 7 ? "  " : " ");
+      as += p < BS.length && v >= 32 && v < 127 ? String.fromCharCode(v) : ".";
+    }
+    lines.push(`<span style="color:var(--brass)">${a.toString(16).padStart(6,"0")}</span>  ${hx} ${as}`);
+  }
+  $("hexdump").innerHTML = lines.join("\n");
+  $("hexaddr").textContent = "0x" + off.toString(16).padStart(6,"0")
+    + (+$("hexSel").value === 5 && LAST && LAST.lastRead ? " · row " + LAST.lastRead.addr : "");
+}
+$("hexSel").addEventListener("change", () => hexdump());
+$("compileBtn").addEventListener("click", () => { doCompile(); runInference(); });
+$("ordSel").addEventListener("change", () => { doCompile(); runInference(); });
+$("pokeBtn").addEventListener("click", () => {
+  if (!LAST || !LAST.lastRead) { runInference(); }
+  if (!LAST || !LAST.lastRead) return;
+  const { base, nibIndex } = LAST.lastRead;
+  const cur = readNib(BS, base, nibIndex);
+  packNib(BS, base, nibIndex, cur >= 8 ? 0 : 15);
+  CRC = crc32(BS); DIRTY = true;
+  refreshBitstream(); runInference(true); checkIdentity();
+});
+$("restoreBtn").addEventListener("click", () => {
+  BS = BS0.slice(); CRC = crc32(BS); DIRTY = false;
+  refreshBitstream(); runInference();
+});
+
+/* ══════════ Book IV — inference ══════════ */
+function promptIds() { return [...$("prompt").value.toUpperCase()].map(ordinal); }
+function turn(cls, label, ids) {
+  const t = el("div","turn " + cls);
+  const toks = ids.map(i => CODEX[i]), res = toks.map(check);
+  const txt = ids.map(i => GLYPHS[i]).join("").replace(/\u2404/g,"").trim() || "—";
+  t.innerHTML = `<div class="tlabel">${label} · ${ids.length} REG · ${res.every(r=>r.ok) ? "CANONICAL" : "VIOLATION"}</div>
+    <div class="decoded">${txt.toLowerCase()}</div>`;
+  t.appendChild(lens(toks,res,false));
+  return t;
+}
+const MODENOTE = {
+  sample: "seeded walk over the row's cumulative sum",
+  argmax: "greedy — the seed is ignored, and greedy on a small table cycles"
+};
+function runInference(keepFeed) {
+  $("modenote").textContent = MODENOTE[MODE];
+  const p = promptIds(), seed = +$("seed").value | 0, n = Math.max(1, Math.min(600, +$("ntok").value | 0));
+  const r = infer(BS, p, seed, n, MODE, ALU);
+  LAST = r;
+  const feed = $("feed");
+  if (!keepFeed) feed.innerHTML = "";
+  feed.appendChild(turn("tx","TX · PROMPT", p));
+  feed.appendChild(turn("rx", "RX · " + (DIRTY ? "POKED MODEL" : "MODEL") + " · crc " + hex32(CRC), r.out));
+  feed.scrollTop = feed.scrollHeight;
+
+  const rows = r.trace.slice(0,60).map(x =>
+    `<tr><td class="n">${x.t}</td><td>T<sub>${x.lvl}</sub></td><td class="n">${x.addr}</td>
+     <td class="n">${x.tot}</td><td>${GLYPHS[x.pick] === " " ? "·" : GLYPHS[x.pick]}</td>
+     <td style="color:var(--dim)">${CODEX[x.pick]}</td><td class="n">${x.w}</td></tr>`).join("");
+  $("tracetbl").innerHTML = `<table><thead><tr><th>t</th><th>tile</th><th>row</th><th>Σrow</th>
+    <th>glyph</th><th>register</th><th>w</th></tr></thead><tbody>${rows}</tbody></table>`;
+
+  const cyc = r.out.length ? Math.round(r.cycles / r.out.length) : 0;
+  $("budget").innerHTML = `<tbody>
+    <tr><td>tokens</td><td class="n">${r.out.length}</td></tr>
+    <tr><td>row probes</td><td class="n">${r.probes}</td></tr>
+    <tr><td>rewrite steps</td><td class="n">${r.rewrites}</td></tr>
+    <tr><td>cycles, serial</td><td class="n">${r.cycles.toLocaleString()}</td></tr>
+    <tr><td>cycles / token</td><td class="n">${cyc}</td></tr>
+    <tr><td>stream hash</td><td class="n">${hex32(fnv(r.out))}</td></tr></tbody>`;
+  $("stCyc").innerHTML = "<em>" + cyc + "</em>";
+  $("stRw").innerHTML = "<em>" + r.rewrites.toLocaleString() + "</em>";
+
+  const lv = {}; r.trace.forEach(x => lv[x.lvl] = (lv[x.lvl]||0) + 1);
+  const ks = Object.keys(lv).map(Number).sort((a,b)=>b-a);
+  const mx = Math.max(...ks.map(k => lv[k]), 1);
+  $("lvlbars").innerHTML = ks.map(k =>
+    `<div class="bar"><span>T<sub>${k}</sub> ${k === ORDER ? "primary" : "backoff"}</span>
+     <span class="tr"><span class="fl${k === ORDER ? "" : " b"}"
+       style="width:${(100*lv[k]/mx).toFixed(1)}%"></span></span>
+     <span class="vv">${lv[k]}</span></div>`).join("");
+
+  /* Cor 2 — ALU equivalence on this very run */
+  const alt = infer(BS, p, seed, n, MODE, !ALU);
+  mark("c2a", fnv(alt.out) === fnv(r.out), "hashes agree · " + hex32(fnv(r.out)));
+  drawRibbon(); if (+$("hexSel").value === 5) hexdump();
+}
+$("runInf").addEventListener("click", () => runInference());
+$("prompt").addEventListener("keydown", e => { if (e.key === "Enter") runInference(); });
+$("modeBtn").addEventListener("click", e => {
+  MODE = MODE === "sample" ? "argmax" : "sample";
+  e.target.classList.toggle("on", MODE === "argmax");
+  e.target.textContent = MODE === "argmax" ? "Argmax" : "Sampled";
+  runInference();
+});
+$("aluBtn").addEventListener("click", e => {
+  ALU = !ALU; e.target.classList.toggle("on", ALU);
+  e.target.textContent = ALU ? "Zeck ALU" : "Native ALU";
+  runInference();
+});
+$("twiceBtn").addEventListener("click", () => {
+  const p = promptIds(), seed = +$("seed").value | 0, n = Math.max(1, Math.min(600, +$("ntok").value | 0));
+  const a = infer(BS, p, seed, n, MODE, ALU), b = infer(BS, p, seed, n, MODE, ALU);
+  const same = fnv(a.out) === fnv(b.out);
+  mark("p8a", same, same ? "two runs · " + hex32(fnv(a.out)) : "DIVERGED");
+  const t = el("div","turn rx");
+  t.innerHTML = `<div class="tlabel">DETERMINISM · TWO RUNS</div>
+    <div style="font-size:11.5px;margin-top:4px;color:${same ? "var(--verd)" : "var(--rust)"}">
+      run 1 ${hex32(fnv(a.out))} &nbsp; run 2 ${hex32(fnv(b.out))} &nbsp;
+      ${same ? "identical" : "DIVERGED — this is a bug and the page says so"}</div>`;
+  $("feed").appendChild(t); $("feed").scrollTop = $("feed").scrollHeight;
+});
+
+/* ══════════ Book V — fabric ══════════ */
+const PHI = (1 + Math.sqrt(5)) / 2;
+function zeckSet(n) { const S = []; let k = HI; let r = n;
+  while (r > 0) { while (F[k] > r) k--; S.push(k); r -= F[k]; k--; } return S; }
+function drawMesh() {
+  const ng = +$("ngon").value, sh = +$("shells").value;
+  $("vNgon").textContent = ng; $("vShells").textContent = sh;
+  const S = $("mesh"); S.innerHTML = "";
+  const NS = "http://www.w3.org/2000/svg";
+  const add = (t,at) => { const e = document.createElementNS(NS,t);
+    for (const k in at) e.setAttribute(k,at[k]); S.appendChild(e); return e; };
+  const CXo = 260, CYo = 260, R0 = 46;
+  const nodes = []; let idx = 0;
+  for (let s = 1; s <= sh; s++) {
+    const cnt = ng * s, R = R0 * s * 1.08;
+    for (let j = 0; j < cnt; j++) {
+      const th = (2*Math.PI*j)/cnt - Math.PI/2 + (s-1)*Math.PI/cnt;
+      nodes.push({ i: idx++, s, x: CXo + R*Math.cos(th), y: CYo + R*Math.sin(th) });
+    }
+  }
+  const N = nodes.length;
+  /* lane i → i + F_k : add one shell and stay canonical */
+  const edges = [], lanes = new Map();
+  for (let i = 0; i < N; i++) {
+    const m = zmask(i);
+    for (let k = LO; k <= 14; k++) {
+      if ((m>>>k)&1) continue;
+      if (((m>>>(k-1))&1) || ((m>>>(k+1))&1)) continue;
+      const j = i + F[k]; if (j >= N) continue;
+      edges.push({ a:i, b:j, k });
+      if (!lanes.has(i)) lanes.set(i,new Set()); lanes.get(i).add(k);
+    }
+  }
+  for (const e of edges) {
+    add("line", { x1:nodes[e.a].x, y1:nodes[e.a].y, x2:nodes[e.b].x, y2:nodes[e.b].y,
+      stroke:"#c8a24b", "stroke-opacity":(0.42/(e.k-1)).toFixed(3), "stroke-width":0.75 });
+  }
+  const degs = nodes.map(n => lanes.has(n.i) ? lanes.get(n.i).size : 0);
+  const sorted = [...degs].sort((a,b)=>a-b);
+  const thr = Math.max(2, sorted[Math.floor(sorted.length * 0.9)]);
+  for (const n of nodes) {
+    const deg = degs[n.i], conf = deg >= thr;
+    const c = add("circle", { cx:n.x, cy:n.y, r: conf ? 4.6 : 2.4 + deg*0.22,
+      fill: conf ? "#c8a24b" : "#5b7fa8", "fill-opacity": conf ? 0.95 : 0.5 + deg*0.05,
+      stroke: conf ? "#c8a24b" : "none", "stroke-opacity":0.3, "stroke-width":3.4, class:"node" });
+    c.addEventListener("click", () => {
+      const Z = zbits(zmask(n.i));
+      const phi = Z.reduce((a,k) => a + Math.pow(PHI,k), 0);
+      const ks = [...(lanes.get(n.i)||[])].sort((a,b)=>a-b);
+      $("nodeinfo").innerHTML = `node <b>${n.i}</b> · ring ${n.s} · ${deg} lane${deg===1?"":"s"}`
+        + (conf ? ` · <span style="color:var(--brass)">confluence</span>` : "") + `<br>`
+        + `Z(${n.i}) = ${Z.length ? Z.map(k=>"F<sub>"+k+"</sub>").join(" + ") : "0"}`
+        + ` = <b>${zmask(n.i).toString(2).padStart(9,"0").slice(-9)}</b>`
+        + ` · Σφ<sup>k</sup> ≈ ${phi.toFixed(3)}<br>`
+        + `add shell {${ks.join(", ")}} → ${ks.map(k => n.i + F[k]).join(", ") || "—"}`;
+    });
+  }
+  const nconf = degs.filter(v => v >= thr).length;
+  $("meshnote").textContent =
+    `${N} nodes · ${edges.length} lanes · ${nconf} confluences (≥ ${thr} lanes)`;
+}
+$("ngon").addEventListener("input", drawMesh);
+$("shells").addEventListener("input", drawMesh);
+
+const memoS = { 1:"1", 2:"0" };
+const Sw = n => memoS[n] ?? (memoS[n] = Sw(n-1) + Sw(n-2));
+function drawWord() {
+  const n = +$("wordN").value; $("vWordN").textContent = n;
+  const cv = $("wordcv"), dpr = devicePixelRatio || 1;
+  const w = cv.clientWidth || 600, h = 290;
+  cv.width = w*dpr; cv.height = h*dpr;
+  const cx = cv.getContext("2d"); cx.setTransform(dpr,0,0,dpr,0,0);
+  cx.fillStyle = "#0d1119"; cx.fillRect(0,0,w,h);
+  const word = Sw(Math.min(n,26));
+  const DIR = [[1,0],[0,1],[-1,0],[0,-1]];
+  const pts = [[0,0]]; let x = 0, y = 0, d = 0;
+  for (let k = 1; k <= word.length; k++) {
+    x += DIR[d][0]; y += DIR[d][1]; pts.push([x,y]);
+    if (word[k-1] === "0") d = (k % 2 === 0) ? (d+1)%4 : (d+3)%4;
+  }
+  let x0 = 0, y0 = 0, x1 = 0, y1 = 0;
+  for (const [px,py] of pts) { if (px<x0)x0=px; if (px>x1)x1=px; if (py<y0)y0=py; if (py>y1)y1=py; }
+  const bw = (x1-x0)||1, bh = (y1-y0)||1, pad = 14;
+  const sc = Math.min((w-2*pad)/bw, (h-2*pad)/bh);
+  const mx = p => pad + (p[0]-x0)*sc + ((w-2*pad) - sc*bw)/2;
+  const my = p => h - (pad + (p[1]-y0)*sc + ((h-2*pad) - sc*bh)/2);
+  const rows = Math.pow(A, ORDER), segs = pts.length - 1;
+  let lit = 0;
+  cx.lineWidth = Math.max(0.6, Math.min(2.2, sc*0.42));
+  cx.lineCap = "round"; cx.lineJoin = "round";
+  let run = [], runOcc = null;
+  const flush = () => { if (run.length < 2) { run = []; return; }
+    cx.strokeStyle = runOcc ? "#c8a24b" : "#2a3040";
+    cx.beginPath(); cx.moveTo(mx(run[0]), my(run[0]));
+    for (let i = 1; i < run.length; i++) cx.lineTo(mx(run[i]), my(run[i]));
+    cx.stroke(); run = []; };
+  for (let i = 0; i < segs; i++) {
+    const row = Math.floor(i * rows / segs);
+    let occ = false;
+    for (let s = 0; s < A; s++) if (readNib(BS, OFF[ORDER], row*A + s)) { occ = true; break; }
+    if (occ) lit++;
+    if (runOcc === null) runOcc = occ;
+    if (occ !== runOcc) { flush(); runOcc = occ; run = [pts[i]]; }
+    run.push(pts[i]); if (i === segs-1) run.push(pts[i+1]);
+  }
+  flush();
+  $("wordnote").innerHTML = `S<sub>${n}</sub> · |S| = ${word.length.toLocaleString()}
+    · ${(100*lit/segs).toFixed(1)}% of T<sub>${ORDER}</sub> rows carry weight`;
+}
+$("wordN").addEventListener("input", drawWord);
+$("wordRedraw").addEventListener("click", drawWord);
+
+/* ══════════ Book VI render ══════════ */
+function renderIds() {
+  const box = $("idlist"); box.innerHTML = "";
+  let grp = null;
+  for (const it of IDS) {
+    if (it.grp !== grp) { grp = it.grp;
+      const h = el("div"); h.style.cssText =
+        "break-inside:avoid;font-size:9.5px;letter-spacing:.28em;text-transform:uppercase;"
+        + "color:var(--dim);margin:6px 0 7px";
+      h.textContent = grp; box.appendChild(h); }
+    const d = el("div","idl");
+    d.innerHTML = `<div class="nm"><span>${it.nm}</span>
+      <span class="badge${it.ok ? "" : " bad"}">${it.ok ? "asserted" : "FAILED"}</span></div>
+      <div class="fm">${it.fm}</div><div class="rg">${it.rg}</div>`;
+    box.appendChild(d);
+  }
+}
+
+/* Prop 10 — poke a copy, confirm the model moved. Never touches BS. */
+function checkIdentity() {
+  if (!LAST || !LAST.lastRead) return;
+  const { base, nibIndex } = LAST.lastRead;
+  const alt = BS.slice();
+  const cur = readNib(alt, base, nibIndex);
+  packNib(alt, base, nibIndex, cur >= 8 ? 0 : 15);
+  const p = promptIds(), seed = +$("seed").value | 0, n = Math.max(1, Math.min(600, +$("ntok").value | 0));
+  const moved = fnv(infer(alt, p, seed, n, MODE, false).out) !== fnv(infer(BS, p, seed, n, MODE, false).out);
+  const crcMoved = crc32(alt) !== crc32(BS);
+  mark("p10a", moved && crcMoved, moved
+    ? "one nibble · crc and stream both move"
+    : "nibble flipped, stream held — not reachable");
+}
+
+/* ══════════ boot sequence ══════════ */
+$("corpus").value = DEFAULT_CORPUS;
+renderCodex();
+const B = boot();
+renderIds();
+doCompile();
+zReset(); atlas(); drawMesh();
+runInference();
+checkIdentity();
+$("twiceBtn").click();
+
+const okAll = FAULTS.length === 0;
+$("verdict").className = okAll ? "" : "bad";
+$("verdict").textContent = okAll
+  ? "ALL CHECKS PASS · max " + B.maxS + " rewrites"
+  : FAULTS.length + " CHECK" + (FAULTS.length>1?"S":"") + " FAILED: " + FAULTS.join(" ");
+
+/* rail scroll spy */
+const links = [...document.querySelectorAll("#rail a")];
+if (typeof IntersectionObserver === "function") {
+const io = new IntersectionObserver(es => {
+  es.forEach(e => { if (e.isIntersecting) {
+    links.forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + e.target.id)); } });
+}, { rootMargin: "-30% 0px -60% 0px" });
+document.querySelectorAll("section.book").forEach(s => io.observe(s));
+}
+addEventListener("resize", () => { drawRibbon(); drawWord(); });
+})();
+</script>
+</body>
+</html>

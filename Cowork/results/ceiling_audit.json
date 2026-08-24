@@ -1,0 +1,75 @@
+{
+ "audit": [
+  {
+   "file": "algebra/fibonacci.py",
+   "line": "RAIL_CAP=8192",
+   "bound": "rail table cap",
+   "kind": "GROWS: fast doubling beyond it",
+   "fix": "none needed \u2014 O(log n) past the cap"
+  },
+  {
+   "file": "algebra/state.py",
+   "line": "RECENT=16",
+   "bound": "high-order key window",
+   "kind": "PARAMETER with default",
+   "fix": "make ctor arg (done this pass)"
+  },
+  {
+   "file": "memory/store.py",
+   "line": "K=8",
+   "bound": "ladder depth",
+   "kind": "PARAMETER",
+   "fix": "already a ctor arg"
+  },
+  {
+   "file": "tensor/fold.py",
+   "line": "khi<2^16 assert at K<=3",
+   "bound": "compact key width",
+   "kind": "ASSERT, loud",
+   "fix": "widen key or raise buckets when K grows"
+  },
+  {
+   "file": "tensor/dualrail.py",
+   "line": "W=45 on uint64 planes",
+   "bound": "batch register width",
+   "kind": "CEILING: sum F < F(66)",
+   "fix": "widen to 2 planes or psi-evict \u2014 Book IX question"
+  },
+  {
+   "file": "tensor/packed.py",
+   "line": "BS=128",
+   "bound": "rows per block",
+   "kind": "PARAMETER",
+   "fix": "already a module constant, settable"
+  },
+  {
+   "file": "tensor/diskmemory.py",
+   "line": "buckets=256",
+   "bound": "radix partition",
+   "kind": "PARAMETER",
+   "fix": "ctor arg; power of two asserted"
+  },
+  {
+   "file": "fpga selftest",
+   "line": "NVEC=120",
+   "bound": "vectors in ROM",
+   "kind": "PARAMETER",
+   "fix": "module parameter"
+  },
+  {
+   "file": "corpus u16 store",
+   "line": "vocab<65536",
+   "bound": "token id width",
+   "kind": "FORMAT of the verified store",
+   "fix": "gpt2=50,257 fits; a larger vocab needs a u32 sidecar, not a rewrite"
+  },
+  {
+   "file": "t_time deployed",
+   "line": "track_width<=4 on shell_hi=96",
+   "bound": "context horizon on old address",
+   "kind": "HARD CAP by shell arithmetic",
+   "fix": "the pooled prefix key removes it: window length no longer buys width"
+  }
+ ],
+ "rule": "a bound may be a parameter, an assert that fails loudly, or growth on demand \u2014 never a silent clamp"
+}

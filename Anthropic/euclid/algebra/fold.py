@@ -1,22 +1,31 @@
-"""euclid.algebra.fold — the ordered composition (Definition 4, Book V).
+"""euclid.algebra.fold — the packed frame sequence (Definition 4, Book V).
 
-fibcode(t): Zeckendorf bits of (t+1), LSB-first, then a terminating 1. The
-domain shift t -> t+1 admits token id 0 (its code is the bare terminator plus
-the shell-2 bit of value 1). Because a canonical word never contains adjacent
-ones, the terminator of one child against the leading structure of the next
-forms the impossible pattern '11' exactly at child boundaries: the comma needs
-no length field. This is the load-bearing trick of the estate
-(RECONSTRUCTION_VIA_RECURRENCE.md), restated here as the authoritative form.
+DEFINITIONS.
+  t         a token id, t >= 0
+  v         its encoded value, v = t + 1
+  frame     the variable-length record for one token: the canonical
+            Zeckendorf payload of v (LSB first), then one boundary bit
+  B         the packed sequence [frame_0][frame_1]...[frame_n], carried as
+            (int bits, int length); bit position ascends in sequence order
+  boundary  the single set bit closing a frame; it abuts the frame's
+            highest payload bit, and canonical form forbids adjacent
+            payload bits, so '11' occurs exactly at frame boundaries and
+            no delimiter table or length field exists anywhere
 
-fold_ordered is INJECTIVE over ordered sequences (proved in tests at exhaustive
-small scale and sampled large scale). The tape is append-only: writing token t
-sets exactly weight(t+1)+1 bits into fresh cells — the energy argument.
+fold_ordered is INJECTIVE over ordered sequences (tested exhaustively small,
+sampled large). The sequence is append-only: one frame costs weight(v) + 1
+set bits in fresh positions — the switching-cost argument. Reverse traversal
+of the same structure lives in algebra.rewind (Proposition R1); both
+directions read the identical bits.
 
-The tape word is carried as (int bits, int length). Level-graded commas for the
-hierarchy use runs of (level+1) ones, 0-framed (recursive_fold convention).
+Large sequences: the big-integer form pays O(|B|) per shift, so the builders
+below assemble limbs and convert once — fold and forward decode are linear
+in |B|, matching rewind.LimbCursor on the reverse side.
 """
 from .fibonacci import F
 from .zeckendorf import encode_value, SHELL_LO
+
+M64 = (1 << 64) - 1
 
 _FIBCODE_MEMO = {}
 
@@ -38,38 +47,67 @@ def fibcode(t: int):
     return bits, length + 1
 
 def fold_ordered(tokens):
-    """Sequence -> single tape word. Returns (bits, length)."""
-    bits = 0; length = 0
+    """Token sequence -> packed sequence. Returns (bits, length).
+
+    Assembled in 64-bit limbs and converted once, so the cost is linear in
+    the encoded size rather than quadratic in it."""
+    limbs = [0]
+    length = 0
     for t in tokens:
         b, l = fibcode(t)
-        bits |= b << length
+        need = (length + l + 63) >> 6      # room for this frame, first
+        while len(limbs) < need:
+            limbs.append(0)
+        w, off = length >> 6, length & 63
+        limbs[w] |= (b << off) & M64
+        rest = b >> (64 - off) if off else 0
+        while rest:
+            w += 1
+            if w == len(limbs):
+                limbs.append(0)
+            limbs[w] |= rest & M64
+            rest >>= 64
         length += l
+    bits = 0
+    for w in range(len(limbs) - 1, -1, -1):
+        bits = (bits << 64) | limbs[w]
     return bits, length
 
 def unfold_ordered(bits: int, length: int):
-    """Tape word -> token sequence. The exact mechanism of ordered_unfold.sv:
-    scan LSB->MSB; on a set bit with the PREVIOUS bit clear, add F(local+2);
-    on a set bit with the previous bit set — the '11' terminator — emit the
-    accumulator and reset. Exact inverse of fold_ordered."""
+    """Packed sequence -> token sequence, forward. The mechanism of
+    ordered_unfold.sv: scan low to high; a set bit after a clear bit adds
+    F(local + SHELL_LO); a set bit after a set bit is the boundary — emit
+    the frame's value and reset. Exact inverse of fold_ordered.
+
+    Linear: the sequence is split into limbs once, then every probe is a
+    word operation."""
+    words = (length + 63) >> 6
+    limbs = [(bits >> (64 * w)) & M64 for w in range(words)]
     toks = []
     acc = 0; local = 0; prev = 0
-    for i in range(length):
-        b = (bits >> i) & 1
-        if b:
-            if prev:                      # terminator: emit, reset
-                toks.append(acc - 1)      # undo the t -> t+1 domain shift
-                acc = 0; local = 0; prev = 0
+    for w in range(words):
+        limb = limbs[w]
+        top = min(64, length - 64 * w)
+        if limb == 0 and prev == 0:
+            local += top
+            continue
+        for i in range(top):
+            if (limb >> i) & 1:
+                if prev:                  # boundary: emit the frame
+                    toks.append(acc - 1)  # undo the t -> t+1 shift
+                    acc = 0; local = 0; prev = 0
+                else:
+                    acc += F(local + SHELL_LO)
+                    local += 1; prev = 1
             else:
-                acc += F(local + SHELL_LO)
-                local += 1; prev = 1
-        else:
-            local += 1; prev = 0
+                local += 1; prev = 0
     if acc or prev:
-        raise ValueError("truncated tape: unterminated child")
+        raise ValueError("truncated packed sequence: unterminated frame")
     return toks
 
 def append_token(bits: int, length: int, t: int):
-    """Append-only step: the commit path of generation."""
+    """Append one frame: the commit path of generation. pop_last in
+    algebra.rewind is its exact inverse."""
     b, l = fibcode(t)
     return bits | (b << length), length + l
 
