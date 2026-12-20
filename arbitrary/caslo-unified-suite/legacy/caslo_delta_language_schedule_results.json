@@ -1,0 +1,1237 @@
+{
+  "tokens": 238,
+  "unique_tokens": 84,
+  "final_state_active": 363,
+  "schedule_final_state_failures": 0,
+  "oracle_failures": 0,
+  "means": {
+    "batch_activity": 4.7899159663865545,
+    "lo_activity": 4.743697478991597,
+    "hi_activity": 4.626050420168068,
+    "batch_cycles": 0.5252100840336135,
+    "lo_cycles": 0.5294117647058824,
+    "hi_cycles": 0.4957983193277311,
+    "batch_rules": 0.542016806722689,
+    "lo_rules": 0.5294117647058824,
+    "hi_rules": 0.5084033613445378,
+    "batch_touched": 1.3025210084033614,
+    "lo_touched": 1.2941176470588236,
+    "hi_touched": 1.2941176470588236
+  },
+  "activity_winner_fraction": {
+    "batch": 0.0,
+    "low_to_high": 0.004201680672268907,
+    "high_to_low": 0.012605042016806723,
+    "ties": 0.9831932773109243
+  },
+  "cycle_winner_fraction": {
+    "batch": 0.0,
+    "low_to_high": 0.004201680672268907,
+    "high_to_low": 0.012605042016806723,
+    "ties": 0.9831932773109243
+  },
+  "examples": [
+    {
+      "step": 69,
+      "token": "','",
+      "positions": [
+        438,
+        440,
+        443
+      ],
+      "batch": {
+        "cycles": 3,
+        "rules": 4,
+        "splits": 2,
+        "carries": 2,
+        "unique_touched": 9,
+        "touched_positions": [
+          433,
+          434,
+          435,
+          436,
+          437,
+          438,
+          439,
+          440,
+          441
+        ],
+        "state_write_events": 12,
+        "digit_change_mass": 14,
+        "rule_read_events": 6,
+        "max_parallel": 2,
+        "mean_cycle_width": 4,
+        "trace": [
+          {
+            "cycle": 1,
+            "rules": [
+              [
+                "split",
+                438
+              ]
+            ],
+            "changed": [
+              [
+                438,
+                2,
+                0
+              ],
+              [
+                439,
+                0,
+                1
+              ],
+              [
+                436,
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "cycle": 2,
+            "rules": [
+              [
+                "split",
+                436
+              ],
+              [
+                "carry",
+                439
+              ]
+            ],
+            "changed": [
+              [
+                436,
+                2,
+                0
+              ],
+              [
+                437,
+                0,
+                1
+              ],
+              [
+                434,
+                0,
+                1
+              ],
+              [
+                439,
+                1,
+                0
+              ],
+              [
+                440,
+                1,
+                0
+              ],
+              [
+                441,
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "cycle": 3,
+            "rules": [
+              [
+                "carry",
+                433
+              ]
+            ],
+            "changed": [
+              [
+                433,
+                1,
+                0
+              ],
+              [
+                434,
+                1,
+                0
+              ],
+              [
+                435,
+                0,
+                1
+              ]
+            ]
+          }
+        ],
+        "injection_mass": 3,
+        "activity_proxy": 24
+      },
+      "low_to_high": {
+        "cycles": 4,
+        "rules": 4,
+        "splits": 2,
+        "carries": 2,
+        "state_write_events": 12,
+        "digit_change_mass": 14,
+        "rule_read_events": 6,
+        "activity_proxy": 25,
+        "unique_touched": 9
+      },
+      "high_to_low": {
+        "cycles": 3,
+        "rules": 4,
+        "splits": 2,
+        "carries": 2,
+        "state_write_events": 12,
+        "digit_change_mass": 14,
+        "rule_read_events": 6,
+        "activity_proxy": 24,
+        "unique_touched": 9
+      }
+    },
+    {
+      "step": 88,
+      "token": "','",
+      "positions": [
+        552,
+        554,
+        557
+      ],
+      "batch": {
+        "cycles": 4,
+        "rules": 5,
+        "splits": 4,
+        "carries": 1,
+        "unique_touched": 11,
+        "touched_positions": [
+          544,
+          546,
+          547,
+          548,
+          549,
+          550,
+          551,
+          552,
+          553,
+          554,
+          555
+        ],
+        "state_write_events": 15,
+        "digit_change_mass": 19,
+        "rule_read_events": 6,
+        "max_parallel": 2,
+        "mean_cycle_width": 3.75,
+        "trace": [
+          {
+            "cycle": 1,
+            "rules": [
+              [
+                "split",
+                552
+              ]
+            ],
+            "changed": [
+              [
+                552,
+                2,
+                0
+              ],
+              [
+                553,
+                0,
+                1
+              ],
+              [
+                550,
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "cycle": 2,
+            "rules": [
+              [
+                "split",
+                550
+              ],
+              [
+                "carry",
+                553
+              ]
+            ],
+            "changed": [
+              [
+                550,
+                2,
+                0
+              ],
+              [
+                551,
+                0,
+                1
+              ],
+              [
+                548,
+                1,
+                2
+              ],
+              [
+                553,
+                1,
+                0
+              ],
+              [
+                554,
+                1,
+                0
+              ],
+              [
+                555,
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "cycle": 3,
+            "rules": [
+              [
+                "split",
+                548
+              ]
+            ],
+            "changed": [
+              [
+                548,
+                2,
+                0
+              ],
+              [
+                549,
+                0,
+                1
+              ],
+              [
+                546,
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "cycle": 4,
+            "rules": [
+              [
+                "split",
+                546
+              ]
+            ],
+            "changed": [
+              [
+                546,
+                2,
+                0
+              ],
+              [
+                547,
+                0,
+                1
+              ],
+              [
+                544,
+                0,
+                1
+              ]
+            ]
+          }
+        ],
+        "injection_mass": 3,
+        "activity_proxy": 28
+      },
+      "low_to_high": {
+        "cycles": 5,
+        "rules": 5,
+        "splits": 4,
+        "carries": 1,
+        "state_write_events": 15,
+        "digit_change_mass": 19,
+        "rule_read_events": 6,
+        "activity_proxy": 29,
+        "unique_touched": 11
+      },
+      "high_to_low": {
+        "cycles": 4,
+        "rules": 5,
+        "splits": 4,
+        "carries": 1,
+        "state_write_events": 15,
+        "digit_change_mass": 19,
+        "rule_read_events": 6,
+        "activity_proxy": 28,
+        "unique_touched": 11
+      }
+    },
+    {
+      "step": 105,
+      "token": "','",
+      "positions": [
+        654,
+        656,
+        659
+      ],
+      "batch": {
+        "cycles": 2,
+        "rules": 3,
+        "splits": 2,
+        "carries": 1,
+        "unique_touched": 7,
+        "touched_positions": [
+          650,
+          652,
+          653,
+          654,
+          655,
+          656,
+          657
+        ],
+        "state_write_events": 9,
+        "digit_change_mass": 11,
+        "rule_read_events": 4,
+        "max_parallel": 2,
+        "mean_cycle_width": 4.5,
+        "trace": [
+          {
+            "cycle": 1,
+            "rules": [
+              [
+                "split",
+                654
+              ]
+            ],
+            "changed": [
+              [
+                654,
+                2,
+                0
+              ],
+              [
+                655,
+                0,
+                1
+              ],
+              [
+                652,
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "cycle": 2,
+            "rules": [
+              [
+                "split",
+                652
+              ],
+              [
+                "carry",
+                655
+              ]
+            ],
+            "changed": [
+              [
+                652,
+                2,
+                0
+              ],
+              [
+                653,
+                0,
+                1
+              ],
+              [
+                650,
+                0,
+                1
+              ],
+              [
+                655,
+                1,
+                0
+              ],
+              [
+                656,
+                1,
+                0
+              ],
+              [
+                657,
+                0,
+                1
+              ]
+            ]
+          }
+        ],
+        "injection_mass": 3,
+        "activity_proxy": 18
+      },
+      "low_to_high": {
+        "cycles": 3,
+        "rules": 3,
+        "splits": 2,
+        "carries": 1,
+        "state_write_events": 9,
+        "digit_change_mass": 11,
+        "rule_read_events": 4,
+        "activity_proxy": 19,
+        "unique_touched": 7
+      },
+      "high_to_low": {
+        "cycles": 2,
+        "rules": 3,
+        "splits": 2,
+        "carries": 1,
+        "state_write_events": 9,
+        "digit_change_mass": 11,
+        "rule_read_events": 4,
+        "activity_proxy": 18,
+        "unique_touched": 7
+      }
+    },
+    {
+      "step": 121,
+      "token": "'So'",
+      "positions": [
+        750,
+        752,
+        754,
+        757
+      ],
+      "batch": {
+        "cycles": 4,
+        "rules": 5,
+        "splits": 2,
+        "carries": 3,
+        "unique_touched": 7,
+        "touched_positions": [
+          749,
+          750,
+          751,
+          752,
+          753,
+          754,
+          755
+        ],
+        "state_write_events": 15,
+        "digit_change_mass": 17,
+        "rule_read_events": 8,
+        "max_parallel": 2,
+        "mean_cycle_width": 3.75,
+        "trace": [
+          {
+            "cycle": 1,
+            "rules": [
+              [
+                "carry",
+                749
+              ]
+            ],
+            "changed": [
+              [
+                749,
+                1,
+                0
+              ],
+              [
+                750,
+                1,
+                0
+              ],
+              [
+                751,
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "cycle": 2,
+            "rules": [
+              [
+                "split",
+                751
+              ]
+            ],
+            "changed": [
+              [
+                751,
+                2,
+                0
+              ],
+              [
+                752,
+                1,
+                2
+              ],
+              [
+                749,
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "cycle": 3,
+            "rules": [
+              [
+                "split",
+                752
+              ]
+            ],
+            "changed": [
+              [
+                752,
+                2,
+                0
+              ],
+              [
+                753,
+                0,
+                1
+              ],
+              [
+                750,
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "cycle": 4,
+            "rules": [
+              [
+                "carry",
+                749
+              ],
+              [
+                "carry",
+                753
+              ]
+            ],
+            "changed": [
+              [
+                749,
+                1,
+                0
+              ],
+              [
+                750,
+                1,
+                0
+              ],
+              [
+                751,
+                0,
+                1
+              ],
+              [
+                753,
+                1,
+                0
+              ],
+              [
+                754,
+                1,
+                0
+              ],
+              [
+                755,
+                0,
+                1
+              ]
+            ]
+          }
+        ],
+        "injection_mass": 4,
+        "activity_proxy": 31
+      },
+      "low_to_high": {
+        "cycles": 5,
+        "rules": 5,
+        "splits": 2,
+        "carries": 3,
+        "state_write_events": 15,
+        "digit_change_mass": 17,
+        "rule_read_events": 8,
+        "activity_proxy": 32,
+        "unique_touched": 7
+      },
+      "high_to_low": {
+        "cycles": 3,
+        "rules": 3,
+        "splits": 0,
+        "carries": 3,
+        "state_write_events": 9,
+        "digit_change_mass": 9,
+        "rule_read_events": 6,
+        "activity_proxy": 22,
+        "unique_touched": 7
+      }
+    },
+    {
+      "step": 136,
+      "token": "','",
+      "positions": [
+        840,
+        842,
+        845
+      ],
+      "batch": {
+        "cycles": 4,
+        "rules": 4,
+        "splits": 2,
+        "carries": 2,
+        "unique_touched": 5,
+        "touched_positions": [
+          839,
+          840,
+          841,
+          842,
+          843
+        ],
+        "state_write_events": 12,
+        "digit_change_mass": 14,
+        "rule_read_events": 6,
+        "max_parallel": 1,
+        "mean_cycle_width": 3,
+        "trace": [
+          {
+            "cycle": 1,
+            "rules": [
+              [
+                "carry",
+                839
+              ]
+            ],
+            "changed": [
+              [
+                839,
+                1,
+                0
+              ],
+              [
+                840,
+                1,
+                0
+              ],
+              [
+                841,
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "cycle": 2,
+            "rules": [
+              [
+                "split",
+                841
+              ]
+            ],
+            "changed": [
+              [
+                841,
+                2,
+                0
+              ],
+              [
+                842,
+                1,
+                2
+              ],
+              [
+                839,
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "cycle": 3,
+            "rules": [
+              [
+                "split",
+                842
+              ]
+            ],
+            "changed": [
+              [
+                842,
+                2,
+                0
+              ],
+              [
+                843,
+                0,
+                1
+              ],
+              [
+                840,
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "cycle": 4,
+            "rules": [
+              [
+                "carry",
+                839
+              ]
+            ],
+            "changed": [
+              [
+                839,
+                1,
+                0
+              ],
+              [
+                840,
+                1,
+                0
+              ],
+              [
+                841,
+                0,
+                1
+              ]
+            ]
+          }
+        ],
+        "injection_mass": 3,
+        "activity_proxy": 25
+      },
+      "low_to_high": {
+        "cycles": 4,
+        "rules": 4,
+        "splits": 2,
+        "carries": 2,
+        "state_write_events": 12,
+        "digit_change_mass": 14,
+        "rule_read_events": 6,
+        "activity_proxy": 25,
+        "unique_touched": 5
+      },
+      "high_to_low": {
+        "cycles": 2,
+        "rules": 2,
+        "splits": 0,
+        "carries": 2,
+        "state_write_events": 6,
+        "digit_change_mass": 6,
+        "rule_read_events": 4,
+        "activity_proxy": 15,
+        "unique_touched": 5
+      }
+    },
+    {
+      "step": 147,
+      "token": "','",
+      "positions": [
+        906,
+        908,
+        911
+      ],
+      "batch": {
+        "cycles": 4,
+        "rules": 4,
+        "splits": 2,
+        "carries": 2,
+        "unique_touched": 5,
+        "touched_positions": [
+          905,
+          906,
+          907,
+          908,
+          909
+        ],
+        "state_write_events": 12,
+        "digit_change_mass": 14,
+        "rule_read_events": 6,
+        "max_parallel": 1,
+        "mean_cycle_width": 3,
+        "trace": [
+          {
+            "cycle": 1,
+            "rules": [
+              [
+                "carry",
+                905
+              ]
+            ],
+            "changed": [
+              [
+                905,
+                1,
+                0
+              ],
+              [
+                906,
+                1,
+                0
+              ],
+              [
+                907,
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "cycle": 2,
+            "rules": [
+              [
+                "split",
+                907
+              ]
+            ],
+            "changed": [
+              [
+                907,
+                2,
+                0
+              ],
+              [
+                908,
+                1,
+                2
+              ],
+              [
+                905,
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "cycle": 3,
+            "rules": [
+              [
+                "split",
+                908
+              ]
+            ],
+            "changed": [
+              [
+                908,
+                2,
+                0
+              ],
+              [
+                909,
+                0,
+                1
+              ],
+              [
+                906,
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "cycle": 4,
+            "rules": [
+              [
+                "carry",
+                905
+              ]
+            ],
+            "changed": [
+              [
+                905,
+                1,
+                0
+              ],
+              [
+                906,
+                1,
+                0
+              ],
+              [
+                907,
+                0,
+                1
+              ]
+            ]
+          }
+        ],
+        "injection_mass": 3,
+        "activity_proxy": 25
+      },
+      "low_to_high": {
+        "cycles": 4,
+        "rules": 4,
+        "splits": 2,
+        "carries": 2,
+        "state_write_events": 12,
+        "digit_change_mass": 14,
+        "rule_read_events": 6,
+        "activity_proxy": 25,
+        "unique_touched": 5
+      },
+      "high_to_low": {
+        "cycles": 2,
+        "rules": 2,
+        "splits": 0,
+        "carries": 2,
+        "state_write_events": 6,
+        "digit_change_mass": 6,
+        "rule_read_events": 4,
+        "activity_proxy": 15,
+        "unique_touched": 5
+      }
+    },
+    {
+      "step": 211,
+      "token": "','",
+      "positions": [
+        1290,
+        1292,
+        1295
+      ],
+      "batch": {
+        "cycles": 7,
+        "rules": 7,
+        "splits": 3,
+        "carries": 4,
+        "unique_touched": 10,
+        "touched_positions": [
+          1287,
+          1288,
+          1289,
+          1290,
+          1291,
+          1292,
+          1293,
+          1294,
+          1295,
+          1296
+        ],
+        "state_write_events": 21,
+        "digit_change_mass": 24,
+        "rule_read_events": 11,
+        "max_parallel": 1,
+        "mean_cycle_width": 3,
+        "trace": [
+          {
+            "cycle": 1,
+            "rules": [
+              [
+                "split",
+                1292
+              ]
+            ],
+            "changed": [
+              [
+                1292,
+                2,
+                0
+              ],
+              [
+                1293,
+                0,
+                1
+              ],
+              [
+                1290,
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "cycle": 2,
+            "rules": [
+              [
+                "split",
+                1290
+              ]
+            ],
+            "changed": [
+              [
+                1290,
+                2,
+                0
+              ],
+              [
+                1291,
+                0,
+                1
+              ],
+              [
+                1288,
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "cycle": 3,
+            "rules": [
+              [
+                "carry",
+                1287
+              ]
+            ],
+            "changed": [
+              [
+                1287,
+                1,
+                0
+              ],
+              [
+                1288,
+                1,
+                0
+              ],
+              [
+                1289,
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "cycle": 4,
+            "rules": [
+              [
+                "split",
+                1289
+              ]
+            ],
+            "changed": [
+              [
+                1289,
+                2,
+                0
+              ],
+              [
+                1290,
+                0,
+                1
+              ],
+              [
+                1287,
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "cycle": 5,
+            "rules": [
+              [
+                "carry",
+                1290
+              ]
+            ],
+            "changed": [
+              [
+                1290,
+                1,
+                0
+              ],
+              [
+                1291,
+                1,
+                0
+              ],
+              [
+                1292,
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "cycle": 6,
+            "rules": [
+              [
+                "carry",
+                1292
+              ]
+            ],
+            "changed": [
+              [
+                1292,
+                1,
+                0
+              ],
+              [
+                1293,
+                1,
+                0
+              ],
+              [
+                1294,
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "cycle": 7,
+            "rules": [
+              [
+                "carry",
+                1294
+              ]
+            ],
+            "changed": [
+              [
+                1294,
+                1,
+                0
+              ],
+              [
+                1295,
+                1,
+                0
+              ],
+              [
+                1296,
+                0,
+                1
+              ]
+            ]
+          }
+        ],
+        "injection_mass": 3,
+        "activity_proxy": 42
+      },
+      "low_to_high": {
+        "cycles": 4,
+        "rules": 4,
+        "splits": 0,
+        "carries": 4,
+        "state_write_events": 12,
+        "digit_change_mass": 12,
+        "rule_read_events": 8,
+        "activity_proxy": 27,
+        "unique_touched": 8
+      },
+      "high_to_low": {
+        "cycles": 5,
+        "rules": 5,
+        "splits": 1,
+        "carries": 4,
+        "state_write_events": 15,
+        "digit_change_mass": 16,
+        "rule_read_events": 9,
+        "activity_proxy": 32,
+        "unique_touched": 8
+      }
+    }
+  ]
+}

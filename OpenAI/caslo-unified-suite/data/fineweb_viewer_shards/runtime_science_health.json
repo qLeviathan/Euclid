@@ -1,0 +1,97 @@
+{
+  "dataset": "HuggingFaceFW/fineweb",
+  "config": "sample-100BT",
+  "kind": "viewer-derived-summary",
+  "rows": [
+    {
+      "id": "derived:2505093815804187023",
+      "title": "Monroe Miracle Worker",
+      "text": "Students in Monroe grades 6 through 8 were scheduled to present The Miracle Worker on November 8, 9, and 10.",
+      "url": "http://monroe.patch.com/groups/events/p/ev--miracle-worker-at-jockey-hollow",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:192920961997299665",
+      "title": "Cancer findings",
+      "text": "A two-step immunotherapy approach showed clinically beneficial responses in advanced ovarian cancer. Following WCRF and AICR lifestyle recommendations was associated with a 20 percent lower risk of cancer death.",
+      "url": "http://news.cancerconnect.com/",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:6308744409492460257",
+      "title": "Biomedical imaging review",
+      "text": "Biomedical Imaging Technology study sections review basic, applied, and pre-clinical work on medical imaging system technologies, components, software, and mathematical methods.",
+      "url": "http://public.csr.nih.gov/studysections/integratedreviewgroups/sbibirg/bmit/Pages/default.aspx",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:6648785950641521362",
+      "title": "Statin drugs",
+      "text": "Cholesterol-lowering statin drugs lower LDL cholesterol and have also been shown in large trials to lower the risk of heart attack.",
+      "url": "http://www.bostonglobe.com/lifestyle/health-wellness/2012/11/08/new-drugs-lower-cholesterol-horizon/MPkppCSbhQw3otUhEwEThL/story.html",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:8621149213766735305",
+      "title": "Magic School Bus polymers",
+      "text": "A Magic School Bus science kit teaches children about polymers through activities such as making goop, melting snow, extracting polymers from milk, and includes 20 experiments.",
+      "url": "http://www.scientificsonline.com/review/product/list/id/10939/",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:4768098793947942126",
+      "title": "Daniel Beard elbow",
+      "text": "Daniel Beard described shattering his elbow at age 12, with fractures extending through bones in his arm, before seeking orthopedic treatment.",
+      "url": "http://www.uwhealth.org/orthopedic-surgery-rehab/orthopedics-and-rehabilitation-patient-stories-daniel-beard/31473",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:8637982978550069962",
+      "title": "Tanning skin risk",
+      "text": "Sun exposure and tanning beds expose skin to ultraviolet radiation and can cause painful sunburn as well as other skin risks.",
+      "url": "http://www.skinstore.com/nuxe-prodigieux.aspx",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:4376911001221027389",
+      "title": "Pneumonia scoring context",
+      "text": "Clinical pneumonia severity can be assessed with structured scoring systems such as the Pneumonia Severity Index, CURB-65, or SMART-COP.",
+      "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:1213359042053268061",
+      "title": "Moussaka oven",
+      "text": "A moussaka-stuffed aubergine recipe instructs cooks to preheat the oven to Gas 4, 180 degrees Celsius, with a fan setting of 160 degrees Celsius.",
+      "url": "http://realfood.tesco.com/recipes/moussaka-stuffed-aubergines.html",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:6346881262999425183",
+      "title": "ATV crash",
+      "text": "An 11-year-old boy named Tanner Hubert died from injuries after an all-terrain vehicle crash in Lenawee County, Michigan.",
+      "url": "http://detroit.cbslocal.com/2010/08/15/atv-crash-kills-11-year-old/",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    }
+  ]
+}

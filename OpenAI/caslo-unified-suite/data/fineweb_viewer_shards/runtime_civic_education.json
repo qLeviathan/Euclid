@@ -1,0 +1,97 @@
+{
+  "dataset": "HuggingFaceFW/fineweb",
+  "config": "sample-100BT",
+  "kind": "viewer-derived-summary",
+  "rows": [
+    {
+      "id": "derived:3561421136399039394",
+      "title": "Amnesty membership",
+      "text": "Amnesty International registration information said people in countries without an office could choose to become International members and receive campaign emails.",
+      "url": "http://amnesty.org/en/join?destination=node/6569",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:3950215712402881359",
+      "title": "Student funding ALF",
+      "text": "A university Student Funding Office described the Access to Learning Fund as a prominent financial support scheme intended to reduce financial burdens on students.",
+      "url": "http://www.birmingham.ac.uk/students/support/moneyadvice/alf.aspx",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:5234917978196350037",
+      "title": "Texas AgriLife Extension",
+      "text": "The Texas AgriLife Extension Service was described as providing research-based information and education to help Texans improve their lives and address problems.",
+      "url": "http://www.mysoutex.com/pages/full_story_landing/push?article-Agrilife+strives+to+improve+life-+health-+prosperity",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:8568460512156314353",
+      "title": "Nicholls budget challenges",
+      "text": "A university president archive discussed budget challenges for the 2011-2012 fiscal year and the Louisiana regular legislative session affecting postsecondary education.",
+      "url": "http://www.nicholls.edu/president/category/2010-2011/",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:2464199470942932476",
+      "title": "Okanagan arts directory",
+      "text": "The Okanagan Arts Directory listed culture and community arts organizations in an alphabetical directory and identified the Arts Council with a Kelowna address.",
+      "url": "http://www.okanaganarts.com/directory/",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:1014772738956224480",
+      "title": "Free speech caricatures",
+      "text": "An opinion article used publication and republication of caricatures of the Prophet Mohammed to revisit the contours of freedom of speech and expression.",
+      "url": "http://www.onlineopinion.com.au/view.asp?article=4178",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:8414481820691779976",
+      "title": "Net neutrality repeal",
+      "text": "A political post described use of the Congressional Review Act as a mechanism to repeal an FCC net neutrality order through an expedited process.",
+      "url": "http://www.redstate.com/neil_stevens/tag/heath-shuler/",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:2436018330101960223",
+      "title": "GSA reform",
+      "text": "Dan Tangherlini was described as having come to the General Services Administration from the Treasury Department in April while the agency was dealing with a scandal.",
+      "url": "http://fcw.com/articles/2012/08/15/buzz-dan-tangherlini-gsa-lasting-change.aspx",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:8363049125845913980",
+      "title": "Migrants returned home",
+      "text": "A local report said nine destitute migrants had been sent back to their Eastern European homes as part of action by Fenland District Council and Cambridgeshire Police.",
+      "url": "http://www.wisbechstandard.co.uk/news/councillor_tells_migrant_troublemakers_i_ll_drive_you_myself_to_victoria_if_you_want_to_go_home_1_1509188",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:464354870055858836",
+      "title": "OpenWetWare login",
+      "text": "OpenWetWare stated that users must have an account and cookies enabled to edit pages or log in, with a process for obtaining edit access.",
+      "url": "http://openwetware.org/index.php?title=Special:UserLogin",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    }
+  ]
+}

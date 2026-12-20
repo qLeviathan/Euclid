@@ -1,0 +1,9 @@
+{
+  "source": "HuggingFaceFW/fineweb public Dataset Viewer preview; short derived summaries retained for runtime QA testing",
+  "rows": [
+    {"id":"fineweb-preview-kstate","title":"K-State poll result","text":"K-State is now #10 in the AP poll after a 79-70 win over Iowa State.","derived_summary":true,"source_lines":"turn511808view0:L109-L110"},
+    {"id":"fineweb-preview-nuclear","title":"Nuclear Security Summit","text":"World leaders from 47 nations convened in Washington, D.C. for the Nuclear Security Summit about nuclear security threats.","derived_summary":true,"source_lines":"turn511808view1:L190-L191"},
+    {"id":"fineweb-preview-johnson","title":"Milton Johnson obituary","text":"Dr. Milton Johnson Jr., former head of Louisiana Tech Electrical Engineering, died July 27 after forty years on the faculty.","derived_summary":true,"source_lines":"turn511808view1:L212-L213"},
+    {"id":"fineweb-preview-walmart","title":"Bella Vista rezoning","text":"Bella Vista residents opposed rezoning intended to make way for a Walmart store in their neighborhood.","derived_summary":true,"source_lines":"turn511808view0:L140-L141"}
+  ]
+}

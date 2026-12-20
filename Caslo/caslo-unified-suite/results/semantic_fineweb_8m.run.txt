@@ -1,0 +1,10 @@
+{
+  "context_tokens": 8001023,
+  "all_retrievals": true,
+  "query": "A man was about to take his brand new motorcycle for a spin, but the setup was misleading. What happened next?",
+  "generated": "Or so you think. Actually, the fellow does take the bike for a ",
+  "expected": "Or so you think. Actually, the fellow does take the bike for a ",
+  "exact": true,
+  "physical": true,
+  "out": "/mnt/data/caslo-semantic-work/caslo-unified-suite/results/semantic_fineweb_8m.json"
+}

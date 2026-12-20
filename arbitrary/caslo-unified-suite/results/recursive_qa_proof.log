@@ -1,0 +1,34 @@
+.......................................                                  [100%]
+39 passed in 16.91s
+{
+  "baseline_records": 14,
+  "expanded_records": 64,
+  "new_fact_before": false,
+  "new_fact_after": true,
+  "questions": 4,
+  "supported": 4,
+  "main_answer": "Nations at the nuclear security summit is larger: 47 versus 20, a difference of 27.",
+  "difference": {
+    "small": 20,
+    "large": 47,
+    "difference": 27,
+    "small_bits": "101010",
+    "large_bits": "10100000",
+    "difference_bits": "1001001",
+    "recursive_steps": 27,
+    "recursive_compare_cycles": 28,
+    "recursive_compare_rules": 28,
+    "recursive_compare_touched": 73,
+    "recursive_accumulator_cycles": 24,
+    "recursive_accumulator_rules": 24,
+    "recursive_accumulator_touched": 65,
+    "batch_final_bits": "10100000",
+    "batch_cycles": 35,
+    "batch_rules": 41,
+    "batch_touched": 8,
+    "semantic_landing_equal": true
+  },
+  "max_rss_mib": 114.8828125,
+  "out": "results/recursive_qa_fineweb64.json"
+}
+Recursive QA proof complete.

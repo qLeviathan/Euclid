@@ -1,0 +1,8 @@
+{
+  "passed": 17,
+  "questions": 17,
+  "accuracy": 1.0,
+  "records": 20,
+  "shards": 10,
+  "out": "/mnt/data/caslo-qa-work/caslo-unified-suite/results/qa/available_data_qa.json"
+}

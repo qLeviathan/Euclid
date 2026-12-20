@@ -1,0 +1,8 @@
+{
+  "source": "HuggingFaceFW/fineweb public Dataset Viewer preview; short derived summaries retained for runtime QA testing",
+  "rows": [
+    {"id":"fineweb-preview-acem","title":"Acem beginner course","text":"An Acem beginner meditation course usually consists of 2-4 sessions with personal practice and group discussion.","derived_summary":true,"source_lines":"turn511808view1:L216-L217"},
+    {"id":"fineweb-preview-gymbag","title":"Nylon gym bag","text":"A water-resistant nylon gym bag was advertised for transporting damp gym clothes.","derived_summary":true,"source_lines":"turn511808view1:L200-L201"},
+    {"id":"fineweb-preview-whiskey","title":"Whiskey stories","text":"The whiskey writer says whiskey is first and foremost about stories and anecdotes rather than only tasting alcohol.","derived_summary":true,"source_lines":"turn511808view1:L214-L215"}
+  ]
+}

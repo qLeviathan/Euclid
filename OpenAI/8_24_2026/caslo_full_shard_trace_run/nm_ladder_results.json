@@ -1,0 +1,187 @@
+{
+ "deployed_8_or_0": {
+  "hits": 29715,
+  "steps": 54272,
+  "pct": 54.752,
+  "serve": {
+   "8_or_0": 54272
+  }
+ },
+ "exact_backoff_8to1": {
+  "hits": 37865,
+  "steps": 54272,
+  "pct": 69.769,
+  "deployed_misses_recovered": 9208,
+  "of_deployed_misses": 24557,
+  "serve": {
+   "E8": 27341,
+   "E3": 6092,
+   "E4": 5130,
+   "E2": 4671,
+   "E5": 3921,
+   "E6": 3059,
+   "E7": 2245,
+   "E1": 1661,
+   "0": 152
+  },
+  "arm_precision": {
+   "E8": {
+    "hits": 25177,
+    "served": 27341,
+    "pct": 92.09
+   },
+   "E3": {
+    "hits": 2477,
+    "served": 6092,
+    "pct": 40.66
+   },
+   "E4": {
+    "hits": 2742,
+    "served": 5130,
+    "pct": 53.45
+   },
+   "E2": {
+    "hits": 1384,
+    "served": 4671,
+    "pct": 29.63
+   },
+   "E5": {
+    "hits": 2382,
+    "served": 3921,
+    "pct": 60.75
+   },
+   "E6": {
+    "hits": 1865,
+    "served": 3059,
+    "pct": 60.97
+   },
+   "E7": {
+    "hits": 1418,
+    "served": 2245,
+    "pct": 63.16
+   },
+   "E1": {
+    "hits": 387,
+    "served": 1661,
+    "pct": 23.3
+   },
+   "0": {
+    "hits": 33,
+    "served": 152,
+    "pct": 21.71
+   }
+  }
+ },
+ "deltagram": {
+  "hits": 37771,
+  "steps": 54272,
+  "pct": 69.596,
+  "deployed_misses_recovered": 9171,
+  "of_deployed_misses": 24557,
+  "serve": {
+   "E8": 27341,
+   "E4": 5130,
+   "E5": 3921,
+   "E6": 3059,
+   "E7": 2245,
+   "E2": 1820,
+   "M(2, 6)": 1805,
+   "M(3, 8)": 1727,
+   "E3": 1635,
+   "M(3, 4)": 1564,
+   "M(3, 6)": 1166,
+   "M(2, 4)": 1046,
+   "M(1, 4)": 884,
+   "M(1, 2)": 483
+  },
+  "arm_precision": {
+   "E8": {
+    "hits": 25177,
+    "served": 27341,
+    "pct": 92.09
+   },
+   "E4": {
+    "hits": 2742,
+    "served": 5130,
+    "pct": 53.45
+   },
+   "E5": {
+    "hits": 2382,
+    "served": 3921,
+    "pct": 60.75
+   },
+   "E6": {
+    "hits": 1865,
+    "served": 3059,
+    "pct": 60.97
+   },
+   "E7": {
+    "hits": 1418,
+    "served": 2245,
+    "pct": 63.16
+   },
+   "E2": {
+    "hits": 516,
+    "served": 1820,
+    "pct": 28.35
+   },
+   "M(2, 6)": {
+    "hits": 571,
+    "served": 1805,
+    "pct": 31.63
+   },
+   "M(3, 8)": {
+    "hits": 734,
+    "served": 1727,
+    "pct": 42.5
+   },
+   "E3": {
+    "hits": 706,
+    "served": 1635,
+    "pct": 43.18
+   },
+   "M(3, 4)": {
+    "hits": 542,
+    "served": 1564,
+    "pct": 34.65
+   },
+   "M(3, 6)": {
+    "hits": 455,
+    "served": 1166,
+    "pct": 39.02
+   },
+   "M(2, 4)": {
+    "hits": 264,
+    "served": 1046,
+    "pct": 25.24
+   },
+   "M(1, 4)": {
+    "hits": 213,
+    "served": 884,
+    "pct": 24.1
+   },
+   "M(1, 2)": {
+    "hits": 86,
+    "served": 483,
+    "pct": 17.81
+   },
+   "E1": {
+    "hits": 67,
+    "served": 294,
+    "pct": 22.79
+   },
+   "0": {
+    "hits": 33,
+    "served": 152,
+    "pct": 21.71
+   }
+  },
+  "m_span": {
+   "samples": 81,
+   "p50": 9,
+   "p90": 163,
+   "max": 384
+  }
+ },
+ "reading": "the deployed law's misses are entirely fall-through; every ladder extension is measured against those same steps, online and causal"
+}

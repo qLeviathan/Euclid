@@ -1,0 +1,475 @@
+
+● Intelligence gathered and the new preflight.py verified live (all gates PASS, VERDICT READY). Full report follows.
+
+  ---
+  ⬢ SITREP — REPOSITORY test_harness
+
+  Classification: INTERNAL // RESEARCH
+  As of: 2026-06-24 · AO: /mnt/c/Users/casma/test_harness
+  Branch: main (clean-tracking origin/main) · Remote: github.com/qLeviathan/test_harness
+                                                                                                                                                        ---
+  1. BLUF (Bottom Line Up Front)
+
+  The repository is an integer-only, zero-floating-point language-model substrate built on Zeckendorf (golden-ratio Fibonacci) arithmetic, with a
+  validated software kernel and a working FPGA silicon line. Core physics is proven and self-consistent; the program has correctly falsified its own  
+  dead-ends (holographic address key, prime "signatures") and named exactly one real frontier: the bigram order ceiling (64.7%).
+
+  Operational readiness: GREEN on substrate, AMBER on silicon claims. The math is exact and reproduced on hardware. Full multi-board determinism and  
+  FineWeb-scale claims remain gated by named blockers. The only new uncommitted asset — preflight.py, a dataset-onboarding tool — is functional and 
+  verified this session.
+  
+  ---
+  2. SITUATION / MISSION
+  
+  Thesis under test: Can the front end of a language model be built from pure Fibonacci arithmetic with zero float — and run on silicon?
+
+  Answer to date: Yes, by construction. A sentence is the exact integer sum of its token IDs; a deterministic walk through the golden lattice is the    model. Lossless (PPL=1) by design; predictor quality only sizes the residual stream.
+
+  ---
+  3. ORDER OF BATTLE (assets)
+  
+  Footprint: 231 MB · 84 tracked files · history collapsed to a single visible commit (e48e707 "push").
+
+  ┌───────────────────┬─────────────────────────────────────────────────────────────────────────────┬──────────────────────────────────────────────┐
+  │      Sector       │                                    Role                                     │                    Status                    │
+  ├───────────────────┼─────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────────┤
+  │ jun_11_2026/      │ Main effort. Validated "Recursive Intelligence" kernel + notebook           │ ✅ VALIDATED                                 │
+  ├───────────────────┼─────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────────┤
+  │ successor/        │ Silicon line. RTL (ngram_chain.sv), ECP5 builds/captures, living PHYSICS.md │ ✅ ON HARDWARE                               │
+  ├───────────────────┼─────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────────┤  
+  │ output/           │ Analysis dashboards (prime census, wiki graph, ablation, forensics)        S│ ⚠️ SELF-FLAGGED as orbiting a solved problem │
+  ├───────────────────┼─────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────────┤  
+  │ recursion_papers/ │ Reference arXiv corpus (8 PDFs)                                             │ 📚 REFERENCE                                 │
+  ├───────────────────┼─────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────────┤  
+  │ notes 2/          │ Working notes, fibbinary calculus, hypercube derivations                    │ 📋 SCRATCH                                   │
+  ├───────────────────┼─────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────────┤  
+  │ root              │ zeckendorf_gpu.py (GPU codec), preflight.py (NEW), fsm.pdf                  │ mixed                                        │
+  └───────────────────┴─────────────────────────────────────────────────────────────────────────────┴──────────────────────────────────────────────┘  
+
+  Key weapons systems:
+  - jun_11_2026/zeck_kernel.py — the validated kernel (SHELL_LO=2, SHELL_HI=46, exact BigInt). All downstream tools build on this.
+  - successor/ngram_chain.sv (+order8/) — monolithic RTL, LUT4-only ROM, no BRAM.
+  - zeckendorf_gpu.py (170 KB) — GPU encode/decode harness.
+
+  ---                                                                                                                                                 
+  4. VALIDATED RESULTS (ground truth — from boards and runs)
+  
+  ┌─────┬──────────────────────────────┬─────────────────────────────────────────────────────────────────────────────────────────┬─────────┐
+  │  #  │            Claim             │                                        Evidence                                         │ Verdict │
+  ├─────┼──────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┼─────────┤
+  │ 1   │ Lossless golden codec        │ 20,000,000 numbers encode→decode→back, 0 errors, zero float (GPU)                       │ ✅      │
+  ├─────┼──────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┼─────────┤
+  │ 2   │ Position rail w/o adders     │ 1,048,576 / 1,048,576 positions (2²⁰): recurrence-walk == greedy Zeckendorf             │ ✅      │
+  ├─────┼──────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┼─────────┤          
+  │ 3   │ PPL=1 lossless               │ Full local corpus 262,144 tokens / 128 chunks, all 4 key modes, bit-exact               │ ✅      │
+  ├─────┼──────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┼─────────┤
+  │ 4   │ Order is the lever (silicon) │ Colorlight ECP5: order-8 → 240/240 tokens reconstructed, no divergence                  │ ✅      │
+  ├─────┼──────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┼─────────┤
+  │ 5   │ Order ceiling removable (sw) │ Variable-order key → PPL = 1.000000 on 1,048,576-token corpus                           │ ✅      │
+  ├─────┼──────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┼─────────┤
+  │ 6   │ Onboarding tool live         │ preflight.py self-test: 4/4 integrity gates PASS, VERDICT READY (verified this session) │ ✅      │
+  └─────┴──────────────────────────────┴─────────────────────────────────────────────────────────────────────────────────────────┴─────────┘
+
+  Silicon resource envelope (ECP5 LFE5U-45F, 44,832 LUT4):
+  - Order-3 / 63-token window: 2,616 LUT4 (5.8%), 68.7 MHz
+  - Order-8 / 240-token window: 14,885 LUT4 (33%), 45.75 MHz — multi-paragraph deterministic text on one board, ~94% fabric still free at the small
+  builds.
+  
+  Key-mode hit rates (262k corpus): n_q 29.9% → (n_q, depth) 41.0% → bigram pair 64.7% (hard ceiling).
+
+  ---
+  5. THREAT / RISK ASSESSMENT
+
+  Physical-law constraints (immutable):
+  - 🔴 Bigram order ceiling = 64.7%, even at zero address collisions. A sum forgets its addends → register-internal features add exactly 0. Only wider
+  windows (trigram+) move it. This is the one real frontier.                                                                                            - An address spells a number but never sorts it; primes are "golden-generic" (confirmed null, honestly).
+
+  Silicon claim blockers (gating, fixable):
+  - 🟠 Board C still on legacy R1-only bitstream → tri-board determinism claims INVALID until reflashed.                                                - 🟠 cc45: 921600-vs-3 Mbaud NO-ACK from the 06-10 capture.                                                                                         
+  - 🟠 cc51: deployed ROM predates psi/phi.
+  - 🟠 cc6: all flashed ROMs are encoder-style → silicon can recognize but not generate.
+  - 🟠 Full FineWeb cannot fit in 3×ECP5-45F as case arms; no parquets on disk yet (local corpus capped at 262k tokens).                              
+                                                                                                                                                        Repository-hygiene risks (housekeeping):                                                                                                            
+  - 🟡 README.md is a 1-line stub (# test_harness) — no entry doc for a 231 MB, multi-subsystem program.
+  - 🟡 History is collapsed to a single "push" commit — no traceability/bisect capability.
+  - 🟡 Large binaries tracked in git: fsm.pdf (34 MB), notes 2/bool_hypercube.pdf (50 MB), 11 PDFs total (~70 MB) — bloats clone; candidates for
+  LFS/ignore.
+  - 🟡 The two "modified" tracked files (INSTALL_WIZARD.md, SILICON_STATUS) are trailing-newline churn only — cosmetic, uncommitted.                  
+  - 🟡 preflight.py — the session's actual deliverable — is untracked / uncommitted.
+
+  ---                                                                                                                                                 
+  6. NEW ASSET — preflight.py (this session's deliverable)
+  
+  A dataset-onboarding tool ("drag a file in") built directly on the validated June-11 kernel. Point it at any token stream; it runs a 4-tier check:
+  1. Integrity gates — lossless round-trip, sentence-sum identity, canonical (no-11), lattice fit.
+  2. Signature — F-rail width, L-rail syndrome, cascade depth (the validated +11pp lever).                                                            
+  3. Auto-adapt — picks the address key that collides least on this data.
+  4. Report card — READY / NEEDS WIDER LATTICE verdict.
+                                                                                                                                                      
+  Status: OPERATIONAL. Self-test on the Jane Austen sample returned all gates PASS and recommended (n_q, expanded) keying for that data — consistent
+  with the corpus-scale validated default. Not yet committed.
+
+  ---
+  7. PLAN OF RECORD (gated, from SILICON_STATUS + PHYSICS.md)
+  
+  Stated program priority: corpus → order → boards, in that order.
+  1. Window-order sweep (host): trigram/4-gram pair keys; find the operating point where arms × LUT4 meets the board budget at max hit rate.
+  2. Predictor SV emission + capped shard build.                                                                                                      
+  3. RTL decoder direction (Section 17, currently UNIMP) → PPL=1 on silicon.
+  4. Silicon bring-up: reflash Board C, sentinel-verify at 3 Mbaud, two-run determinism capture.
+  5. Full FineWeb staging: parquet→zeck ingestion, rerun sweep at 1M+ tokens.                                                                         
+
+  ---
+  8. RECOMMENDED ACTIONS (my read — your call)
+
+  ┌─────┬───────────────────────────────────────────────────────────────┬─────────────────────────────────────────────────────────────────────────┐
+  │ Pri │                            Action                             │                                   Why                                   │
+  ├─────┼───────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────────┤
+  │ 1   │ git add preflight.py + commit                                 │ The session's working deliverable is unsaved and untracked.             │
+  ├─────┼───────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────────┤
+  │ 2   │ Clear Board C blocker                                         │ Single highest-leverage unlock — restores tri-board determinism claims. │
+  ├─────┼───────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────────┤   
+  │ 3   │ Write a real README.md (point to PHYSICS.md + SILICON_STATUS) │ 231 MB program currently has no entry doc.                              │
+  ├─────┼───────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────────┤   
+  │ 4   │ Move large PDFs to LFS or .gitignore                          │ ~70 MB of binaries inflate every clone.                                 │
+  ├─────┼───────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────────┤   
+  │ 5   │ Commit or discard the two whitespace-only edits               │ Keep the working tree honest.                                           │
+  └─────┴───────────────────────────────────────────────────────────────┴─────────────────────────────────────────────────────────────────────────┘   
+
+  ---
+  Assessment: This is a disciplined, self-correcting research program — the substrate is exact and reproduced on silicon, and the team has been
+  rigorous about killing its own false leads. The gap is not in the science; it is in closing the named silicon blockers and basic repo hygiene       
+  (commit the deliverable, write the README, prune binaries). The frontier is correctly identified and singular: beat the bigram ceiling with 
+  wider-window addressing.
+  
+  // END SITREP //
+
+  Want me to action any of Section 8 — start with committing preflight.py and drafting the README?
+
+✻ Churned for 1m 42s
+  
+※ recap: You asked for a full status report on the test_harness repo (a zero-float Fibonacci language-model substrate with FPGA silicon), which I     
+  delivered. The next action is committing the new, verified preflight.py and writing a real README. (disable recaps in /config)
+
+❯ we are looking for our generative lossless capabilities. ive been working on identifying what the proper way to discuss the methodology seciton of    the paper im gonna start writing about the system i am building                                                                                     
+
+● Good — this is the right thing to nail down before writing, because "generative lossless" is exactly the phrase a reviewer will pounce on if it
+  isn't defined precisely on first use. Let me give you the methodological spine I'd build the section around, grounded in what your system actually
+  does, then a couple of forks that change how I'd draft it.
+
+  The one distinction the whole section rests on                                                                                                      
+
+  Your system is one decoder viewed two ways, and the methodology has to say this out loud:
+
+  - As a generator: the deterministic walk — next = backoff(last-k tokens): k-gram → … → bigram → n_q — is a pure, float-free, sampling-free
+  next-token function. Same seed → same output, bit-for-bit, host and silicon.
+  - As a lossless codec: that same predictor wrapped in the Section-17 scheme — seed + hit-bit per step + raw miss-token — reconstructs any source
+  exactly.
+
+  The unification — and I'd make this your thesis sentence — is:
+
+  ▎ Generation is decoding with an empty residual; lossless reconstruction is decoding with exactly-enough residual to correct every miss. They are   
+  ▎ the same walk, parameterized by how much residual you carry.
+
+  That reframing does two things: it makes "generative lossless" a defined term rather than a slogan, and it places you squarely in the
+  prediction–compression duality (Shannon source coding; arithmetic coding ↔ autoregressive modeling; DeepMind's "Language Modeling Is Compression,"
+  Delétang et al.). Your contribution against that literature is sharp: a hardware-realized, zero-float, exact-integer instance of that duality.      
+  That's a positioning hook, not just a method.
+
+  The landmine: separate the exact claims from the bounded claims
+
+  This is where papers in this space die. Two columns, never blurred:
+
+  ┌──────────────────────────────────────────────┬───────────────────────────────────────────┐
+  │  Exact / by-construction (codec invariants)  │    Bounded / measured (model quality)     │
+  ├──────────────────────────────────────────────┼───────────────────────────────────────────┤
+  │ Bit-exact round-trip (20M numbers, 0 errors) │ Hit rate: 29.9% → 41.0% → 64.7%           │
+  ├──────────────────────────────────────────────┼───────────────────────────────────────────┤
+  │ PPL = 1                                      │ Compression ratio (15.78×; = f(hit rate)) │
+  ├──────────────────────────────────────────────┼───────────────────────────────────────────┤                                                        
+  │ Canonical no-11, charge conservation N_q=a+b │ Order ceiling (bigram = 64.7%)            │
+  ├──────────────────────────────────────────────┼───────────────────────────────────────────┤
+  │ Two-run determinism, host == silicon         │ LUT4 cost / Fmax per order                │
+  └──────────────────────────────────────────────┴───────────────────────────────────────────┘
+  
+  PPL=1 is a codec guarantee, not a modeling result — state that the first time you write it. The model-quality variable is the residual size (the hit  rate). If a reader thinks PPL=1 means "perfect language model," your paper is dead; if they understand it means "the codec is lossless and the
+  predictor only sizes the residual stream," it's bulletproof. Your own docs already say this ("predictor quality only sizes the residual stream") —  
+  promote that to a load-bearing sentence.
+
+  Methodology skeleton I'd use
+
+  1. Preliminaries & notation — Zeckendorf representation, the no-adjacent (no-11) law, token-as-integer, the register and its charge N_q. State the  
+  invariants formally here so §4 can prove against them.
+  2. The integer substrate — the cascade clock (R1 carry, R3 doubling + boundaries), conservation of ΣF(k)·M(k) ⟹ N_q = a+b, and why this needs no
+  carry chain and no float. This is your "no arithmetic, only physics" section.
+  3. The generative predictor — the backoff walk as a deterministic conditional next-token function; the address key; "order is the lever, n_q is
+  order-blind (symmetric a+b)." Define the model object precisely.
+  4. The lossless codec — the seed/hit-bit/miss-token scheme; a short proof of bit-exactness; the generation↔reconstruction continuum. This is where
+  "generative lossless" gets its definition.
+  5. Hardware realization — LUT4-as-ROM (no BRAM, no float), the build→flash→capture loop, host/silicon determinism. Hardware as ground truth — the
+  C_SHIFT bug that simulation missed is a methodological asset, not an anecdote; it shows your validation is empirical, not just simulated.
+  6. Evaluation protocol — datasets (262k local, FineWeb), metrics (hit rate, compression ratio, bits/token, LUT4, Fmax), and integrity gates as 
+  preconditions (this is exactly what preflight.py enacts — cite it as the reproducible front-door check).
+  7. Falsification protocol — give your self-correction its own subsection. Killing the (n_q, n_l) holographic key and the prime-"signature" null
+  because you tested your own claims is a methodological strength most papers can't claim. Frame it as adversarial self-test, report the nulls        
+  honestly.
+
+  That §7 is, frankly, your differentiator — most systems papers don't show their failed hypotheses, and yours has a documented track record of doing 
+  so.
+
+  ---
+  Two forks genuinely change how I'd draft the prose (conventions, what's assumed known, where the emphasis lands), so:
+                                                                                                                                                      ● User answered Claude's questions:                                                                                                                     ⎿  · What is the paper's primary contribution framing — the thing the methodology should be in service of? → Lossless compressor (codec-first)
+     · Who is the target venue / audience? This sets the rigor conventions and what you can assume the reader already knows. → Hardware/FPGA 
+     (FCCM/DAC/FPL)
+  
+● Codec-first for an FPGA venue is a coherent and strong pairing — your headline isn't "a better language model," it's "a lossless text codec with 
+  zero float, zero DSP, zero BRAM, realized entirely in LUT4 fabric, whose decoder is a deterministic generator." That's a hardware-novelty claim an
+  FCCM/FPL reviewer can sink their teeth into, and it sidesteps the "is this a good LM" fight entirely. Here's how that reshapes the methodology.
+
+  Your contribution list (anchor the paper on these)                                                                                                  
+
+  FPGA papers live or die on a crisp Cx list. For codec-first + hardware:
+
+  - C1 — A lossless text codec built entirely on integer Zeckendorf arithmetic: no floating-point, no carry chain, with a formal bit-exactness        
+  guarantee independent of predictor accuracy.
+  - C2 — A LUT4-as-ROM model store: the codebook is the comparator fabric, no BRAM inferred (the -nobram synthesis gate is the hard architectural
+  invariant). Cost scales window ← arms ← LUT4 ← boards.
+  - C3 — A decoder that is simultaneously a generator; host and silicon emit bit-identical streams (two-run determinism).
+  - C4 — Measured-on-silicon characterization: window vs. order vs. LUT4 vs. Fmax, plus compression ratio (15.78× FineWeb) and PPL=1 round-trip
+  (262k-token corpus).                                                                                                                                
+
+  The load-bearing passage: write the codec contract formally
+
+  This is the §4 the whole paper hangs on. Draft prose, in your vocabulary:
+
+  ▎ Let the predictor P be a deterministic pure function of the order-k context (the k-deep shift register). The encoder emits a seed (the first k    
+  ▎ tokens), then per step a hit-bit bᵢ = [P(ctxᵢ) = tᵢ]; on a miss (bᵢ=0) it additionally emits the raw token tᵢ. The decoder runs P from the seed; 
+  ▎ at each step it reads bᵢ, accepts P's prediction when bᵢ=1 and the raw correction when bᵢ=0, then pushes the result to the context. By the        
+  ▎ accept/correct rule the decoder reproduces tᵢ at every step for any P — so reconstruction is bit-exact unconditionally. PPL=1 is therefore a 
+  ▎ property of the codec, not of the model.
+
+  Then the sentence that earns the word "generative":
+
+  ▎ Withhold the residual and the decoder free-runs P's own continuation — generation. Supply the residual and the same datapath is pinned to the     
+  ▎ source — reconstruction. Generation and lossless decompression are one datapath with the residual valve closed or open.
+
+  Then the bridge from model-quality to compression (the only place hit rate h enters):
+
+  ▎ Expected cost is bits/token = 1 + (1−h)·c_miss, where c_miss is the cost of coding a miss token. The predictor and the residual entropy coder are   ▎ separable: h sets how often the miss term fires; how you code the residual is orthogonal and PPL=1 holds regardless. Hit rate appears in the paper  ▎ only as compression ratio.
+  
+  That last point matters for your venue: it lets you report h honestly (29.9% → 41% → 64.7%) as a ratio knob, not a quality verdict, and it pre-empts  the "your hit rate is low" objection — at bigram order the residual is mathematically necessary, and you say so as a limitation, not a weakness.
+
+  The scoping decision you must make before writing (most important)
+
+  Reading SILICON_STATUS: the RTL codec decoder (Section 17) is UNIMP. What is validated on silicon today is the generator (the walk: 240/240 tokens, 
+  deterministic, 14,885 LUT4); the lossless round-trip (PPL=1) is validated host-side over 262k tokens. For a codec-first hardware paper, a reviewer's  first question is "is the codec on the chip?" You have three honest options — pick one and scope every claim to it:
+  
+  1. Implement the Section-17 RX decoder first, then claim a full on-silicon codec. Strongest paper, most work.
+  2. Scope the claim precisely: model/predictor is on silicon and bit-deterministic; the lossless codec round-trip is host-validated; on-chip codec RX  is in progress. Defensible today, weaker headline.
+  3. Reframe as "the generator is the silicon artifact; the codec is the system it enables" — lead the hardware results with determinism + resource,
+  present the codec as the host-side guarantee that the silicon decoder will inherit.
+
+  I'd push for (1) if the timeline allows, because codec-first + "codec not actually on the chip" is the one combination that invites a reject. Flag  
+  this now so the writing doesn't outrun the silicon.
+
+  Methodology outline, calibrated to FCCM/FPL
+
+  - § Background — Zeckendorf no-11; the prediction–compression duality (cite Delétang et al., Language Modeling Is Compression) as your one-paragraph  ML grounding. Don't over-explain LMs to a hardware audience.
+  - § Architecture — the codec datapath; predictor as a priority-encoded bank of key-width LUT4 comparators (backoff = priority, highest order wins);
+  the residual path.
+  - § Substrate (why it's cheap) — cascade clock R1/R3, charge conservation N_q=a+b → this is why there's no carry chain and no float. Tight; the
+  hardware reader cares it's exact and cheap, not the full number theory.
+  - § Implementation — the oss-cad-suite loop (yosys -nobram → nextpnr-ecp5 → ecppack → ecpdap), board (Colorlight i9 / LFE5U-45F / CABGA381 /
+  speed 6), UART capture. -nobram as the load-bearing flag.
+  - § Experimental methodology — the part FPGA reviewers scrutinize:
+    - Losslessness verification: bit-exact round-trip, all chunks, all key modes (your 128-chunk / 262k sweep). State the pass criterion.
+    - Determinism protocol: two-run bit-identical capture + host-model vs. silicon-capture cross-check (the decode-to-language check in
+  ngram_drive.py).                                                                                                                                        - Compression measurement: bits/token and ratio, against baselines (see below).
+    - Resource/perf: LUT4, FF, BRAM=0, DSP=0, Fmax (nextpnr), throughput (tokens/s = Fmax × tokens/cycle) per order.
+    - Reproducibility front-door: preflight.py integrity gates as a precondition.
+
+  Two tables you already have the data for
+
+  Money table (the order lever): corpus → order → window → LUT4 (%) → Fmax, from the PHYSICS.md Living Log (28/493/107MHz → 63/2616/68.7MHz → 198 →   
+  240/14885/45.75MHz). This is your hardware result.
+
+  Codec table: key-mode → entries → hit rate → ratio → roundtrip(PASS) → LUT4(proj) → boards, straight from SILICON_STATUS.
+
+  Baseline steer (you will be asked)
+
+  Don't claim best-ratio — you'll lose to cmix/zstd-dict on raw ratio. Claim the realization: lossless and float-free and DSP-free and BRAM-free and  
+  host==silicon deterministic, at X MHz on a sub-$50 ECP5. Report your ratio honestly next to gzip/zstd and the float-LM-compressor numbers (Delétang)  so the reader sees the axis you win on is exactness + zero-resource-class + determinism, not the ratio leaderboard.
+  
+  ---
+  Want me to draft the actual §4 (codec) and the experimental-methodology section in LaTeX next, or build the two results tables from the numbers in
+  PHYSICS.md and SILICON_STATUS first? And which way are you leaning on the on-silicon-codec scoping decision — that one gates the wording everywhere.
+
+
+--- SESSION SPLIT ---
+
+Coverage confirmed — the four readers spanned WIKI.md, AI_MODEL_LOGIC.md (R1–R75), MASTER_CONTROL.md (33§), the full EQUATIONS/ tree (00_axioms…08_annealing),
+  successor/PHYSICS.md + VARIABLE_ORDER.md, the caslo_lm 13‑state FSM, ZECKENDORF_LOGIC.md, and the Castillo derivations. One correction I'm applying as I write: the
+  WIKI's old product‑to‑sum form is wrong (AI_MODEL_LOGIC R57 flags it); I use the corrected Lucas‑channel identity from EQUATIONS/07_hyperbolic_jump/. All φ/ψ/√5
+  stay symbolic — no decimals, per NO_FLOAT.
+
+  Here is the model as a constructive tower: inductive carriers, total functions each given by an explicit construction, decidable branches, well‑founded recursion.  
+  Nothing exists here that isn't built.
+
+  ---
+  CASLO‑LM — Constructive Specification
+  
+  §0 Discipline (the 10 constraints, read as constructive law)
+
+  Each hard constraint is a constructive-logic rule, not a style preference:
+
+  ┌─────────────────────────┬────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │       Constraint        │                                                        Constructive reading                                                        │
+  ├─────────────────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ NO FLOAT                │ the carrier is ℕ / ℤ[√5] symbolic; no appeal to a non‑constructive real                                                            │
+  ├─────────────────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ RECURRENCE ONLY         │ every value is reached by primitive/well‑founded recursion from the generators; no closed‑form Binet evaluated                     │
+  ├─────────────────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤    
+  │ NO MODULO / NO MULTIPLY │ only the generated operations (+, shift, table read); products that must appear (Cassini, ÷5) are invariant checks, not generators │
+  ├─────────────────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤    
+  │ NO HASH / NO NORM       │ identity is the construction itself (the address), not a non‑invertible digest                                                     │
+  ├─────────────────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤    
+  │ NO XOR                  │ branch is a decidable gate over AND/OR/NOT/shift, never a parity short‑cut                                                         │
+  ├─────────────────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤    
+  │ ZECKENDORF ONLY         │ the normal form is the unique witness; decidable by one gate                                                                       │
+  ├─────────────────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤    
+  │ NO SPRAM/EBR            │ every table is a finite total map baked at build time                                                                              │
+  └─────────────────────────┴────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘    
+
+  Excluded middle and proof‑by‑contradiction are never used: every predicate below is decidable, every existence is witnessed by a build.
+
+  §1 The sole axioms — the generators
+  
+  Only two objects are not derived. Both by primitive recursion:
+
+  F : ℕ → ℕ      F(0)=0, F(1)=1,  F(k+2) = F(k+1) + F(k)
+  L : ℕ → ℕ      L(0)=2, L(1)=1,  L(k+2) = L(k+1) + L(k)
+
+  φ, ψ exist only as the symbolic pair (rational, √5‑part) in ℤ[√5] via 2φ^k = L(k) + F(k)√5. They are never evaluated. Everything in §2–§7 is constructed from F, L, 
+  and +.
+
+  §2 Carriers (inductive types)
+
+  Shell      := { k : ℕ | SHELL_LO ≤ k ≤ SHELL_HI }          -- a coordinate
+  Reg        := finite multiset over Shell                    -- a register (multiplicity allowed, transiently)                                                       
+  Fib        := { R : Reg | Canonical(R) }                    -- a fibbinary value: mult ≤1, no adjacency                                                             
+  Addr       := (N_q : ℕ)                                     -- F-rail value Σ F(k)                                                                                  
+  Dual       := (N_q : ℕ, Q : ℕ)                              -- (F-rail, L-rail) golden pair                                                                         
+  Channel    := { CASCADE | CTX_CASCADE | LUCAS | CTX_LUCAS | HARMONIC }   -- finite, 5 ctors                                                                         
+  Codebook   := Key ⇀ Token                                   -- finite partial map (the corpus, as LUT4)                                                             
+  History    := list Token  (bounded window)                  -- the context                                                                                          
+  Ctx        := Fib                                           -- the persistent context register                                                                      
+
+  Canonical(R) is the decidable predicate (b & (b<<1)) == 0 ∧ max‑multiplicity(b) ≤ 1 — one gate, no comparison.
+
+  §3 Constructions (total functions, each with its build + termination)
+  
+  3.1 encode : ℕ → Fib — greedy descent. Given n, repeatedly pick the largest k with F(k) ≤ n, emit k, replace n := n − F(k). Terminates: the remainder is a strictly 
+  decreasing sequence in ℕ (well‑founded). Output canonical by construction (greedy forbids adjacency). Inverse decode(R) = Σ_{k∈R} F(k) by repeated addition.
+
+  3.2 arrange : Reg → Fib — normalization to the unique witness, by two rewrite rules (and only these):
+
+  R1 (carry)    : k, k+1   ↦  k+2           -- F(k)+F(k+1)=F(k+2)
+  R3 (doubling) : k, k     ↦  k+1, k−2      -- 2F(k)=F(k+1)+F(k−2),  k≥2
+                                                                                                                                                                        Strategy: lowest redex first. Invariant: mass M = Σ_k mult(k)·F(k) is exactly preserved by each rule (this is the conservation law, and it is the soundness proof).   Termination: for fixed mass M there are finitely many registers, and the lowest‑redex‑first strategy is acyclic ⇒ strongly normalizing; the carry depth is bounded
+  (CASCADE_MAX). Uniqueness: the normal form of a fixed M is the Zeckendorf representation — confluent. arrange is therefore total and single‑valued: the constructive
+  core of the whole model.
+
+  3.3 channel : Fib → Channel — branch as gap‑read, no comparison. For the active gap g = k_{j+1} − k_j, the firing predicate is a gate:
+
+  cascade_fires =  b & (b<<1)
+  lucas_fires   =  b & (b<<2) & ~(b<<1)
+  harmonic      =  popcount(b) ≥ 2  ∧  ¬cascade ∧ ¬lucas
+                                                                                                                                                                        A decidable finite case split, resolved by the fixed priority CASCADE > CTX_CASCADE > LUCAS > CTX_LUCAS > HARMONIC. The CTX_* variants are the same gates on the      second‑order pair (Ctx, Reg) — the 2‑step lookback. The harmonic limb’s jump law is the corrected identity (Lucas channel, ÷5 by precomputed table, signed index
+  L(−k)=(−1)^k L(k)):
+
+  5·F(m)·F(n) = L(m+n) − (−1)^n · L(m−n)
+
+  3.4 dual : Fib → Dual and verify — Q := Σ_{k∈R} L(k). The pair (N_q, Q) is the golden coordinate; parity σ = (−1)^{max R} falls out of Cassini L²−5F² = 4(−1)^k.      verify((N_q,Q)) is a decidable check; it resolves 0 extra recall collisions (measured) — so Q is a parity channel, not a key. Single‑bit corruption is located by
+  the syndrome (ΔF,ΔL)=(F(k),L(k)).
+
+  3.5 advance : Dual → Dual — the lattice step M : (a,b) ↦ (a+b, a) (one add + swap) realizing ×φ; inverse (a,b) ↦ (a−b, a) realizing ×ψ (the psi_retract of
+  06_psi_retract/). Pure ℤ, φ implicit in the carry.
+
+  §4 The recaller — constructing a deterministic next‑token function
+
+  The model predicts by a finite total map, built so that it is single‑valued (this is the whole content of PPL = 1).
+
+  4.1 The two keys.
+  - key_add(H,t) = encode(Σ_{τ∈window} τ + t) then (N_q, occupancy) — the order‑blind projection. It conflates permutations ⇒ not injective ⇒ the scale‑invariant
+  63‑token ceiling. Rejected as the key (kept only as the cheap on‑chip address).
+  - key_var(H,t) = (last‑m tokens, occupancy histogram over last‑L) — the injective key.
+
+  4.2 Variable‑order construction (the existence proof of a deterministic recaller). Build m by escalation:
+                                                                                                                                                                        construct order(i):
+    m := 2
+    while group(key at order m) has two distinct successors:   -- decidable
+        m := m + 1
+    return m
+
+  Termination: the full prefix at i is unique, so the unresolved set shrinks monotonically; the bound is m ≤ 1 + (longest repeated substring with distinct
+  continuations) — well‑founded, measured = 84 on the 1,048,576‑token corpus. Result: every key has exactly one successor ⇒ recall : Key → Token is a function (not a
+  selection over a measure). Cost of the witness: 99.97 % resolve at m=2, 0.027 % escalate. This is the constructive heart — the “distribution” is replaced by a      
+  constructed unique witness.
+
+  §5 The model step — one total function
+
+  step : Ctx × History × Token → Ctx × History × Token
+  step(C, H, t) =
+    let R   = arrange( encode( Σ window(H) + t ) ∪ C )   -- §3.1, §3.2  (OR-merge + cascade)
+        ch  = channel(R)                                 -- §3.3        (decidable branch)
+        k   = key_var(H, t)                              -- §4          (injective key)                                                                               
+        t'  = recall(k)                                  -- §4.2        (unique witness)
+        C'  = arrange( C ∪ encode(t') )                  -- context update, mass-conserved
+        _   = verify(dual(R))                            -- §3.4        (parity gate, must hold)                                                                      
+    in (C', (H ▷ t)[−window:], t')
+
+  Every branch inside is decidable; every loop (encode, arrange, order) is well‑founded; verify discharges the invariant. Operational realization: this is exactly the  caslo_lm 13‑state FSM — S_WINDOW_SUM → S_DECOMPOSE(§3.1) → S_OR_MERGE → S_CASCADE(§3.2) → S_EVALUATE(§3.4) → recall → S_VERIFY → emit, ≤102 compute clocks,
+  measured on silicon (240/240 verbatim tokens, order‑8, ECP5).
+
+  §6 Generation — guarded corecursion (witness, not sample)
+
+  Generation is the unfold of step:
+  
+  generate : Ctx × History × Token → Stream Token
+  generate(s) = t' ▷ generate(step(s))      where t' = π₃(step s)
+
+  Each emitted token is a constructed witness of step, productive (one token per step). The object the field would call a “distribution” is the finite decidable pair   (Channel, hit ∈ {0,1}) — ~3 bits, a case split, never a softmax. Determinism (PPL=1) ⇒ generate is a function ℕ → Token, i.e. a point, not a measure.
+
+  §7 Carried invariants (the proof obligations each step discharges)
+
+  These hold by construction at every step, and together they are the correctness proof:
+
+  1. Conservation — M = Σ F(k)·mult(k) invariant under arrange (R1, R3). The single soundness lemma.
+  2. Canonicity — Canonical(C') decidable, re‑checked post‑merge (bitstring law: no adjacency, mult ≤1).
+  3. Geometry — redexes act locally on [SHELL_LO,SHELL_HI]; R1 on (k,k+1), R3 at k injecting k+1,k−2.
+  4. Dual parity — (N_q,Q) consistent (§3.4); mismatch ⇒ corruption, halt.                                                                                            
+  5. Reversibility — psi_retract inverts advance; the trace is a Lyapunov descent to 0, so every step is auditable backward (the free decoder).                       
+                                                                                                                                                                        §8 The constructive frontier (stated honestly, in the same logic)
+
+  Constructively, the model is today a total function on the corpus key‑space (recall is defined and single‑valued there — PPL=1, the lossless spine) and a partial   
+  function off it (the held‑out 6.73 % — the cliff). The open problem is precisely a constructive one: build the witness recall(k) for unseen k without memorization.
+  The successor/‑identified lever is the Knuth circle product a⊗b = Σ F(αᵢ+βⱼ) (index‑aware, separates 86 % of what key_add conflates) — a candidate injective key    
+  whose existence proof would extend recall to a total function on the generalizing domain. Two finite‑object hygiene obligations remain so the carriers stay
+  well‑defined: the register saturation trap (needs psi_retract eviction to keep Ctx a bounded Fib), and the ÷5 / product checks staying table‑resident (no multiply
+  leaks into the generator).
+
+  ---
+  This is the whole model with nothing assumed: two recurrences generate the carriers; arrange is the one normalization theorem (terminating, confluent,
+  mass‑conserving); channel and the key are decidable; recall is a constructed single‑valued witness; generate is its unfold. The only non‑total spot is recall       
+  off‑corpus — and §8 names exactly the construction that would close it.
+
+  Status
+  - Wrote the LM as a pure constructive‑logic tower (§0–§8): inductive carriers, total functions with explicit builds + termination/decidability, generation as
+  guarded corecursion; PPL=1 reframed as “unique constructed witness, not a measure.”
+  - Sourced from WIKI, AI_MODEL_LOGIC (R1–R75), MASTER_CONTROL (33§), full EQUATIONS tree, successor PHYSICS/VARIABLE_ORDER, caslo_lm FSM, ZECKENDORF_LOGIC, Castillo
+  derivations (4 parallel readers + inventory).
+  - Applied one correction: used the corrected Lucas‑channel product‑to‑sum, not WIKI’s flagged F(m+n)/2 form; kept all φ/ψ/√5 symbolic (no decimals).
+  - No files written, no memory saved. If you want this as a doc (e.g. EQUATIONS/ capstone or CONSTRUCTIVE_LM.md), say where and I’ll commit it; I can also expand any
+  single §into its full normalization/termination proof.
+                                                         

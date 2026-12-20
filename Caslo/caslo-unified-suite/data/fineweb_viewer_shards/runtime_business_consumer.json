@@ -1,0 +1,97 @@
+{
+  "dataset": "HuggingFaceFW/fineweb",
+  "config": "sample-100BT",
+  "kind": "viewer-derived-summary",
+  "rows": [
+    {
+      "id": "derived:887935598082329668",
+      "title": "Ewatches discounts",
+      "text": "Ewatches advertised discounts of up to 90 percent on selected watches, free shipping, and additional order discounts through Google Checkout.",
+      "url": "http://bensbargains.net/deal/up-to-90-off-select-watches-at-ewatches-268006/",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:9052551271948743976",
+      "title": "MicroCenter coupon",
+      "text": "A deal post described a MicroCenter coupon that could make an item up to 15 dollars free or take 15 dollars off a more expensive item, for in-store use.",
+      "url": "http://deals.woot.com/deals/details/fa8ea436-18c0-4ba5-a138-bca6460ef521/15-coupon-for-microcenter-no-minimum-purchase",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:6435996873323916988",
+      "title": "Compass Self Storage",
+      "text": "Compass Self Storage in Shelby Township, Michigan was described as near Van Dyke Avenue and 23 Mile Road and as offering climate-controlled storage.",
+      "url": "http://www.compassselfstorage.com/self_storage/Shelby_Township_MI/zip_48317/compass_self_storage/4378",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:2046196438415919030",
+      "title": "Climber coffee tables",
+      "text": "Dutch designer Frans Schrofer collaborated with Leolux on a Climber series of coffee tables offered in three different heights and multiple finishes.",
+      "url": "http://www.dailytonic.com/tag/chrome/",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:6394378560840814308",
+      "title": "Philadelphia with Cadbury",
+      "text": "Kraft Foods combined Philadelphia and Cadbury brands in a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate.",
+      "url": "http://www.fdin.org.uk/2012/01/kraft-launches-new-philadelphia-with-cadbury/",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:4675172671407434838",
+      "title": "Costco Hyatt code",
+      "text": "A travel-points post said Costco members could seek Hyatt hotel discounts by using Costco Travel and entering a Costco-related reservation code.",
+      "url": "http://www.innitforthepoints.com/tag/park-hyatt/",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:971880896367210864",
+      "title": "JUKI store",
+      "text": "The JUKI online store described fast secure checkout and product comparison and review features.",
+      "url": "http://www.juki.com/bookstore/products.php?product=LK%252d1903-BR%252d25-Engineer%27s-Manual",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:3349004215942410962",
+      "title": "Amani Duncan promotion",
+      "text": "C.F. Martin and Company announced the promotion of Amani Duncan to Vice President of Brand Marketing.",
+      "url": "http://www.martinguitar.com/news/37-main-site/press-release-archive-2012/720-cf-martin-a-co-announces-the-promotion-of-amani-duncan-to-vice-president-of-brand-marketing.html",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:1588343226762722879",
+      "title": "Aston Martin Casino Royale",
+      "text": "Anderson Germany created a styling and performance package for the Aston Martin DBS named after the James Bond film Casino Royale.",
+      "url": "http://www.carscoops.com/2012/05/anderson-germany-aston-martin-casino.html",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:3393898616261364606",
+      "title": "Hotel Bahnhof eco rating",
+      "text": "Hotel and Restaurant Bahnhof was described as not having completed the Online Environmental Self-Audit and therefore not being Green Eco-Leaf rated.",
+      "url": "http://www.istaygreen.org/hotel.cfm/hid/237069",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    }
+  ]
+}

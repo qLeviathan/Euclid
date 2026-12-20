@@ -173,3 +173,90 @@ PYTHONPATH=src:. python -m caslo_lm.cli semantic-demo \
 The complete semantic stateflow is `docs/STATEFLOW_SEMANTIC_FINEWEB.md` / `docs/CASLO_SEMANTIC_STATEFLOW.svg`. The measured first-token physical comparison is `docs/CASLO_SEMANTIC_CASCADE_64M.svg`, with an interactive version in `artifacts/CASLO_SEMANTIC_64M_DEMO.html`.
 
 This is a paraphrase/structural retrieval theorem using real FineWeb examples, not a representative full-shard FineWeb quality benchmark and not an embedding-based semantic model.
+
+## Evidence-first multi-shard question answering
+
+CASLO memory can now be queried directly through `CASLOQuestionAnswerer`. The initial QA theorem is intentionally extractive: retrieve sentence/paragraph evidence, classify question type, select a supported span/sentence, abstain when evidence is insufficient, then event-source both question and answer through the same schedule-aware Fibbinary fabric.
+
+Current runtime benchmark:
+
+- **10 logical shards** / **20 records** in `data/qa_available_manifest.json`;
+- cached raw FineWeb viewer records plus small clearly-labeled viewer-derived preview summaries and independent CASLO reports/docs;
+- **17/17 curated QA controls passed**;
+- unsupported control correctly returned `Not supported by indexed data.`;
+- question and answer tokens both produce physical schedule/canonicalization traces;
+- complete repository status after QA integration: **35/35 tests passing**.
+
+Ask one question:
+
+```bash
+PYTHONPATH=src:. python -m caslo_lm.cli qa \
+  --manifest data/qa_available_manifest.json \
+  --question 'How many hierarchy nodes were used in the 67 million token run?'
+```
+
+Expected evidence-grounded answer:
+
+```text
+279,620
+```
+
+Interactive shell:
+
+```bash
+PYTHONPATH=src:. python scripts/qa_shell.py
+```
+
+Benchmark:
+
+```bash
+PYTHONPATH=src:. python -m caslo_lm.cli qa-bench \
+  --out results/qa/available_data_qa.json
+```
+
+For broader FineWeb diversity on a connected machine, materialize independent Viewer offset blocks:
+
+```bash
+python scripts/fetch_fineweb_viewer_shards.py \
+  --blocks '0:100,100000:100,1000000:100,10000000:100,100000000:100,1000000000:100'
+```
+
+These are explicitly **Viewer sampling shards**, not physical parquet shards. Full parquet ingestion should preprocess rows into the same `CorpusRecord`/JSONL contract so the QA/retrieval semantics remain unchanged.
+
+Read `docs/QA_ARCHITECTURE.md`, `docs/QA_MULTISHARD_PLAN.md`, and `docs/CASLO_QA_STATEFLOW.svg`. The interactive QA proof surface is `artifacts/CASLO_QA_AVAILABLE_DATA_DEMO.html`.
+
+## Recursive multi-evidence QA
+
+The current runtime contains a narrow but fully traced answer-construction theorem. It retrieves two numeric facts from independent corpus shards, preserves their ordered evidence relation, constructs the numeric difference through recursive canonical Fibbinary state transitions, renders a novel answer, and recursively commits that answer through the normal CASLO schedule/canonicalizer path.
+
+```bash
+export PYTHONPATH=src:.
+python -m caslo_lm.cli recursive-qa-bench \
+  --manifest data/fineweb_runtime64_manifest.json \
+  --out results/recursive_qa_fineweb64.json
+
+python -m caslo_lm.cli recursive-qa \
+  --manifest data/fineweb_runtime64_manifest.json \
+  --question "Which number is larger: nations at the Nuclear Security Summit or experiments in the Magic School Bus polymer science kit, and by how many?"
+```
+
+Read `results/RECURSIVE_QA_FINEWEB64_REPORT.md` and `docs/STATEFLOW_RECURSIVE_QA.md`. Open `artifacts/CASLO_RECURSIVE_QA_DEMO.html` to inspect the 27-step bit-state recursion interactively.
+
+## Typed recursive relation composition — runtime-84
+
+The QA system now builds a typed evidence graph over the runtime corpus and recursively composes multi-hop, branched, corroborated, intersected, and typed+numeric proofs. The runtime corpus is **84 distinct records across 10 logical shards**, producing **484 typed/provenance relations**.
+
+```bash
+export PYTHONPATH=src:.
+python -m caslo_lm.cli typed-qa-bench \
+  --manifest data/fineweb_runtime84_manifest.json \
+  --out results/typed_relation_fineweb84.json
+
+python -m caslo_lm.cli typed-qa \
+  --manifest data/fineweb_runtime84_manifest.json \
+  --question "What did Knox College host in the Lincoln-Douglas story, when did it honor Lincoln, and who directs its Lincoln Studies Center?"
+```
+
+A scaling counterexample was found and fixed: recursively Cantor-pairing full relation IDs caused unbounded address growth. Typed reasoning now uses a compact canonical proof-node address plus exact parent-pointer provenance. This preserves order while keeping the address small enough for a fixed physical fabric.
+
+Read `results/TYPED_RELATION_FINEWEB84_REPORT.md`, `docs/STATEFLOW_TYPED_RELATION_QA.md`, and open `docs/CASLO_TYPED_RELATION_STATEFLOW.png` for the text-rich measured stateflow.

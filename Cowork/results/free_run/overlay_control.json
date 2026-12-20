@@ -1,0 +1,674 @@
+{
+ "data_source": {
+  "corpus": "/tmp/mw/corpus/slice800m.bits (nested sha256-anchored prefix of caslo_bits/store10bt/corpus.bits, gpt2 u16)",
+  "training_offsets": [
+   0,
+   2000000
+  ],
+  "prompt_offsets": "5,000,000 + 256*p, length 64, p = 0..39 (paired with baseline rows)",
+  "baseline": "results/free_run/summary.json (M-2 as run)",
+  "build_s": 50.3
+ },
+ "arms": {
+  "frozen": {
+   "runs": 40,
+   "looping_runs": 40,
+   "loop_rate": 1.0,
+   "loop_period_median": 39,
+   "runs_with_echo_onset": 40,
+   "onset_median": 7,
+   "emitted_mean": 256.0,
+   "novel8_mean": 0.985,
+   "distinct_ratio_mean": 0.12,
+   "arms_total": {
+    "live": 9242,
+    "longterm": 998,
+    "pool": 0
+   }
+  },
+  "none": {
+   "runs": 40,
+   "looping_runs": 3,
+   "loop_rate": 0.075,
+   "loop_period_median": 16,
+   "runs_with_echo_onset": 6,
+   "onset_median": 110,
+   "emitted_mean": 256.0,
+   "novel8_mean": 0.0,
+   "distinct_ratio_mean": 0.547,
+   "arms_total": {
+    "live": 0,
+    "longterm": 10240,
+    "pool": 0
+   }
+  },
+  "baseline": {
+   "runs": 40,
+   "looping_runs": 40,
+   "loop_rate": 1.0,
+   "loop_period_median": 39,
+   "novel8_mean": 0.985,
+   "distinct_ratio_mean": 0.12
+  }
+ },
+ "paired": [
+  {
+   "p": 0,
+   "baseline_period": 16,
+   "frozen_period": 16,
+   "frozen_onset": 4,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 1,
+   "baseline_period": 55,
+   "frozen_period": 55,
+   "frozen_onset": 8,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 2,
+   "baseline_period": 11,
+   "frozen_period": 11,
+   "frozen_onset": 7,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 3,
+   "baseline_period": 17,
+   "frozen_period": 17,
+   "frozen_onset": 9,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 4,
+   "baseline_period": 61,
+   "frozen_period": 61,
+   "frozen_onset": 8,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 5,
+   "baseline_period": 36,
+   "frozen_period": 36,
+   "frozen_onset": 6,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 6,
+   "baseline_period": 54,
+   "frozen_period": 54,
+   "frozen_onset": 6,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 7,
+   "baseline_period": 11,
+   "frozen_period": 11,
+   "frozen_onset": 10,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 8,
+   "baseline_period": 28,
+   "frozen_period": 28,
+   "frozen_onset": 8,
+   "none_period": 10,
+   "none_onset": 36
+  },
+  {
+   "p": 9,
+   "baseline_period": 53,
+   "frozen_period": 53,
+   "frozen_onset": 7,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 10,
+   "baseline_period": 40,
+   "frozen_period": 40,
+   "frozen_onset": 6,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 11,
+   "baseline_period": 41,
+   "frozen_period": 41,
+   "frozen_onset": 6,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 12,
+   "baseline_period": 5,
+   "frozen_period": 5,
+   "frozen_onset": 15,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 13,
+   "baseline_period": 3,
+   "frozen_period": 3,
+   "frozen_onset": 7,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 14,
+   "baseline_period": 59,
+   "frozen_period": 59,
+   "frozen_onset": 21,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 15,
+   "baseline_period": 50,
+   "frozen_period": 50,
+   "frozen_onset": 6,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 16,
+   "baseline_period": 69,
+   "frozen_period": 69,
+   "frozen_onset": 15,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 17,
+   "baseline_period": 56,
+   "frozen_period": 56,
+   "frozen_onset": 7,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 18,
+   "baseline_period": 41,
+   "frozen_period": 41,
+   "frozen_onset": 11,
+   "none_period": 19,
+   "none_onset": 25
+  },
+  {
+   "p": 19,
+   "baseline_period": 55,
+   "frozen_period": 55,
+   "frozen_onset": 7,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 20,
+   "baseline_period": 29,
+   "frozen_period": 29,
+   "frozen_onset": 15,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 21,
+   "baseline_period": 38,
+   "frozen_period": 38,
+   "frozen_onset": 5,
+   "none_period": 0,
+   "none_onset": 110
+  },
+  {
+   "p": 22,
+   "baseline_period": 19,
+   "frozen_period": 19,
+   "frozen_onset": 12,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 23,
+   "baseline_period": 64,
+   "frozen_period": 64,
+   "frozen_onset": 7,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 24,
+   "baseline_period": 45,
+   "frozen_period": 45,
+   "frozen_onset": 7,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 25,
+   "baseline_period": 50,
+   "frozen_period": 50,
+   "frozen_onset": 6,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 26,
+   "baseline_period": 40,
+   "frozen_period": 40,
+   "frozen_onset": 4,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 27,
+   "baseline_period": 28,
+   "frozen_period": 28,
+   "frozen_onset": 6,
+   "none_period": 16,
+   "none_onset": 47
+  },
+  {
+   "p": 28,
+   "baseline_period": 3,
+   "frozen_period": 3,
+   "frozen_onset": 7,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 29,
+   "baseline_period": 19,
+   "frozen_period": 19,
+   "frozen_onset": 6,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 30,
+   "baseline_period": 26,
+   "frozen_period": 26,
+   "frozen_onset": 6,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 31,
+   "baseline_period": 43,
+   "frozen_period": 43,
+   "frozen_onset": 6,
+   "none_period": 0,
+   "none_onset": 213
+  },
+  {
+   "p": 32,
+   "baseline_period": 37,
+   "frozen_period": 37,
+   "frozen_onset": 6,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 33,
+   "baseline_period": 32,
+   "frozen_period": 32,
+   "frozen_onset": 8,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 34,
+   "baseline_period": 51,
+   "frozen_period": 51,
+   "frozen_onset": 13,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 35,
+   "baseline_period": 28,
+   "frozen_period": 28,
+   "frozen_onset": 7,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 36,
+   "baseline_period": 15,
+   "frozen_period": 15,
+   "frozen_onset": 7,
+   "none_period": 0,
+   "none_onset": 188
+  },
+  {
+   "p": 37,
+   "baseline_period": 11,
+   "frozen_period": 11,
+   "frozen_onset": 5,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 38,
+   "baseline_period": 61,
+   "frozen_period": 61,
+   "frozen_onset": 6,
+   "none_period": 0,
+   "none_onset": null
+  },
+  {
+   "p": 39,
+   "baseline_period": 53,
+   "frozen_period": 53,
+   "frozen_onset": 6,
+   "none_period": 0,
+   "none_onset": null
+  }
+ ],
+ "frozen_runs": [
+  {
+   "p": 0,
+   "emitted": 256,
+   "loop_period": 16,
+   "onset": 4,
+   "novel8": 1.0,
+   "distinct_ratio": 0.059,
+   "arms": {
+    "live": 256
+   },
+   "text_head": " 6 Click to enlarge\nThe result matches perfectly Leonardo's drawing:\nFig. 6 Click to enlarge\nThe result matches perfectly Leonardo's drawing"
+  },
+  {
+   "p": 1,
+   "emitted": 256,
+   "loop_period": 55,
+   "onset": 8,
+   "novel8": 1.0,
+   "distinct_ratio": 0.199,
+   "arms": {
+    "longterm": 10,
+    "live": 246
+   },
+   "text_head": " power. Event or activity description (max 300 words):\nLinking with our local industrial museum children will be taking part in workshops li"
+  },
+  {
+   "p": 2,
+   "emitted": 256,
+   "loop_period": 11,
+   "onset": 7,
+   "novel8": 1.0,
+   "distinct_ratio": 0.043,
+   "arms": {
+    "longterm": 24,
+    "live": 232
+   },
+   "text_head": " in the fields of health (1963), cultural and technical in the fields of health (1963), cultural and technical in the fields of health (1963"
+  },
+  {
+   "p": 3,
+   "emitted": 256,
+   "loop_period": 17,
+   "onset": 9,
+   "novel8": 1.0,
+   "distinct_ratio": 0.051,
+   "arms": {
+    "longterm": 46,
+    "live": 210
+   },
+   "text_head": "ological sites, and culture (agriculture, research, education, health, archeological sites, and culture (agriculture, research, education, h"
+  },
+  {
+   "p": 4,
+   "emitted": 256,
+   "loop_period": 61,
+   "onset": 8,
+   "novel8": 1.0,
+   "distinct_ratio": 0.184,
+   "arms": {
+    "longterm": 10,
+    "live": 246
+   },
+   "text_head": " data have cramps in the stomach area. It is the pressure exerted by this gas that causes the discomfort and the bloated feeling that we go "
+  },
+  {
+   "p": 5,
+   "emitted": 256,
+   "loop_period": 36,
+   "onset": 6,
+   "novel8": 1.0,
+   "distinct_ratio": 0.133,
+   "arms": {
+    "live": 256
+   },
+   "text_head": " by aerophagia. If your gas has a lot of carbon monoxide, hydrogen and methane, then it originated from GI production.\nFlatulence can also b"
+  },
+  {
+   "p": 6,
+   "emitted": 256,
+   "loop_period": 54,
+   "onset": 6,
+   "novel8": 1.0,
+   "distinct_ratio": 0.152,
+   "arms": {
+    "live": 256
+   },
+   "text_head": " can also have the same effect on the body.\nFoods that are rich in fiber can also cause flatulence. There are two types of fiber: soluble fi"
+  },
+  {
+   "p": 7,
+   "emitted": 256,
+   "loop_period": 11,
+   "onset": 10,
+   "novel8": 0.9116,
+   "distinct_ratio": 0.039,
+   "arms": {
+    "longterm": 95,
+    "live": 161
+   },
+   "text_head": "- Acceleration of your abstinence on your body.\n- Acceleration of your abstinence on your body.\n- Acceleration of your abstinence on your bo"
+  },
+  {
+   "p": 8,
+   "emitted": 256,
+   "loop_period": 28,
+   "onset": 8,
+   "novel8": 1.0,
+   "distinct_ratio": 0.098,
+   "arms": {
+    "longterm": 20,
+    "live": 236
+   }
+  },
+  {
+   "p": 9,
+   "emitted": 256,
+   "loop_period": 53,
+   "onset": 7,
+   "novel8": 1.0,
+   "distinct_ratio": 0.176,
+   "arms": {
+    "longterm": 5,
+    "live": 251
+   }
+  },
+  {
+   "p": 10,
+   "emitted": 256,
+   "loop_period": 40,
+   "onset": 6,
+   "novel8": 1.0,
+   "distinct_ratio": 0.105,
+   "arms": {
+    "live": 256
+   }
+  },
+  {
+   "p": 11,
+   "emitted": 256,
+   "loop_period": 41,
+   "onset": 6,
+   "novel8": 1.0,
+   "distinct_ratio": 0.141,
+   "arms": {
+    "live": 256
+   }
+  }
+ ],
+ "none_runs": [
+  {
+   "p": 0,
+   "emitted": 256,
+   "loop_period": 0,
+   "onset": null,
+   "novel8": 0.0,
+   "distinct_ratio": 0.582,
+   "arms": {
+    "longterm": 256
+   },
+   "text_head": "1: A crystal, it's symbol and equivalent circuit\nFortunately these values may be measured using a small adapter - which may be built on the "
+  },
+  {
+   "p": 1,
+   "emitted": 256,
+   "loop_period": 0,
+   "onset": null,
+   "novel8": 0.0,
+   "distinct_ratio": 0.625,
+   "arms": {
+    "longterm": 256
+   },
+   "text_head": " power.\nFDR was succeeded by Harry Truman, who implemented Roosevelt\u2019s idea of the United Nations, where countries could, \u201cJaw, jaw, instead"
+  },
+  {
+   "p": 2,
+   "emitted": 256,
+   "loop_period": 0,
+   "onset": null,
+   "novel8": 0.0,
+   "distinct_ratio": 0.637,
+   "arms": {
+    "longterm": 256
+   },
+   "text_head": " in conducting genetic researches.\nSophisticated labs doing genetic research are less in number and the coordination is also less.\nBut the p"
+  },
+  {
+   "p": 3,
+   "emitted": 256,
+   "loop_period": 0,
+   "onset": null,
+   "novel8": 0.0,
+   "distinct_ratio": 0.676,
+   "arms": {
+    "longterm": 256
+   },
+   "text_head": "ological sites, and the area has a colorful recent history of mahogany logging, chicl? extraction, and marijuana farming. This preserve is m"
+  },
+  {
+   "p": 4,
+   "emitted": 256,
+   "loop_period": 0,
+   "onset": null,
+   "novel8": 0.0,
+   "distinct_ratio": 0.551,
+   "arms": {
+    "longterm": 256
+   },
+   "text_head": " data have been used by NOAA, no warranty, expressed or implied, is made by NOAA as to the accuracy of the data and/or related materials. Th"
+  },
+  {
+   "p": 5,
+   "emitted": 256,
+   "loop_period": 0,
+   "onset": null,
+   "novel8": 0.0,
+   "distinct_ratio": 0.566,
+   "arms": {
+    "longterm": 256
+   },
+   "text_head": " by a number of agents including bacteria, mycobacteria, fungus, viruses, and parasites, such as:\n- Problems with the blood vessel in the br"
+  },
+  {
+   "p": 6,
+   "emitted": 256,
+   "loop_period": 0,
+   "onset": null,
+   "novel8": 0.0,
+   "distinct_ratio": 0.57,
+   "arms": {
+    "longterm": 256
+   },
+   "text_head": " oil, fish -- and rice, coconut, and chicken, depending on availability.\nEven with their own crops, villagers today want very much to enter "
+  },
+  {
+   "p": 7,
+   "emitted": 256,
+   "loop_period": 0,
+   "onset": null,
+   "novel8": 0.0,
+   "distinct_ratio": 0.598,
+   "arms": {
+    "longterm": 256
+   },
+   "text_head": "- Acceleration of the aging process.\n- Causing cellular and genetic damage.\n- Damage to your tooth enamel by hardening the outer surface.\nOn"
+  },
+  {
+   "p": 8,
+   "emitted": 256,
+   "loop_period": 10,
+   "onset": 36,
+   "novel8": 0.0,
+   "distinct_ratio": 0.09,
+   "arms": {
+    "longterm": 256
+   }
+  },
+  {
+   "p": 9,
+   "emitted": 256,
+   "loop_period": 0,
+   "onset": null,
+   "novel8": 0.0,
+   "distinct_ratio": 0.609,
+   "arms": {
+    "longterm": 256
+   }
+  },
+  {
+   "p": 10,
+   "emitted": 256,
+   "loop_period": 0,
+   "onset": null,
+   "novel8": 0.0,
+   "distinct_ratio": 0.652,
+   "arms": {
+    "longterm": 256
+   }
+  },
+  {
+   "p": 11,
+   "emitted": 256,
+   "loop_period": 0,
+   "onset": null,
+   "novel8": 0.0,
+   "distinct_ratio": 0.605,
+   "arms": {
+    "longterm": 256
+   }
+  }
+ ],
+ "verdict": "baseline 100%, frozen 100%, none 8% looping. H2 confirmed: the prompt-only overlay still captures generation; removing the live tier entirely is what frees the run \u2014 the arbitration order is the driver.",
+ "seconds": 52.7,
+ "frozen_equals_baseline": {
+  "runs": 40,
+  "identical": 40,
+  "note": "frozen arm re-run and compared token-for-token against the baseline trace; identical runs had every rebuild causally inert for the emitted sequence"
+ }
+}

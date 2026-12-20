@@ -1,0 +1,321 @@
+{
+  "suite": "CASLO pure Fibbinary/Zeckendorf inference simulation",
+  "definition_of_pure": [
+    "Plain text exists only at input/output boundary.",
+    "Token identities are canonical Zeckendorf words, not model integer IDs.",
+    "Context nodes are canonical Zeckendorf addresses in an ordered trie.",
+    "Learned occurrence counts are canonical Zeckendorf words and increment by local Zeckendorf addition.",
+    "Fabric state, event placement, deltas, carry/split canonicalization, schedule metrics, and activity costs are Zeckendorf-valued.",
+    "Inference uses no logarithms, probabilities, floating-point logits, embeddings, hashes, or binary-valued model score.",
+    "Python itself still executes on a conventional CPU; this is a semantic/RTL-reference simulation, not proof of physical nonbinary hardware."
+  ],
+  "corpus_chars": 590,
+  "tokens": 238,
+  "vocab": 84,
+  "fabric_width": 2048,
+  "model_memory": {
+    "context_nodes": 669,
+    "all_addresses_and_counts_canonical": true,
+    "max_context_depth": 4
+  },
+  "canonicalizer_oracle": {
+    "trials": 5000,
+    "oracle_failures": 0,
+    "serial_parallel_failures": 0
+  },
+  "replay_decanon": {
+    "events": 238,
+    "serial_parallel_oracle_equal": true,
+    "reverse_to_zero": true,
+    "token_sequence_exact": true,
+    "mean_rules": 0.7478991596638656,
+    "mean_cycles": 0.726890756302521,
+    "mean_touched": 1.861344537815126,
+    "final_active_digits": 343,
+    "final_active_fraction": 0.16748046875
+  },
+  "delta_identifiability": {
+    "steps": 220,
+    "collision_steps": 0,
+    "actual_unique": 220,
+    "collision_fraction": 0.0,
+    "actual_unique_fraction": 1.0
+  },
+  "generation": {
+    "support_only_text": "Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do: once or twice she had peeped into the book her sister on the bank,",
+    "support_plus_delta_tiebreak_text": "Alice was beginning to get very tired of sitting by her sister was reading, but it had no pictures or conversations?\n\nSo she was considering in her own mind, as well as she could, ",
+    "decisions_compared": 70,
+    "decisions_changed_by_delta_tiebreak": 34,
+    "same_output": false,
+    "delta_trace_head": [
+      {
+        "token_key": "101000000",
+        "token_text": "was",
+        "support_key": "1",
+        "context_depth_key": "10",
+        "context_node_key": "101",
+        "anchor_key": "10000001",
+        "event_position_keys": [
+          "10001010",
+          "10010001"
+        ],
+        "rules_key": "0",
+        "cycles_key": "0",
+        "touched_key": "0",
+        "hamming_key": "10",
+        "up_span_key": "0",
+        "down_span_key": "0",
+        "cost_key": "10",
+        "delta_signature": "10001010:0>1;10010001:0>1",
+        "candidate_count_key": "1",
+        "delta_unique": true
+      },
+      {
+        "token_key": "100",
+        "token_text": " ",
+        "support_key": "1",
+        "context_depth_key": "100",
+        "context_node_key": "1010",
+        "anchor_key": "10001001",
+        "event_position_keys": [
+          "10010000"
+        ],
+        "rules_key": "10",
+        "cycles_key": "10",
+        "touched_key": "101",
+        "hamming_key": "10",
+        "up_span_key": "101",
+        "down_span_key": "0",
+        "cost_key": "100001",
+        "delta_signature": "10010001:1>0;10010010:0>1",
+        "candidate_count_key": "1",
+        "delta_unique": true
+      },
+      {
+        "token_key": "101000",
+        "token_text": "beginning",
+        "support_key": "1",
+        "context_depth_key": "101",
+        "context_node_key": "10010",
+        "anchor_key": "10010100",
+        "event_position_keys": [
+          "10100001",
+          "10100100"
+        ],
+        "rules_key": "0",
+        "cycles_key": "0",
+        "touched_key": "0",
+        "hamming_key": "10",
+        "up_span_key": "0",
+        "down_span_key": "0",
+        "cost_key": "10",
+        "delta_signature": "10100001:0>1;10100100:0>1",
+        "candidate_count_key": "1",
+        "delta_unique": true
+      },
+      {
+        "token_key": "100",
+        "token_text": " ",
+        "support_key": "1",
+        "context_depth_key": "101",
+        "context_node_key": "100001",
+        "anchor_key": "10100100",
+        "event_position_keys": [
+          "10101000"
+        ],
+        "rules_key": "0",
+        "cycles_key": "0",
+        "touched_key": "0",
+        "hamming_key": "1",
+        "up_span_key": "0",
+        "down_span_key": "0",
+        "cost_key": "1",
+        "delta_signature": "10101000:0>1",
+        "candidate_count_key": "1",
+        "delta_unique": true
+      },
+      {
+        "token_key": "100100010",
+        "token_text": "to",
+        "support_key": "1",
+        "context_depth_key": "101",
+        "context_node_key": "100101",
+        "anchor_key": "100000000",
+        "event_position_keys": [
+          "100000001",
+          "100001000",
+          "100010000"
+        ],
+        "rules_key": "0",
+        "cycles_key": "0",
+        "touched_key": "0",
+        "hamming_key": "100",
+        "up_span_key": "0",
+        "down_span_key": "0",
+        "cost_key": "100",
+        "delta_signature": "100000001:0>1;100001000:0>1;100010000:0>1",
+        "candidate_count_key": "1",
+        "delta_unique": true
+      },
+      {
+        "token_key": "100",
+        "token_text": " ",
+        "support_key": "1",
+        "context_depth_key": "101",
+        "context_node_key": "1000000",
+        "anchor_key": "100001000",
+        "event_position_keys": [
+          "100001010"
+        ],
+        "rules_key": "1",
+        "cycles_key": "1",
+        "touched_key": "100",
+        "hamming_key": "10",
+        "up_span_key": "101",
+        "down_span_key": "0",
+        "cost_key": "10100",
+        "delta_signature": "100010000:1>0;100010001:0>1",
+        "candidate_count_key": "1",
+        "delta_unique": true
+      },
+      {
+        "token_key": "10000000",
+        "token_text": "get",
+        "support_key": "1",
+        "context_depth_key": "101",
+        "context_node_key": "1000100",
+        "anchor_key": "100010010",
+        "event_position_keys": [
+          "100100101"
+        ],
+        "rules_key": "0",
+        "cycles_key": "0",
+        "touched_key": "0",
+        "hamming_key": "1",
+        "up_span_key": "0",
+        "down_span_key": "0",
+        "cost_key": "1",
+        "delta_signature": "100100101:0>1",
+        "candidate_count_key": "1",
+        "delta_unique": true
+      },
+      {
+        "token_key": "100",
+        "token_text": " ",
+        "support_key": "1",
+        "context_depth_key": "101",
+        "context_node_key": "1001010",
+        "anchor_key": "100100010",
+        "event_position_keys": [
+          "100100101"
+        ],
+        "rules_key": "1",
+        "cycles_key": "1",
+        "touched_key": "100",
+        "hamming_key": "100",
+        "up_span_key": "100",
+        "down_span_key": "0",
+        "cost_key": "10100",
+        "delta_signature": "100100010:0>1;100100101:1>0;100101000:0>1",
+        "candidate_count_key": "1",
+        "delta_unique": true
+      },
+      {
+        "token_key": "100101010",
+        "token_text": "very",
+        "support_key": "1",
+        "context_depth_key": "101",
+        "context_node_key": "1010010",
+        "anchor_key": "100101010",
+        "event_position_keys": [
+          "101000000",
+          "101000010",
+          "101000101",
+          "101001010"
+        ],
+        "rules_key": "0",
+        "cycles_key": "0",
+        "touched_key": "0",
+        "hamming_key": "101",
+        "up_span_key": "0",
+        "down_span_key": "0",
+        "cost_key": "101",
+        "delta_signature": "101000000:0>1;101000010:0>1;101000101:0>1;101001010:0>1",
+        "candidate_count_key": "1",
+        "delta_unique": true
+      },
+      {
+        "token_key": "100",
+        "token_text": " ",
+        "support_key": "1",
+        "context_depth_key": "101",
+        "context_node_key": "10000001",
+        "anchor_key": "101000101",
+        "event_position_keys": [
+          "101001001"
+        ],
+        "rules_key": "1",
+        "cycles_key": "1",
+        "touched_key": "100",
+        "hamming_key": "10",
+        "up_span_key": "101",
+        "down_span_key": "0",
+        "cost_key": "10100",
+        "delta_signature": "101001010:1>0;101010000:0>1",
+        "candidate_count_key": "1",
+        "delta_unique": true
+      },
+      {
+        "token_key": "100100001",
+        "token_text": "tired",
+        "support_key": "1",
+        "context_depth_key": "101",
+        "context_node_key": "10000101",
+        "anchor_key": "101010001",
+        "event_position_keys": [
+          "101010001",
+          "1000000001",
+          "1000000101"
+        ],
+        "rules_key": "1",
+        "cycles_key": "1",
+        "touched_key": "100",
+        "hamming_key": "101",
+        "up_span_key": "1",
+        "down_span_key": "1",
+        "cost_key": "10100",
+        "delta_signature": "101010000:1>0;101010010:0>1;1000000001:0>1;1000000101:0>1",
+        "candidate_count_key": "1",
+        "delta_unique": true
+      },
+      {
+        "token_key": "100",
+        "token_text": " ",
+        "support_key": "1",
+        "context_depth_key": "101",
+        "context_node_key": "10010000",
+        "anchor_key": "1000000001",
+        "event_position_keys": [
+          "1000000100"
+        ],
+        "rules_key": "1",
+        "cycles_key": "1",
+        "touched_key": "100",
+        "hamming_key": "10",
+        "up_span_key": "101",
+        "down_span_key": "0",
+        "cost_key": "10100",
+        "delta_signature": "1000000101:1>0;1000001000:0>1",
+        "candidate_count_key": "1",
+        "delta_unique": true
+      }
+    ]
+  },
+  "interpretation": {
+    "language_memory": "An ordered Fibbinary-addressed context trie. Each node stores next-token support as Zeckendorf counts.",
+    "inference": "Take the deepest learned Fibbinary context; choose maximum Zeckendorf support. For equal support, optionally choose minimum Zeckendorf stabilization cost, then minimum token address.",
+    "state_transition": "Shift the token Fibbinary word to its temporal anchor, add it to the 2048-node fabric, and relax only the active frontier by local split/carry laws.",
+    "decanon": "Exact reverse uses the causal canonical patch trace. Final state alone is not assumed to encode ordered history.",
+    "important_limit": "This removes conventional probabilistic scoring, but the context trie is still associative memory. It is not yet a learned geometry where the fabric state itself replaces context lookup."
+  }
+}

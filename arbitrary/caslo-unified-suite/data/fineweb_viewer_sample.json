@@ -1,0 +1,30 @@
+{
+  "source": "HuggingFaceFW/fineweb Dataset Viewer, default/train preview",
+  "retrieved_utc": "2026-08-23",
+  "rows": [
+    {
+      "id": "fineweb-motorcycle",
+      "title": "Unique Motorcycle Trick",
+      "text": "Now This Is a Unique Motorcycle Trick [VIDEO] Here we have a man about to take his brand new motorcycle for a spin. Or so you think. Actually, the fellow does take the bike for a pretty intense ride, but just not in the way you’d expect. Check it out below: [via The Daily What]",
+      "source_line": "turn632441view0:L144-L145"
+    },
+    {
+      "id": "fineweb-49ers",
+      "title": "Spencer Done",
+      "text": "San Francisco 49ers cornerback Shawntae Spencer will miss the rest of the season with a torn ligament in his left knee. Spencer will be placed on injured reserve after surgery.",
+      "source_line": "turn632441view0:L126-L127"
+    },
+    {
+      "id": "fineweb-insurance",
+      "title": "Insurance Company Declares Living Man Dead",
+      "text": "Insurance Company Declares Living Man Dead George Johannesen is very much alive. He received a letter addressed “To the Estate of George Johannesen” from his insurance company.",
+      "source_line": "turn632441view0:L150-L151"
+    },
+    {
+      "id": "fineweb-clara",
+      "title": "Car Wash For Clara",
+      "text": "Car Wash For Clara! 2 year old Clara Woodward has Cancer. A Car Wash will be held Saturday July 23, 11am-2pm at Java Jet in Kennewick.",
+      "source_line": "turn632441view0:L102-L103"
+    }
+  ]
+}

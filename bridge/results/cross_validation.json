@@ -1,6 +1,7 @@
 {
  "chain_valid": true,
  "records": 378,
+ "shells_match": "30/30",
  "steps": [
   {
    "step": 0,
@@ -419,6 +420,5 @@
    "shells_match": true
   }
  ],
- "shells_match": "30/30",
  "reconstructed_text": " play deprivation. In a sold-out talk at the library, he and Krista Tippett, host of play deprivation. In a sold-"
 }

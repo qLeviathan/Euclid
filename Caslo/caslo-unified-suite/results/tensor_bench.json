@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "torch": "2.10.0+cpu",
+  "device": "cpu",
+  "batch": 10000,
+  "width": 32,
+  "seconds": 0.006997653999860631,
+  "values_per_sec": 1429050.3646220812
+}

@@ -1,0 +1,341 @@
+{
+ "data_source": {
+  "corpus": "/tmp/mw/corpus/slice800m.bits (nested sha256-anchored prefix of caslo_bits/store10bt/corpus.bits, gpt2 u16)",
+  "capture": "results/free_run/trace.ndjson.gz (M-2 as run)",
+  "training_span": [
+   0,
+   2000000
+  ]
+ },
+ "tier0_manifest_stub": {
+  "source_file": "/tmp/mw/corpus/slice800m.bits",
+  "bytes": 838860800,
+  "tokens": 419430400,
+  "dtype": "u16 gpt2",
+  "note": "parquet-level manifest (HF path, source hash, row group, document id, url/date, language score) requires the FineWeb stream and document boundaries; runs device-side or with HF egress. DOCSEP is absent from this flat slice, so Tier 3 hierarchy and Tier 4 relations are pending-stream, not measured here."
+ },
+ "ladder": [
+  {
+   "tokens": 2000000,
+   "tape_bytes": 4000000,
+   "fwd_build_s": 3.9,
+   "fwd_bytes": {
+    "wavelet_bits": 4000128,
+    "checkpoints": 500096,
+    "C_array": 402064,
+    "locator_marks": 281264,
+    "locator_samples": 500008,
+    "total": 5683560
+   },
+   "rev_build_s": 3.4,
+   "rev_bytes": {
+    "wavelet_bits": 4000128,
+    "checkpoints": 500096,
+    "C_array": 402064,
+    "locator_marks": 281264,
+    "locator_samples": 500008,
+    "total": 5683560
+   },
+   "total_bytes": 15367120,
+   "bytes_per_token": 7.684
+  },
+  {
+   "tokens": 8000000,
+   "tape_bytes": 16000000,
+   "fwd_build_s": 19.8,
+   "fwd_bytes": {
+    "wavelet_bits": 16000128,
+    "checkpoints": 2000128,
+    "C_array": 402064,
+    "locator_marks": 1125016,
+    "locator_samples": 2000008,
+    "total": 21527344
+   },
+   "rev_build_s": 18.2,
+   "rev_bytes": {
+    "wavelet_bits": 16000128,
+    "checkpoints": 2000128,
+    "C_array": 402064,
+    "locator_marks": 1125016,
+    "locator_samples": 2000008,
+    "total": 21527344
+   },
+   "total_bytes": 59054688,
+   "bytes_per_token": 7.382
+  },
+  {
+   "tokens": 32000000,
+   "tape_bytes": 64000000,
+   "fwd_build_s": 136.0,
+   "fwd_bytes": {
+    "wavelet_bits": 64000128,
+    "checkpoints": 8000128,
+    "C_array": 402064,
+    "locator_marks": 4500016,
+    "locator_samples": 8000008,
+    "total": 84902344
+   },
+   "rev_build_s": 134.5,
+   "rev_bytes": {
+    "wavelet_bits": 64000128,
+    "checkpoints": 8000128,
+    "C_array": 402064,
+    "locator_marks": 4500016,
+    "locator_samples": 8000008,
+    "total": 84902344
+   },
+   "total_bytes": 233804688,
+   "bytes_per_token": 7.306
+  }
+ ],
+ "slope": {
+  "bytes_per_token_at_top_rung": 7.306,
+  "components_per_token_at_top": {
+   "tape": 2.0,
+   "fm_forward": 2.653,
+   "fm_reverse": 2.653
+  },
+  "per_1e9_tokens_gb": 6.8,
+  "nominal_10bt_gb": 68.0,
+  "note": "linear structures; extrapolation = measured slope x token count. Nominal 10BT = 10e9 tokens; refine with the exact token count of store10bt/corpus.bits (bytes/2) on device. Bit-planes stored plain; entropy coding is a later rung and can only lower these numbers."
+ },
+ "parity": {
+  "longterm_steps_checked": 1596,
+  "dict_equal": 1596,
+  "resolver_equal": 1596,
+  "orders_above_empty_in_both": 1596,
+  "mismatches": [],
+  "novelty_windows_checked": 12450,
+  "novelty_agreement": 12450,
+  "verdict": "PASS: the n-gram tables and the train8 array are redundant with the pack on this domain"
+ },
+ "provenance_demos": [
+  {
+   "information_trace": {
+    "corpus": "slice800m.bits (nested sha256-anchored prefix of store10bt/corpus.bits)",
+    "training_span": [
+     0,
+     2000000
+    ],
+    "context_tokens": [
+     14080
+    ],
+    "context_text": " purchasing",
+    "fm_interval": [
+     1774372,
+     1774389
+    ],
+    "occurrences": 17,
+    "source_token_spans": [
+     [
+      849658,
+      849659
+     ],
+     [
+      868766,
+      868767
+     ],
+     [
+      969020,
+      969021
+     ]
+    ],
+    "span_text": " that company offers Internet purchasing. In order to",
+    "candidates": {
+     "10577": 1,
+     "8246": 1,
+     "4138": 1,
+     "2057": 1,
+     "1588": 1,
+     "1176": 3,
+     "883": 1,
+     "340": 1,
+     "290": 2,
+     "286": 1,
+     "284": 1,
+     "262": 1,
+     "13": 1,
+     "11": 1
+    },
+    "served_token": 1176,
+    "located_successors_consistent": true
+   },
+   "physical_trace": {
+    "run": 1,
+    "t": 64,
+    "Q": [
+     2,
+     4,
+     6,
+     9,
+     12,
+     16
+    ],
+    "events": [],
+    "depth": 0,
+    "reg_before": "0",
+    "reg_after": "4495",
+    "cells_changed": 6,
+    "F_coord": 1177,
+    "L_coord": 2633,
+    "frame": [
+     1000,
+     1015
+    ]
+   }
+  },
+  {
+   "information_trace": {
+    "corpus": "slice800m.bits (nested sha256-anchored prefix of store10bt/corpus.bits)",
+    "training_span": [
+     0,
+     2000000
+    ],
+    "context_tokens": [
+     14080,
+     1176
+    ],
+    "context_text": " purchasing power",
+    "fm_interval": [
+     1112723,
+     1112726
+    ],
+    "occurrences": 3,
+    "source_token_spans": [
+     [
+      1033321,
+      1033323
+     ],
+     [
+      1732201,
+      1732203
+     ],
+     [
+      1801490,
+      1801492
+     ]
+    ],
+    "span_text": " soil, and their purchasing power was thus very limited",
+    "candidates": {
+     "379": 1,
+     "373": 1,
+     "13": 1
+    },
+    "served_token": 13,
+    "located_successors_consistent": true
+   },
+   "physical_trace": {
+    "run": 1,
+    "t": 65,
+    "Q": [
+     2,
+     2,
+     4,
+     6,
+     7,
+     9,
+     12,
+     16
+    ],
+    "events": [
+     [
+      "R3",
+      2,
+      1
+     ],
+     [
+      "R1",
+      6,
+      2
+     ],
+     [
+      "R1",
+      8,
+      3
+     ],
+     [
+      "R1",
+      3,
+      4
+     ]
+    ],
+    "depth": 4,
+    "reg_before": "4495",
+    "reg_after": "4508",
+    "cells_changed": 6,
+    "F_coord": 1191,
+    "L_coord": 2663,
+    "frame": [
+     1016,
+     1022
+    ]
+   }
+  },
+  {
+   "information_trace": {
+    "corpus": "slice800m.bits (nested sha256-anchored prefix of store10bt/corpus.bits)",
+    "training_span": [
+     0,
+     2000000
+    ],
+    "context_tokens": [
+     290,
+     6276
+    ],
+    "context_text": " and technical",
+    "fm_interval": [
+     1575337,
+     1575346
+    ],
+    "occurrences": 9,
+    "source_token_spans": [
+     [
+      313327,
+      313329
+     ],
+     [
+      772805,
+      772807
+     ],
+     [
+      1739253,
+      1739255
+     ]
+    ],
+    "span_text": "Weapons technology includes scientific and technical information related to that",
+    "candidates": {
+     "18158": 1,
+     "4133": 1,
+     "3307": 1,
+     "2761": 1,
+     "2476": 1,
+     "2307": 1,
+     "1321": 1,
+     "1104": 1,
+     "287": 1
+    },
+    "served_token": 287,
+    "located_successors_consistent": true
+   },
+   "physical_trace": {
+    "run": 2,
+    "t": 64,
+    "Q": [
+     10,
+     13
+    ],
+    "events": [],
+    "depth": 0,
+    "reg_before": "0",
+    "reg_after": "900",
+    "cells_changed": 2,
+    "F_coord": 288,
+    "L_coord": 644,
+    "frame": [
+     1011,
+     1023
+    ]
+   }
+  }
+ ]
+}

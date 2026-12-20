@@ -1,0 +1,67 @@
+{
+  "description": "Expanded runtime evidence: prior 64 records plus 20 concise public FineWeb-100BT viewer-derived records.",
+  "dataset": "HuggingFaceFW/fineweb",
+  "records_expected": 84,
+  "shards": [
+    {
+      "kind": "json",
+      "path": "fineweb_viewer_sample.json",
+      "shard_id": "fineweb-viewer-cached",
+      "rows_key": "rows"
+    },
+    {
+      "kind": "json",
+      "path": "fineweb_viewer_shards/preview_news.json",
+      "shard_id": "fineweb-viewer-preview-news",
+      "rows_key": "rows"
+    },
+    {
+      "kind": "json",
+      "path": "fineweb_viewer_shards/preview_science_tech.json",
+      "shard_id": "fineweb-viewer-preview-science-tech",
+      "rows_key": "rows"
+    },
+    {
+      "kind": "json",
+      "path": "fineweb_viewer_shards/preview_lifestyle.json",
+      "shard_id": "fineweb-viewer-preview-lifestyle",
+      "rows_key": "rows"
+    },
+    {
+      "kind": "json",
+      "path": "fineweb_viewer_shards/runtime_science_health.json",
+      "shard_id": "fineweb-runtime-science_health",
+      "rows_key": "rows"
+    },
+    {
+      "kind": "json",
+      "path": "fineweb_viewer_shards/runtime_tech_infrastructure.json",
+      "shard_id": "fineweb-runtime-tech_infrastructure",
+      "rows_key": "rows"
+    },
+    {
+      "kind": "json",
+      "path": "fineweb_viewer_shards/runtime_sports_events.json",
+      "shard_id": "fineweb-runtime-sports_events",
+      "rows_key": "rows"
+    },
+    {
+      "kind": "json",
+      "path": "fineweb_viewer_shards/runtime_business_consumer.json",
+      "shard_id": "fineweb-runtime-business_consumer",
+      "rows_key": "rows"
+    },
+    {
+      "kind": "json",
+      "path": "fineweb_viewer_shards/runtime_civic_education.json",
+      "shard_id": "fineweb-runtime-civic_education",
+      "rows_key": "rows"
+    },
+    {
+      "kind": "json",
+      "path": "fineweb_viewer_shards/runtime_public_100bt20.json",
+      "shard_id": "fineweb-runtime-public-100bt20",
+      "rows_key": "rows"
+    }
+  ]
+}

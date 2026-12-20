@@ -1,0 +1,817 @@
+<title>CASLO Suite I/O Map</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+
+<style>
+:root{
+  --ground:#F1F5F5; --surface:#FFFFFF; --surface-2:#E7EDED;
+  --ink:#0F1A1D; --ink-2:#3D5054; --ink-3:#6B8085;
+  --rule:#CFDBDB; --rule-2:#E2EAEA;
+  --accent:#0F6C6E; --accent-soft:#DDEDEC;
+  --ok:#22694A; --ok-soft:#DBEEE3;
+  --warn:#8E5610; --warn-soft:#F6E8D4;
+  --bad:#96332B; --bad-soft:#F7DFDC;
+  --shadow:0 1px 2px rgba(15,26,29,.05), 0 6px 18px -12px rgba(15,26,29,.22);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ground:#0A1113; --surface:#111A1D; --surface-2:#182427;
+    --ink:#DCE6E7; --ink-2:#A6BABE; --ink-3:#7B9095;
+    --rule:#25373B; --rule-2:#1B292D;
+    --accent:#4EBCB7; --accent-soft:#12312F;
+    --ok:#5CC28D; --ok-soft:#123024;
+    --warn:#E0A24F; --warn-soft:#33240F;
+    --bad:#EA7C70; --bad-soft:#331A17;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 22px -14px rgba(0,0,0,.7);
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#0A1113; --surface:#111A1D; --surface-2:#182427;
+  --ink:#DCE6E7; --ink-2:#A6BABE; --ink-3:#7B9095;
+  --rule:#25373B; --rule-2:#1B292D;
+  --accent:#4EBCB7; --accent-soft:#12312F;
+  --ok:#5CC28D; --ok-soft:#123024;
+  --warn:#E0A24F; --warn-soft:#33240F;
+  --bad:#EA7C70; --bad-soft:#331A17;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 22px -14px rgba(0,0,0,.7);
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--ground); color:var(--ink);
+  font-family:"Source Serif 4",Georgia,"Times New Roman",serif;
+  font-size:16.5px; line-height:1.62;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1180px; margin:0 auto; padding:0 28px 120px}
+.prose{max-width:70ch}
+
+h1,h2,h3,h4,.eyebrow,.chip,th,.stat-n,.stat-l,.legend b{
+  font-family:"IBM Plex Sans Condensed","Helvetica Neue",Arial,sans-serif;
+}
+code,kbd,.mono,.path,td.mono,.io span{
+  font-family:"JetBrains Mono",ui-monospace,"SF Mono",Consolas,monospace;
+}
+
+/* ---------- masthead ---------- */
+header.mast{
+  border-bottom:1px solid var(--rule);
+  padding:52px 0 30px; margin-bottom:40px;
+}
+.eyebrow{
+  font-size:12px; font-weight:600; letter-spacing:.14em; text-transform:uppercase;
+  color:var(--accent); margin:0 0 14px;
+}
+h1{
+  font-size:clamp(34px,5.4vw,54px); line-height:1.02; font-weight:700;
+  letter-spacing:-.02em; margin:0 0 16px; text-wrap:balance;
+}
+.deck{font-size:19px; color:var(--ink-2); margin:0; max-width:64ch}
+.meta{
+  margin-top:22px; font-family:"JetBrains Mono",monospace; font-size:12.5px;
+  color:var(--ink-3); display:flex; flex-wrap:wrap; gap:8px 22px;
+}
+
+/* ---------- stat row ---------- */
+.stats{
+  display:grid; grid-template-columns:repeat(auto-fit,minmax(148px,1fr));
+  gap:1px; background:var(--rule); border:1px solid var(--rule);
+  border-radius:3px; overflow:hidden; margin:36px 0 8px;
+}
+.stat{background:var(--surface); padding:16px 18px 14px}
+.stat-n{font-size:27px; font-weight:700; letter-spacing:-.02em; font-variant-numeric:tabular-nums; line-height:1.1}
+.stat-l{font-size:11px; text-transform:uppercase; letter-spacing:.1em; color:var(--ink-3); margin-top:5px; font-weight:600}
+.stat.is-bad .stat-n{color:var(--bad)}
+.stat.is-warn .stat-n{color:var(--warn)}
+.stat.is-ok .stat-n{color:var(--ok)}
+
+/* ---------- sections ---------- */
+section{padding-top:56px}
+.sec-head{
+  display:flex; align-items:baseline; gap:14px; flex-wrap:wrap;
+  border-top:2px solid var(--ink); padding-top:14px; margin-bottom:6px;
+}
+h2{font-size:26px; font-weight:700; letter-spacing:-.015em; margin:0}
+.sec-tag{
+  font-family:"JetBrains Mono",monospace; font-size:11.5px; color:var(--ink-3);
+  letter-spacing:.04em;
+}
+section > p, section > .prose{margin:14px 0 22px}
+h3{
+  font-size:15px; font-weight:600; text-transform:uppercase; letter-spacing:.1em;
+  color:var(--ink-2); margin:38px 0 12px; padding-bottom:7px;
+  border-bottom:1px solid var(--rule);
+}
+
+/* ---------- tables ---------- */
+.tbl{
+  overflow-x:auto; border:1px solid var(--rule); border-radius:3px;
+  background:var(--surface); box-shadow:var(--shadow); margin:0 0 8px;
+}
+table{border-collapse:collapse; width:100%; min-width:720px}
+th{
+  text-align:left; font-size:10.5px; font-weight:700; text-transform:uppercase;
+  letter-spacing:.1em; color:var(--ink-3); padding:11px 14px;
+  border-bottom:1px solid var(--rule); background:var(--surface-2);
+  white-space:nowrap; position:sticky; top:0;
+}
+td{
+  padding:11px 14px; border-bottom:1px solid var(--rule-2);
+  vertical-align:top; font-size:14px; line-height:1.5;
+}
+tr:last-child td{border-bottom:none}
+td.mono, th.mono{font-size:12.5px}
+td.nw{white-space:nowrap}
+tbody tr:hover{background:var(--accent-soft)}
+.num{font-variant-numeric:tabular-nums; text-align:right}
+caption{
+  caption-side:bottom; text-align:left; font-size:12.5px; color:var(--ink-3);
+  padding:10px 14px; border-top:1px solid var(--rule-2);
+}
+
+/* ---------- io cell ---------- */
+.io{display:flex; flex-direction:column; gap:3px; font-size:12.5px}
+.io span{color:var(--ink-2); word-break:break-word}
+.io span::before{content:"· "; color:var(--ink-3)}
+
+/* ---------- chips ---------- */
+.chip{
+  display:inline-block; font-size:10px; font-weight:700; letter-spacing:.08em;
+  text-transform:uppercase; padding:3px 7px; border-radius:2px; white-space:nowrap;
+  border:1px solid transparent;
+}
+.c-ok{background:var(--ok-soft); color:var(--ok); border-color:var(--ok)}
+.c-warn{background:var(--warn-soft); color:var(--warn); border-color:var(--warn)}
+.c-bad{background:var(--bad-soft); color:var(--bad); border-color:var(--bad)}
+.c-mut{background:var(--surface-2); color:var(--ink-3); border-color:var(--rule)}
+
+code{
+  background:var(--surface-2); padding:1px 5px; border-radius:2px;
+  font-size:.85em; color:var(--ink);
+}
+.path{font-size:12.5px; color:var(--ink-2)}
+
+pre{
+  background:var(--surface); border:1px solid var(--rule); border-left:3px solid var(--accent);
+  border-radius:3px; padding:16px 18px; overflow-x:auto; margin:16px 0;
+  font-family:"JetBrains Mono",monospace; font-size:12.5px; line-height:1.7; color:var(--ink-2);
+}
+pre b{color:var(--ink); font-weight:700}
+
+/* ---------- legend ---------- */
+.legend{
+  display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:14px 26px;
+  background:var(--surface); border:1px solid var(--rule); border-radius:3px;
+  padding:20px 22px; margin:22px 0 6px;
+}
+.legend div{font-size:13.5px; color:var(--ink-2)}
+.legend b{display:block; font-size:11px; letter-spacing:.08em; text-transform:uppercase; margin-bottom:3px}
+
+/* ---------- finding cards ---------- */
+.finds{display:flex; flex-direction:column; gap:14px; margin-top:8px}
+.find{
+  background:var(--surface); border:1px solid var(--rule); border-radius:3px;
+  padding:18px 20px 16px; box-shadow:var(--shadow); position:relative;
+  padding-left:22px;
+}
+.find::before{
+  content:""; position:absolute; left:0; top:0; bottom:0; width:4px; background:var(--ink-3);
+}
+.find.sev-1::before{background:var(--bad)}
+.find.sev-2::before{background:var(--warn)}
+.find.sev-3::before{background:var(--accent)}
+.find h4{
+  font-size:16.5px; font-weight:600; margin:0 0 6px; letter-spacing:-.01em;
+  display:flex; align-items:center; gap:10px; flex-wrap:wrap;
+}
+.find p{margin:0 0 8px; font-size:14.5px; color:var(--ink-2); max-width:78ch}
+.find p:last-child{margin-bottom:0}
+.find .fix{
+  font-size:13px; color:var(--ink); border-top:1px dashed var(--rule);
+  padding-top:9px; margin-top:10px;
+}
+.find .fix b{
+  font-family:"IBM Plex Sans Condensed",sans-serif; text-transform:uppercase;
+  letter-spacing:.08em; font-size:10.5px; color:var(--accent);
+}
+
+.note{
+  border-left:3px solid var(--accent); background:var(--accent-soft);
+  padding:14px 18px; margin:20px 0; font-size:14.5px; color:var(--ink-2); border-radius:0 3px 3px 0;
+}
+.note b{color:var(--ink)}
+
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
+@media (prefers-reduced-motion: reduce){*{animation:none!important; transition:none!important}}
+@media (max-width:640px){
+  .wrap{padding:0 16px 80px}
+  body{font-size:16px}
+}
+</style>
+
+<div class="wrap">
+
+<header class="mast">
+  <p class="eyebrow">Technical PM review · input/output map</p>
+  <h1>CASLO Suite I/O Map</h1>
+  <p class="deck">Every file in <code>OpenAI/caslo-unified-suite</code> and <code>OpenAI/8_24_2026</code>, mapped by what it consumes and what it produces — with each entry point actually executed on this machine to confirm the contract holds.</p>
+  <div class="meta">
+    <span>reviewed 2026-08-28</span>
+    <span>branch main · 96ccf50</span>
+    <span>win32 · python 3.11 · torch cpu</span>
+    <span>222 tracked files</span>
+  </div>
+</header>
+
+<div class="stats">
+  <div class="stat is-ok"><div class="stat-n">48</div><div class="stat-l">tests passing</div></div>
+  <div class="stat is-ok"><div class="stat-n">10 / 16</div><div class="stat-l">lm cli cmds run here</div></div>
+  <div class="stat is-bad"><div class="stat-n">6</div><div class="stat-l">cli cmds win-broken</div></div>
+  <div class="stat is-warn"><div class="stat-n">10</div><div class="stat-l">dangling paths</div></div>
+  <div class="stat is-warn"><div class="stat-n">13</div><div class="stat-l">orphan outputs</div></div>
+  <div class="stat is-bad"><div class="stat-n">1</div><div class="stat-l">missing input file</div></div>
+</div>
+<p class="prose" style="font-size:13.5px;color:var(--ink-3);margin-top:10px">Counted by execution, not by documentation. The suite's own <code>CURRENT.yaml</code> claims 44 tests and the README claims 35; the real number is 48. Everything below was re-run.</p>
+
+<div class="legend">
+  <div><b>Runs here</b><span class="chip c-ok">runs</span> — executed during this review on Windows, produced its documented output.</div>
+  <div><b>Windows-broken</b><span class="chip c-bad">win-broken</span> — fails on this machine for a portability reason, not a logic error. Would run on Linux.</div>
+  <div><b>Input missing</b><span class="chip c-warn">no input</span> — the file it reads is not in the repo or must be fetched from the network.</div>
+  <div><b>Orphan</b><span class="chip c-mut">orphan</span> — a committed output with no producer left in the tree. Evidence you cannot regenerate.</div>
+</div>
+
+<!-- ============================================================ -->
+<section id="pipeline">
+  <div class="sec-head"><h2>The one data path</h2><span class="sec-tag">everything below is a slice of this</span></div>
+  <p class="prose">Every entry point in the suite is a different entry into the same eleven-stage loop. Reading the I/O tables is easier once you can see which stage each module owns.</p>
+<pre>  corpus text / JSONL shard / manifest
+    ├─&gt; <b>corpus/</b>      tokenizer          →  token ids, spans, CorpusRecord
+    ├─&gt; <b>memory/</b>      observe            →  ordered nodes · hierarchy · semantic index · ladder
+    ├─&gt; <b>memory/</b>      retrieve(history)  →  Candidate[] (token_id, support, address)
+    ├─&gt; <b>generation/</b>  interact_candidate →  CandidateInteraction per legal schedule
+    ├─&gt; <b>generation/</b>  resolve            →  one winner (depth &gt; support &gt; activity &gt; cycles &gt; id)
+    ├─&gt; <b>algebra/</b>     canonicalize       →  Fibbinary landing state N
+    ├─&gt; <b>trace/</b>       ledger             →  append-only NDJSON record
+    ├─&gt; <b>trace/</b>       replay             →  independent state check (must match)
+    ├─&gt; <b>caslo_live/</b>  protocol           →  CRC-framed 12/26-byte trace frame
+    ├─&gt; <b>caslo_live/</b>  transport          →  SimulatedDevice | SerialDevice (UART)
+    └─&gt; <b>rtl/</b>         canonicalizer.sv   →  same rules in SystemVerilog (uncompiled here)</pre>
+</section>
+
+<!-- ============================================================ -->
+<section id="cli-lm">
+  <div class="sec-head"><h2>Entry points — <span class="mono">caslo_lm.cli</span></h2><span class="sec-tag">16 subcommands · src/caslo_lm/cli.py</span></div>
+  <p class="prose">Ten commands hold their contract on this machine. The six that don't share one root cause: they re-launch an experiment as a subprocess and hardcode <code>PYTHONPATH=f"{src}:{root}"</code> with a POSIX colon, which Windows reads as a single nonexistent directory. Three of those six additionally import <code>resource</code>, a POSIX-only module.</p>
+
+  <div class="tbl">
+  <table>
+    <thead><tr>
+      <th>Command</th><th>Inputs</th><th>Outputs</th><th>Status</th>
+    </tr></thead>
+    <tbody>
+      <tr>
+        <td class="mono nw">demo</td>
+        <td class="io"><span>--corpus data/alice_sample.txt</span><span>--prompt "Alice " --max-new 64</span><span>--max-context 8 --width 2048 --temporal-base 32</span></td>
+        <td class="io"><span>results/demo.json</span><span>results/demo_ledger.ndjson</span><span>stdout: summary JSON</span></td>
+        <td class="nw"><span class="chip c-ok">runs</span></td>
+      </tr>
+      <tr>
+        <td class="mono nw">ingest</td>
+        <td class="io"><span>corpus (positional) — .jsonl / .jsonl.gz / .txt</span><span>--max-context --width</span></td>
+        <td class="io"><span>results/memory.json (default; not present)</span></td>
+        <td class="nw"><span class="chip c-warn">no input</span></td>
+      </tr>
+      <tr>
+        <td class="mono nw">tensor-bench</td>
+        <td class="io"><span>--batch 10000 --width 32</span><span>(no files; torch CPU int64)</span></td>
+        <td class="io"><span>stdout JSON: values_per_sec, seconds</span></td>
+        <td class="nw"><span class="chip c-ok">runs</span></td>
+      </tr>
+      <tr>
+        <td class="mono nw">long-context</td>
+        <td class="io"><span>--sizes 32,128,512,2048,8192 --max-context 8</span><span>synthetic, no corpus</span></td>
+        <td class="io"><span>stdout JSON: per-size structural scaling</span></td>
+        <td class="nw"><span class="chip c-ok">runs</span></td>
+      </tr>
+      <tr>
+        <td class="mono nw">live-language-demo</td>
+        <td class="io"><span>--corpus --prompt --max-new 32</span><span>SimulatedDevice (in-process)</span></td>
+        <td class="io"><span>results/unified_live_language.json</span><span>results/unified_device_trace.ndjson</span></td>
+        <td class="nw"><span class="chip c-ok">runs</span></td>
+      </tr>
+      <tr>
+        <td class="mono nw">hyperscale</td>
+        <td class="io"><span>--sizes … --block-size 256 --fanout 16 --facts 64</span><span>subprocess → experiments/hyperscale_context.py</span></td>
+        <td class="io"><span>results/hyperscale_context.json</span></td>
+        <td class="nw"><span class="chip c-bad">win-broken</span><br><span class="chip c-bad">resource</span></td>
+      </tr>
+      <tr>
+        <td class="mono nw">natural-demo</td>
+        <td class="io"><span>--target-tokens 1e6 --max-new 80 --anchor-len 31</span><span>subprocess → experiments/natural_long_context_demo.py</span></td>
+        <td class="io"><span>results/natural_long_context_demo.json</span></td>
+        <td class="nw"><span class="chip c-bad">win-broken</span></td>
+      </tr>
+      <tr>
+        <td class="mono nw">semantic-demo</td>
+        <td class="io"><span>--target-tokens 1e6 --max-new 72</span><span>needs data/fineweb_viewer_sample.json</span></td>
+        <td class="io"><span>results/semantic_fineweb_long_context.json <span class="chip c-mut">absent</span></span></td>
+        <td class="nw"><span class="chip c-bad">win-broken</span></td>
+      </tr>
+      <tr>
+        <td class="mono nw">qa</td>
+        <td class="io"><span>--manifest data/qa_available_manifest.json</span><span>--question (required) --top-k 5 --no-physical</span></td>
+        <td class="io"><span>stdout QAResult JSON (evidence, candidates, physical_trace, ladder_check)</span><span>--out optional</span></td>
+        <td class="nw"><span class="chip c-ok">runs</span></td>
+      </tr>
+      <tr>
+        <td class="mono nw">qa-bench</td>
+        <td class="io"><span>--manifest --no-physical</span><span>subprocess → experiments/qa_available_data.py</span></td>
+        <td class="io"><span>results/qa/available_data_qa.json</span></td>
+        <td class="nw"><span class="chip c-bad">win-broken</span></td>
+      </tr>
+      <tr>
+        <td class="mono nw">recursive-qa</td>
+        <td class="io"><span>--manifest data/fineweb_runtime64_manifest.json</span><span>--question (required)</span></td>
+        <td class="io"><span>stdout RecursiveQAResult (leaves, ordered_fold, difference_walk, answer_recursion)</span></td>
+        <td class="nw"><span class="chip c-ok">runs</span></td>
+      </tr>
+      <tr>
+        <td class="mono nw">recursive-qa-bench</td>
+        <td class="io"><span>--manifest → experiments/recursive_qa_fineweb64.py</span></td>
+        <td class="io"><span>results/recursive_qa_fineweb64.json</span></td>
+        <td class="nw"><span class="chip c-bad">win-broken</span><br><span class="chip c-bad">resource</span></td>
+      </tr>
+      <tr>
+        <td class="mono nw">typed-qa</td>
+        <td class="io"><span>--manifest data/fineweb_runtime84_manifest.json</span><span>--question (required)</span></td>
+        <td class="io"><span>stdout: graph stats + TypedQAResult (relations, branches, recursive_state)</span></td>
+        <td class="nw"><span class="chip c-ok">runs</span></td>
+      </tr>
+      <tr>
+        <td class="mono nw">typed-qa-bench</td>
+        <td class="io"><span>--manifest → experiments/typed_relation_fineweb84.py</span></td>
+        <td class="io"><span>results/typed_relation_fineweb84.json</span></td>
+        <td class="nw"><span class="chip c-bad">win-broken</span><br><span class="chip c-bad">resource</span></td>
+      </tr>
+      <tr>
+        <td class="mono nw">env</td>
+        <td class="io"><span>probes PATH for iverilog / verilator / yosys / nvidia-smi</span><span>probes imports: torch, fastapi, uvicorn, serial, datasets</span></td>
+        <td class="io"><span>stdout JSON → results/environment.json by redirect</span></td>
+        <td class="nw"><span class="chip c-ok">runs</span></td>
+      </tr>
+      <tr>
+        <td class="mono nw">test</td>
+        <td class="io"><span>pytest_args (passthrough)</span></td>
+        <td class="io"><span>pytest exit code</span></td>
+        <td class="nw"><span class="chip c-ok">runs</span></td>
+      </tr>
+    </tbody>
+    <caption>Verified live: <code>typed-qa</code> returned 484 relations over 84 records / 10 shards; <code>recursive-qa</code> loaded 64 records / 9 shards; <code>qa</code> answered from the 20-record manifest. All three headline corpus numbers in the README check out.</caption>
+  </table>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<section id="cli-live">
+  <div class="sec-head"><h2>Entry points — <span class="mono">caslo_live.cli</span></h2><span class="sec-tag">4 subcommands · the physical/trace side</span></div>
+  <div class="tbl">
+  <table>
+    <thead><tr><th>Command</th><th>Inputs</th><th>Outputs</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td class="mono nw">selftest</td><td class="io"><span>none</span></td><td class="io"><span>stdout: canonicalizer / protocol self-check</span></td><td class="nw"><span class="chip c-ok">runs</span></td></tr>
+      <tr><td class="mono nw">simulate</td><td class="io"><span>--events 32 --seed --vocab --base --temporal-stride</span><span>SimulatedDevice, width 2048</span></td><td class="io"><span>--out artifacts/*.ndjson (append-only audit chain)</span><span>stdout: event/cycle/position summary</span></td><td class="nw"><span class="chip c-ok">runs</span></td></tr>
+      <tr><td class="mono nw">verify</td><td class="io"><span>path (positional) — an audit NDJSON</span></td><td class="io"><span>stdout JSON: chain validity, replayed final_hash32</span></td><td class="nw"><span class="chip c-ok">runs</span></td></tr>
+      <tr><td class="mono nw">serve</td><td class="io"><span>--mode sim | uart --device --baud 3000000</span><span>--host --port 8765 --audit</span><span>uart mode needs pyserial (absent: <code>serial:false</code>)</span></td><td class="io"><span>HTTP + WebSocket State Cascade UI</span><span>artifacts/live.ndjson</span></td><td class="nw"><span class="chip c-ok">runs</span> <span class="chip c-warn">sim only</span></td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<section id="experiments">
+  <div class="sec-head"><h2>Experiments</h2><span class="sec-tag">13 files · where the headline numbers come from</span></div>
+  <p class="prose">These produce the evidence the reports cite. Two of them — the M-2 free runs — read a corpus from <code>/tmp/mw/</code>, an absolute path belonging to the Cowork machine, so their results are checked in but not regenerable from this repository alone.</p>
+  <div class="tbl">
+  <table>
+    <thead><tr><th>File</th><th>Inputs</th><th>Outputs</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr>
+        <td class="mono nw">hyperscale_context.py</td>
+        <td class="io"><span>--sizes --block-size --fanout --facts</span><span>--physical-sample 512 --paper-sample 64</span><span>synthetic ordered-associative stream</span></td>
+        <td class="io"><span>--out results/hyperscale_context.json</span><span>fields: per-size nodes, lookups, RSS, parity counts</span></td>
+        <td class="nw"><span class="chip c-bad">resource</span></td>
+      </tr>
+      <tr>
+        <td class="mono nw">natural_long_context_demo.py</td>
+        <td class="io"><span>data/alice_sample.txt (source paragraph)</span><span>docs/CONSTRUCTION_SPEC.txt, docs/FAVEL_COWORK_HANDOFF.md,<br>docs/INTEGRATED_ARCHITECTURE.md, docs/ZECKENDORF_SOURCE_MAP.md,<br>results/FINAL_REPORT.md, results/HYPERSCALE_REPORT.md — used as filler prose</span><span>--target-tokens --max-new-tokens --anchor-len</span></td>
+        <td class="io"><span>--out results/natural_long_context_demo*.json</span><span>exact-match count, hierarchy path, replay check</span></td>
+        <td class="nw"><span class="chip c-ok">runs</span></td>
+      </tr>
+      <tr>
+        <td class="mono nw">semantic_fineweb_long_context.py</td>
+        <td class="io"><span>data/fineweb_viewer_sample.json (4 rows)</span><span>same six docs as filler</span><span>--target-tokens --max-new-tokens</span></td>
+        <td class="io"><span>--out results/semantic_fineweb_long_context.json <span class="chip c-mut">absent</span></span><span>top-1 retrieval, exact-anchor false, continuation tokens</span></td>
+        <td class="nw"><span class="chip c-ok">runs</span></td>
+      </tr>
+      <tr>
+        <td class="mono nw">paper_arithmetic_parity.py</td>
+        <td class="io"><span>--trials 1000 --widths 32 128 512 --seed</span><span>no files — randomized</span></td>
+        <td class="io"><span>--out results/paper_arithmetic_parity.json</span><span>3-way parity: greedy oracle ≡ Ahlbach ≡ CASLO frontier</span></td>
+        <td class="nw"><span class="chip c-ok">runs</span></td>
+      </tr>
+      <tr>
+        <td class="mono nw">qa_available_data.py</td>
+        <td class="io"><span>--manifest data/qa_available_manifest.json</span><span>--root --no-physical</span></td>
+        <td class="io"><span>--out results/qa/available_data_qa.json</span><span>stdout: passed/questions/accuracy/records/shards</span></td>
+        <td class="nw"><span class="chip c-ok">runs</span></td>
+      </tr>
+      <tr>
+        <td class="mono nw">recursive_qa_fineweb64.py</td>
+        <td class="io"><span>--manifest data/fineweb_runtime64_manifest.json</span></td>
+        <td class="io"><span>--out results/recursive_qa_fineweb64.json</span></td>
+        <td class="nw"><span class="chip c-bad">resource</span></td>
+      </tr>
+      <tr>
+        <td class="mono nw">typed_relation_fineweb84.py</td>
+        <td class="io"><span>--manifest data/fineweb_runtime84_manifest.json</span></td>
+        <td class="io"><span>--out results/typed_relation_fineweb84.json</span></td>
+        <td class="nw"><span class="chip c-bad">resource</span></td>
+      </tr>
+      <tr>
+        <td class="mono nw">unified_live_language.py</td>
+        <td class="io"><span>--corpus --prompt --max-new --max-context</span></td>
+        <td class="io"><span>--out results/unified_live_language.json</span><span>--audit results/unified_device_trace.ndjson</span></td>
+        <td class="nw"><span class="chip c-ok">runs</span></td>
+      </tr>
+      <tr>
+        <td class="mono nw">render_natural_cascade.py</td>
+        <td class="io"><span>result_json (positional) — a natural-demo result</span></td>
+        <td class="io"><span>--svg docs/CASLO_STATE_CASCADE_*.svg</span><span>--html artifacts/CASLO_NATURAL_*_DEMO.html</span></td>
+        <td class="nw"><span class="chip c-ok">runs</span></td>
+      </tr>
+      <tr>
+        <td class="mono nw">render_semantic_cascade.py</td>
+        <td class="io"><span>result (positional) — a semantic-demo result</span></td>
+        <td class="io"><span>--svg docs/CASLO_SEMANTIC_CASCADE_64M.svg</span><span>--html artifacts/CASLO_SEMANTIC_64M_DEMO.html</span></td>
+        <td class="nw"><span class="chip c-ok">runs</span></td>
+      </tr>
+      <tr>
+        <td class="mono nw">free_run_m2.py</td>
+        <td class="io"><span><b style="color:var(--bad)">/tmp/mw/corpus/slice800m.bits</b> (gpt2 u16, 800M)</span><span>train [0,1e6); prompts at 5,000,000 + 256p, len 64, 256 steps</span><span>BackoffLadderMemory frozen, mixed=False</span></td>
+        <td class="io"><span>results/free_run_m2.json</span><span>results/free_run_m2.ndjson.gz (per-step trace)</span></td>
+        <td class="nw"><span class="chip c-warn">no input</span></td>
+      </tr>
+      <tr>
+        <td class="mono nw">free_run_m2_expanded.py</td>
+        <td class="io"><span><b style="color:var(--bad)">/tmp/mw/corpus/slice800m.bits</b> + <b style="color:var(--bad)">/tmp/mw/out/packs</b></span><span>sys.path.insert("/tmp/mw") — imports a module outside the repo</span><span>tape = corpus[6M : 38M), FM bidirectional pack</span></td>
+        <td class="io"><span>results/free_run_m2x.json</span><span>results/free_run_m2x.ndjson.gz</span></td>
+        <td class="nw"><span class="chip c-warn">no input</span></td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<section id="scripts">
+  <div class="sec-head"><h2>Scripts</h2><span class="sec-tag">3 python · 5 shell pipelines</span></div>
+  <div class="tbl">
+  <table>
+    <thead><tr><th>File</th><th>Inputs</th><th>Outputs</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td class="mono nw">run_full_proof.sh</td>
+        <td class="io"><span>pytest, then 12 CLI invocations in sequence</span><span>data/alice_sample.txt, data/fineweb_viewer_sample.json (auto-fetches if absent)</span></td>
+        <td class="io"><span>results/proof_demo.json + _ledger.ndjson</span><span>results/proof_live_language.json, proof_device_trace.ndjson</span><span>results/proof_tensor_bench.json, proof_long_context.json</span><span>results/proof_hyperscale.{json,log}</span><span>results/proof_natural_demo.{json,log}, proof_semantic_demo.{json,log}</span><span>artifacts/proof_live_demo.ndjson, results/proof_live_{sim,verify}.json</span><span>results/qa/proof_available_data_qa.{json,log}</span><span>results/proof_recursive_qa.{json,log} <span class="chip c-mut">absent</span></span><span>results/environment.json</span></td>
+        <td class="nw"><span class="chip c-bad">win-broken</span></td></tr>
+      <tr><td class="mono nw">run_sim_demo.sh</td><td class="io"><span>none</span></td><td class="io"><span>artifacts/demo_trace.ndjson + verify to stdout</span></td><td class="nw"><span class="chip c-bad">win-broken</span></td></tr>
+      <tr><td class="mono nw">run_recursive_qa_proof.sh</td><td class="io"><span>data/fineweb_runtime64_manifest.json</span></td><td class="io"><span>results/recursive_qa_fineweb64.json</span><span>results/recursive_qa_proof_question.json</span></td><td class="nw"><span class="chip c-bad">win-broken</span></td></tr>
+      <tr><td class="mono nw">run_typed_relation_proof.sh</td><td class="io"><span>data/fineweb_runtime84_manifest.json (+ pytest)</span></td><td class="io"><span>results/typed_relation_fineweb84.json</span><span>results/typed_relation_knox_proof.json</span></td><td class="nw"><span class="chip c-bad">win-broken</span></td></tr>
+      <tr><td class="mono nw">run_typed_relation_benchmark.sh</td><td class="io"><span>same, minus pytest</span></td><td class="io"><span>same two files</span></td><td class="nw"><span class="chip c-bad">win-broken</span></td></tr>
+      <tr><td class="mono nw">fetch_fineweb_viewer_fixture.py</td><td class="io"><span>network: HuggingFace Dataset Viewer API</span><span>data/fineweb_viewer_manifest.json (4 offsets)</span></td><td class="io"><span>data/fineweb_viewer_sample.json {source, retrieved_utc, rows[]}</span></td><td class="nw"><span class="chip c-warn">network</span></td></tr>
+      <tr><td class="mono nw">fetch_fineweb_viewer_shards.py</td><td class="io"><span>--blocks '0:100,100000:100,…' --sleep</span><span>network: Dataset Viewer offset blocks</span></td><td class="io"><span>--out-dir data/fineweb_viewer_shards/</span><span>--manifest data/fineweb_viewer_shards_manifest.json <span class="chip c-mut">absent</span></span></td><td class="nw"><span class="chip c-warn">network</span></td></tr>
+      <tr><td class="mono nw">qa_shell.py</td><td class="io"><span>--manifest --top-k --no-physical</span><span>stdin: interactive questions</span></td><td class="io"><span>stdout: answer + evidence per question</span></td><td class="nw"><span class="chip c-ok">runs</span></td></tr>
+    </tbody>
+    <caption>All five shell scripts set <code>export PYTHONPATH=src:.</code> — the same colon that breaks the six subprocess CLI commands. So does the <code>Makefile</code>.</caption>
+  </table>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<section id="lib-lm">
+  <div class="sec-head"><h2>Library contracts — <span class="mono">caslo_lm</span></h2><span class="sec-tag">45 files · the reference implementation</span></div>
+
+  <h3>algebra — integers only, no corpus</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Module</th><th>In</th><th>Out</th></tr></thead>
+    <tbody>
+      <tr><td class="mono nw">zeckendorf.py</td><td class="io"><span>digits: Sequence[int]</span></td><td class="io"><span>canonicalize → tuple[int,…] (no adjacent ones)</span><span>active_positions → tuple[int,…]</span></td></tr>
+      <tr><td class="mono nw">fibonacci.py</td><td class="io"><span>width: int / digits</span></td><td class="io"><span>fib_table → tuple[int,…]; value → int</span></td></tr>
+      <tr><td class="mono nw">ahlbach_three_pass.py</td><td class="io"><span>a, b: Iterable[int] (Zeckendorf digit vectors)</span><span>trace: bool</span></td><td class="io"><span>sum digits + PassTrace(stage1/cleanup/rtl/ltr windows &amp; rewrites)</span></td></tr>
+      <tr><td class="mono nw">fold.py</td><td class="io"><span>left, right: LanguageObject; n, d, order, width</span></td><td class="io"><span>FoldResult(object, physical_state, trace, cycles, rules, touched)</span></td></tr>
+      <tr><td class="mono nw">state.py</td><td class="io"><span>token_id, order, level</span></td><td class="io"><span>Coordinates / LanguageObject / TokenObject (frozen dataclasses)</span></td></tr>
+      <tr><td class="mono nw">sparse_metrics.py</td><td class="io"><span>state, position, magnitude — width 2048</span></td><td class="io"><span>SparseMetrics(state, cycles, rules, touched, max_frontier, changed_bits) — trace-free twin of the full canonicalizer</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>corpus — text in, tokens out</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Module</th><th>In</th><th>Out</th></tr></thead>
+    <tbody>
+      <tr><td class="mono nw">tokenizer.py</td><td class="io"><span>text: str (+ add_bos/add_eos)</span></td><td class="io"><span>ByteTokenizer → list[int] byte ids / decode back to str</span></td></tr>
+      <tr><td class="mono nw">natural.py</td><td class="io"><span>texts: Iterable[str]; template_id, title</span></td><td class="io"><span>ExactLexicalTokenizer (fit/freeze/encode/token_spans/decode)</span><span>PreparedDocument(token_ids, token_texts, spans[doc|para|sentence])</span></td></tr>
+      <tr><td class="mono nw">hierarchy.py</td><td class="io"><span>text: str</span></td><td class="io"><span>dict[str, list[Span(kind,start,end,ordinal)]]</span></td></tr>
+      <tr><td class="mono nw">shards.py</td><td class="io"><span>manifest JSON path; JSON rows / JSONL / text files</span></td><td class="io"><span>list[CorpusRecord(record_id,title,text,source,shard_id,metadata)]</span></td></tr>
+      <tr><td class="mono nw">fineweb.py</td><td class="io"><span>.jsonl / .jsonl.gz path, text_field</span></td><td class="io"><span>Iterator[str] (streaming); corpus_manifest dict</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>memory — five retrieval tiers, five different keys</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Module</th><th>Key it retrieves on</th><th>In → Out</th></tr></thead>
+    <tbody>
+      <tr><td class="mono nw">store.py</td><td>exact ordered prefix</td><td class="io"><span>observe(sequence) → parent-pointer MemoryNode tree</span><span>walk(seq) → MemoryNode | None; to_dict / from_dict round-trip</span></td></tr>
+      <tr><td class="mono nw">retrieve.py</td><td>deepest exact context</td><td class="io"><span>retrieve(history, LanguageMemory) → RetrievalResult(depth, node_address, Candidate[], touched_nodes)</span></td></tr>
+      <tr><td class="mono nw">compact_ngram.py</td><td>bounded n-gram (local control)</td><td class="io"><span>observe(tokens); retrieve(history, top_k=3) → CompactRetrieval</span></td></tr>
+      <tr><td class="mono nw">backoff_ladder.py</td><td>(n,m) delta-gram — exact + pooled slots</td><td class="io"><span>serve(hist) → LadderServe(arm, candidates, keys_tried)</span><span>observe_step(hist, nxt); sigma(v) → Zeckendorf pool id</span></td></tr>
+      <tr><td class="mono nw">hierarchical.py</td><td>synthetic fact key, fanout tree</td><td class="io"><span>observe_token / add_fact(key,value) → HierarchyNode levels</span><span>lookup(key) → HierarchicalLookup(found, distance, touched_levels, active_roots)</span></td></tr>
+      <tr><td class="mono nw">natural_hierarchy.py</td><td>exact lexical anchor (≤ anchor_len)</td><td class="io"><span>register_template / observe_document(PreparedDocument)</span><span>lookup_anchor(prompt_tokens) → NaturalLookup(hierarchy_path, distance)</span><span>continuation_from_anchor(node_id) → tuple[int,…]</span></td></tr>
+      <tr><td class="mono nw">semantic_retrieve.py</td><td>content terms, entities, numbers, bigrams, term order</td><td class="io"><span>build() over the natural hierarchy → inverted index</span><span>retrieve(query_text, top_k) → (SemanticLookup, ranked dicts)</span><span>SemanticLookup carries <code>exact_anchor_found</code> so paraphrase wins are separable from lexical ones</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>generation — candidates in, one committed token out</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Module</th><th>In</th><th>Out</th></tr></thead>
+    <tbody>
+      <tr><td class="mono nw">interact.py</td><td class="io"><span>current_state, token_id, support, context_depth, width 2048, temporal_base 32</span></td><td class="io"><span>CandidateInteraction(schedules{}, best_schedule, activity_proxy, cycles, rules, touched, resulting_state)</span></td></tr>
+      <tr><td class="mono nw">resolve.py</td><td class="io"><span>interactions: list[CandidateInteraction]</span></td><td class="io"><span>one winner — depth ↓ support ↓ activity ↑ cycles ↑ token_id ↑</span></td></tr>
+      <tr><td class="mono nw">model.py</td><td class="io"><span>LanguageMemory + prompt tokens</span></td><td class="io"><span>CASLOModel.generate(max_new) → tokens + per-step trace records</span></td></tr>
+      <tr><td class="mono nw">long_model.py</td><td class="io"><span>memory + block_size 256, fanout 16, AssociativeProtocol markers 512/513</span></td><td class="io"><span>HierarchicalCASLOModel.generate_step → token via ≤4 level-4 roots</span></td></tr>
+      <tr><td class="mono nw">natural_model.py</td><td class="io"><span>tokenizer + NaturalHierarchyMemory + CompactNGramMemory, tail_len 64</span><span>activate_recall(anchor) or activate_semantic_recall(query, index)</span></td><td class="io"><span>generate(max_new, capture_first) → (tokens, cascade dicts)</span><span>RecallCursor tracks offset into the retrieved span</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>qa — question in, evidence-bounded answer out</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Module</th><th>In</th><th>Out</th></tr></thead>
+    <tbody>
+      <tr><td class="mono nw">intent.py</td><td class="io"><span>question text</span></td><td class="io"><span>QuestionIntent(kind, content_terms, entities, numbers)</span></td></tr>
+      <tr><td class="mono nw">extract.py</td><td class="io"><span>QuestionIntent + evidence text</span></td><td class="io"><span>(answer_span, mode, type_score)</span></td></tr>
+      <tr><td class="mono nw">model.py</td><td class="io"><span>Iterable[CorpusRecord], anchor_len 12, ladder_order 8</span><span>ask(question, top_k=5, physicalize=True)</span></td><td class="io"><span>QAResult(supported, answer, evidence[], candidates[], reason, physical_trace[], ladder_check)</span><span>abstains with "Not supported by indexed data."</span></td></tr>
+      <tr><td class="mono nw">recursive.py</td><td class="io"><span>CASLOQuestionAnswerer + a two-quantity comparison question</span></td><td class="io"><span>RecursiveQAResult(leaves[2], ordered_fold, difference_walk[], answer_recursion[])</span><span>the numeric answer is built by Fibbinary state transitions, not string math</span></td></tr>
+      <tr><td class="mono nw">typed_relations.py</td><td class="io"><span>Iterable[CorpusRecord]</span></td><td class="io"><span>TypedRelationGraph — 484 relations / 103 subjects / 49 predicates on runtime-84</span><span>recursive_relation_state → compact proof-node address + RelationStateStep[]</span></td></tr>
+      <tr><td class="mono nw">typed_reasoner.py</td><td class="io"><span>list[CorpusRecord] + a multi-hop question</span></td><td class="io"><span>TypedQAResult(proof_kind, relations[], branches[], recursive_state, numeric_state)</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>tensor and trace</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Module</th><th>In</th><th>Out</th></tr></thead>
+    <tbody>
+      <tr><td class="mono nw">tensor/state.py</td><td class="io"><span>values, width 32, device</span></td><td class="io"><span>int64 digit tensors; decode back to values</span></td></tr>
+      <tr><td class="mono nw">tensor/canonical.py</td><td class="io"><span>transient digit tensor</span></td><td class="io"><span>canonical digit tensor (batched)</span></td></tr>
+      <tr><td class="mono nw">tensor/fold.py · generation.py</td><td class="io"><span>left/right tensors; support, activity, cycles, token_ids</span></td><td class="io"><span>folded state; batched winner index</span></td></tr>
+      <tr><td class="mono nw">trace/ledger.py</td><td class="io"><span>per-step generation records</span></td><td class="io"><span>append-only NDJSON; verify_ledger(path) → bool</span></td></tr>
+      <tr><td class="mono nw">trace/replay.py</td><td class="io"><span>trace records + initial_state</span></td><td class="io"><span>reconstructed final state — must equal the committed one</span></td></tr>
+      <tr><td class="mono nw">live_bridge.py</td><td class="io"><span>a CASLOModel + a device</span></td><td class="io"><span>InjectionCommand per generated token</span></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- ============================================================ -->
+<section id="lib-live">
+  <div class="sec-head"><h2>Library contracts — <span class="mono">caslo_live</span></h2><span class="sec-tag">14 files · fabric, framing, audit</span></div>
+  <div class="tbl"><table>
+    <thead><tr><th>Module</th><th>In</th><th>Out</th></tr></thead>
+    <tbody>
+      <tr><td class="mono nw">zeckendorf.py</td><td class="io"><span>n: int / digits</span></td><td class="io"><span>encode / decode / trim / is_canonical / bitstring</span></td></tr>
+      <tr><td class="mono nw">canonicalizer.py</td><td class="io"><span>state (width 2048), inject(position, magnitude) or inject_positions[]</span></td><td class="io"><span>SettleResult(state, events[TraceEvent], cycles, rules, touched)</span></td></tr>
+      <tr><td class="mono nw">scheduler.py</td><td class="io"><span>initial_state, positions, schedule ∈ {simultaneous, low_to_high, high_to_low}</span></td><td class="io"><span>ScheduleMetrics(phases, cycles, rules, touched, activity_proxy, final_state)</span><span>compare_schedules → all three, same landing state</span></td></tr>
+      <tr><td class="mono nw">events.py</td><td class="io"><span>seq, cycle, Rule, position, before/after, aux, frontier</span></td><td class="io"><span>TraceEvent frozen dataclass + state_hash32</span></td></tr>
+      <tr><td class="mono nw">protocol.py</td><td class="io"><span>TraceEvent / raw byte stream</span></td><td class="io"><span>encode_trace → CRC-framed bytes; FrameParser.feed → Frame[]; decode_trace → TraceEvent</span></td></tr>
+      <tr><td class="mono nw">transport.py</td><td class="io"><span>InjectionCommand(token_id, temporal_base 32, stride 16, schedule)</span></td><td class="io"><span>SimulatedDevice / SerialDevice — send() and read() bytes</span></td></tr>
+      <tr><td class="mono nw">runtime.py</td><td class="io"><span>device + audit_path; inject_token()</span></td><td class="io"><span>TraceEvent[] to listeners; RuntimeStats(frames, events, crc_errors, seq_gaps)</span></td></tr>
+      <tr><td class="mono nw">audit.py</td><td class="io"><span>TraceEvent stream</span></td><td class="io"><span>hash-chained NDJSON; verify_audit(path) → (ok, count, error)</span></td></tr>
+      <tr><td class="mono nw">trace_replay.py · replay.py</td><td class="io"><span>audit NDJSON path</span></td><td class="io"><span>independent re-settle; summarize() → dict</span></td></tr>
+      <tr><td class="mono nw">verification.py</td><td class="io"><span>state_before, positions, state_after</span></td><td class="io"><span>oracle comparison — serial settle vs sparse delta</span></td></tr>
+      <tr><td class="mono nw">server.py</td><td class="io"><span>mode, device, baud, audit_path</span></td><td class="io"><span>FastAPI app + WebSocket cascade feed; static/index.html</span></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- ============================================================ -->
+<section id="data">
+  <div class="sec-head"><h2>Data inputs</h2><span class="sec-tag">15 files · everything the runtime can read today</span></div>
+  <div class="tbl"><table>
+    <thead><tr><th>File</th><th>Shape</th><th>Consumed by</th></tr></thead>
+    <tbody>
+      <tr><td class="mono nw">alice_sample.txt</td><td>Gutenberg excerpt, 592 byte-tokens with BOS/EOS</td><td class="io"><span>demo, live-language-demo, natural-demo, hyperscale</span></td></tr>
+      <tr><td class="mono nw">fineweb_viewer_sample.json</td><td>{source, retrieved_utc, rows[4]{id,title,text,source_line}}</td><td class="io"><span>semantic-demo, all three QA manifests</span></td></tr>
+      <tr><td class="mono nw">fineweb_viewer_manifest.json</td><td>{dataset, config, split, dataset_viewer_rows[4]{id,offset}}</td><td class="io"><span>fetch_fineweb_viewer_fixture.py</span></td></tr>
+      <tr><td class="mono nw">qa_available_manifest.json</td><td>{description, shards[10]} → 20 records</td><td class="io"><span>qa, qa-bench, qa_shell</span></td></tr>
+      <tr><td class="mono nw">fineweb_runtime64_manifest.json</td><td>{dataset, records_expected: 64, shards[9]}</td><td class="io"><span>recursive-qa, recursive-qa-bench</span></td></tr>
+      <tr><td class="mono nw">fineweb_runtime84_manifest.json</td><td>{dataset, records_expected: 84, shards[10]}</td><td class="io"><span>typed-qa, typed-qa-bench</span></td></tr>
+      <tr><td class="mono nw">fineweb_viewer_shards/ ×9</td><td>6 <code>runtime_*</code> + 3 <code>preview_*</code> JSON row files</td><td class="io"><span>referenced by the runtime-64 / runtime-84 manifests</span></td></tr>
+    </tbody>
+    <caption>Corpus boundary, restated from <code>PRODUCTION_STATUS.md</code> and confirmed by inspection: no physical FineWeb parquet shard exists in the tree. Every "FineWeb" record here is a Dataset Viewer row or a viewer-derived summary, and 3 of the 10 runtime-84 shards are CASLO's own reports.</caption>
+  </table></div>
+</section>
+
+<!-- ============================================================ -->
+<section id="results">
+  <div class="sec-head"><h2>Results — producer map</h2><span class="sec-tag">125 files · 13 with no producer</span></div>
+  <p class="prose">Most of <code>results/</code> traces cleanly back to a command. Thirteen files do not: nothing in the tree writes them. They are real measurements that cannot be reproduced or refuted from this repository, which makes them liabilities in a review rather than evidence.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Output</th><th>Producer</th><th class="num">Status</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">demo.json · demo_ledger.ndjson</td><td class="mono">cli demo</td><td class="num"><span class="chip c-ok">traced</span></td></tr>
+      <tr><td class="mono">proof_*.{json,log} · environment.json</td><td class="mono">run_full_proof.sh</td><td class="num"><span class="chip c-ok">traced</span></td></tr>
+      <tr><td class="mono">unified_live_language.json · unified_device_trace.ndjson</td><td class="mono">unified_live_language.py</td><td class="num"><span class="chip c-ok">traced</span></td></tr>
+      <tr><td class="mono">hyperscale_context*.json</td><td class="mono">hyperscale_context.py</td><td class="num"><span class="chip c-ok">traced</span></td></tr>
+      <tr><td class="mono">natural_long_context_demo{,_8m,_32m,_64m}.json</td><td class="mono">natural_long_context_demo.py</td><td class="num"><span class="chip c-ok">traced</span></td></tr>
+      <tr><td class="mono">semantic_fineweb_{1m,8m,64m}*.json</td><td class="mono">semantic_fineweb_long_context.py</td><td class="num"><span class="chip c-ok">traced</span></td></tr>
+      <tr><td class="mono">qa/available_data_qa*.json</td><td class="mono">qa_available_data.py</td><td class="num"><span class="chip c-ok">traced</span></td></tr>
+      <tr><td class="mono">recursive_qa_fineweb64.json</td><td class="mono">recursive_qa_fineweb64.py</td><td class="num"><span class="chip c-ok">traced</span></td></tr>
+      <tr><td class="mono">typed_relation_fineweb84*.json · typed_relation_knox_proof.json</td><td class="mono">typed_relation_fineweb84.py / cli typed-qa</td><td class="num"><span class="chip c-ok">traced</span></td></tr>
+      <tr><td class="mono">paper_arithmetic_parity.json</td><td class="mono">paper_arithmetic_parity.py</td><td class="num"><span class="chip c-ok">traced</span></td></tr>
+      <tr><td class="mono">free_run_m2{,x}.json · .ndjson.gz</td><td class="mono">free_run_m2{,_expanded}.py — needs /tmp/mw</td><td class="num"><span class="chip c-warn">external</span></td></tr>
+      <tr><td class="mono">heldout_eval.json</td><td>—</td><td class="num"><span class="chip c-mut">orphan</span></td></tr>
+      <tr><td class="mono">heldout_full_resolver.json</td><td>—</td><td class="num"><span class="chip c-mut">orphan</span></td></tr>
+      <tr><td class="mono">order_ablation.json</td><td>—</td><td class="num"><span class="chip c-mut">orphan</span></td></tr>
+      <tr><td class="mono">schedule_measurement.json</td><td>—</td><td class="num"><span class="chip c-mut">orphan</span></td></tr>
+      <tr><td class="mono">semantic_retrieval_timing.json</td><td>—</td><td class="num"><span class="chip c-mut">orphan</span></td></tr>
+      <tr><td class="mono">hierarchical_model_{1m,16m,64m}.json</td><td>—</td><td class="num"><span class="chip c-mut">orphan ×3</span></td></tr>
+      <tr><td class="mono">hyperscale_dense/*.json ×5</td><td>—</td><td class="num"><span class="chip c-mut">orphan ×5</span></td></tr>
+      <tr><td class="mono">hyperscale_query_timing_smoke.json · natural_64m_summary.json</td><td>—</td><td class="num"><span class="chip c-mut">orphan ×2</span></td></tr>
+      <tr><td class="mono">artifacts/lm_golden_vectors.json · protocol_golden_vector.json</td><td>—</td><td class="num"><span class="chip c-mut">orphan</span></td></tr>
+      <tr><td class="mono">artifacts/server.{log,pid} · server_smoke.*</td><td>runtime scratch, gitignored but present</td><td class="num"><span class="chip c-mut">scratch</span></td></tr>
+    </tbody>
+    <caption>The two golden-vector files are the intended cross-layer parity fixtures for RTL simulation. Nothing generates or checks them today, so the reference↔RTL parity claim has no executable anchor.</caption>
+  </table></div>
+
+  <h3>Dangling references</h3>
+  <p class="prose">Ten paths are named by code, docs, or the Makefile but do not exist:</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Missing path</th><th>Named by</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">results/semantic_fineweb_long_context.json</td><td class="path">README.md · SEMANTIC_FINEWEB_REPORT.md · cli.py default · the experiment itself</td></tr>
+      <tr><td class="mono">results/proof_recursive_qa.{json,log}</td><td class="path">run_full_proof.sh — the proof chain has never completed here</td></tr>
+      <tr><td class="mono">results/fineweb_memory.json</td><td class="path">README.md · FINAL_REPORT.md</td></tr>
+      <tr><td class="mono">results/memory.json</td><td class="path">cli.py <code>ingest</code> default</td></tr>
+      <tr><td class="mono">artifacts/live_demo.ndjson</td><td class="path">Makefile <code>live-sim</code> · README quickstart</td></tr>
+      <tr><td class="mono">artifacts/live.ndjson</td><td class="path">caslo_live/cli.py · server.py · DEMO_RUNBOOK.md</td></tr>
+      <tr><td class="mono">artifacts/CASLO_NATURAL_DEMO.html · docs/CASLO_STATE_CASCADE.svg</td><td class="path">render_natural_cascade.py defaults (the _8M/_64M variants exist)</td></tr>
+      <tr><td class="mono">data/fineweb_viewer_shards_manifest.json</td><td class="path">fetch_fineweb_viewer_shards.py</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- ============================================================ -->
+<section id="rtl">
+  <div class="sec-head"><h2>RTL port I/O</h2><span class="sec-tag">9 SystemVerilog files · no simulator installed</span></div>
+  <p class="prose"><code>cli env</code> reports <code>iverilog: null, verilator: null, yosys: null</code>. Nothing here has been compiled in this runtime, so these are declared interfaces, not verified ones.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Module</th><th>Inputs</th><th>Outputs</th></tr></thead>
+    <tbody>
+      <tr><td class="mono nw">caslo_lm_canonicalizer.sv</td><td class="io"><span>clk, rst_n</span><span>inject_valid, inject_pos[POS_W], inject_mag[2]</span><span>trace_ready</span></td><td class="io"><span>inject_ready</span><span>trace_valid, trace_rule[8] (1 inject, 2 split, 3 carry, 4 commit)</span><span>trace_pos, trace_before[2], trace_after[2], trace_cycle[32]</span><span>commit_valid, canonical_bits[WIDTH]</span></td></tr>
+      <tr><td class="mono nw">caslo_lm_top.sv</td><td class="io"><span>same inject/trace handshake</span></td><td class="io"><span>same — wrapper over the canonicalizer</span></td></tr>
+      <tr><td class="mono nw">caslo_lm_candidate_resolver.sv</td><td class="io"><span>context_depth[], support[], activity[], cycles[], token_id[] — CANDIDATES-wide arrays</span></td><td class="io"><span>winner[$clog2(CANDIDATES)] — the resolve.py order in hardware</span></td></tr>
+      <tr><td class="mono nw">caslo_trace_tap.sv</td><td class="io"><span>rule_commit_valid, event_id[32], cycle_id[16], rule_id[8], position[16], before/after_digit[8], aux_a/b[16], frontier_size[16], state_hash32[32]</span></td><td class="io"><span>trace_valid, trace_data[208], stalled</span></td></tr>
+      <tr><td class="mono nw">caslo_trace_fifo.sv</td><td class="io"><span>in_valid, in_data[WIDTH], out_ready</span></td><td class="io"><span>in_ready, out_valid, out_data, overflow</span></td></tr>
+      <tr><td class="mono nw">caslo_uart_trace_tx.sv</td><td class="io"><span>rec_valid, rec_data[208]</span></td><td class="io"><span>rec_ready, tx (serial line)</span></td></tr>
+      <tr><td class="mono nw">caslo_uart_tx.sv</td><td class="io"><span>data[8], valid</span></td><td class="io"><span>ready, tx</span></td></tr>
+      <tr><td class="mono nw">caslo_harness_top.sv</td><td class="io"><span>full rule-commit bundle</span></td><td class="io"><span>uart_tx, trace_stall, trace_overflow</span></td></tr>
+      <tr><td class="mono nw">caslo_trace_pkg.sv</td><td class="io"><span>—</span></td><td class="io"><span>shared typedefs / rule enum</span></td></tr>
+    </tbody>
+    <caption>The 208-bit tap record is the hardware twin of <code>schemas/trace_event.schema.json</code>. The Python framer in <code>protocol.py</code> is what the host expects; nothing currently asserts the two encodings agree.</caption>
+  </table></div>
+</section>
+
+<!-- ============================================================ -->
+<section id="tests">
+  <div class="sec-head"><h2>Tests</h2><span class="sec-tag">24 files · 48 passing · 28.3 s</span></div>
+  <div class="tbl"><table>
+    <thead><tr><th>Test file</th><th>Under test</th></tr></thead>
+    <tbody>
+      <tr><td class="mono nw">test_zeckendorf.py · test_canonicalizer.py</td><td class="path">caslo_live.zeckendorf, caslo_live.canonicalizer</td></tr>
+      <tr><td class="mono nw">algebra/test_lm_algebra.py</td><td class="path">fibonacci, zeckendorf, state.TokenObject, fold.fold_ordered</td></tr>
+      <tr><td class="mono nw">algebra/test_ahlbach_three_pass.py</td><td class="path">add_three_pass vs greedy oracle</td></tr>
+      <tr><td class="mono nw">algebra/test_sparse_metrics.py</td><td class="path">SparseMetricsCanonicalizer ≡ Canonicalizer</td></tr>
+      <tr><td class="mono nw">memory/test_lm_memory.py · long_context/test_structural_scaling.py</td><td class="path">LanguageMemory, retrieve</td></tr>
+      <tr><td class="mono nw">test_backoff_ladder.py</td><td class="path">BackoffLadderMemory, sigma</td></tr>
+      <tr><td class="mono nw">long_context/test_hierarchical_{context,model}.py</td><td class="path">HierarchicalContext, HierarchicalCASLOModel</td></tr>
+      <tr><td class="mono nw">test_natural_long_context.py</td><td class="path">ExactLexicalTokenizer → NaturalHierarchyMemory → NaturalHierarchicalCASLOModel</td></tr>
+      <tr><td class="mono nw">test_semantic_retrieval.py</td><td class="path">StructuralSemanticIndex</td></tr>
+      <tr><td class="mono nw">generation/test_lm_generation.py</td><td class="path">CASLOModel + replay_generation_trace</td></tr>
+      <tr><td class="mono nw">test_qa.py · test_recursive_qa.py · test_typed_relations.py</td><td class="path">CASLOQuestionAnswerer, RecursiveStateAnswerer, TypedRelationGraph</td></tr>
+      <tr><td class="mono nw">tensor/test_lm_tensor.py</td><td class="path">tensor primitives vs caslo_live.zeckendorf</td></tr>
+      <tr><td class="mono nw">parity/test_schedule_semantics.py</td><td class="path">compare_schedules — same landing state, different activity</td></tr>
+      <tr><td class="mono nw">parity/test_unified_live_language.py</td><td class="path">experiments.unified_live_language.run — reference ↔ framed device</td></tr>
+      <tr><td class="mono nw">test_{audit,protocol,runtime,scheduler,trace_replay}.py</td><td class="path">caslo_live audit chain, CRC framing, HarnessRuntime, replay</td></tr>
+    </tbody>
+    <caption>No test covers <code>caslo_lm/cli.py</code>, <code>caslo_live/server.py</code>, or any RTL file. The six subprocess CLI commands would have been caught by a single smoke test.</caption>
+  </table></div>
+</section>
+
+<!-- ============================================================ -->
+<section id="folder824">
+  <div class="sec-head"><h2>OpenAI/8_24_2026</h2><span class="sec-tag">10 files · the silicon capture analysis</span></div>
+  <p class="prose">Two scripts and one output directory. This is the only place in the tree where a claim is grounded in bytes that came off a board rather than a simulator — which makes the missing input file the single most consequential gap in either folder.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>File</th><th>Inputs</th><th>Outputs</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr>
+        <td class="mono nw">run_trace_stream.py</td>
+        <td class="io"><span><b style="color:var(--bad)">/mnt/data/caslo_current_session_uart_capture.txt</b></span><span>hardcoded absolute path from a Linux sandbox — not in this repo, not anywhere on this machine</span><span>parses <code>UART_RX</code> lines: 12-byte frame + tick/status/ord/true/pred/out/Nq/Z/shells/Lq/channel/inv/clock</span></td>
+        <td class="io"><span>caslo_full_shard_trace_run/full_shard_trace_report.json</span><span>reconstructed_stream.bin (54,280 B)</span><span>trace_memory_index.json</span><span>trace_head_256.csv (first 256 records)</span><span>stdout: the full report</span></td>
+        <td class="nw"><span class="chip c-bad">no input</span></td>
+      </tr>
+      <tr>
+        <td class="mono nw">nm_ladder_capture.py</td>
+        <td class="io"><span>caslo_full_shard_trace_run/reconstructed_stream.bin</span><span>SEED = 8; strictly causal online regime (predict, then insert)</span><span>3 ladders: deployed_8_or_0, exact_backoff_8to1, deltagram</span></td>
+        <td class="io"><span>caslo_full_shard_trace_run/nm_ladder_results.json</span><span>per-arm hits/serves/precision, deployed misses recovered, m-span p50/p90/max</span></td>
+        <td class="nw"><span class="chip c-ok">reproduced</span></td>
+      </tr>
+    </tbody>
+    <caption>Re-run during this review: <code>nm_ladder_capture.py</code> reproduced its committed JSON bit-for-bit — 54.752% deployed, 69.769% exact backoff, 69.596% deltagram, m-span p50 = 9 / max = 384.</caption>
+  </table></div>
+
+  <h3>What the capture actually validated</h3>
+  <p class="prose">The committed report is internally consistent and self-checking, which is worth stating plainly because it is the strongest evidence in the tree:</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Check</th><th class="num">Result</th></tr></thead>
+    <tbody>
+      <tr><td>UART lines that failed to parse</td><td class="num mono">0</td></tr>
+      <tr><td>Frame-field vs text-field mismatches (tick, order, token, Nq, channel, flags)</td><td class="num mono">0</td></tr>
+      <tr><td>Shell sums vs Nq and Lq; Zeckendorf canonicality; tick contiguity</td><td class="num mono">0 errors</td></tr>
+      <tr><td>Stream reconstructed from frames alone == true stream</td><td class="num mono">true</td></tr>
+      <tr><td>Records / stream bytes</td><td class="num mono">54,272 / 54,280</td></tr>
+      <tr><td>Board hit rate (order-8 memory built over the full corpus)</td><td class="num mono">84.99%</td></tr>
+      <tr><td>Same law re-measured online and causally</td><td class="num mono">54.75%</td></tr>
+      <tr><td>Order-8 lookups that were ambiguous</td><td class="num mono">0 of 40,385</td></tr>
+      <tr><td>Canonical states with more than one observed successor</td><td class="num mono">2,294 of 3,117</td></tr>
+    </tbody>
+    <caption>The 85% ↔ 55% gap is not a discrepancy — <code>nm_ladder_capture.py</code>'s docstring calls it out explicitly as two different questions (recall of a stored model vs causal online generation). That distinction is documented better here than anywhere in the suite.</caption>
+  </table></div>
+
+  <h3>Files with no producer here</h3>
+  <p class="prose"><code>trace_only_replay_validation.json</code>, <code>full_shard_trace_report.html</code>, and <code>run_stdout.json</code> are committed outputs that neither script writes. <code>run_stdout.json</code> is a byte-identical copy of <code>full_shard_trace_report.json</code>; the other two came from code that was never checked in.</p>
+</section>
+
+<!-- ============================================================ -->
+<section id="findings">
+  <div class="sec-head"><h2>Findings, ranked</h2><span class="sec-tag">what I'd fix, in order</span></div>
+
+  <div class="finds">
+    <div class="find sev-1">
+      <h4><span class="chip c-bad">1</span> The documented invocation does not work on your own machine</h4>
+      <p><code>export PYTHONPATH=src:.</code> appears in the README, the Makefile, all five shell scripts, and hardcoded inside six CLI commands as <code>f"{root/'src'}:{root}"</code>. Windows uses <code>;</code>. On this machine <code>src:.</code> resolves to one nonexistent directory, so <code>python -m pytest -q</code> as documented fails with 24 collection errors — the suite looks broken to anyone following the README here.</p>
+      <p>Everything passes with <code>PYTHONPATH='src;.'</code>. This is packaging, not logic.</p>
+      <p class="fix"><b>Fix</b> — <code>pyproject.toml</code> already exists; add <code>[tool.pytest.ini_options] pythonpath = ["src", "."]</code> and delete the env var from every doc and script. In <code>cli.py</code>, replace the three literal colons with <code>os.pathsep.join(...)</code>. Roughly a 20-line change that unblocks 6 of 16 commands and 5 of 5 scripts.</p>
+    </div>
+
+    <div class="find sev-1">
+      <h4><span class="chip c-bad">2</span> Three headline experiments cannot run on Windows at all</h4>
+      <p><code>hyperscale_context.py</code>, <code>recursive_qa_fineweb64.py</code>, and <code>typed_relation_fineweb84.py</code> import <code>resource</code> — POSIX-only — solely to read peak RSS for a single reporting field. So the hyperscale, recursive-QA, and typed-relation benchmarks are Linux-only, and <code>run_full_proof.sh</code> can never complete here. That is why <code>results/proof_recursive_qa.json</code> has never existed.</p>
+      <p class="fix"><b>Fix</b> — guard it: try <code>resource.getrusage</code>, fall back to <code>psutil</code> or report <code>null</code>. Three lines each. The in-process paths (<code>typed-qa</code>, <code>recursive-qa</code>, <code>qa</code>) already run fine here, so only the RSS field is at stake.</p>
+    </div>
+
+    <div class="find sev-2">
+      <h4><span class="chip c-warn">3</span> The one hardware-grounded result depends on a file that doesn't exist</h4>
+      <p><code>run_trace_stream.py</code> reads <code>/mnt/data/caslo_current_session_uart_capture.txt</code>. That capture is the origin of every number in <code>8_24_2026</code> — 54,280 bytes, 84.99% board hit rate, zero frame errors. The derived <code>reconstructed_stream.bin</code> is committed and the downstream ladder analysis reproduces perfectly from it, but the raw capture is gone, so the parse itself can never be re-audited.</p>
+      <p class="fix"><b>Fix</b> — find and commit the capture (or a gzip of it) next to the outputs, and change the path to a CLI argument defaulting to the committed copy. If the capture is truly lost, say so in the folder's README and treat <code>reconstructed_stream.bin</code> as the new root of trust with its SHA256 recorded.</p>
+    </div>
+
+    <div class="find sev-2">
+      <h4><span class="chip c-warn">4</span> Thirteen results have no producer, including both golden-vector files</h4>
+      <p><code>heldout_eval.json</code>, <code>order_ablation.json</code>, <code>hierarchical_model_*.json</code>, the five <code>hyperscale_dense/</code> files and others are committed measurements nothing in the tree can regenerate. Separately, <code>artifacts/lm_golden_vectors.json</code> and <code>protocol_golden_vector.json</code> are the intended cross-layer parity fixtures — and nothing writes or reads them, so the reference↔RTL parity story currently has no executable anchor at either end.</p>
+      <p class="fix"><b>Fix</b> — for each orphan, either restore the generator or move the file to <code>legacy/</code> where the README already scopes historical evidence as non-authoritative. For the golden vectors specifically, add the generator and a test that replays them through <code>protocol.encode_trace</code>; that is the cheapest path to a real RTL parity claim once a simulator is installed.</p>
+    </div>
+
+    <div class="find sev-2">
+      <h4><span class="chip c-warn">5</span> The M-2 free runs read from another machine</h4>
+      <p><code>free_run_m2.py</code> and <code>free_run_m2_expanded.py</code> hardcode <code>/tmp/mw/corpus/slice800m.bits</code>, and the expanded one does <code>sys.path.insert(0, "/tmp/mw")</code> to import code that lives outside the repository. Their results are checked in and <code>CURRENT.yaml</code> cites them as the current headline (<code>loop_rate 0.03 vs 1.00</code>). Nobody else can reproduce or challenge that number from this repo.</p>
+      <p class="fix"><b>Fix</b> — make the corpus path and pack root CLI arguments, and record the corpus SHA256 in the result JSON so the input is at least identifiable. If the Cowork substrate is a permanent dependency, these two belong in <code>Cowork/</code>, not in the suite.</p>
+    </div>
+
+    <div class="find sev-3">
+      <h4><span class="chip c-mut">6</span> Documented counts have drifted from reality</h4>
+      <p>The README says 35 tests, <code>CURRENT.yaml</code> says 44, <code>PRODUCTION_STATUS.md</code> says 29/31/35 in three places, and <code>FINAL_REPORT.md</code> says 22. The actual number is 48. Corpus and relation counts, by contrast, all check out exactly — 84 records, 484 relations, 10 shards, 17/17 QA controls, 64 records / 9 shards. So the drift is confined to the test count, but it is in the one number a reviewer checks first.</p>
+      <p class="fix"><b>Fix</b> — have <code>run_full_proof.sh</code> write the pytest count into <code>results/environment.json</code> and cite that one file everywhere instead of restating the number in five documents.</p>
+    </div>
+
+    <div class="find sev-3">
+      <h4><span class="chip c-mut">7</span> No smoke test for the entry points</h4>
+      <p>All 48 tests exercise library modules. Nothing invokes <code>caslo_lm.cli</code> or <code>caslo_live.cli</code>, which is exactly why six broken subprocess commands sat undetected. A parametrized test that runs each subcommand with the smallest possible arguments and asserts exit 0 would have caught findings 1 and 2 on the day they landed.</p>
+      <p class="fix"><b>Fix</b> — one <code>test_cli_smoke.py</code>, roughly 30 lines, marked slow.</p>
+    </div>
+  </div>
+
+  <div class="note">
+    <b>What's genuinely strong.</b> The claim discipline is unusual and worth protecting: <code>PRODUCTION_STATUS.md</code> and every report state their boundary — structural long-context, not FineWeb quality; activity proxies, not joules; viewer rows, not parquet shards. The abstention path in QA is real and tested. The <code>8_24_2026</code> analysis separates recall-of-a-stored-model from causal online generation in its own docstring, and takes the lower number. The failures above are all packaging, provenance, and bookkeeping — none of them touch the math or the measured results.
+  </div>
+</section>
+
+</div>

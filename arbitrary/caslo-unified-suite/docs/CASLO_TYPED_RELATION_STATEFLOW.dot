@@ -1,0 +1,99 @@
+digraph G {
+  graph [rankdir=TB, bgcolor="#081019", pad="0.35", nodesep="0.35", ranksep="0.55", splines=ortho, fontname="DejaVu Sans", labelloc="t", label="CASLO TYPED RELATION QA — ACTUAL TEXT + RECURSIVE STATE-SPACE DYNAMICS", fontsize=26, fontcolor="#F2F7FA"];
+  node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=12, margin="0.18,0.12", color="#53697A", fontcolor="#F3F7FA", fillcolor="#12202C", penwidth=1.3];
+  edge [color="#8BA5B7", penwidth=1.35, arrowsize=0.7, fontname="DejaVu Sans", fontsize=10, fontcolor="#C7D6DF"];
+
+  subgraph cluster_data {
+    label="1  CORPUS / QUESTION"; color="#2F4656"; fontcolor="#AFC2CE"; style="rounded";
+    corpus [fillcolor="#142838", label=<
+      <B>FineWeb-100BT viewer-derived source record</B><BR ALIGN="LEFT"/>
+      <FONT POINT-SIZE="10">record: fw100bt:knox · shard: fineweb-runtime-public-100bt20</FONT><BR ALIGN="LEFT"/><BR ALIGN="LEFT"/>
+      <FONT FACE="DejaVu Sans Mono">“Knox College hosted the fifth Lincoln-Douglas debate,<BR ALIGN="LEFT"/>honored Lincoln in 1860, and houses the Lincoln Studies Center<BR ALIGN="LEFT"/>directed by Rodney Davis and Douglas Wilson.”</FONT>
+    >];
+    q [fillcolor="#183246", label=<
+      <B>Actual question</B><BR ALIGN="LEFT"/><BR ALIGN="LEFT"/>
+      <FONT FACE="DejaVu Sans Mono">“What did Knox College host in the Lincoln-Douglas story,<BR ALIGN="LEFT"/>when did it honor Lincoln, and who directs its<BR ALIGN="LEFT"/>Lincoln Studies Center?”</FONT>
+    >];
+  }
+
+  subgraph cluster_extract {
+    label="2  DETERMINISTIC TYPED RELATION EXTRACTION"; color="#2F4656"; fontcolor="#AFC2CE"; style="rounded";
+    rels [fillcolor="#182B2D", label=<
+      <B>Typed relation leaves — exact provenance retained</B><BR ALIGN="LEFT"/><BR ALIGN="LEFT"/>
+      <FONT FACE="DejaVu Sans Mono">R1  Knox College ─hosted────────→ fifth Lincoln-Douglas debate<BR ALIGN="LEFT"/>
+      R2  Knox College ─honored───────→ Abraham Lincoln<BR ALIGN="LEFT"/>
+      R3  Knox College ─honor_year────→ 1860<BR ALIGN="LEFT"/>
+      R4  Knox College ─houses────────→ Lincoln Studies Center<BR ALIGN="LEFT"/>
+      R5  Lincoln Studies Center ─directed_by→ Rodney Davis<BR ALIGN="LEFT"/>
+      R6  Lincoln Studies Center ─directed_by→ Douglas Wilson</FONT>
+    >];
+  }
+
+  subgraph cluster_reason {
+    label="3  RECURSIVE PROOF STATE — COMPACT ADDRESS + PARENT-POINTER PROVENANCE"; color="#2F4656"; fontcolor="#AFC2CE"; style="rounded";
+    proof [fillcolor="#252539", label=<
+      <B>Recursive state law</B><BR ALIGN="LEFT"/>
+      <FONT FACE="DejaVu Sans Mono">P₀ = ∅<BR ALIGN="LEFT"/>Pₖ₊₁ = Node(parent=Pₖ, relation=Rₖ₊₁)</FONT><BR ALIGN="LEFT"/><BR ALIGN="LEFT"/>
+      <B>Canonical proof-node addresses</B><BR ALIGN="LEFT"/>
+      <FONT FACE="DejaVu Sans Mono">P1  id=1  bits=1     ← R1<BR ALIGN="LEFT"/>P2  id=2  bits=10    ← P1 + R2<BR ALIGN="LEFT"/>P3  id=3  bits=100   ← P2 + R3<BR ALIGN="LEFT"/>P4  id=4  bits=101   ← P3 + R4<BR ALIGN="LEFT"/>P5  id=5  bits=1000  ← P4 + R5<BR ALIGN="LEFT"/>P6  id=6  bits=1001  ← P5 + R6</FONT><BR ALIGN="LEFT"/><BR ALIGN="LEFT"/>
+      <FONT POINT-SIZE="10">The small canonical address says “where the proof is.”<BR ALIGN="LEFT"/>The parent pointers + relation IDs say exactly “how it got there.”</FONT>
+    >];
+    phys [fillcolor="#302619", label=<
+      <B>Physical relation-event fabric</B><BR ALIGN="LEFT"/>
+      Each Rₖ is also encoded as a Zeckendorf perturbation Δ(Rₖ).<BR ALIGN="LEFT"/>
+      <FONT FACE="DejaVu Sans Mono">Nₖ₊₁ = Can(Nₖ + Δ(Rₖ₊₁))</FONT><BR ALIGN="LEFT"/>
+      This records cycles / rules / touched positions.<BR ALIGN="LEFT"/>
+      <FONT POINT-SIZE="10">Physical additive state is work/landing evidence; semantic order lives in the proof DAG.</FONT>
+    >];
+  }
+
+  subgraph cluster_answer {
+    label="4  NEW ANSWER CONSTRUCTION + RECURSIVE TOKEN COMMIT"; color="#2F4656"; fontcolor="#AFC2CE"; style="rounded";
+    ans [fillcolor="#17352F", label=<
+      <B>Constructed answer — not stored as this sentence in the relation graph</B><BR ALIGN="LEFT"/><BR ALIGN="LEFT"/>
+      <FONT FACE="DejaVu Sans Mono">“Knox College hosted the fifth Lincoln-Douglas debate,<BR ALIGN="LEFT"/>honored Abraham Lincoln in 1860, and houses the Lincoln Studies Center,<BR ALIGN="LEFT"/>directed by Rodney Davis, Douglas Wilson.”</FONT>
+    >];
+    tok [fillcolor="#153143", label=<
+      <B>Answer recursion: 54 lexical tokens</B><BR ALIGN="LEFT"/>
+      <FONT FACE="DejaVu Sans Mono">Aₜ₊₁ = Can(Aₜ + Δ(tokenₜ, scheduleₜ))</FONT><BR ALIGN="LEFT"/><BR ALIGN="LEFT"/>
+      first measured commits:<BR ALIGN="LEFT"/>
+      <FONT FACE="DejaVu Sans Mono">“Knox”    simultaneous  cycles 0  rules 0  touched 4<BR ALIGN="LEFT"/>
+      “ ”       simultaneous  cycles 2  rules 2  touched 5<BR ALIGN="LEFT"/>
+      “College” simultaneous  cycles 1  rules 1  touched 4<BR ALIGN="LEFT"/>
+      “hosted”  high→low      cycles 3  rules 3  touched 9<BR ALIGN="LEFT"/>
+      “the”     low→high      cycles 5  rules 5  touched 10</FONT>
+    >];
+  }
+
+  subgraph cluster_hybrid {
+    label="5  HYBRID TYPED + NUMERIC RECURSION (SECOND MEASURED EXAMPLE)"; color="#2F4656"; fontcolor="#AFC2CE"; style="rounded";
+    numeric [fillcolor="#362A19", label=<
+      <B>Question</B>: “How many percentage points higher was the central-city share<BR ALIGN="LEFT"/>of private schools than public schools?”<BR ALIGN="LEFT"/><BR ALIGN="LEFT"/>
+      <FONT FACE="DejaVu Sans Mono">private schools ─central_city_share→ 42   bits 10010000<BR ALIGN="LEFT"/>public schools  ─central_city_share→ 24   bits 1000100</FONT><BR ALIGN="LEFT"/><BR ALIGN="LEFT"/>
+      Recursive F2 difference accumulator:<BR ALIGN="LEFT"/>
+      <FONT FACE="DejaVu Sans Mono">24 → 25 → … → 42   (18 canonical transitions)<BR ALIGN="LEFT"/>D: 0 → 1 → … → 18      final bits 101000</FONT><BR ALIGN="LEFT"/><BR ALIGN="LEFT"/>
+      <B>Constructed answer</B>: “Private schools had a 42% central-city share versus<BR ALIGN="LEFT"/>24% for public schools, a difference of 18 percentage points.”
+    >];
+  }
+
+  subgraph cluster_hw {
+    label="6  SAME CONTRACT TO RTL / FPGA"; color="#2F4656"; fontcolor="#AFC2CE"; style="rounded";
+    hw [fillcolor="#24282E", label=<
+      <B>Reference / tensor / RTL / FPGA parity target</B><BR ALIGN="LEFT"/>
+      <FONT FACE="DejaVu Sans Mono">typed proof event → candidate Δ → scheduler → canonicalizer → trace FIFO → CRC/UART → FPGA capture</FONT><BR ALIGN="LEFT"/><BR ALIGN="LEFT"/>
+      Every hardware commit must reproduce the reference canonical N′.<BR ALIGN="LEFT"/>
+      Trace preserves relation/token event ID, rule, cycle, touched positions, commit, replay.
+    >];
+  }
+
+  q -> rels [label="parse + retrieve"];
+  corpus -> rels [label="evidence"];
+  rels -> proof [label="R1 … R6"];
+  rels -> phys [label="Δ(Rk)"];
+  proof -> ans [label="resolve typed branches"];
+  phys -> ans [style=dashed, label="physical evidence"];
+  ans -> tok [label="tokenize"];
+  tok -> hw [label="same event protocol"];
+  numeric -> hw [style=dashed, label="same canonicalizer"];
+  proof -> numeric [style=dotted, arrowhead=none, label="same recursive state law"];
+}

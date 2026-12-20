@@ -15,23 +15,23 @@
       "docs/INTEGRATED_ARCHITECTURE.md",
       "PRODUCTION_STATUS.md"
     ],
-    "filler_instances": 4,
+    "filler_instances": 1,
     "filler_rounds": 1,
-    "context_tokens_before_query": 23672,
+    "context_tokens_before_query": 10791,
     "query_tokens": 31,
-    "vocab_size": 2520,
-    "prime_seconds": 0.012655928000185668,
-    "prime_tokens_per_sec": 1870427.8342649168
+    "vocab_size": 2702,
+    "prime_seconds": 0.006680044999939128,
+    "prime_tokens_per_sec": 1615408.279449964
   },
   "hierarchy": {
-    "tokens": 23672,
-    "templates": 5,
-    "document_instances": 5,
-    "paragraph_nodes": 689,
-    "sentence_nodes": 1081,
-    "total_nodes": 1775,
-    "paragraph_anchors": 165,
-    "sentence_anchors": 124,
+    "tokens": 10791,
+    "templates": 2,
+    "document_instances": 2,
+    "paragraph_nodes": 468,
+    "sentence_nodes": 543,
+    "total_nodes": 1013,
+    "paragraph_anchors": 41,
+    "sentence_anchors": 13,
     "anchor_len": 31
   },
   "target": {
@@ -80,7 +80,7 @@
       "node_id": 2,
       "kind": "paragraph",
       "source_position": 0,
-      "distance": 23672,
+      "distance": 10791,
       "hierarchy_path": [
         2,
         1
@@ -144,7 +144,7 @@
     ]
   },
   "generation": {
-    "max_new_tokens": 16,
+    "max_new_tokens": 8,
     "generated_tokens": [
       17,
       1,
@@ -153,42 +153,34 @@
       18,
       1,
       19,
-      1,
-      4,
-      1,
-      20,
-      21,
-      1,
-      22,
-      1,
-      23
+      1
     ],
-    "generated_text": "and of having nothing to do: once or",
-    "expected_text": "and of having nothing to do: once or",
+    "generated_text": "and of having nothing ",
+    "expected_text": "and of having nothing ",
     "exact_source_continuation": true,
-    "generation_seconds": 0.42262162999986685,
-    "tokens_per_sec": 37.85892359556949,
-    "initial_state": "10010101000001010010100100001001000010010001000000100000000000000",
-    "final_state": "10010101000001010100000001000100101000010001000000100000000000000",
+    "generation_seconds": 0.2167117789999793,
+    "tokens_per_sec": 36.915390741177774,
+    "initial_state": "100000010000101010101001000000000010100001000000100000000000000",
+    "final_state": "100000010001000000000000010100010010100001000000100000000000000",
     "physical_replay_exact": true,
-    "trace_steps": 16,
+    "trace_steps": 8,
     "first_step": {
-      "step": 23704,
+      "step": 10823,
       "retrieval": {
         "local": {
           "depth": 2,
           "candidates": [
             {
               "token_id": 17,
-              "support": 55
-            },
-            {
-              "token_id": 170,
-              "support": 19
+              "support": 63
             },
             {
               "token_id": 1238,
-              "support": 17
+              "support": 23
+            },
+            {
+              "token_id": 170,
+              "support": 22
             }
           ],
           "contexts_touched": 3
@@ -198,7 +190,7 @@
           "node_id": 2,
           "kind": "paragraph",
           "source_position": 0,
-          "distance": 23672,
+          "distance": 10791,
           "hierarchy_path": [
             2,
             1
@@ -241,7 +233,7 @@
             16,
             1
           ],
-          "source_distance_at_generation": 23703,
+          "source_distance_at_generation": 10822,
           "cursor_offset": 31,
           "record_tokens": 120
         },
@@ -251,67 +243,16 @@
       "candidates": [
         {
           "token_id": 17,
-          "support": 55,
-          "support_address": "100000000",
+          "support": 63,
+          "support_address": "100010000",
           "context_depth": 62,
           "token_address": "101000",
-          "best_schedule": "high_to_low",
-          "activity_proxy": 9,
-          "cycles": 1,
-          "rules": 1,
-          "touched": 4,
-          "resulting_state": "10010101000001010010100100100101000010010001000000100000000000000",
-          "schedules": {
-            "invariant": true,
-            "best": "high_to_low",
-            "schedules": [
-              {
-                "schedule": "simultaneous",
-                "phases": 1,
-                "cycles": 2,
-                "rules": 2,
-                "touched": 4,
-                "injections": 2,
-                "activity_proxy": 12,
-                "final_state": "10010101000001010010100100100101000010010001000000100000000000000"
-              },
-              {
-                "schedule": "low_to_high",
-                "phases": 2,
-                "cycles": 2,
-                "rules": 2,
-                "touched": 4,
-                "injections": 2,
-                "activity_proxy": 12,
-                "final_state": "10010101000001010010100100100101000010010001000000100000000000000"
-              },
-              {
-                "schedule": "high_to_low",
-                "phases": 2,
-                "cycles": 1,
-                "rules": 1,
-                "touched": 4,
-                "injections": 2,
-                "activity_proxy": 9,
-                "final_state": "10010101000001010010100100100101000010010001000000100000000000000"
-              }
-            ]
-          },
-          "token_text": "and",
-          "source": "hierarchy"
-        },
-        {
-          "token_id": 170,
-          "support": 19,
-          "support_address": "101001",
-          "context_depth": 2,
-          "token_address": "10001001001",
           "best_schedule": "simultaneous",
-          "activity_proxy": 34,
-          "cycles": 3,
-          "rules": 6,
-          "touched": 15,
-          "resulting_state": "10010101000001010100000001000010000010010001000000100000000000000",
+          "activity_proxy": 4,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "resulting_state": "100000010000101010101001010100000010100001000000100000000000000",
           "schedules": {
             "invariant": true,
             "best": "simultaneous",
@@ -319,50 +260,50 @@
               {
                 "schedule": "simultaneous",
                 "phases": 1,
-                "cycles": 3,
-                "rules": 6,
-                "touched": 15,
-                "injections": 4,
-                "activity_proxy": 34,
-                "final_state": "10010101000001010100000001000010000010010001000000100000000000000"
+                "cycles": 0,
+                "rules": 0,
+                "touched": 2,
+                "injections": 2,
+                "activity_proxy": 4,
+                "final_state": "100000010000101010101001010100000010100001000000100000000000000"
               },
               {
                 "schedule": "low_to_high",
-                "phases": 4,
-                "cycles": 7,
-                "rules": 7,
-                "touched": 15,
-                "injections": 4,
-                "activity_proxy": 40,
-                "final_state": "10010101000001010100000001000010000010010001000000100000000000000"
+                "phases": 2,
+                "cycles": 0,
+                "rules": 0,
+                "touched": 2,
+                "injections": 2,
+                "activity_proxy": 4,
+                "final_state": "100000010000101010101001010100000010100001000000100000000000000"
               },
               {
                 "schedule": "high_to_low",
-                "phases": 4,
-                "cycles": 6,
-                "rules": 6,
-                "touched": 15,
-                "injections": 4,
-                "activity_proxy": 37,
-                "final_state": "10010101000001010100000001000010000010010001000000100000000000000"
+                "phases": 2,
+                "cycles": 0,
+                "rules": 0,
+                "touched": 2,
+                "injections": 2,
+                "activity_proxy": 4,
+                "final_state": "100000010000101010101001010100000010100001000000100000000000000"
               }
             ]
           },
-          "token_text": "not",
-          "source": "local"
+          "token_text": "and",
+          "source": "hierarchy"
         },
         {
           "token_id": 1238,
-          "support": 17,
-          "support_address": "100101",
+          "support": 23,
+          "support_address": "1000010",
           "context_depth": 2,
           "token_address": "100100000101001",
           "best_schedule": "low_to_high",
-          "activity_proxy": 52,
-          "cycles": 10,
-          "rules": 10,
-          "touched": 17,
-          "resulting_state": "10010101000010000000000100101000000010010001000000100000000000000",
+          "activity_proxy": 33,
+          "cycles": 5,
+          "rules": 5,
+          "touched": 13,
+          "resulting_state": "100000010001000010001001010100100010100001000000100000000000000",
           "schedules": {
             "invariant": true,
             "best": "low_to_high",
@@ -370,84 +311,135 @@
               {
                 "schedule": "simultaneous",
                 "phases": 1,
-                "cycles": 8,
-                "rules": 12,
-                "touched": 19,
+                "cycles": 6,
+                "rules": 9,
+                "touched": 16,
                 "injections": 5,
-                "activity_proxy": 56,
-                "final_state": "10010101000010000000000100101000000010010001000000100000000000000"
+                "activity_proxy": 45,
+                "final_state": "100000010001000010001001010100100010100001000000100000000000000"
               },
               {
                 "schedule": "low_to_high",
                 "phases": 5,
-                "cycles": 10,
-                "rules": 10,
-                "touched": 17,
+                "cycles": 5,
+                "rules": 5,
+                "touched": 13,
                 "injections": 5,
-                "activity_proxy": 52,
-                "final_state": "10010101000010000000000100101000000010010001000000100000000000000"
+                "activity_proxy": 33,
+                "final_state": "100000010001000010001001010100100010100001000000100000000000000"
               },
               {
                 "schedule": "high_to_low",
                 "phases": 5,
-                "cycles": 11,
-                "rules": 11,
-                "touched": 19,
+                "cycles": 6,
+                "rules": 9,
+                "touched": 16,
                 "injections": 5,
-                "activity_proxy": 57,
-                "final_state": "10010101000010000000000100101000000010010001000000100000000000000"
+                "activity_proxy": 45,
+                "final_state": "100000010001000010001001010100100010100001000000100000000000000"
               }
             ]
           },
           "token_text": "`",
           "source": "local"
+        },
+        {
+          "token_id": 170,
+          "support": 22,
+          "support_address": "1000001",
+          "context_depth": 2,
+          "token_address": "10001001001",
+          "best_schedule": "high_to_low",
+          "activity_proxy": 37,
+          "cycles": 5,
+          "rules": 6,
+          "touched": 16,
+          "resulting_state": "100000010001000000000100100100100010100001000000100000000000000",
+          "schedules": {
+            "invariant": true,
+            "best": "high_to_low",
+            "schedules": [
+              {
+                "schedule": "simultaneous",
+                "phases": 1,
+                "cycles": 5,
+                "rules": 7,
+                "touched": 16,
+                "injections": 4,
+                "activity_proxy": 39,
+                "final_state": "100000010001000000000100100100100010100001000000100000000000000"
+              },
+              {
+                "schedule": "low_to_high",
+                "phases": 4,
+                "cycles": 6,
+                "rules": 7,
+                "touched": 16,
+                "injections": 4,
+                "activity_proxy": 40,
+                "final_state": "100000010001000000000100100100100010100001000000100000000000000"
+              },
+              {
+                "schedule": "high_to_low",
+                "phases": 4,
+                "cycles": 5,
+                "rules": 6,
+                "touched": 16,
+                "injections": 4,
+                "activity_proxy": 37,
+                "final_state": "100000010001000000000100100100100010100001000000100000000000000"
+              }
+            ]
+          },
+          "token_text": "not",
+          "source": "local"
         }
       ],
       "winner": {
         "token_id": 17,
-        "support": 55,
-        "support_address": "100000000",
+        "support": 63,
+        "support_address": "100010000",
         "context_depth": 62,
         "token_address": "101000",
-        "best_schedule": "high_to_low",
-        "activity_proxy": 9,
-        "cycles": 1,
-        "rules": 1,
-        "touched": 4,
-        "resulting_state": "10010101000001010010100100100101000010010001000000100000000000000",
+        "best_schedule": "simultaneous",
+        "activity_proxy": 4,
+        "cycles": 0,
+        "rules": 0,
+        "touched": 2,
+        "resulting_state": "100000010000101010101001010100000010100001000000100000000000000",
         "schedules": {
           "invariant": true,
-          "best": "high_to_low",
+          "best": "simultaneous",
           "schedules": [
             {
               "schedule": "simultaneous",
               "phases": 1,
-              "cycles": 2,
-              "rules": 2,
-              "touched": 4,
+              "cycles": 0,
+              "rules": 0,
+              "touched": 2,
               "injections": 2,
-              "activity_proxy": 12,
-              "final_state": "10010101000001010010100100100101000010010001000000100000000000000"
+              "activity_proxy": 4,
+              "final_state": "100000010000101010101001010100000010100001000000100000000000000"
             },
             {
               "schedule": "low_to_high",
               "phases": 2,
-              "cycles": 2,
-              "rules": 2,
-              "touched": 4,
+              "cycles": 0,
+              "rules": 0,
+              "touched": 2,
               "injections": 2,
-              "activity_proxy": 12,
-              "final_state": "10010101000001010010100100100101000010010001000000100000000000000"
+              "activity_proxy": 4,
+              "final_state": "100000010000101010101001010100000010100001000000100000000000000"
             },
             {
               "schedule": "high_to_low",
               "phases": 2,
-              "cycles": 1,
-              "rules": 1,
-              "touched": 4,
+              "cycles": 0,
+              "rules": 0,
+              "touched": 2,
               "injections": 2,
-              "activity_proxy": 9,
-              "final_state": "10010101000001010010100100100101000010010001000000100000000000000"
+              "activity_proxy": 4,
+              "final_state": "100000010000101010101001010100000010100001000000100000000000000"
             }
           ]
         },
@@ -457,18 +449,18 @@
       "commit": {
         "token_id": 17,
         "token_text": "and",
-        "schedule": "high_to_low",
+        "schedule": "simultaneous",
         "positions": [
           35,
           37
         ],
-        "before": "10010101000001010010100100001001000010010001000000100000000000000",
-        "after": "10010101000001010010100100100101000010010001000000100000000000000",
-        "state_hash32": 1131337459,
+        "before": "100000010000101010101001000000000010100001000000100000000000000",
+        "after": "100000010000101010101001010100000010100001000000100000000000000",
+        "state_hash32": 4269192579,
         "metrics": {
-          "rules": 1,
-          "cycles": 1,
-          "touched": 4
+          "rules": 0,
+          "cycles": 0,
+          "touched": 2
         },
         "events": [
           {
@@ -476,71 +468,45 @@
             "event_id": 1,
             "cycle": 0,
             "rule": "INJECT",
-            "position": 37,
-            "before": 0,
-            "after": 1,
-            "aux_a": 1,
-            "aux_b": 0,
-            "frontier_size": 1,
-            "state_hash32": 1932528259
-          },
-          {
-            "seq": 1,
-            "event_id": 1,
-            "cycle": 1,
-            "rule": "CARRY",
-            "position": 36,
-            "before": 1,
-            "after": 0,
-            "aux_a": 37,
-            "aux_b": 38,
-            "frontier_size": 1,
-            "state_hash32": 2131637755
-          },
-          {
-            "seq": 2,
-            "event_id": 1,
-            "cycle": 1,
-            "rule": "COMMIT",
-            "position": 37,
-            "before": 0,
-            "after": 0,
-            "aux_a": 1,
-            "aux_b": 3,
-            "frontier_size": 0,
-            "state_hash32": 2131637755
-          },
-          {
-            "seq": 3,
-            "event_id": 2,
-            "cycle": 0,
-            "rule": "INJECT",
             "position": 35,
             "before": 0,
             "after": 1,
             "aux_a": 1,
             "aux_b": 0,
-            "frontier_size": 1,
-            "state_hash32": 1131337459
+            "frontier_size": 2,
+            "state_hash32": 426447636
           },
           {
-            "seq": 4,
-            "event_id": 2,
+            "seq": 1,
+            "event_id": 1,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 37,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 2,
+            "state_hash32": 4269192579
+          },
+          {
+            "seq": 2,
+            "event_id": 1,
             "cycle": 0,
             "rule": "COMMIT",
             "position": 35,
             "before": 0,
             "after": 0,
             "aux_a": 0,
-            "aux_b": 1,
+            "aux_b": 2,
             "frontier_size": 0,
-            "state_hash32": 1131337459
+            "state_hash32": 4269192579
           }
         ]
       },
       "cascade_candidates": [
         {
-          "schedule": "high_to_low",
+          "schedule": "simultaneous",
           "positions": [
             35,
             37
@@ -551,262 +517,54 @@
               "event_id": 1,
               "cycle": 0,
               "rule": "INJECT",
-              "position": 37,
-              "before": 0,
-              "after": 1,
-              "aux_a": 1,
-              "aux_b": 0,
-              "frontier_size": 1,
-              "state_hash32": 1932528259
-            },
-            {
-              "seq": 1,
-              "event_id": 1,
-              "cycle": 1,
-              "rule": "CARRY",
-              "position": 36,
-              "before": 1,
-              "after": 0,
-              "aux_a": 37,
-              "aux_b": 38,
-              "frontier_size": 1,
-              "state_hash32": 2131637755
-            },
-            {
-              "seq": 2,
-              "event_id": 1,
-              "cycle": 1,
-              "rule": "COMMIT",
-              "position": 37,
-              "before": 0,
-              "after": 0,
-              "aux_a": 1,
-              "aux_b": 3,
-              "frontier_size": 0,
-              "state_hash32": 2131637755
-            },
-            {
-              "seq": 3,
-              "event_id": 2,
-              "cycle": 0,
-              "rule": "INJECT",
               "position": 35,
               "before": 0,
               "after": 1,
               "aux_a": 1,
               "aux_b": 0,
-              "frontier_size": 1,
-              "state_hash32": 1131337459
+              "frontier_size": 2,
+              "state_hash32": 426447636
             },
             {
-              "seq": 4,
-              "event_id": 2,
+              "seq": 1,
+              "event_id": 1,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 37,
+              "before": 0,
+              "after": 1,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 2,
+              "state_hash32": 4269192579
+            },
+            {
+              "seq": 2,
+              "event_id": 1,
               "cycle": 0,
               "rule": "COMMIT",
               "position": 35,
               "before": 0,
               "after": 0,
               "aux_a": 0,
-              "aux_b": 1,
+              "aux_b": 2,
               "frontier_size": 0,
-              "state_hash32": 1131337459
+              "state_hash32": 4269192579
             }
           ],
-          "rules": 1,
-          "cycles": 1,
+          "rules": 0,
+          "cycles": 0,
           "touched_positions": [
             35,
-            36,
-            37,
-            38
+            37
           ],
-          "final_state": "10010101000001010010100100100101000010010001000000100000000000000",
+          "final_state": "100000010000101010101001010100000010100001000000100000000000000",
           "token_id": 17,
           "token_text": "and",
-          "support": 55,
+          "support": 63,
           "context_depth": 62,
           "source": "hierarchy",
-          "activity_proxy": 9
-        },
-        {
-          "schedule": "simultaneous",
-          "positions": [
-            32,
-            35,
-            38,
-            42
-          ],
-          "events": [
-            {
-              "seq": 0,
-              "event_id": 1,
-              "cycle": 0,
-              "rule": "INJECT",
-              "position": 32,
-              "before": 0,
-              "after": 1,
-              "aux_a": 1,
-              "aux_b": 0,
-              "frontier_size": 4,
-              "state_hash32": 1148675949
-            },
-            {
-              "seq": 1,
-              "event_id": 1,
-              "cycle": 0,
-              "rule": "INJECT",
-              "position": 35,
-              "before": 0,
-              "after": 1,
-              "aux_a": 1,
-              "aux_b": 0,
-              "frontier_size": 4,
-              "state_hash32": 2014807141
-            },
-            {
-              "seq": 2,
-              "event_id": 1,
-              "cycle": 0,
-              "rule": "INJECT",
-              "position": 38,
-              "before": 0,
-              "after": 1,
-              "aux_a": 1,
-              "aux_b": 0,
-              "frontier_size": 4,
-              "state_hash32": 379297572
-            },
-            {
-              "seq": 3,
-              "event_id": 1,
-              "cycle": 0,
-              "rule": "INJECT",
-              "position": 42,
-              "before": 0,
-              "after": 1,
-              "aux_a": 1,
-              "aux_b": 0,
-              "frontier_size": 4,
-              "state_hash32": 2380822000
-            },
-            {
-              "seq": 4,
-              "event_id": 1,
-              "cycle": 1,
-              "rule": "CARRY",
-              "position": 32,
-              "before": 1,
-              "after": 0,
-              "aux_a": 33,
-              "aux_b": 34,
-              "frontier_size": 3,
-              "state_hash32": 394994810
-            },
-            {
-              "seq": 5,
-              "event_id": 1,
-              "cycle": 1,
-              "rule": "CARRY",
-              "position": 35,
-              "before": 1,
-              "after": 0,
-              "aux_a": 36,
-              "aux_b": 37,
-              "frontier_size": 3,
-              "state_hash32": 394994810
-            },
-            {
-              "seq": 6,
-              "event_id": 1,
-              "cycle": 1,
-              "rule": "CARRY",
-              "position": 41,
-              "before": 1,
-              "after": 0,
-              "aux_a": 42,
-              "aux_b": 43,
-              "frontier_size": 3,
-              "state_hash32": 394994810
-            },
-            {
-              "seq": 7,
-              "event_id": 1,
-              "cycle": 2,
-              "rule": "CARRY",
-              "position": 37,
-              "before": 1,
-              "after": 0,
-              "aux_a": 38,
-              "aux_b": 39,
-              "frontier_size": 2,
-              "state_hash32": 1916450985
-            },
-            {
-              "seq": 8,
-              "event_id": 1,
-              "cycle": 2,
-              "rule": "CARRY",
-              "position": 43,
-              "before": 1,
-              "after": 0,
-              "aux_a": 44,
-              "aux_b": 45,
-              "frontier_size": 2,
-              "state_hash32": 1916450985
-            },
-            {
-              "seq": 9,
-              "event_id": 1,
-              "cycle": 3,
-              "rule": "CARRY",
-              "position": 45,
-              "before": 1,
-              "after": 0,
-              "aux_a": 46,
-              "aux_b": 47,
-              "frontier_size": 1,
-              "state_hash32": 804107606
-            },
-            {
-              "seq": 10,
-              "event_id": 1,
-              "cycle": 3,
-              "rule": "COMMIT",
-              "position": 32,
-              "before": 0,
-              "after": 0,
-              "aux_a": 6,
-              "aux_b": 15,
-              "frontier_size": 0,
-              "state_hash32": 804107606
-            }
-          ],
-          "rules": 6,
-          "cycles": 3,
-          "touched_positions": [
-            32,
-            33,
-            34,
-            35,
-            36,
-            37,
-            38,
-            39,
-            41,
-            42,
-            43,
-            44,
-            45,
-            46,
-            47
-          ],
-          "final_state": "10010101000001010100000001000010000010010001000000100000000000000",
-          "token_id": 170,
-          "token_text": "not",
-          "support": 19,
-          "context_depth": 2,
-          "source": "local",
-          "activity_proxy": 34
+          "activity_proxy": 4
         },
         {
           "schedule": "low_to_high",
@@ -829,140 +587,75 @@
               "aux_a": 1,
               "aux_b": 0,
               "frontier_size": 1,
-              "state_hash32": 1148675949
+              "state_hash32": 372836056
             },
             {
               "seq": 1,
               "event_id": 1,
-              "cycle": 1,
-              "rule": "CARRY",
-              "position": 32,
-              "before": 1,
-              "after": 0,
-              "aux_a": 33,
-              "aux_b": 34,
-              "frontier_size": 1,
-              "state_hash32": 2377652965
-            },
-            {
-              "seq": 2,
-              "event_id": 1,
-              "cycle": 1,
+              "cycle": 0,
               "rule": "COMMIT",
               "position": 32,
               "before": 0,
               "after": 0,
-              "aux_a": 1,
-              "aux_b": 3,
+              "aux_a": 0,
+              "aux_b": 1,
               "frontier_size": 0,
-              "state_hash32": 2377652965
+              "state_hash32": 372836056
+            },
+            {
+              "seq": 2,
+              "event_id": 2,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 35,
+              "before": 0,
+              "after": 1,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 1,
+              "state_hash32": 395115461
             },
             {
               "seq": 3,
               "event_id": 2,
               "cycle": 0,
-              "rule": "INJECT",
+              "rule": "COMMIT",
               "position": 35,
               "before": 0,
-              "after": 1,
-              "aux_a": 1,
-              "aux_b": 0,
-              "frontier_size": 1,
-              "state_hash32": 2983786989
+              "after": 0,
+              "aux_a": 0,
+              "aux_b": 1,
+              "frontier_size": 0,
+              "state_hash32": 395115461
             },
             {
               "seq": 4,
-              "event_id": 2,
-              "cycle": 1,
-              "rule": "CARRY",
-              "position": 34,
-              "before": 1,
-              "after": 0,
-              "aux_a": 35,
-              "aux_b": 36,
-              "frontier_size": 1,
-              "state_hash32": 643275096
-            },
-            {
-              "seq": 5,
-              "event_id": 2,
-              "cycle": 2,
-              "rule": "SPLIT",
-              "position": 36,
-              "before": 2,
-              "after": 0,
-              "aux_a": 34,
-              "aux_b": 37,
-              "frontier_size": 1,
-              "state_hash32": 4010426076
-            },
-            {
-              "seq": 6,
-              "event_id": 2,
-              "cycle": 2,
-              "rule": "COMMIT",
-              "position": 35,
-              "before": 0,
-              "after": 0,
-              "aux_a": 2,
-              "aux_b": 4,
-              "frontier_size": 0,
-              "state_hash32": 4010426076
-            },
-            {
-              "seq": 7,
               "event_id": 3,
               "cycle": 0,
               "rule": "INJECT",
               "position": 37,
-              "before": 1,
-              "after": 2,
+              "before": 0,
+              "after": 1,
               "aux_a": 1,
               "aux_b": 0,
               "frontier_size": 1,
-              "state_hash32": 3990108667
+              "state_hash32": 4036058450
             },
             {
-              "seq": 8,
+              "seq": 5,
               "event_id": 3,
-              "cycle": 1,
-              "rule": "SPLIT",
-              "position": 37,
-              "before": 2,
-              "after": 0,
-              "aux_a": 35,
-              "aux_b": 38,
-              "frontier_size": 1,
-              "state_hash32": 3159571336
-            },
-            {
-              "seq": 9,
-              "event_id": 3,
-              "cycle": 2,
-              "rule": "CARRY",
-              "position": 34,
-              "before": 1,
-              "after": 0,
-              "aux_a": 35,
-              "aux_b": 36,
-              "frontier_size": 1,
-              "state_hash32": 3990088053
-            },
-            {
-              "seq": 10,
-              "event_id": 3,
-              "cycle": 2,
+              "cycle": 0,
               "rule": "COMMIT",
               "position": 37,
               "before": 0,
               "after": 0,
-              "aux_a": 2,
-              "aux_b": 5,
+              "aux_a": 0,
+              "aux_b": 1,
               "frontier_size": 0,
-              "state_hash32": 3990088053
+              "state_hash32": 4036058450
             },
             {
-              "seq": 11,
+              "seq": 6,
               "event_id": 4,
               "cycle": 0,
               "rule": "INJECT",
@@ -972,25 +665,38 @@
               "aux_a": 1,
               "aux_b": 0,
               "frontier_size": 1,
-              "state_hash32": 4210789813
+              "state_hash32": 2515953172
             },
             {
-              "seq": 12,
+              "seq": 7,
               "event_id": 4,
               "cycle": 1,
               "rule": "CARRY",
-              "position": 43,
+              "position": 42,
               "before": 1,
               "after": 0,
-              "aux_a": 44,
-              "aux_b": 45,
+              "aux_a": 43,
+              "aux_b": 44,
               "frontier_size": 1,
-              "state_hash32": 393105837
+              "state_hash32": 3424475237
             },
             {
-              "seq": 13,
+              "seq": 8,
               "event_id": 4,
               "cycle": 2,
+              "rule": "SPLIT",
+              "position": 44,
+              "before": 2,
+              "after": 0,
+              "aux_a": 42,
+              "aux_b": 45,
+              "frontier_size": 1,
+              "state_hash32": 3357633515
+            },
+            {
+              "seq": 9,
+              "event_id": 4,
+              "cycle": 3,
               "rule": "CARRY",
               "position": 45,
               "before": 1,
@@ -998,23 +704,49 @@
               "aux_a": 46,
               "aux_b": 47,
               "frontier_size": 1,
-              "state_hash32": 1253661778
+              "state_hash32": 247302104
             },
             {
-              "seq": 14,
+              "seq": 10,
               "event_id": 4,
-              "cycle": 2,
+              "cycle": 4,
+              "rule": "CARRY",
+              "position": 47,
+              "before": 1,
+              "after": 0,
+              "aux_a": 48,
+              "aux_b": 49,
+              "frontier_size": 1,
+              "state_hash32": 2216766679
+            },
+            {
+              "seq": 11,
+              "event_id": 4,
+              "cycle": 5,
+              "rule": "CARRY",
+              "position": 49,
+              "before": 1,
+              "after": 0,
+              "aux_a": 50,
+              "aux_b": 51,
+              "frontier_size": 1,
+              "state_hash32": 1595758667
+            },
+            {
+              "seq": 12,
+              "event_id": 4,
+              "cycle": 5,
               "rule": "COMMIT",
               "position": 43,
               "before": 0,
               "after": 0,
-              "aux_a": 2,
-              "aux_b": 5,
+              "aux_a": 5,
+              "aux_b": 10,
               "frontier_size": 0,
-              "state_hash32": 1253661778
+              "state_hash32": 1595758667
             },
             {
-              "seq": 15,
+              "seq": 13,
               "event_id": 5,
               "cycle": 0,
               "rule": "INJECT",
@@ -1024,71 +756,29 @@
               "aux_a": 1,
               "aux_b": 0,
               "frontier_size": 1,
-              "state_hash32": 2640043018
+              "state_hash32": 3636171528
             },
             {
-              "seq": 16,
+              "seq": 14,
               "event_id": 5,
-              "cycle": 1,
-              "rule": "CARRY",
-              "position": 46,
-              "before": 1,
-              "after": 0,
-              "aux_a": 47,
-              "aux_b": 48,
-              "frontier_size": 1,
-              "state_hash32": 575480304
-            },
-            {
-              "seq": 17,
-              "event_id": 5,
-              "cycle": 2,
-              "rule": "CARRY",
-              "position": 48,
-              "before": 1,
-              "after": 0,
-              "aux_a": 49,
-              "aux_b": 50,
-              "frontier_size": 1,
-              "state_hash32": 2994249930
-            },
-            {
-              "seq": 18,
-              "event_id": 5,
-              "cycle": 3,
-              "rule": "CARRY",
-              "position": 50,
-              "before": 1,
-              "after": 0,
-              "aux_a": 51,
-              "aux_b": 52,
-              "frontier_size": 1,
-              "state_hash32": 1260012497
-            },
-            {
-              "seq": 19,
-              "event_id": 5,
-              "cycle": 3,
+              "cycle": 0,
               "rule": "COMMIT",
               "position": 46,
               "before": 0,
               "after": 0,
-              "aux_a": 3,
-              "aux_b": 7,
+              "aux_a": 0,
+              "aux_b": 1,
               "frontier_size": 0,
-              "state_hash32": 1260012497
+              "state_hash32": 3636171528
             }
           ],
-          "rules": 10,
-          "cycles": 10,
+          "rules": 5,
+          "cycles": 5,
           "touched_positions": [
             32,
-            33,
-            34,
             35,
-            36,
             37,
-            38,
+            42,
             43,
             44,
             45,
@@ -1097,16 +787,235 @@
             48,
             49,
             50,
-            51,
-            52
+            51
           ],
-          "final_state": "10010101000010000000000100101000000010010001000000100000000000000",
+          "final_state": "100000010001000010001001010100100010100001000000100000000000000",
           "token_id": 1238,
           "token_text": "`",
-          "support": 17,
+          "support": 23,
           "context_depth": 2,
           "source": "local",
-          "activity_proxy": 52
+          "activity_proxy": 33
+        },
+        {
+          "schedule": "high_to_low",
+          "positions": [
+            32,
+            35,
+            38,
+            42
+          ],
+          "events": [
+            {
+              "seq": 0,
+              "event_id": 1,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 42,
+              "before": 1,
+              "after": 2,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 1,
+              "state_hash32": 1673555178
+            },
+            {
+              "seq": 1,
+              "event_id": 1,
+              "cycle": 1,
+              "rule": "SPLIT",
+              "position": 42,
+              "before": 2,
+              "after": 0,
+              "aux_a": 40,
+              "aux_b": 43,
+              "frontier_size": 1,
+              "state_hash32": 2031139845
+            },
+            {
+              "seq": 2,
+              "event_id": 1,
+              "cycle": 2,
+              "rule": "CARRY",
+              "position": 39,
+              "before": 1,
+              "after": 0,
+              "aux_a": 40,
+              "aux_b": 41,
+              "frontier_size": 2,
+              "state_hash32": 700013257
+            },
+            {
+              "seq": 3,
+              "event_id": 1,
+              "cycle": 2,
+              "rule": "CARRY",
+              "position": 43,
+              "before": 1,
+              "after": 0,
+              "aux_a": 44,
+              "aux_b": 45,
+              "frontier_size": 2,
+              "state_hash32": 700013257
+            },
+            {
+              "seq": 4,
+              "event_id": 1,
+              "cycle": 3,
+              "rule": "CARRY",
+              "position": 45,
+              "before": 1,
+              "after": 0,
+              "aux_a": 46,
+              "aux_b": 47,
+              "frontier_size": 1,
+              "state_hash32": 4012226298
+            },
+            {
+              "seq": 5,
+              "event_id": 1,
+              "cycle": 4,
+              "rule": "CARRY",
+              "position": 47,
+              "before": 1,
+              "after": 0,
+              "aux_a": 48,
+              "aux_b": 49,
+              "frontier_size": 1,
+              "state_hash32": 1706630645
+            },
+            {
+              "seq": 6,
+              "event_id": 1,
+              "cycle": 5,
+              "rule": "CARRY",
+              "position": 49,
+              "before": 1,
+              "after": 0,
+              "aux_a": 50,
+              "aux_b": 51,
+              "frontier_size": 1,
+              "state_hash32": 3196414313
+            },
+            {
+              "seq": 7,
+              "event_id": 1,
+              "cycle": 5,
+              "rule": "COMMIT",
+              "position": 42,
+              "before": 0,
+              "after": 0,
+              "aux_a": 6,
+              "aux_b": 13,
+              "frontier_size": 0,
+              "state_hash32": 3196414313
+            },
+            {
+              "seq": 8,
+              "event_id": 2,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 38,
+              "before": 0,
+              "after": 1,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 1,
+              "state_hash32": 453966183
+            },
+            {
+              "seq": 9,
+              "event_id": 2,
+              "cycle": 0,
+              "rule": "COMMIT",
+              "position": 38,
+              "before": 0,
+              "after": 0,
+              "aux_a": 0,
+              "aux_b": 1,
+              "frontier_size": 0,
+              "state_hash32": 453966183
+            },
+            {
+              "seq": 10,
+              "event_id": 3,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 35,
+              "before": 0,
+              "after": 1,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 1,
+              "state_hash32": 448463994
+            },
+            {
+              "seq": 11,
+              "event_id": 3,
+              "cycle": 0,
+              "rule": "COMMIT",
+              "position": 35,
+              "before": 0,
+              "after": 0,
+              "aux_a": 0,
+              "aux_b": 1,
+              "frontier_size": 0,
+              "state_hash32": 448463994
+            },
+            {
+              "seq": 12,
+              "event_id": 4,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 32,
+              "before": 0,
+              "after": 1,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 1,
+              "state_hash32": 341634219
+            },
+            {
+              "seq": 13,
+              "event_id": 4,
+              "cycle": 0,
+              "rule": "COMMIT",
+              "position": 32,
+              "before": 0,
+              "after": 0,
+              "aux_a": 0,
+              "aux_b": 1,
+              "frontier_size": 0,
+              "state_hash32": 341634219
+            }
+          ],
+          "rules": 6,
+          "cycles": 5,
+          "touched_positions": [
+            32,
+            35,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ],
+          "final_state": "100000010001000000000100100100100010100001000000100000000000000",
+          "token_id": 170,
+          "token_text": "not",
+          "support": 22,
+          "context_depth": 2,
+          "source": "local",
+          "activity_proxy": 37
         }
       ]
     }

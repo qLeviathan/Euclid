@@ -1,0 +1,42 @@
+{
+  "schema": "caslo-trace-memory-index/v1",
+  "source": "caslo_current_session_uart_capture.txt",
+  "seed_hex": "0ae2978f20496e74",
+  "stream_bytes": 54280,
+  "orders": {
+    "0": 13887,
+    "8": 40385
+  },
+  "channels": {
+    "LUCAS": 118,
+    "CTX_CASCADE": 54019,
+    "POINT": 25,
+    "CTX_LUCAS": 108,
+    "HARMONIC": 2
+  },
+  "canonical_state_memory": {
+    "unique_states": 3117,
+    "states_with_single_observed_next": 823,
+    "states_with_multiple_observed_next": 2294
+  },
+  "context_memory": {
+    "distinct_context_keys": 25891,
+    "context_bearing_records": 40385,
+    "trace_pred_supported_by_full_stream_context_memory": 40385,
+    "trace_pred_support_rate": 1.0,
+    "unique_continuation_records": 40385,
+    "ambiguous_continuation_records": 0
+  },
+  "validation": {
+    "parse_fail_lines": 0,
+    "error_counts": {},
+    "error_examples": {},
+    "stream_out_equals_true": true,
+    "length_matches_header": true,
+    "record_count_matches_header": true,
+    "hit_count_matches_header": true,
+    "miss_count_matches_header": true,
+    "tick_start": 8,
+    "tick_end": 54279
+  }
+}

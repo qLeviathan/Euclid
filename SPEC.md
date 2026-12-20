@@ -2,7 +2,9 @@
 
 Repo of record: `C:\Users\casma\Euclid` (`Anthropic/euclid` = the construction;
 `Cowork/` = the measurement bench; `OpenAI/` = cross-lab suites; `bridge/` =
-cross-validation). Synthesized 2026-08-25 from the component inventory, the
+cross-validation). **Runtime of record, pre-scaling: `OpenAI/caslo-unified-suite`
+v0.10.0** — 44 tests green with the (n, m) delta-gram ladder registered in its
+CURRENT.yaml; the copy at `Caslo/caslo-unified-suite` (v0.9.0) is superseded. Synthesized 2026-08-25 from the component inventory, the
 claims ledgers under `Cowork/results/` and `Anthropic/euclid/results/`, and the
 hardware runs recorded in `t_time/`. Every number here has a ledger; every
 counterexample is retained beside the claim it qualifies.
@@ -18,8 +20,14 @@ relation; computation is two local rewriting rules
     R1 (carry)   F(k) + F(k+1) -> F(k+2)
     R3 (split)   2 F(k)        -> F(k+1) + F(k-2)
 
-with global relaxation to the canonical (Zeckendorf) fixpoint, which is
-confluent because mass is conserved and the canonical form is unique.
+with global relaxation to the canonical (Zeckendorf) fixpoint. The precise
+verified statement: the implemented rewrite system terminates on the tested
+domain, and every tested legal schedule agrees with the independent greedy
+Zeckendorf oracle (exhaustive small domains; 1,000-trial randomized schedule
+sweeps with 0 semantic disagreements; three independently authored
+implementations concur on 161,752/161,752 cases). Mass conservation and
+uniqueness of the canonical form explain why one attractor exists; the
+schedule-agreement evidence is what supports confluence as implemented.
 
 **The finish line (fixed):** an unseen natural-language prompt enters; CASLO
 alone recursively generates a multi-token response whose content demonstrably
@@ -59,7 +67,7 @@ frame / boundary / packed sequence / highest payload bit / reverse traversal.
 | ladder depth K | 3 (tensor/disk), 8 (dict) | K=3 keys fit one u64+u16; K=8 measured for the dict path | khi < 2^16 asserted loudly at K=3; K>3 widens the key |
 | partition | P=256 radix buckets on low key bits | equal keys share low bits, so per-bucket aggregate = global aggregate; peak RAM = one bucket | P must stay a power of two (asserted) |
 | block size | BS=128 rows, per-block byte widths | 128→47.6 bits/row, probes 21× faster, 0/19,996 row differences | — |
-| clock | 25 MHz (board oscillator) | the only external clock | exact baud only at 25 MHz / 2^n (divisor 64 = last exact rung recorded) |
+| clock | 25 MHz (board oscillator) | the only external clock | baud is a build parameter (DIV); exact framing at integer divisors of 25 MHz, powers of two preferred |
 | wire format | tape replay: the token's frame, 1.91 B/token | receiver holds R1/R3 and recomputes all else; 653,185 tok/s at 12.5 Mbaud vs fabric 3,211,923 tok/s — gap 3 shells (≈4×) | all-steps (5.94 B/tok) saturates any UART |
 | overflow policy | assert loudly, never clamp | the W=45 silent-drop defect is the counterexample (fixed 2026-08-25) | ceiling audit: 10 bounds, each a parameter, loud assert, or growth-on-demand |
 
@@ -173,11 +181,125 @@ HARD (walls, stated as walls):
 | container (this bench) | yosys 0.33 + nextpnr-ecp5 0.6 + iverilog 12 + go 1.24.7; no GPU (all memory figures are RSS); no serial hardware. |
 | board C | ECP5, ecpdap-flashed, order-8 successor captures live in `_master_workflow_/successor/order8/`. |
 | board D | UPduino iCE40 byte LM — FROZEN control baseline (62.8%/83.7%, 62.5 tok/s over wire, Gate 3 sealed). Do not reflash. |
-| 44k-class parts | LFE5U-45F (CABGA381 assumed — confirm the exact board revision before pinning an LPF). |
+| deployment target | ONE ECP5 board, LFE5U-45F class (44k LUT budget). All sizing in this spec is scaled to that single part: 34–55 lanes today, 89 after the pipelined reduction; W=64 registers; the pooled address arm fits beside the fabric. Flashing: `ecpdap` (the estate-proven path; openFPGALoader unavailable on the lab hosts). CABGA381 assumed — confirm the board revision before pinning an LPF. |
+
+## 7b. Regime distinction (learned on the 2026-08-24 capture)
+
+Two evaluation regimes must never be conflated. ROUNDTRIP: memory built from
+the full corpus, prediction may use contexts whose only occurrences are in
+the future — the board's 84.99% is this regime (compression/recall). ONLINE:
+memory at step t holds strictly steps < t — the deployed 8-or-0 law scores
+54.75% there, the full exact backoff ladder 69.77%, and mixed pooled arms are
+regime-dependent: decisive at 50,257-ary token alphabets (100% fall-through
+rescue), neutral at 256-ary bytes on small corpora. Every ledger states which
+regime it measured. One covenant flag, recorded not patched: v0.10.0's
+`typed_relations._sid` derives structural ids from truncated sha256 — the
+suite's only hash; replacing it with an interned id awaits the author's call.
 
 ## 8. Provenance discipline (unchanged, restated)
 
 No float in any decision path (φ ledger is exact pairs; ordering is integer).
+No implicit logarithm arithmetic anywhere: shell gaps are quoted as integers
+(L(d)) and bracketed by [F(d+1), F(d+2)]; cell addressing is stated as counts
+(6 bits names one of 64 cells), never as log expressions the system must trust.
 No hash anywhere new. Held-out separation asserted by `guard_holdout` on every
 rung. Counterexamples are retained beside the claims they qualify. A bound is
 a parameter, a loud assert, or growth on demand — never a silent clamp.
+
+## 9. M-2 calibration and the corpus pack (recorded 2026-08-25)
+
+**The M-2 result, stated at its true width.** M-2 measured the RESOLVER /
+ARBITRATION layer, not the CASLO mathematics. Recorded conclusion:
+
+    finite prompt-local deterministic resolver  =>  eventual attractor
+
+— not "CASLO dynamics => looping". With 97.4% of post-onset serves at order
+8 and 99.7% unique continuations, the effective map c_t -> y_{t+1} ->
+c_{t+1} has one outgoing edge per state on a finite prompt-local vertex
+set; a deterministic walk on a finite closed graph must become periodic.
+Onset median 7 and period median 34 are measurements of that graph's basin
+and orbit structure. Every step of every run conserved both rails and
+passed Omega-validity: the canonical dynamics are not implicated.
+Intervention record (overlay_control.json): FROZEN overlay reproduces the
+baseline byte-for-byte 40/40 (rebuilds causally inert); NO-LIVE arm is 92%
+loop-free but 0% novel (verbatim corpus retrieval). Novelty decomposition
+(novelty_decomposition.json): training novelty 98.6% vs prompt novelty
+34.6% — the 64-point gap is prompt-sourced recombination; post-onset state
+novelty is exactly 0. Novelty is henceforth reported as FOUR columns
+(training / prompt / state / relation) plus orbit period; a single
+"novel vs training" number is no longer accepted as exploration evidence.
+
+**Three memory domains (the full design).** The resolver draws candidates
+from three domains, none conflated: (1) LIVE / WORKING state — prompt-local
+transitions, bounded, transient (M-2 characterized this domain); (2) EXACT
+CORPUS SUBSTRATE — the full corpus with exact continuation counts and
+source spans (the no-live control characterized its primitive form);
+(3) STRUCTURAL / REASONING — hierarchy nodes, typed relations, proof DAG,
+recursive derived states (built, not yet in the generation loop). M-2's
+attractor is the measured statement that domain 1 alone cannot carry
+generation; the no-live arm is the measured statement that domain 2 alone
+is retrieval. Domain 3 is the missing third object, and arbitration among
+the three is the open design decision — the M-2 baseline stays frozen as
+the control against which any new arbitration is judged.
+
+**The corpus is compiled, not resident.** FineWeb (45 TB full split) never
+becomes a resident model. It is a source stream compiled once into the pack
+
+    M = (F, H, R, P)   F exact compressed full-text index (bidirectional
+                         FM: token tape + forward BWT/FM + reverse BWT/FM)
+                       H hierarchical structural memory (sentence /
+                         paragraph / document, content-addressed)
+                       R typed relations (CSR sorted integer arrays,
+                         delta-coded evidence postings)
+                       P provenance (manifest, source locators)
+
+while the live inference state stays tiny: X_t = (N_t, D_t, H_t, tau_t).
+NO explicit giant n-gram table: candidates at any order are FM band
+histograms (backoff = shorten the context until the band is non-empty — the
+same law, without materializing the universe), and novelty is
+FMCount(window) == 0 (the train8 array retires).
+
+**Measured (container ladder, euclid/memory/fmindex.py, corpus_pack.json).**
+Plain packed bit-planes, exact, no hashing on disk; entropy coding deferred
+and can only shrink these numbers:
+
+| rung | B/token | fwd build | rev build |
+|---|---|---|---|
+| 2M tokens | 7.684 | 3.9 s | 3.4 s |
+| 8M | 7.382 | 19.8 s | 18.2 s |
+| 32M | 7.306 | 136.0 s | 134.5 s |
+
+Slope at top rung: tape 2.0 + FM_fwd 2.653 + FM_rev 2.653 = 7.306 B/token
+= 6.8 GB per 1e9 tokens; nominal 10BT ~ 68 GB (refine with the exact token
+count of store10bt/corpus.bits = bytes/2). Parity against the M-2 capture:
+1,596/1,596 long-term-served steps with EXACT candidate-dict equality and
+empty-orders agreement; resolver re-emits the traced token 1,596/1,596;
+novelty parity 12,450/12,450. Tier 0 parquet-level manifest and Tiers 3-5
+(hierarchy, relations, proof) require DOCSEP and the HF stream — compiled
+device-side or with HF egress; their byte columns are pending-stream, never
+guessed.
+
+**Oracle additions (ORACLE_VALIDATION.md is the document of record).**
+Three-pass fixed-sweep Zeckendorf adder (euclid/algebra/threepass.py,
+Ahlbach-Usatine-Frougny-Pippenger pass structure): greedy = settle =
+three-pass on 462,229/462,229 pairs (exhaustive [0,600]^2 + structured +
+100k random to F(85)); sweep 2 fired 0 times on the domain — it is purely
+the verification stage of the pipeline. Semantic equality is mandatory
+across Python / tensor / RTL / ECP5 / iCE40; cycle and activity equality is
+owed only under an identical-scheduling claim; the ECP5-vs-iCE40 comparison
+is the required experiment before any energy claim.
+
+**M-2C build order (each with its acceptance gate).**
+1. Stream compiler (device / HF egress): FineWeb parquet -> Tier 0 manifest
+   + DOCSEP token tape. Gate: sidecar_matches_tape + manifest row per shard.
+2. Pack compiler at 10BT calibration scale: bidirectional FM + locators.
+   Gate: continuation-count parity with n-gram tables on a sampled rung,
+   plus the byte table (raw parquet / tape / fwd / rev / locator /
+   hierarchy / relation / provenance, bytes-per-source-byte, bytes/token).
+3. Replay the frozen M-2 capture against the pack. Gate: 1,596/1,596 again
+   at full scale.
+4. Hierarchy + typed-relation + proof compilers over the DOCSEP tape
+   (suite machinery). Gate: dual-chain provenance record closes for
+   sampled answers (information trace and physical trace both land).
+5. Only then: the new arbitration experiment across the three domains,
+   judged against the frozen M-2 baseline.

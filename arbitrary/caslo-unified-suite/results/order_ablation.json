@@ -1,0 +1,8 @@
+{
+  "distinct_sequences": 4808,
+  "unique_additive_states": 57,
+  "additive_collision_sequences": 4805,
+  "max_additive_collision_multiplicity": 218,
+  "unique_ordered_structural_ids": 4808,
+  "ordered_collisions": 0
+}

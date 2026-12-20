@@ -1,0 +1,5777 @@
+{
+  "format": "caslo-lm-golden-v1",
+  "width": 256,
+  "vectors": [
+    {
+      "id": 0,
+      "initial_value": 667894,
+      "initial_state": "1001001000010100000010010010",
+      "token_id": 255,
+      "delta_positions": [
+        25,
+        30,
+        35
+      ],
+      "expected_final_state": "100001010000001000010100000010010010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 16,
+          "final_state": "100001010000001000010100000010010010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 16,
+          "final_state": "100001010000001000010100000010010010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 16,
+          "final_state": "100001010000001000010100000010010010"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 1,
+      "initial_value": 798073,
+      "initial_state": "1010100010000101001000000010",
+      "token_id": 70,
+      "delta_positions": [
+        26,
+        29,
+        32
+      ],
+      "expected_final_state": "101000010100010000101001000000010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 19,
+          "final_state": "101000010100010000101001000000010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 19,
+          "final_state": "101000010100010000101001000000010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 19,
+          "final_state": "101000010100010000101001000000010"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 2,
+      "initial_value": 807343,
+      "initial_state": "1010100100010101000000010101",
+      "token_id": 150,
+      "delta_positions": [
+        25,
+        27,
+        34
+      ],
+      "expected_final_state": "10000100001010000010101000000010101",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 5,
+          "rules": 7,
+          "touched": 11,
+          "injections": 3,
+          "activity_proxy": 33,
+          "final_state": "10000100001010000010101000000010101"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 4,
+          "rules": 5,
+          "touched": 11,
+          "injections": 3,
+          "activity_proxy": 28,
+          "final_state": "10000100001010000010101000000010101"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 7,
+          "rules": 7,
+          "touched": 11,
+          "injections": 3,
+          "activity_proxy": 35,
+          "final_state": "10000100001010000010101000000010101"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 3,
+      "initial_value": 61087,
+      "initial_state": "10010010100010100000100",
+      "token_id": 155,
+      "delta_positions": [
+        24,
+        26,
+        28,
+        34
+      ],
+      "expected_final_state": "10000010101010010010100010100000100",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 4,
+          "injections": 4,
+          "activity_proxy": 8,
+          "final_state": "10000010101010010010100010100000100"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 4,
+          "injections": 4,
+          "activity_proxy": 8,
+          "final_state": "10000010101010010010100010100000100"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 4,
+          "injections": 4,
+          "activity_proxy": 8,
+          "final_state": "10000010101010010010100010100000100"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 4,
+      "initial_value": 652558,
+      "initial_state": "1001000010101000010100100000",
+      "token_id": 139,
+      "delta_positions": [
+        24,
+        26,
+        29,
+        31,
+        33
+      ],
+      "expected_final_state": "10000000010010010101000010100100000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 4,
+          "rules": 5,
+          "touched": 12,
+          "injections": 5,
+          "activity_proxy": 31,
+          "final_state": "10000000010010010101000010100100000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 5,
+          "cycles": 6,
+          "rules": 6,
+          "touched": 12,
+          "injections": 5,
+          "activity_proxy": 35,
+          "final_state": "10000000010010010101000010100100000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 5,
+          "cycles": 5,
+          "rules": 5,
+          "touched": 12,
+          "injections": 5,
+          "activity_proxy": 32,
+          "final_state": "10000000010010010101000010100100000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 5,
+      "initial_value": 318142,
+      "initial_state": "100000000000000101000010001",
+      "token_id": 78,
+      "delta_positions": [
+        26,
+        30,
+        32
+      ],
+      "expected_final_state": "101001001000000000000101000010001",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "101001001000000000000101000010001"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "101001001000000000000101000010001"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "101001001000000000000101000010001"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 6,
+      "initial_value": 405996,
+      "initial_state": "100100010001010000000001010",
+      "token_id": 8,
+      "delta_positions": [
+        24,
+        28
+      ],
+      "expected_final_state": "100000000010001010000000001010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 7,
+          "injections": 2,
+          "activity_proxy": 18,
+          "final_state": "100000000010001010000000001010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 2,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 7,
+          "injections": 2,
+          "activity_proxy": 18,
+          "final_state": "100000000010001010000000001010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 2,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 7,
+          "injections": 2,
+          "activity_proxy": 18,
+          "final_state": "100000000010001010000000001010"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 7,
+      "initial_value": 624785,
+      "initial_state": "1000101001000000001000101010",
+      "token_id": 227,
+      "delta_positions": [
+        28,
+        30,
+        32,
+        34
+      ],
+      "expected_final_state": "100000000000101001000000001000101010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 4,
+          "rules": 4,
+          "touched": 9,
+          "injections": 4,
+          "activity_proxy": 25,
+          "final_state": "100000000000101001000000001000101010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 4,
+          "rules": 4,
+          "touched": 9,
+          "injections": 4,
+          "activity_proxy": 25,
+          "final_state": "100000000000101001000000001000101010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 4,
+          "rules": 4,
+          "touched": 9,
+          "injections": 4,
+          "activity_proxy": 25,
+          "final_state": "100000000000101001000000001000101010"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 8,
+      "initial_value": 686009,
+      "initial_state": "1001010000010101000100100100",
+      "token_id": 160,
+      "delta_positions": [
+        24,
+        26,
+        29,
+        34
+      ],
+      "expected_final_state": "10001000010100100010101000100100100",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 2,
+          "rules": 4,
+          "touched": 11,
+          "injections": 4,
+          "activity_proxy": 25,
+          "final_state": "10001000010100100010101000100100100"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 5,
+          "rules": 5,
+          "touched": 11,
+          "injections": 4,
+          "activity_proxy": 30,
+          "final_state": "10001000010100100010101000100100100"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 4,
+          "rules": 4,
+          "touched": 11,
+          "injections": 4,
+          "activity_proxy": 27,
+          "final_state": "10001000010100100010101000100100100"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 9,
+      "initial_value": 7298,
+      "initial_state": "1000001010000010101",
+      "token_id": 95,
+      "delta_positions": [
+        25,
+        27,
+        33
+      ],
+      "expected_final_state": "1000001010000001000001010000010101",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "1000001010000001000001010000010101"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "1000001010000001000001010000010101"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "1000001010000001000001010000010101"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 10,
+      "initial_value": 410944,
+      "initial_state": "100100100000001000000101010",
+      "token_id": 255,
+      "delta_positions": [
+        25,
+        30,
+        35
+      ],
+      "expected_final_state": "100001001000100100000001000000101010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "100001001000100100000001000000101010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "100001001000100100000001000000101010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "100001001000100100000001000000101010"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 11,
+      "initial_value": 147320,
+      "initial_state": "1000101000101000101010100",
+      "token_id": 247,
+      "delta_positions": [
+        25,
+        29,
+        35
+      ],
+      "expected_final_state": "100000100100000101000101000101010100",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "100000100100000101000101000101010100"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "100000100100000101000101000101010100"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "100000100100000101000101000101010100"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 12,
+      "initial_value": 559319,
+      "initial_state": "1000001010100100100101010010",
+      "token_id": 101,
+      "delta_positions": [
+        29,
+        33
+      ],
+      "expected_final_state": "1000101000001010100100100101010010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "1000101000001010100100100101010010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "1000101000001010100100100101010010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "1000101000001010100100100101010010"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 13,
+      "initial_value": 520955,
+      "initial_state": "1000000000101010101000100100",
+      "token_id": 235,
+      "delta_positions": [
+        26,
+        35
+      ],
+      "expected_final_state": "100000010000000000101010101000100100",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 4,
+          "injections": 2,
+          "activity_proxy": 9,
+          "final_state": "100000010000000000101010101000100100"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 2,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 4,
+          "injections": 2,
+          "activity_proxy": 9,
+          "final_state": "100000010000000000101010101000100100"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 2,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 4,
+          "injections": 2,
+          "activity_proxy": 9,
+          "final_state": "100000010000000000101010101000100100"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 14,
+      "initial_value": 439471,
+      "initial_state": "101000000000000100010000000",
+      "token_id": 20,
+      "delta_positions": [
+        30
+      ],
+      "expected_final_state": "1000101000000000000100010000000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 1,
+          "injections": 1,
+          "activity_proxy": 2,
+          "final_state": "1000101000000000000100010000000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 1,
+          "injections": 1,
+          "activity_proxy": 2,
+          "final_state": "1000101000000000000100010000000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 1,
+          "injections": 1,
+          "activity_proxy": 2,
+          "final_state": "1000101000000000000100010000000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 15,
+      "initial_value": 118448,
+      "initial_state": "101010010100100000100100",
+      "token_id": 119,
+      "delta_positions": [
+        25,
+        28,
+        30,
+        33
+      ],
+      "expected_final_state": "1001010010101010010100100000100100",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 4,
+          "injections": 4,
+          "activity_proxy": 8,
+          "final_state": "1001010010101010010100100000100100"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 4,
+          "injections": 4,
+          "activity_proxy": 8,
+          "final_state": "1001010010101010010100100000100100"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 4,
+          "injections": 4,
+          "activity_proxy": 8,
+          "final_state": "1001010010101010010100100000100100"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 16,
+      "initial_value": 911156,
+      "initial_state": "10000100000010101001010101010",
+      "token_id": 60,
+      "delta_positions": [
+        24,
+        27,
+        32
+      ],
+      "expected_final_state": "100100010000000010101001010101010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 1,
+          "rules": 2,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 15,
+          "final_state": "100100010000000010101001010101010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 16,
+          "final_state": "100100010000000010101001010101010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 16,
+          "final_state": "100100010000000010101001010101010"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 17,
+      "initial_value": 65078,
+      "initial_state": "10100000100000000010101",
+      "token_id": 36,
+      "delta_positions": [
+        26,
+        31
+      ],
+      "expected_final_state": "10000100010100000100000000010101",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "10000100010100000100000000010101"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "10000100010100000100000000010101"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "10000100010100000100000000010101"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 18,
+      "initial_value": 235873,
+      "initial_state": "10001001010101000101010001",
+      "token_id": 148,
+      "delta_positions": [
+        27,
+        34
+      ],
+      "expected_final_state": "10000001010001001010101000101010001",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "10000001010001001010101000101010001"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "10000001010001001010101000101010001"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "10000001010001001010101000101010001"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 19,
+      "initial_value": 66369,
+      "initial_state": "10100001010000101001010",
+      "token_id": 34,
+      "delta_positions": [
+        24,
+        31
+      ],
+      "expected_final_state": "10000001010100001010000101001010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "10000001010100001010000101001010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "10000001010100001010000101001010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "10000001010100001010000101001010"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 20,
+      "initial_value": 110087,
+      "initial_state": "101000101010000000100101",
+      "token_id": 177,
+      "delta_positions": [
+        31,
+        34
+      ],
+      "expected_final_state": "10010000000101000101010000000100101",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "10010000000101000101010000000100101"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "10010000000101000101010000000100101"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "10010000000101000101010000000100101"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 21,
+      "initial_value": 144953,
+      "initial_state": "1000100101000000100100100",
+      "token_id": 140,
+      "delta_positions": [
+        27,
+        29,
+        31,
+        33
+      ],
+      "expected_final_state": "1010101001000100101000000100100100",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 4,
+          "injections": 4,
+          "activity_proxy": 8,
+          "final_state": "1010101001000100101000000100100100"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 4,
+          "injections": 4,
+          "activity_proxy": 8,
+          "final_state": "1010101001000100101000000100100100"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 4,
+          "injections": 4,
+          "activity_proxy": 8,
+          "final_state": "1010101001000100101000000100100100"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 22,
+      "initial_value": 245309,
+      "initial_state": "10010000001010100101001010",
+      "token_id": 178,
+      "delta_positions": [
+        24,
+        31,
+        34
+      ],
+      "expected_final_state": "10010000100010000001010100101001010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "10010000100010000001010100101001010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "10010000100010000001010100101001010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "10010000100010000001010100101001010"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 23,
+      "initial_value": 339876,
+      "initial_state": "100000100100000010001010000",
+      "token_id": 193,
+      "delta_positions": [
+        26,
+        29,
+        31,
+        34
+      ],
+      "expected_final_state": "10010101001000100100000010001010000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 6,
+          "injections": 4,
+          "activity_proxy": 13,
+          "final_state": "10010101001000100100000010001010000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 6,
+          "injections": 4,
+          "activity_proxy": 13,
+          "final_state": "10010101001000100100000010001010000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 6,
+          "injections": 4,
+          "activity_proxy": 13,
+          "final_state": "10010101001000100100000010001010000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 24,
+      "initial_value": 859790,
+      "initial_state": "10000000101010010000101000101",
+      "token_id": 212,
+      "delta_positions": [
+        24,
+        29,
+        32,
+        34
+      ],
+      "expected_final_state": "10101000001000101010010000101000101",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 6,
+          "injections": 4,
+          "activity_proxy": 13,
+          "final_state": "10101000001000101010010000101000101"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 6,
+          "injections": 4,
+          "activity_proxy": 13,
+          "final_state": "10101000001000101010010000101000101"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 6,
+          "injections": 4,
+          "activity_proxy": 13,
+          "final_state": "10101000001000101010010000101000101"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 25,
+      "initial_value": 854623,
+      "initial_state": "10000000100100010000101001000",
+      "token_id": 13,
+      "delta_positions": [
+        24,
+        29
+      ],
+      "expected_final_state": "1000001000100100010000101001000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 4,
+          "injections": 2,
+          "activity_proxy": 9,
+          "final_state": "1000001000100100010000101001000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 2,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 4,
+          "injections": 2,
+          "activity_proxy": 9,
+          "final_state": "1000001000100100010000101001000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 2,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 4,
+          "injections": 2,
+          "activity_proxy": 9,
+          "final_state": "1000001000100100010000101001000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 26,
+      "initial_value": 572002,
+      "initial_state": "1000010010000001000101001001",
+      "token_id": 179,
+      "delta_positions": [
+        25,
+        31,
+        34
+      ],
+      "expected_final_state": "10010001010010010000001000101001001",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "10010001010010010000001000101001001"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "10010001010010010000001000101001001"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "10010001010010010000001000101001001"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 27,
+      "initial_value": 657621,
+      "initial_state": "1001000100100000001000101000",
+      "token_id": 4,
+      "delta_positions": [
+        27
+      ],
+      "expected_final_state": "10100000100100000001000101000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 5,
+          "injections": 1,
+          "activity_proxy": 12,
+          "final_state": "10100000100100000001000101000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 1,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 5,
+          "injections": 1,
+          "activity_proxy": 12,
+          "final_state": "10100000100100000001000101000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 1,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 5,
+          "injections": 1,
+          "activity_proxy": 12,
+          "final_state": "10100000100100000001000101000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 28,
+      "initial_value": 886751,
+      "initial_state": "10000010001000101010100100010",
+      "token_id": 239,
+      "delta_positions": [
+        25,
+        27,
+        35
+      ],
+      "expected_final_state": "100000100010010001000101010100100010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "100000100010010001000101010100100010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "100000100010010001000101010100100010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "100000100010010001000101010100100010"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 29,
+      "initial_value": 739350,
+      "initial_state": "1010001000000000000010010101",
+      "token_id": 185,
+      "delta_positions": [
+        28,
+        31,
+        34
+      ],
+      "expected_final_state": "10010100010001000000000000010010101",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "10010100010001000000000000010010101"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "10010100010001000000000000010010101"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "10010100010001000000000000010010101"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 30,
+      "initial_value": 396840,
+      "initial_state": "100100000010101000100000001",
+      "token_id": 206,
+      "delta_positions": [
+        28,
+        32,
+        34
+      ],
+      "expected_final_state": "10100010100100000010101000100000001",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "10100010100100000010101000100000001"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "10100010100100000010101000100000001"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "10100010100100000010101000100000001"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 31,
+      "initial_value": 714922,
+      "initial_state": "1010000000100000001000001000",
+      "token_id": 248,
+      "delta_positions": [
+        26,
+        29,
+        35
+      ],
+      "expected_final_state": "100001000010000000100000001000001000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 19,
+          "final_state": "100001000010000000100000001000001000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 19,
+          "final_state": "100001000010000000100000001000001000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 19,
+          "final_state": "100001000010000000100000001000001000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 32,
+      "initial_value": 495481,
+      "initial_state": "101010001010001010010001000",
+      "token_id": 74,
+      "delta_positions": [
+        25,
+        27,
+        29,
+        32
+      ],
+      "expected_final_state": "101000100010001010001010010001000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 4,
+          "rules": 5,
+          "touched": 8,
+          "injections": 4,
+          "activity_proxy": 26,
+          "final_state": "101000100010001010001010010001000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 5,
+          "rules": 5,
+          "touched": 8,
+          "injections": 4,
+          "activity_proxy": 27,
+          "final_state": "101000100010001010001010010001000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 8,
+          "injections": 4,
+          "activity_proxy": 21,
+          "final_state": "101000100010001010001010010001000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 33,
+      "initial_value": 422780,
+      "initial_state": "100101000000100100100010101",
+      "token_id": 167,
+      "delta_positions": [
+        26,
+        30,
+        34
+      ],
+      "expected_final_state": "10001001010001000000100100100010101",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 16,
+          "final_state": "10001001010001000000100100100010101"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 16,
+          "final_state": "10001001010001000000100100100010101"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 16,
+          "final_state": "10001001010001000000100100100010101"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 34,
+      "initial_value": 149471,
+      "initial_state": "1000101010100000001010010",
+      "token_id": 126,
+      "delta_positions": [
+        24,
+        26,
+        31,
+        33
+      ],
+      "expected_final_state": "1010001000010101010100000001010010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 4,
+          "activity_proxy": 17,
+          "final_state": "1010001000010101010100000001010010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 4,
+          "activity_proxy": 17,
+          "final_state": "1010001000010101010100000001010010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 4,
+          "activity_proxy": 17,
+          "final_state": "1010001000010101010100000001010010"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 35,
+      "initial_value": 6048,
+      "initial_state": "101000100010000100",
+      "token_id": 29,
+      "delta_positions": [
+        24,
+        28,
+        30
+      ],
+      "expected_final_state": "1010001000000101000100010000100",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "1010001000000101000100010000100"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "1010001000000101000100010000100"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "1010001000000101000100010000100"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 36,
+      "initial_value": 680678,
+      "initial_state": "1001001010100100100010101000",
+      "token_id": 189,
+      "delta_positions": [
+        24,
+        26,
+        28,
+        31,
+        34
+      ],
+      "expected_final_state": "10010101000100010100100100010101000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 3,
+          "rules": 5,
+          "touched": 11,
+          "injections": 5,
+          "activity_proxy": 29,
+          "final_state": "10010101000100010100100100010101000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 5,
+          "cycles": 6,
+          "rules": 6,
+          "touched": 11,
+          "injections": 5,
+          "activity_proxy": 34,
+          "final_state": "10010101000100010100100100010101000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 5,
+          "cycles": 3,
+          "rules": 4,
+          "touched": 11,
+          "injections": 5,
+          "activity_proxy": 27,
+          "final_state": "10010101000100010100100100010101000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 37,
+      "initial_value": 282678,
+      "initial_state": "10100010000000100100000001",
+      "token_id": 45,
+      "delta_positions": [
+        24,
+        26,
+        28,
+        31
+      ],
+      "expected_final_state": "10100010000010000000100100000001",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 4,
+          "rules": 5,
+          "touched": 8,
+          "injections": 4,
+          "activity_proxy": 26,
+          "final_state": "10100010000010000000100100000001"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 5,
+          "rules": 5,
+          "touched": 8,
+          "injections": 4,
+          "activity_proxy": 27,
+          "final_state": "10100010000010000000100100000001"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 8,
+          "injections": 4,
+          "activity_proxy": 21,
+          "final_state": "10100010000010000000100100000001"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 38,
+      "initial_value": 449108,
+      "initial_state": "101000001010001010010000000",
+      "token_id": 126,
+      "delta_positions": [
+        24,
+        26,
+        31,
+        33
+      ],
+      "expected_final_state": "1010010000010001010001010010000000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 4,
+          "rules": 4,
+          "touched": 8,
+          "injections": 4,
+          "activity_proxy": 24,
+          "final_state": "1010010000010001010001010010000000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 8,
+          "injections": 4,
+          "activity_proxy": 21,
+          "final_state": "1010010000010001010001010010000000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 4,
+          "rules": 4,
+          "touched": 8,
+          "injections": 4,
+          "activity_proxy": 24,
+          "final_state": "1010010000010001010001010010000000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 39,
+      "initial_value": 553651,
+      "initial_state": "1000001001010101000010101000",
+      "token_id": 59,
+      "delta_positions": [
+        27,
+        32
+      ],
+      "expected_final_state": "100010010001001010101000010101000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 4,
+          "injections": 2,
+          "activity_proxy": 9,
+          "final_state": "100010010001001010101000010101000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 2,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 4,
+          "injections": 2,
+          "activity_proxy": 9,
+          "final_state": "100010010001001010101000010101000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 2,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 4,
+          "injections": 2,
+          "activity_proxy": 9,
+          "final_state": "100010010001001010101000010101000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 40,
+      "initial_value": 379039,
+      "initial_state": "100010010010100101001000000",
+      "token_id": 137,
+      "delta_positions": [
+        25,
+        29,
+        31,
+        33
+      ],
+      "expected_final_state": "1010101000010010010100101001000000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 6,
+          "injections": 4,
+          "activity_proxy": 13,
+          "final_state": "1010101000010010010100101001000000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 6,
+          "injections": 4,
+          "activity_proxy": 13,
+          "final_state": "1010101000010010010100101001000000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 6,
+          "injections": 4,
+          "activity_proxy": 13,
+          "final_state": "1010101000010010010100101001000000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 41,
+      "initial_value": 812241,
+      "initial_state": "1010100101001001001001010001",
+      "token_id": 240,
+      "delta_positions": [
+        28,
+        35
+      ],
+      "expected_final_state": "100000100010100101001001001001010001",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 4,
+          "injections": 2,
+          "activity_proxy": 9,
+          "final_state": "100000100010100101001001001001010001"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 2,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 4,
+          "injections": 2,
+          "activity_proxy": 9,
+          "final_state": "100000100010100101001001001001010001"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 2,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 4,
+          "injections": 2,
+          "activity_proxy": 9,
+          "final_state": "100000100010100101001001001001010001"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 42,
+      "initial_value": 192140,
+      "initial_state": "1010100101010100010100000",
+      "token_id": 166,
+      "delta_positions": [
+        25,
+        30,
+        34
+      ],
+      "expected_final_state": "10001000100010100101010100010100000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "10001000100010100101010100010100000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "10001000100010100101010100010100000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "10001000100010100101010100010100000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 43,
+      "initial_value": 427070,
+      "initial_state": "100101000100101000001010100",
+      "token_id": 80,
+      "delta_positions": [
+        27,
+        30,
+        32
+      ],
+      "expected_final_state": "101010000101000100101000001010100",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "101010000101000100101000001010100"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "101010000101000100101000001010100"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "101010000101000100101000001010100"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 44,
+      "initial_value": 390655,
+      "initial_state": "100010101001001000001001000",
+      "token_id": 116,
+      "delta_positions": [
+        25,
+        27,
+        30,
+        33
+      ],
+      "expected_final_state": "1001010010010101001001000001001000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 6,
+          "injections": 4,
+          "activity_proxy": 16,
+          "final_state": "1001010010010101001001000001001000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 6,
+          "injections": 4,
+          "activity_proxy": 16,
+          "final_state": "1001010010010101001001000001001000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 6,
+          "injections": 4,
+          "activity_proxy": 13,
+          "final_state": "1001010010010101001001000001001000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 45,
+      "initial_value": 250927,
+      "initial_state": "10010001000101000000010101",
+      "token_id": 106,
+      "delta_positions": [
+        27,
+        29,
+        33
+      ],
+      "expected_final_state": "1000101010010001000101000000010101",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "1000101010010001000101000000010101"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "1000101010010001000101000000010101"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "1000101010010001000101000000010101"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 46,
+      "initial_value": 947158,
+      "initial_state": "10000101010000001001001000100",
+      "token_id": 1,
+      "delta_positions": [
+        25
+      ],
+      "expected_final_state": "10010101010000001001001000100",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 1,
+          "injections": 1,
+          "activity_proxy": 2,
+          "final_state": "10010101010000001001001000100"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 1,
+          "injections": 1,
+          "activity_proxy": 2,
+          "final_state": "10010101010000001001001000100"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 1,
+          "injections": 1,
+          "activity_proxy": 2,
+          "final_state": "10010101010000001001001000100"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 47,
+      "initial_value": 466026,
+      "initial_state": "101000101001010001010100100",
+      "token_id": 228,
+      "delta_positions": [
+        24,
+        28,
+        30,
+        32,
+        34
+      ],
+      "expected_final_state": "100000000000010101001010001010100100",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 6,
+          "rules": 6,
+          "touched": 13,
+          "injections": 5,
+          "activity_proxy": 36,
+          "final_state": "100000000000010101001010001010100100"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 5,
+          "cycles": 6,
+          "rules": 6,
+          "touched": 13,
+          "injections": 5,
+          "activity_proxy": 36,
+          "final_state": "100000000000010101001010001010100100"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 5,
+          "cycles": 6,
+          "rules": 6,
+          "touched": 13,
+          "injections": 5,
+          "activity_proxy": 36,
+          "final_state": "100000000000010101001010001010100100"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 48,
+      "initial_value": 859906,
+      "initial_state": "10000000101010010010010101000",
+      "token_id": 248,
+      "delta_positions": [
+        26,
+        29,
+        35
+      ],
+      "expected_final_state": "100001000100000101010010010010101000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "100001000100000101010010010010101000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "100001000100000101010010010010101000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "100001000100000101010010010010101000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 49,
+      "initial_value": 83073,
+      "initial_state": "100001000100100100010000",
+      "token_id": 96,
+      "delta_positions": [
+        28,
+        33
+      ],
+      "expected_final_state": "1000010000100001000100100100010000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "1000010000100001000100100100010000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "1000010000100001000100100100010000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "1000010000100001000100100100010000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 50,
+      "initial_value": 393415,
+      "initial_state": "100100000000001010100000100",
+      "token_id": 105,
+      "delta_positions": [
+        24,
+        26,
+        29,
+        33
+      ],
+      "expected_final_state": "1001000000000000000001010100000100",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 6,
+          "rules": 6,
+          "touched": 10,
+          "injections": 4,
+          "activity_proxy": 32,
+          "final_state": "1001000000000000000001010100000100"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 4,
+          "rules": 4,
+          "touched": 9,
+          "injections": 4,
+          "activity_proxy": 25,
+          "final_state": "1001000000000000000001010100000100"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 5,
+          "rules": 5,
+          "touched": 9,
+          "injections": 4,
+          "activity_proxy": 28,
+          "final_state": "1001000000000000000001010100000100"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 51,
+      "initial_value": 152663,
+      "initial_state": "1001000010000000001010000",
+      "token_id": 161,
+      "delta_positions": [
+        27,
+        29,
+        34
+      ],
+      "expected_final_state": "10000101001001000010000000001010000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "10000101001001000010000000001010000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "10000101001001000010000000001010000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "10000101001001000010000000001010000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 52,
+      "initial_value": 696165,
+      "initial_state": "1001010010010010000010000001",
+      "token_id": 138,
+      "delta_positions": [
+        26,
+        29,
+        31,
+        33
+      ],
+      "expected_final_state": "10000000001010010010010000010000001",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 4,
+          "rules": 4,
+          "touched": 9,
+          "injections": 4,
+          "activity_proxy": 25,
+          "final_state": "10000000001010010010010000010000001"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 4,
+          "rules": 4,
+          "touched": 9,
+          "injections": 4,
+          "activity_proxy": 25,
+          "final_state": "10000000001010010010010000010000001"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 4,
+          "rules": 4,
+          "touched": 9,
+          "injections": 4,
+          "activity_proxy": 25,
+          "final_state": "10000000001010010010010000010000001"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 53,
+      "initial_value": 905275,
+      "initial_state": "10000010101001010010010001001",
+      "token_id": 42,
+      "delta_positions": [
+        24,
+        28,
+        31
+      ],
+      "expected_final_state": "10100101010101001010010010001001",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "10100101010101001010010010001001"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "10100101010101001010010010001001"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "10100101010101001010010010001001"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 54,
+      "initial_value": 173015,
+      "initial_state": "1010000100100000101010010",
+      "token_id": 219,
+      "delta_positions": [
+        30,
+        32,
+        34
+      ],
+      "expected_final_state": "10101000001010000100100000101010010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "10101000001010000100100000101010010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "10101000001010000100100000101010010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "10101000001010000100100000101010010"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 55,
+      "initial_value": 203972,
+      "initial_state": "10000001000010010010000001",
+      "token_id": 101,
+      "delta_positions": [
+        29,
+        33
+      ],
+      "expected_final_state": "1000100010000001000010010010000001",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "1000100010000001000010010010000001"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "1000100010000001000010010010000001"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "1000100010000001000010010010000001"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 56,
+      "initial_value": 495993,
+      "initial_state": "101010001010100000101010001",
+      "token_id": 98,
+      "delta_positions": [
+        25,
+        28,
+        33
+      ],
+      "expected_final_state": "1000100001010001010100000101010001",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 19,
+          "final_state": "1000100001010001010100000101010001"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 19,
+          "final_state": "1000100001010001010100000101010001"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 19,
+          "final_state": "1000100001010001010100000101010001"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 57,
+      "initial_value": 209455,
+      "initial_state": "10000010001001001001001010",
+      "token_id": 122,
+      "delta_positions": [
+        31,
+        33
+      ],
+      "expected_final_state": "1010000010000010001001001001001010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "1010000010000010001001001001001010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "1010000010000010001001001001001010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "1010000010000010001001001001001010"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 58,
+      "initial_value": 737597,
+      "initial_state": "1010000101001010100010000000",
+      "token_id": 75,
+      "delta_positions": [
+        30,
+        32
+      ],
+      "expected_final_state": "101001010000101001010100010000000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "101001010000101001010100010000000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "101001010000101001010100010000000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "101001010000101001010100010000000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 59,
+      "initial_value": 336728,
+      "initial_state": "100000100000100010100101010",
+      "token_id": 51,
+      "delta_positions": [
+        27,
+        29,
+        31
+      ],
+      "expected_final_state": "100000000000100000100010100101010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 19,
+          "final_state": "100000000000100000100010100101010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 19,
+          "final_state": "100000000000100000100010100101010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 19,
+          "final_state": "100000000000100000100010100101010"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 60,
+      "initial_value": 499626,
+      "initial_state": "101010010010001010000000100",
+      "token_id": 168,
+      "delta_positions": [
+        24,
+        26,
+        30,
+        34
+      ],
+      "expected_final_state": "10001010000101000010001010000000100",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 5,
+          "rules": 7,
+          "touched": 12,
+          "injections": 4,
+          "activity_proxy": 35,
+          "final_state": "10001010000101000010001010000000100"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 4,
+          "rules": 5,
+          "touched": 12,
+          "injections": 4,
+          "activity_proxy": 30,
+          "final_state": "10001010000101000010001010000000100"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 7,
+          "rules": 7,
+          "touched": 12,
+          "injections": 4,
+          "activity_proxy": 37,
+          "final_state": "10001010000101000010001010000000100"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 61,
+      "initial_value": 45124,
+      "initial_state": "1010100100101001010010",
+      "token_id": 257,
+      "delta_positions": [
+        24,
+        26,
+        30,
+        35
+      ],
+      "expected_final_state": "100001000101001010100100101001010010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 4,
+          "injections": 4,
+          "activity_proxy": 8,
+          "final_state": "100001000101001010100100101001010010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 4,
+          "injections": 4,
+          "activity_proxy": 8,
+          "final_state": "100001000101001010100100101001010010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 4,
+          "injections": 4,
+          "activity_proxy": 8,
+          "final_state": "100001000101001010100100101001010010"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 62,
+      "initial_value": 603530,
+      "initial_state": "1000100010010010001010100000",
+      "token_id": 144,
+      "delta_positions": [
+        24,
+        34
+      ],
+      "expected_final_state": "10000001010000010010010001010100000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 4,
+          "injections": 2,
+          "activity_proxy": 9,
+          "final_state": "10000001010000010010010001010100000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 2,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 4,
+          "injections": 2,
+          "activity_proxy": 9,
+          "final_state": "10000001010000010010010001010100000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 2,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 4,
+          "injections": 2,
+          "activity_proxy": 9,
+          "final_state": "10000001010000010010010001010100000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 63,
+      "initial_value": 543005,
+      "initial_state": "1000001000000000001001010001",
+      "token_id": 185,
+      "delta_positions": [
+        28,
+        31,
+        34
+      ],
+      "expected_final_state": "10010100000001000000000001001010001",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "10010100000001000000000001001010001"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "10010100000001000000000001001010001"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "10010100000001000000000001001010001"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 64,
+      "initial_value": 243861,
+      "initial_state": "10010000000100000101010101",
+      "token_id": 10,
+      "delta_positions": [
+        26,
+        28
+      ],
+      "expected_final_state": "100000010000000100000101010101",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 5,
+          "injections": 2,
+          "activity_proxy": 13,
+          "final_state": "100000010000000100000101010101"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 2,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 5,
+          "injections": 2,
+          "activity_proxy": 13,
+          "final_state": "100000010000000100000101010101"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 2,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 5,
+          "injections": 2,
+          "activity_proxy": 13,
+          "final_state": "100000010000000100000101010101"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 65,
+      "initial_value": 722018,
+      "initial_state": "1010000010000001000010100001",
+      "token_id": 253,
+      "delta_positions": [
+        30,
+        35
+      ],
+      "expected_final_state": "100001001010000010000001000010100001",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "100001001010000010000001000010100001"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "100001001010000010000001000010100001"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "100001001010000010000001000010100001"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 66,
+      "initial_value": 562518,
+      "initial_state": "1000010000001000101000000010",
+      "token_id": 193,
+      "delta_positions": [
+        26,
+        29,
+        31,
+        34
+      ],
+      "expected_final_state": "10100000000010000001000101000000010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 8,
+          "injections": 4,
+          "activity_proxy": 21,
+          "final_state": "10100000000010000001000101000000010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 8,
+          "injections": 4,
+          "activity_proxy": 21,
+          "final_state": "10100000000010000001000101000000010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 8,
+          "injections": 4,
+          "activity_proxy": 21,
+          "final_state": "10100000000010000001000101000000010"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 67,
+      "initial_value": 606562,
+      "initial_state": "1000100010101001010100010000",
+      "token_id": 12,
+      "delta_positions": [
+        29
+      ],
+      "expected_final_state": "101000100010101001010100010000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 1,
+          "injections": 1,
+          "activity_proxy": 2,
+          "final_state": "101000100010101001010100010000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 1,
+          "injections": 1,
+          "activity_proxy": 2,
+          "final_state": "101000100010101001010100010000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 1,
+          "injections": 1,
+          "activity_proxy": 2,
+          "final_state": "101000100010101001010100010000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 68,
+      "initial_value": 973084,
+      "initial_state": "10001000100001000101001000000",
+      "token_id": 102,
+      "delta_positions": [
+        24,
+        29,
+        33
+      ],
+      "expected_final_state": "1001000010010100001000101001000000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 1,
+          "rules": 2,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 15,
+          "final_state": "1001000010010100001000101001000000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 16,
+          "final_state": "1001000010010100001000101001000000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 16,
+          "final_state": "1001000010010100001000101001000000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 69,
+      "initial_value": 979348,
+      "initial_state": "10001000101000101000100101010",
+      "token_id": 256,
+      "delta_positions": [
+        26,
+        30,
+        35
+      ],
+      "expected_final_state": "100001010101000101000101000100101010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "100001010101000101000101000100101010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "100001010101000101000101000100101010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "100001010101000101000101000100101010"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 70,
+      "initial_value": 229139,
+      "initial_state": "10001000010101001001001001",
+      "token_id": 197,
+      "delta_positions": [
+        25,
+        27,
+        29,
+        31,
+        34
+      ],
+      "expected_final_state": "10100000000101000010101001001001001",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 4,
+          "rules": 4,
+          "touched": 10,
+          "injections": 5,
+          "activity_proxy": 27,
+          "final_state": "10100000000101000010101001001001001"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 5,
+          "cycles": 4,
+          "rules": 4,
+          "touched": 10,
+          "injections": 5,
+          "activity_proxy": 27,
+          "final_state": "10100000000101000010101001001001001"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 5,
+          "cycles": 4,
+          "rules": 4,
+          "touched": 10,
+          "injections": 5,
+          "activity_proxy": 27,
+          "final_state": "10100000000101000010101001001001001"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 71,
+      "initial_value": 161979,
+      "initial_state": "1001010000010101010100101",
+      "token_id": 208,
+      "delta_positions": [
+        25,
+        28,
+        32,
+        34
+      ],
+      "expected_final_state": "10100010100001010000010101010100101",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 6,
+          "injections": 4,
+          "activity_proxy": 13,
+          "final_state": "10100010100001010000010101010100101"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 6,
+          "injections": 4,
+          "activity_proxy": 13,
+          "final_state": "10100010100001010000010101010100101"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 6,
+          "injections": 4,
+          "activity_proxy": 13,
+          "final_state": "10100010100001010000010101010100101"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 72,
+      "initial_value": 543082,
+      "initial_state": "1000001000000000010010101000",
+      "token_id": 255,
+      "delta_positions": [
+        25,
+        30,
+        35
+      ],
+      "expected_final_state": "100001001010001000000000010010101000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "100001001010001000000000010010101000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "100001001010001000000000010010101000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "100001001010001000000000010010101000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 73,
+      "initial_value": 878040,
+      "initial_state": "10000001010101010000000010001",
+      "token_id": 19,
+      "delta_positions": [
+        25,
+        27,
+        29
+      ],
+      "expected_final_state": "1001010001010101010000000010001",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 14,
+          "final_state": "1001010001010101010000000010001"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 14,
+          "final_state": "1001010001010101010000000010001"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "1001010001010101010000000010001"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 74,
+      "initial_value": 640099,
+      "initial_state": "1001000000100000100100010000",
+      "token_id": 245,
+      "delta_positions": [
+        29,
+        35
+      ],
+      "expected_final_state": "100000101001000000100000100100010000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "100000101001000000100000100100010000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "100000101001000000100000100100010000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "100000101001000000100000100100010000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 75,
+      "initial_value": 167582,
+      "initial_state": "1001010101010010010101010",
+      "token_id": 122,
+      "delta_positions": [
+        31,
+        33
+      ],
+      "expected_final_state": "1010000001001010101010010010101010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "1010000001001010101010010010101010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "1010000001001010101010010010101010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "1010000001001010101010010010101010"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 76,
+      "initial_value": 179780,
+      "initial_state": "1010010000100000101010010",
+      "token_id": 239,
+      "delta_positions": [
+        25,
+        27,
+        35
+      ],
+      "expected_final_state": "100000010000010010000100000101010010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 6,
+          "injections": 3,
+          "activity_proxy": 15,
+          "final_state": "100000010000010010000100000101010010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 6,
+          "injections": 3,
+          "activity_proxy": 15,
+          "final_state": "100000010000010010000100000101010010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 6,
+          "injections": 3,
+          "activity_proxy": 15,
+          "final_state": "100000010000010010000100000101010010"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 77,
+      "initial_value": 81097,
+      "initial_state": "100000101000100100001001",
+      "token_id": 203,
+      "delta_positions": [
+        27,
+        32,
+        34
+      ],
+      "expected_final_state": "10100001000100000101000100100001001",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "10100001000100000101000100100001001"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "10100001000100000101000100100001001"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "10100001000100000101000100100001001"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 78,
+      "initial_value": 303478,
+      "initial_state": "10101000010010010010001001",
+      "token_id": 174,
+      "delta_positions": [
+        25,
+        28,
+        30,
+        34
+      ],
+      "expected_final_state": "10001010101010010010010010010001001",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 10,
+          "injections": 4,
+          "activity_proxy": 23,
+          "final_state": "10001010101010010010010010010001001"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 10,
+          "injections": 4,
+          "activity_proxy": 23,
+          "final_state": "10001010101010010010010010010001001"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 10,
+          "injections": 4,
+          "activity_proxy": 23,
+          "final_state": "10001010101010010010010010010001001"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 79,
+      "initial_value": 228155,
+      "initial_state": "10001000010001001001010001",
+      "token_id": 251,
+      "delta_positions": [
+        24,
+        27,
+        29,
+        35
+      ],
+      "expected_final_state": "100001000000001000010001001001010001",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 8,
+          "injections": 4,
+          "activity_proxy": 21,
+          "final_state": "100001000000001000010001001001010001"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 8,
+          "injections": 4,
+          "activity_proxy": 21,
+          "final_state": "100001000000001000010001001001010001"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 8,
+          "injections": 4,
+          "activity_proxy": 21,
+          "final_state": "100001000000001000010001001001010001"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 80,
+      "initial_value": 386665,
+      "initial_state": "100010100100001010100101000",
+      "token_id": 256,
+      "delta_positions": [
+        26,
+        30,
+        35
+      ],
+      "expected_final_state": "100001001001010100100001010100101000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "100001001001010100100001010100101000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "100001001001010100100001010100101000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "100001001001010100100001010100101000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 81,
+      "initial_value": 180082,
+      "initial_state": "1010010000101000000010100",
+      "token_id": 237,
+      "delta_positions": [
+        27,
+        35
+      ],
+      "expected_final_state": "100000001001010010000101000000010100",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "100000001001010010000101000000010100"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "100000001001010010000101000000010100"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "100000001001010010000101000000010100"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 82,
+      "initial_value": 151849,
+      "initial_state": "1001000001000010100000100",
+      "token_id": 171,
+      "delta_positions": [
+        25,
+        27,
+        30,
+        34
+      ],
+      "expected_final_state": "10001010000001000001000010100000100",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 4,
+          "activity_proxy": 17,
+          "final_state": "10001010000001000001000010100000100"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 4,
+          "activity_proxy": 17,
+          "final_state": "10001010000001000001000010100000100"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 4,
+          "activity_proxy": 17,
+          "final_state": "10001010000001000001000010100000100"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 83,
+      "initial_value": 496770,
+      "initial_state": "101010010000000100000101001",
+      "token_id": 27,
+      "delta_positions": [
+        25,
+        27,
+        30
+      ],
+      "expected_final_state": "1010100010010000000100000101001",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 4,
+          "rules": 4,
+          "touched": 6,
+          "injections": 3,
+          "activity_proxy": 21,
+          "final_state": "1010100010010000000100000101001"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 4,
+          "rules": 4,
+          "touched": 6,
+          "injections": 3,
+          "activity_proxy": 21,
+          "final_state": "1010100010010000000100000101001"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 6,
+          "injections": 3,
+          "activity_proxy": 15,
+          "final_state": "1010100010010000000100000101001"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 84,
+      "initial_value": 642268,
+      "initial_state": "1001000000101010100001000101",
+      "token_id": 17,
+      "delta_positions": [
+        27,
+        29
+      ],
+      "expected_final_state": "1000100000000101010100001000101",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 2,
+          "rules": 3,
+          "touched": 7,
+          "injections": 2,
+          "activity_proxy": 17,
+          "final_state": "1000100000000101010100001000101"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 2,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 7,
+          "injections": 2,
+          "activity_proxy": 18,
+          "final_state": "1000100000000101010100001000101"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 2,
+          "cycles": 2,
+          "rules": 3,
+          "touched": 7,
+          "injections": 2,
+          "activity_proxy": 17,
+          "final_state": "1000100000000101010100001000101"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 85,
+      "initial_value": 299448,
+      "initial_state": "10100101010010101000100000",
+      "token_id": 104,
+      "delta_positions": [
+        26,
+        29,
+        33
+      ],
+      "expected_final_state": "1000101000100101010010101000100000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "1000101000100101010010101000100000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "1000101000100101010010101000100000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "1000101000100101010010101000100000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 86,
+      "initial_value": 78243,
+      "initial_state": "100000010010000001000100",
+      "token_id": 196,
+      "delta_positions": [
+        24,
+        27,
+        29,
+        31,
+        34
+      ],
+      "expected_final_state": "10010101010000000010010000001000100",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 7,
+          "injections": 5,
+          "activity_proxy": 15,
+          "final_state": "10010101010000000010010000001000100"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 5,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 7,
+          "injections": 5,
+          "activity_proxy": 15,
+          "final_state": "10010101010000000010010000001000100"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 5,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 7,
+          "injections": 5,
+          "activity_proxy": 15,
+          "final_state": "10010101010000000010010000001000100"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 87,
+      "initial_value": 701484,
+      "initial_state": "1001010100001000010010010000",
+      "token_id": 42,
+      "delta_positions": [
+        24,
+        28,
+        31
+      ],
+      "expected_final_state": "10100010101001001000010010010000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 3,
+          "rules": 4,
+          "touched": 11,
+          "injections": 3,
+          "activity_proxy": 25,
+          "final_state": "10100010101001001000010010010000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 4,
+          "rules": 4,
+          "touched": 11,
+          "injections": 3,
+          "activity_proxy": 26,
+          "final_state": "10100010101001001000010010010000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 4,
+          "rules": 4,
+          "touched": 11,
+          "injections": 3,
+          "activity_proxy": 26,
+          "final_state": "10100010101001001000010010010000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 88,
+      "initial_value": 788534,
+      "initial_state": "1010100000010000100010010100",
+      "token_id": 245,
+      "delta_positions": [
+        29,
+        35
+      ],
+      "expected_final_state": "100000101010100000010000100010010100",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "100000101010100000010000100010010100"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "100000101010100000010000100010010100"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "100000101010100000010000100010010100"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 89,
+      "initial_value": 238199,
+      "initial_state": "10001010001001010100001000",
+      "token_id": 160,
+      "delta_positions": [
+        24,
+        26,
+        29,
+        34
+      ],
+      "expected_final_state": "10000101001001010001001010100001000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 6,
+          "injections": 4,
+          "activity_proxy": 16,
+          "final_state": "10000101001001010001001010100001000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 6,
+          "injections": 4,
+          "activity_proxy": 16,
+          "final_state": "10000101001001010001001010100001000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 6,
+          "injections": 4,
+          "activity_proxy": 13,
+          "final_state": "10000101001001010001001010100001000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 90,
+      "initial_value": 255684,
+      "initial_state": "10010010001000101001010101",
+      "token_id": 139,
+      "delta_positions": [
+        24,
+        26,
+        29,
+        31,
+        33
+      ],
+      "expected_final_state": "1010101001010010001000101001010101",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 5,
+          "activity_proxy": 18,
+          "final_state": "1010101001010010001000101001010101"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 5,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 5,
+          "activity_proxy": 18,
+          "final_state": "1010101001010010001000101001010101"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 5,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 7,
+          "injections": 5,
+          "activity_proxy": 15,
+          "final_state": "1010101001010010001000101001010101"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 91,
+      "initial_value": 507923,
+      "initial_state": "101010100100001000101001001",
+      "token_id": 38,
+      "delta_positions": [
+        27,
+        31
+      ],
+      "expected_final_state": "10010001010100100001000101001001",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 4,
+          "injections": 2,
+          "activity_proxy": 9,
+          "final_state": "10010001010100100001000101001001"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 2,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 4,
+          "injections": 2,
+          "activity_proxy": 9,
+          "final_state": "10010001010100100001000101001001"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 2,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 4,
+          "injections": 2,
+          "activity_proxy": 9,
+          "final_state": "10010001010100100001000101001001"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 92,
+      "initial_value": 438789,
+      "initial_state": "100101010101001010010100101",
+      "token_id": 255,
+      "delta_positions": [
+        25,
+        30,
+        35
+      ],
+      "expected_final_state": "100001001000101010101001010010100101",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "100001001000101010101001010010100101"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "100001001000101010101001010010100101"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "100001001000101010101001010010100101"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 93,
+      "initial_value": 249853,
+      "initial_state": "10010001000000100100100001",
+      "token_id": 18,
+      "delta_positions": [
+        24,
+        27,
+        29
+      ],
+      "expected_final_state": "1000000010001000000100100100001",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 19,
+          "final_state": "1000000010001000000100100100001"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 19,
+          "final_state": "1000000010001000000100100100001"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 19,
+          "final_state": "1000000010001000000100100100001"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 94,
+      "initial_value": 536861,
+      "initial_state": "1000000100100010001010001010",
+      "token_id": 122,
+      "delta_positions": [
+        31,
+        33
+      ],
+      "expected_final_state": "1010001000000100100010001010001010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "1010001000000100100010001010001010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "1010001000000100100010001010001010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "1010001000000100100010001010001010"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 95,
+      "initial_value": 7484,
+      "initial_state": "1000010001000101010",
+      "token_id": 132,
+      "delta_positions": [
+        25,
+        28,
+        31,
+        33
+      ],
+      "expected_final_state": "1010010010000001000010001000101010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 4,
+          "injections": 4,
+          "activity_proxy": 8,
+          "final_state": "1010010010000001000010001000101010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 4,
+          "injections": 4,
+          "activity_proxy": 8,
+          "final_state": "1010010010000001000010001000101010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 4,
+          "injections": 4,
+          "activity_proxy": 8,
+          "final_state": "1010010010000001000010001000101010"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 96,
+      "initial_value": 883377,
+      "initial_state": "10000010000100010010010000000",
+      "token_id": 163,
+      "delta_positions": [
+        25,
+        27,
+        29,
+        34
+      ],
+      "expected_final_state": "10001001010010000100010010010000000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 6,
+          "injections": 4,
+          "activity_proxy": 16,
+          "final_state": "10001001010010000100010010010000000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 6,
+          "injections": 4,
+          "activity_proxy": 16,
+          "final_state": "10001001010010000100010010010000000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 6,
+          "injections": 4,
+          "activity_proxy": 13,
+          "final_state": "10001001010010000100010010010000000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 97,
+      "initial_value": 657843,
+      "initial_state": "1001000100100000101000001010",
+      "token_id": 95,
+      "delta_positions": [
+        25,
+        27,
+        33
+      ],
+      "expected_final_state": "1000100000000100100000101000001010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 5,
+          "rules": 5,
+          "touched": 8,
+          "injections": 3,
+          "activity_proxy": 26,
+          "final_state": "1000100000000100100000101000001010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 19,
+          "final_state": "1000100000000100100000101000001010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 4,
+          "rules": 4,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 22,
+          "final_state": "1000100000000100100000101000001010"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 98,
+      "initial_value": 960063,
+      "initial_state": "10001000000101010100000010001",
+      "token_id": 213,
+      "delta_positions": [
+        25,
+        29,
+        32,
+        34
+      ],
+      "expected_final_state": "10101000100000000101010100000010001",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 1,
+          "rules": 2,
+          "touched": 8,
+          "injections": 4,
+          "activity_proxy": 17,
+          "final_state": "10101000100000000101010100000010001"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 8,
+          "injections": 4,
+          "activity_proxy": 18,
+          "final_state": "10101000100000000101010100000010001"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 8,
+          "injections": 4,
+          "activity_proxy": 18,
+          "final_state": "10101000100000000101010100000010001"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 99,
+      "initial_value": 38968,
+      "initial_state": "1001010010101001010001",
+      "token_id": 4,
+      "delta_positions": [
+        27
+      ],
+      "expected_final_state": "1000001001010010101001010001",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 1,
+          "injections": 1,
+          "activity_proxy": 2,
+          "final_state": "1000001001010010101001010001"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 1,
+          "injections": 1,
+          "activity_proxy": 2,
+          "final_state": "1000001001010010101001010001"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 1,
+          "injections": 1,
+          "activity_proxy": 2,
+          "final_state": "1000001001010010101001010001"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 100,
+      "initial_value": 342771,
+      "initial_state": "100000101000001001000101000",
+      "token_id": 198,
+      "delta_positions": [
+        32,
+        34
+      ],
+      "expected_final_state": "10100000100000101000001001000101000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "10100000100000101000001001000101000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "10100000100000101000001001000101000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "10100000100000101000001001000101000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 101,
+      "initial_value": 415805,
+      "initial_state": "100100100100100001000000001",
+      "token_id": 43,
+      "delta_positions": [
+        25,
+        28,
+        31
+      ],
+      "expected_final_state": "10100000100100100100001000000001",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 6,
+          "injections": 3,
+          "activity_proxy": 15,
+          "final_state": "10100000100100100100001000000001"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 6,
+          "injections": 3,
+          "activity_proxy": 15,
+          "final_state": "10100000100100100100001000000001"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 6,
+          "injections": 3,
+          "activity_proxy": 15,
+          "final_state": "10100000100100100100001000000001"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 102,
+      "initial_value": 559829,
+      "initial_state": "1000001010101000010100101010",
+      "token_id": 44,
+      "delta_positions": [
+        26,
+        28,
+        31
+      ],
+      "expected_final_state": "10100100001010101000010100101010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 14,
+          "final_state": "10100100001010101000010100101010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 14,
+          "final_state": "10100100001010101000010100101010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "10100100001010101000010100101010"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 103,
+      "initial_value": 118594,
+      "initial_state": "101010010101000000101000",
+      "token_id": 135,
+      "delta_positions": [
+        29,
+        31,
+        33
+      ],
+      "expected_final_state": "1010100000101010010101000000101000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "1010100000101010010101000000101000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "1010100000101010010101000000101000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "1010100000101010010101000000101000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 104,
+      "initial_value": 819746,
+      "initial_state": "1010101000100100100000100100",
+      "token_id": 219,
+      "delta_positions": [
+        30,
+        32,
+        34
+      ],
+      "expected_final_state": "10101001010101000100100100000100100",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "10101001010101000100100100000100100"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "10101001010101000100100100000100100"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "10101001010101000100100100000100100"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 105,
+      "initial_value": 913148,
+      "initial_state": "10000100000101000100100100101",
+      "token_id": 161,
+      "delta_positions": [
+        27,
+        29,
+        34
+      ],
+      "expected_final_state": "10001001000100000101000100100100101",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 14,
+          "final_state": "10001001000100000101000100100100101"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 14,
+          "final_state": "10001001000100000101000100100100101"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "10001001000100000101000100100100101"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 106,
+      "initial_value": 18725,
+      "initial_state": "100000100000001001001",
+      "token_id": 61,
+      "delta_positions": [
+        25,
+        27,
+        32
+      ],
+      "expected_final_state": "100001010000100000100000001001001",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "100001010000100000100000001001001"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "100001010000100000100000001001001"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "100001010000100000100000001001001"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 107,
+      "initial_value": 404401,
+      "initial_state": "100100010000010000000010001",
+      "token_id": 208,
+      "delta_positions": [
+        25,
+        28,
+        32,
+        34
+      ],
+      "expected_final_state": "10100100000100010000010000000010001",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 4,
+          "activity_proxy": 17,
+          "final_state": "10100100000100010000010000000010001"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 4,
+          "activity_proxy": 17,
+          "final_state": "10100100000100010000010000000010001"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 4,
+          "activity_proxy": 17,
+          "final_state": "10100100000100010000010000000010001"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 108,
+      "initial_value": 832931,
+      "initial_state": "10000000000000010100010100001",
+      "token_id": 50,
+      "delta_positions": [
+        24,
+        26,
+        29,
+        31
+      ],
+      "expected_final_state": "100000101000000000010100010100001",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 4,
+          "activity_proxy": 17,
+          "final_state": "100000101000000000010100010100001"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 4,
+          "activity_proxy": 17,
+          "final_state": "100000101000000000010100010100001"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 4,
+          "activity_proxy": 17,
+          "final_state": "100000101000000000010100010100001"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 109,
+      "initial_value": 564528,
+      "initial_state": "1000010000010100101010000101",
+      "token_id": 13,
+      "delta_positions": [
+        24,
+        29
+      ],
+      "expected_final_state": "101001010000010100101010000101",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "101001010000010100101010000101"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "101001010000010100101010000101"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "101001010000010100101010000101"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 110,
+      "initial_value": 55089,
+      "initial_state": "10001001000101010000100",
+      "token_id": 166,
+      "delta_positions": [
+        25,
+        30,
+        34
+      ],
+      "expected_final_state": "10001000010010001001000101010000100",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "10001000010010001001000101010000100"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "10001000010010001001000101010000100"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "10001000010010001001000101010000100"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 111,
+      "initial_value": 366411,
+      "initial_state": "100010000001010000001000101",
+      "token_id": 223,
+      "delta_positions": [
+        24,
+        26,
+        30,
+        32,
+        34
+      ],
+      "expected_final_state": "10101001010100100001010000001000101",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 10,
+          "injections": 5,
+          "activity_proxy": 24,
+          "final_state": "10101001010100100001010000001000101"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 5,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 10,
+          "injections": 5,
+          "activity_proxy": 24,
+          "final_state": "10101001010100100001010000001000101"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 5,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 10,
+          "injections": 5,
+          "activity_proxy": 24,
+          "final_state": "10101001010100100001010000001000101"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 112,
+      "initial_value": 943667,
+      "initial_state": "10000101001000100010010100010",
+      "token_id": 66,
+      "delta_positions": [
+        24,
+        26,
+        28,
+        32
+      ],
+      "expected_final_state": "101000000001001000100010010100010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 5,
+          "rules": 6,
+          "touched": 9,
+          "injections": 4,
+          "activity_proxy": 30,
+          "final_state": "101000000001001000100010010100010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 4,
+          "rules": 4,
+          "touched": 9,
+          "injections": 4,
+          "activity_proxy": 25,
+          "final_state": "101000000001001000100010010100010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 6,
+          "rules": 6,
+          "touched": 9,
+          "injections": 4,
+          "activity_proxy": 31,
+          "final_state": "101000000001001000100010010100010"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 113,
+      "initial_value": 147630,
+      "initial_state": "1000101001000010000101010",
+      "token_id": 46,
+      "delta_positions": [
+        29,
+        31
+      ],
+      "expected_final_state": "10100001000101001000010000101010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "10100001000101001000010000101010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "10100001000101001000010000101010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "10100001000101001000010000101010"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 114,
+      "initial_value": 952393,
+      "initial_state": "10000101010100101010010000010",
+      "token_id": 78,
+      "delta_positions": [
+        26,
+        30,
+        32
+      ],
+      "expected_final_state": "101010100101010100101010010000010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "101010100101010100101010010000010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "101010100101010100101010010000010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 3,
+          "injections": 3,
+          "activity_proxy": 6,
+          "final_state": "101010100101010100101010010000010"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 115,
+      "initial_value": 645025,
+      "initial_state": "1001000001010000000010101010",
+      "token_id": 46,
+      "delta_positions": [
+        29,
+        31
+      ],
+      "expected_final_state": "10101001000001010000000010101010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "10101001000001010000000010101010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "10101001000001010000000010101010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "10101001000001010000000010101010"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 116,
+      "initial_value": 68563,
+      "initial_state": "10100100000100100100010",
+      "token_id": 202,
+      "delta_positions": [
+        24,
+        26,
+        32,
+        34
+      ],
+      "expected_final_state": "10100000101010100100000100100100010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 4,
+          "injections": 4,
+          "activity_proxy": 8,
+          "final_state": "10100000101010100100000100100100010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 4,
+          "injections": 4,
+          "activity_proxy": 8,
+          "final_state": "10100000101010100100000100100100010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 4,
+          "injections": 4,
+          "activity_proxy": 8,
+          "final_state": "10100000101010100100000100100100010"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 117,
+      "initial_value": 602707,
+      "initial_state": "1000100010001010100100010101",
+      "token_id": 254,
+      "delta_positions": [
+        24,
+        30,
+        35
+      ],
+      "expected_final_state": "100001001010000010001010100100010101",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "100001001010000010001010100100010101"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "100001001010000010001010100100010101"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "100001001010000010001010100100010101"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 118,
+      "initial_value": 663909,
+      "initial_state": "1001000101010100100000001010",
+      "token_id": 166,
+      "delta_positions": [
+        25,
+        30,
+        34
+      ],
+      "expected_final_state": "10001010000000101010100100000001010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 16,
+          "final_state": "10001010000000101010100100000001010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 16,
+          "final_state": "10001010000000101010100100000001010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 16,
+          "final_state": "10001010000000101010100100000001010"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 119,
+      "initial_value": 855713,
+      "initial_state": "10000000100101000010010001001",
+      "token_id": 55,
+      "delta_positions": [
+        24,
+        32
+      ],
+      "expected_final_state": "100010001000100101000010010001001",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "100010001000100101000010010001001"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "100010001000100101000010010001001"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 2,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "injections": 2,
+          "activity_proxy": 4,
+          "final_state": "100010001000100101000010010001001"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 120,
+      "initial_value": 244216,
+      "initial_state": "10010000000101000100010100",
+      "token_id": 231,
+      "delta_positions": [
+        24,
+        26,
+        28,
+        30,
+        32,
+        34
+      ],
+      "expected_final_state": "100000000001010000000101000100010100",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 6,
+          "rules": 6,
+          "touched": 12,
+          "injections": 6,
+          "activity_proxy": 36,
+          "final_state": "100000000001010000000101000100010100"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 6,
+          "cycles": 6,
+          "rules": 6,
+          "touched": 12,
+          "injections": 6,
+          "activity_proxy": 36,
+          "final_state": "100000000001010000000101000100010100"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 6,
+          "cycles": 5,
+          "rules": 5,
+          "touched": 12,
+          "injections": 6,
+          "activity_proxy": 33,
+          "final_state": "100000000001010000000101000100010100"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 121,
+      "initial_value": 996508,
+      "initial_state": "10001001010010010100010010100",
+      "token_id": 37,
+      "delta_positions": [
+        24,
+        26,
+        31
+      ],
+      "expected_final_state": "10100000100010010010100010010100",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 3,
+          "rules": 4,
+          "touched": 10,
+          "injections": 3,
+          "activity_proxy": 24,
+          "final_state": "10100000100010010010100010010100"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 4,
+          "rules": 4,
+          "touched": 10,
+          "injections": 3,
+          "activity_proxy": 25,
+          "final_state": "10100000100010010010100010010100"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 3,
+          "rules": 4,
+          "touched": 10,
+          "injections": 3,
+          "activity_proxy": 24,
+          "final_state": "10100000100010010010100010010100"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 122,
+      "initial_value": 704795,
+      "initial_state": "1001010100100010100100100010",
+      "token_id": 105,
+      "delta_positions": [
+        24,
+        26,
+        29,
+        33
+      ],
+      "expected_final_state": "1001000010101010000010100100100010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 4,
+          "rules": 6,
+          "touched": 15,
+          "injections": 4,
+          "activity_proxy": 35,
+          "final_state": "1001000010101010000010100100100010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 7,
+          "rules": 7,
+          "touched": 15,
+          "injections": 4,
+          "activity_proxy": 40,
+          "final_state": "1001000010101010000010100100100010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 6,
+          "rules": 6,
+          "touched": 15,
+          "injections": 4,
+          "activity_proxy": 37,
+          "final_state": "1001000010101010000010100100100010"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 123,
+      "initial_value": 682295,
+      "initial_state": "1001010000000000100100100101",
+      "token_id": 182,
+      "delta_positions": [
+        27,
+        31,
+        34
+      ],
+      "expected_final_state": "10010010100010000000000100100100101",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 16,
+          "final_state": "10010010100010000000000100100100101"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 16,
+          "final_state": "10010010100010000000000100100100101"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 16,
+          "final_state": "10010010100010000000000100100100101"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 124,
+      "initial_value": 197859,
+      "initial_state": "10000000000101000101000001",
+      "token_id": 58,
+      "delta_positions": [
+        24,
+        26,
+        32
+      ],
+      "expected_final_state": "100001001000000000101000101000001",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 14,
+          "final_state": "100001001000000000101000101000001"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 14,
+          "final_state": "100001001000000000101000101000001"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 5,
+          "injections": 3,
+          "activity_proxy": 11,
+          "final_state": "100001001000000000101000101000001"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 125,
+      "initial_value": 125896,
+      "initial_state": "1000000100000101000000000",
+      "token_id": 50,
+      "delta_positions": [
+        24,
+        26,
+        29,
+        31
+      ],
+      "expected_final_state": "10101000010000100000101000000000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 4,
+          "activity_proxy": 17,
+          "final_state": "10101000010000100000101000000000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 4,
+          "activity_proxy": 17,
+          "final_state": "10101000010000100000101000000000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 7,
+          "injections": 4,
+          "activity_proxy": 17,
+          "final_state": "10101000010000100000101000000000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 126,
+      "initial_value": 693533,
+      "initial_state": "1001010010000001010101000000",
+      "token_id": 40,
+      "delta_positions": [
+        25,
+        27,
+        31
+      ],
+      "expected_final_state": "10100000010010000001010101000000",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 6,
+          "rules": 6,
+          "touched": 9,
+          "injections": 3,
+          "activity_proxy": 30,
+          "final_state": "10100000010010000001010101000000"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 3,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 19,
+          "final_state": "10100000010010000001010101000000"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 3,
+          "cycles": 4,
+          "rules": 4,
+          "touched": 7,
+          "injections": 3,
+          "activity_proxy": 22,
+          "final_state": "10100000010010000001010101000000"
+        }
+      ],
+      "invariant": true
+    },
+    {
+      "id": 127,
+      "initial_value": 321062,
+      "initial_state": "100000000010010000100000010",
+      "token_id": 174,
+      "delta_positions": [
+        25,
+        28,
+        30,
+        34
+      ],
+      "expected_final_state": "10010000000000000010010000100000010",
+      "schedules": [
+        {
+          "schedule": "simultaneous",
+          "phases": 1,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 8,
+          "injections": 4,
+          "activity_proxy": 21,
+          "final_state": "10010000000000000010010000100000010"
+        },
+        {
+          "schedule": "low_to_high",
+          "phases": 4,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 8,
+          "injections": 4,
+          "activity_proxy": 21,
+          "final_state": "10010000000000000010010000100000010"
+        },
+        {
+          "schedule": "high_to_low",
+          "phases": 4,
+          "cycles": 3,
+          "rules": 3,
+          "touched": 8,
+          "injections": 4,
+          "activity_proxy": 21,
+          "final_state": "10010000000000000010010000100000010"
+        }
+      ],
+      "invariant": true
+    }
+  ]
+}

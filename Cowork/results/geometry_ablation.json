@@ -1,0 +1,55 @@
+{
+ "steps": 19991,
+ "served": 19878,
+ "ties_with_choice": 4766,
+ "tie_fraction": 0.2398,
+ "top1": {
+  "base": {
+   "hits": 3203,
+   "pct": 16.113,
+   "delta_vs_base": 0.0
+  },
+  "D:asc": {
+   "hits": 2933,
+   "pct": 14.755,
+   "delta_vs_base": -1.358
+  },
+  "D:desc": {
+   "hits": 3202,
+   "pct": 16.108,
+   "delta_vs_base": -0.005
+  },
+  "cascade_firings:asc": {
+   "hits": 3115,
+   "pct": 15.671,
+   "delta_vs_base": -0.443
+  },
+  "cascade_firings:desc": {
+   "hits": 2985,
+   "pct": 15.017,
+   "delta_vs_base": -1.097
+  },
+  "reg_changed:asc": {
+   "hits": 3145,
+   "pct": 15.822,
+   "delta_vs_base": -0.292
+  },
+  "reg_changed:desc": {
+   "hits": 2985,
+   "pct": 15.017,
+   "delta_vs_base": -1.097
+  },
+  "cascade_depth:asc": {
+   "hits": 3189,
+   "pct": 16.043,
+   "delta_vs_base": -0.07
+  },
+  "cascade_depth:desc": {
+   "hits": 3164,
+   "pct": 15.917,
+   "delta_vs_base": -0.196
+  }
+ },
+ "seconds": 6.9,
+ "verdict": "best geometry variant D:desc changes top-1 by -0.005 points on 19,878 served steps with 4,766 decidable ties; geometry is classified a PHYSICAL EXECUTION/COST coordinate"
+}

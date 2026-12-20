@@ -1,0 +1,97 @@
+{
+  "dataset": "HuggingFaceFW/fineweb",
+  "config": "sample-100BT",
+  "kind": "viewer-derived-summary",
+  "rows": [
+    {
+      "id": "derived:1431301561090456020",
+      "title": "OpenTripPlanner app",
+      "text": "A developer described building a journey planner application using OpenTripPlanner after following its introductory tutorials and working with a prebuilt graph object.",
+      "url": "http://gis.stackexchange.com/questions/tagged/tomcat?sort=faq&pagesize=30",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:3405850279003023220",
+      "title": "Indian Railways portal",
+      "text": "The Indian Railways portal was developed to provide single-window access to information and services from multiple railway entities and departments.",
+      "url": "http://indianrailways.gov.in/railwayboard/view_section.jsp?lang=0&id=0,5,1112,1184",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:3754723256509536958",
+      "title": "DV-IP Decoder",
+      "text": "The DV-IP Decoder is a viewing and control client in the Dedicated Micros Video Management System for multiple video images from NetVu Connected products.",
+      "url": "http://www.dedicatedmicrosus.com/?id=186",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:6856804431600070652",
+      "title": "ECMA PTNA-2",
+      "text": "ECMA Standard 155, Private Integrated Services Networks - Addressing PTNA-2, second edition June 1997, defines handling of network addresses for private integrated services networks.",
+      "url": "http://www.ecma-international.org/publications/standards/Ecma-155.htm",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:899958165571888634",
+      "title": "Linux site",
+      "text": "An official Linux information site was described as a not-for-profit group intended to organize communication between Linux developers and users and centralize Linux information.",
+      "url": "http://www.ugu.com/sui/ugu/showclassic?I=linux&F=1110101101&G=Y",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:8578318216722577625",
+      "title": "SportTechie internet",
+      "text": "A sports technology roundup reported that NFL commissioner Roger Goodell wanted high-speed internet available in every NFL stadium.",
+      "url": "http://www.sporttechie.com/2012/05/25/sports-technology-week-in-review-123/",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:4108639193539282955",
+      "title": "Symantec monitor packs",
+      "text": "A Symantec technical article described a known issue in which default Monitor Packs were not shown on the ImportMonitorPack page after a custom pack had been imported before installation.",
+      "url": "http://www.symantec.com/business/support/index?page=content&id=TECH154597&key=56043",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:2269130822985675022",
+      "title": "Philadelphia transit battery",
+      "text": "A battery bank beside Philadelphia commuter rail tracks captures excess electrical current when trains brake and stores that energy for reuse when trains accelerate.",
+      "url": "http://green.blogs.nytimes.com/tag/voltage/",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:1016597800382048009",
+      "title": "Rapid Recall Exchange",
+      "text": "The Rapid Recall Exchange had signed up more than 600 manufacturer and retailer subscribers but was still described as lacking critical mass among suppliers.",
+      "url": "http://supermarketnews.com/food-safety/more-suppliers-sought-rapid-recall-exchange",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:3574024390360463858",
+      "title": "Ohio infrastructure",
+      "text": "American Society of Civil Engineers and TRIP data described worsening surface transportation infrastructure conditions in Ohio and argued that investment was needed to support jobs and personal income.",
+      "url": "http://www.asce.org/Press-Releases/2012/New-Data-Finds-Closing-the-Surface-Transportation-Infrastructure-Investment-Gap-Will-Keep-Ohio-s-Economoy-Growing,-Save-Jobs-and-Protect-Personal-Income/",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    }
+  ]
+}

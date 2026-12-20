@@ -1,0 +1,26 @@
+{
+  "description": "20 concise provenance-preserving summaries derived from publicly visible HuggingFaceFW/fineweb_100BT viewer rows. Text is intentionally short and is not a parquet redistribution.",
+  "source": "https://huggingface.co/datasets/HuggingFaceFW/fineweb_100BT",
+  "rows": [
+    {"id":"fw100bt:bikefest","title":"Bicycle film festivals","text":"Bicycle Film Festival and Filmed By Bike prepared for 2011 events.","viewer_uuid":"35e5f7b3-b786-4465-9db4-ca7bb71d6f3a"},
+    {"id":"fw100bt:soundscape","title":"Soundscape class project","text":"A student soundscape project centered on recorded dialogue rather than minimal speech.","viewer_uuid":"a151667f-e477-4f12-bd28-0b0195d610e5"},
+    {"id":"fw100bt:scarjo","title":"Johansson and Gordon-Levitt","text":"Scarlett Johansson was reported kissing Joseph Gordon-Levitt in New York City.","viewer_uuid":"21fe8597-b386-4f11-bc9d-920721e8b4f8"},
+    {"id":"fw100bt:ryan","title":"Paul Ryan convention speech","text":"Paul Ryan addressed the Republican National Convention after a shaky start.","viewer_uuid":"ae353496-2fa8-48b1-8f39-1cc1704267a7"},
+    {"id":"fw100bt:steer","title":"Missouri champion steer","text":"Bailey Dent exhibited a 1,325-pound steer sold for $20,000 to Edward Jones & Associates and donated to the University of Missouri-Columbia.","viewer_uuid":"0f9c3af0-10fa-4bb0-8b4e-a8f12567b24a"},
+    {"id":"fw100bt:fabric","title":"Tangerine fabric dress","text":"Tangerine fabric was redirected from a jacket project into a dress.","viewer_uuid":"a53c32c7-73ca-4628-8c17-ff60ec4aa917"},
+    {"id":"fw100bt:rails","title":"Rails developer experience","text":"A Rails developer described repeatedly helping established Ruby projects mature sustainably.","viewer_uuid":"b4f1849a-24b5-491a-bad7-9f3c3dd4a4ae"},
+    {"id":"fw100bt:rodneyking","title":"Rodney King verdict context","text":"Four Los Angeles police officers were acquitted in 1992 over Rodney King's videotaped beating.","viewer_uuid":"39cdcea8-56e2-401e-b043-1e4e16645913"},
+    {"id":"fw100bt:wisconsin","title":"Wisconsin Wofford football","text":"Wisconsin football overcame early mistakes against Wofford behind a dominant second quarter.","viewer_uuid":"06ca6a4b-1208-4ae8-97ca-dc83dde6108e"},
+    {"id":"fw100bt:binarytree","title":"Binary Tree software","text":"Binary Tree emphasized email-migration and application-migration software for global growth.","viewer_uuid":"72872077-bfcc-42fa-b3be-1c8e278dc2f5"},
+    {"id":"fw100bt:schools","title":"Private and public school locations","text":"Private schools were 42 percent central-city and public schools 24 percent central-city.","viewer_uuid":"700680b4-7ce1-472b-af82-33bd71cae337"},
+    {"id":"fw100bt:orchard","title":"Orchard Street store","text":"A store at 70 Orchard Street in New York sold designer and vintage goods.","viewer_uuid":"55230cff-a008-4a9d-86ec-cafb6cb9786a"},
+    {"id":"fw100bt:saks","title":"Saks Canada shipping offer","text":"Saks offered C$10 Canada shipping on orders of C$100 or more using CANADA13.","viewer_uuid":"0feda5e1-3611-453f-a993-0c015651797b"},
+    {"id":"fw100bt:nairobi","title":"Nairobi arrival","text":"A traveler arrived in Nairobi through Jomo Kenyatta International Airport.","viewer_uuid":"cc82b0e3-ef66-4e60-a73c-07e110168d19"},
+    {"id":"fw100bt:knox","title":"Knox College Lincoln history","text":"Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.","viewer_uuid":"d58953a0-aa1e-4414-b811-700e6f180f90"},
+    {"id":"fw100bt:intel","title":"Intel wireless electricity","text":"Justin Rattner demonstrated Intel's Wireless Energy Resonant Link at its 2008 developer forum; the concept aimed to eliminate chargers, outlets, and batteries by 2050.","viewer_uuid":"43d4b460-a138-4381-addd-d0464250f94f"},
+    {"id":"fw100bt:redcross","title":"Philadelphia Red Cross","text":"The Benjamin Franklin Bridge glowed red for Red Cross Month 2012 in southeastern Pennsylvania.","viewer_uuid":"c4ac8957-506f-4ec3-9d3a-a3ca0f3ae956"},
+    {"id":"fw100bt:saatva","title":"Saatva mattress model","text":"Saatva described an efficient online model for selling luxury mattresses without store pressure.","viewer_uuid":"7e0ceb66-d553-4f0e-8a69-aa6f4214ab8a"},
+    {"id":"fw100bt:stamps","title":"Online stamp fraud concern","text":"A philatelist warned about fake and fraudulent collectibles sold through eBay auctions.","viewer_uuid":"5f4b03cf-18f5-466e-8a85-54472f40342d"},
+    {"id":"fw100bt:china","title":"Hunter Levan in China","text":"Hunter Levan came to China in 2009 after being interested since childhood.","viewer_uuid":"0c4d491e-9c8a-4a4d-acff-a3a109429160"}
+  ]
+}

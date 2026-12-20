@@ -1,0 +1,19 @@
+{
+  "context_tokens": 10791,
+  "recall_distance": 10791,
+  "generated_text": "and of having nothing ",
+  "exact": true,
+  "physical_replay_exact": true,
+  "hierarchy": {
+    "tokens": 10791,
+    "templates": 2,
+    "document_instances": 2,
+    "paragraph_nodes": 468,
+    "sentence_nodes": 543,
+    "total_nodes": 1013,
+    "paragraph_anchors": 41,
+    "sentence_anchors": 13,
+    "anchor_len": 31
+  },
+  "out": "/mnt/data/caslo-recursive-work/caslo-unified-suite/results/proof_natural_demo.json"
+}

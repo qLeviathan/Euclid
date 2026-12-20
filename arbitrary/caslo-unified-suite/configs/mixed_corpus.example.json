@@ -1,0 +1,17 @@
+{
+  "corpus": {
+    "sources": [
+      {"kind":"manifest","path":"data/fineweb_runtime84_manifest.json"},
+      {"kind":"directory","path":"docs","glob":"*.md","shard_id":"caslo-docs"},
+      {"kind":"jsonl","path":"/absolute/path/to/domain_corpus.jsonl","text_field":"text","id_field":"id","shard_id":"domain-jsonl"},
+      {"kind":"huggingface","dataset":"ORG/DATASET","config":"CONFIG","split":"train","text_field":"text","streaming":true,"max_records":100000,"shard_id":"hf-extra"}
+    ],
+    "max_records": null,
+    "max_source_tokens": null
+  },
+  "tokenizer": {"method":"lexical"},
+  "context": {"max_context_tokens":1048576,"live_order":8},
+  "reasoning": {"max_proof_depth":128,"max_math_steps":8192,"math_transition_mode":"zeck_chunk"},
+  "generation": {"policy":"tri_domain_v2_structure_escape","max_new_tokens":512,"top_k":32,"fabric_width":64,"temporal_base":8},
+  "storage": {"bundle_dir":"models/mixed_large","mmap":true,"prewarm":"metadata"}
+}

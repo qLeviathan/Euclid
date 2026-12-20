@@ -1,0 +1,702 @@
+{
+ "data_source": {
+  "corpus": "/tmp/mw/corpus/slice800m.bits (nested sha256-anchored prefix of caslo_bits/store10bt/corpus.bits, gpt2 u16)",
+  "training_offsets": [
+   0,
+   2000000
+  ],
+  "prompt_offsets": "5,000,000 + 256*p, length 64, p = 0..499",
+  "trace": "results/free_run/trace.ndjson.gz"
+ },
+ "aggregate": {
+  "runs": 500,
+  "novelty_training": {
+   "mean": 0.9859,
+   "median": 1.0
+  },
+  "novelty_prompt": {
+   "mean": 0.3463,
+   "median": 0.2344
+  },
+  "novelty_prompt_post_onset": {
+   "mean": 0.327,
+   "median": 0.2147
+  },
+  "novelty_state": {
+   "mean": 0.03,
+   "median": 0.0273
+  },
+  "novelty_state_post_onset": {
+   "mean": 0.0,
+   "median": 0.0
+  },
+  "novelty_relation": "absent-by-design in M-2 (no typed relation/proof layer)",
+  "orbit_period": {
+   "mean": 33.95,
+   "median": 34.0
+  }
+ },
+ "per_run": [
+  {
+   "p": 0,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.25,
+   "novelty_prompt_post_onset": 0.2381,
+   "novelty_state": 0.0156,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 4,
+   "orbit_period": 16
+  },
+  {
+   "p": 1,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.1562,
+   "novelty_prompt_post_onset": 0.129,
+   "novelty_state": 0.0312,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 8,
+   "orbit_period": 55
+  },
+  {
+   "p": 2,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.6406,
+   "novelty_prompt_post_onset": 0.6305,
+   "novelty_state": 0.0273,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 7,
+   "orbit_period": 11
+  },
+  {
+   "p": 3,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.5312,
+   "novelty_prompt_post_onset": 0.5142,
+   "novelty_state": 0.0352,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 9,
+   "orbit_period": 17
+  },
+  {
+   "p": 4,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.1562,
+   "novelty_prompt_post_onset": 0.129,
+   "novelty_state": 0.0312,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 8,
+   "orbit_period": 61
+  },
+  {
+   "p": 5,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.1797,
+   "novelty_prompt_post_onset": 0.16,
+   "novelty_state": 0.0234,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 6,
+   "orbit_period": 36
+  },
+  {
+   "p": 6,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.1172,
+   "novelty_prompt_post_onset": 0.096,
+   "novelty_state": 0.0234,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 6,
+   "orbit_period": 54
+  },
+  {
+   "p": 7,
+   "novelty_training": 0.9116,
+   "novelty_prompt": 0.9102,
+   "novelty_prompt_post_onset": 0.9065,
+   "novelty_state": 0.0391,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 10,
+   "orbit_period": 11
+  },
+  {
+   "p": 8,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.2969,
+   "novelty_prompt_post_onset": 0.2742,
+   "novelty_state": 0.0312,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 8,
+   "orbit_period": 28
+  },
+  {
+   "p": 9,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.1367,
+   "novelty_prompt_post_onset": 0.1124,
+   "novelty_state": 0.0273,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 7,
+   "orbit_period": 53
+  },
+  {
+   "p": 10,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.1641,
+   "novelty_prompt_post_onset": 0.144,
+   "novelty_state": 0.0234,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 6,
+   "orbit_period": 40
+  },
+  {
+   "p": 11,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.1641,
+   "novelty_prompt_post_onset": 0.144,
+   "novelty_state": 0.0234,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 6,
+   "orbit_period": 41
+  },
+  {
+   "p": 12,
+   "novelty_training": 1.0,
+   "novelty_prompt": 1.0,
+   "novelty_prompt_post_onset": 1.0,
+   "novelty_state": 0.0586,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 15,
+   "orbit_period": 5
+  },
+  {
+   "p": 13,
+   "novelty_training": 1.0,
+   "novelty_prompt": 1.0,
+   "novelty_prompt_post_onset": 1.0,
+   "novelty_state": 0.0273,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 7,
+   "orbit_period": 3
+  },
+  {
+   "p": 14,
+   "novelty_training": 0.8233,
+   "novelty_prompt": 0.4062,
+   "novelty_prompt_post_onset": 0.3532,
+   "novelty_state": 0.082,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 21,
+   "orbit_period": 59
+  },
+  {
+   "p": 15,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.1406,
+   "novelty_prompt_post_onset": 0.12,
+   "novelty_state": 0.0234,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 6,
+   "orbit_period": 50
+  },
+  {
+   "p": 16,
+   "novelty_training": 0.9558,
+   "novelty_prompt": 0.2344,
+   "novelty_prompt_post_onset": 0.1867,
+   "novelty_state": 0.0586,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 15,
+   "orbit_period": 69
+  },
+  {
+   "p": 17,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.1367,
+   "novelty_prompt_post_onset": 0.1124,
+   "novelty_state": 0.0273,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 7,
+   "orbit_period": 56
+  },
+  {
+   "p": 18,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.2969,
+   "novelty_prompt_post_onset": 0.2653,
+   "novelty_state": 0.043,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 11,
+   "orbit_period": 41
+  },
+  {
+   "p": 19,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.1367,
+   "novelty_prompt_post_onset": 0.1124,
+   "novelty_state": 0.0273,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 7,
+   "orbit_period": 55
+  },
+  {
+   "p": 20,
+   "novelty_training": 0.8273,
+   "novelty_prompt": 0.5273,
+   "novelty_prompt_post_onset": 0.4979,
+   "novelty_state": 0.0586,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 15,
+   "orbit_period": 29
+  },
+  {
+   "p": 21,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.1367,
+   "novelty_prompt_post_onset": 0.1195,
+   "novelty_state": 0.0195,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 5,
+   "orbit_period": 38
+  },
+  {
+   "p": 22,
+   "novelty_training": 0.9478,
+   "novelty_prompt": 0.6445,
+   "novelty_prompt_post_onset": 0.627,
+   "novelty_state": 0.0469,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 12,
+   "orbit_period": 19
+  },
+  {
+   "p": 23,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.1094,
+   "novelty_prompt_post_onset": 0.0843,
+   "novelty_state": 0.0273,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 7,
+   "orbit_period": 64
+  },
+  {
+   "p": 24,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.1641,
+   "novelty_prompt_post_onset": 0.1406,
+   "novelty_state": 0.0273,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 7,
+   "orbit_period": 45
+  },
+  {
+   "p": 25,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.1406,
+   "novelty_prompt_post_onset": 0.12,
+   "novelty_state": 0.0234,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 6,
+   "orbit_period": 50
+  },
+  {
+   "p": 26,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.1094,
+   "novelty_prompt_post_onset": 0.0952,
+   "novelty_state": 0.0156,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 4,
+   "orbit_period": 40
+  },
+  {
+   "p": 27,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.2266,
+   "novelty_prompt_post_onset": 0.208,
+   "novelty_state": 0.0234,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 6,
+   "orbit_period": 28
+  },
+  {
+   "p": 28,
+   "novelty_training": 1.0,
+   "novelty_prompt": 1.0,
+   "novelty_prompt_post_onset": 1.0,
+   "novelty_state": 0.0273,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 7,
+   "orbit_period": 3
+  },
+  {
+   "p": 29,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.3281,
+   "novelty_prompt_post_onset": 0.312,
+   "novelty_state": 0.0234,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 6,
+   "orbit_period": 19
+  },
+  {
+   "p": 30,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.2344,
+   "novelty_prompt_post_onset": 0.216,
+   "novelty_state": 0.0234,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 6,
+   "orbit_period": 26
+  },
+  {
+   "p": 31,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.1406,
+   "novelty_prompt_post_onset": 0.12,
+   "novelty_state": 0.0234,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 6,
+   "orbit_period": 43
+  },
+  {
+   "p": 32,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.1641,
+   "novelty_prompt_post_onset": 0.144,
+   "novelty_state": 0.0234,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 6,
+   "orbit_period": 37
+  },
+  {
+   "p": 33,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.25,
+   "novelty_prompt_post_onset": 0.2258,
+   "novelty_state": 0.0312,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 8,
+   "orbit_period": 32
+  },
+  {
+   "p": 34,
+   "novelty_training": 0.9357,
+   "novelty_prompt": 0.2578,
+   "novelty_prompt_post_onset": 0.2181,
+   "novelty_state": 0.0508,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 13,
+   "orbit_period": 51
+  },
+  {
+   "p": 35,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.2617,
+   "novelty_prompt_post_onset": 0.241,
+   "novelty_state": 0.0273,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 7,
+   "orbit_period": 28
+  },
+  {
+   "p": 36,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.4688,
+   "novelty_prompt_post_onset": 0.4538,
+   "novelty_state": 0.0273,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 7,
+   "orbit_period": 15
+  },
+  {
+   "p": 37,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.4609,
+   "novelty_prompt_post_onset": 0.4502,
+   "novelty_state": 0.0195,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 5,
+   "orbit_period": 11
+  },
+  {
+   "p": 38,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.1172,
+   "novelty_prompt_post_onset": 0.096,
+   "novelty_state": 0.0234,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 6,
+   "orbit_period": 61
+  },
+  {
+   "p": 39,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.1172,
+   "novelty_prompt_post_onset": 0.096,
+   "novelty_state": 0.0234,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 6,
+   "orbit_period": 53
+  },
+  {
+   "p": 40,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.4375,
+   "novelty_prompt_post_onset": 0.4217,
+   "novelty_state": 0.0273,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 7,
+   "orbit_period": 16
+  },
+  {
+   "p": 41,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.125,
+   "novelty_prompt_post_onset": 0.0968,
+   "novelty_state": 0.0312,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 8,
+   "orbit_period": 64
+  },
+  {
+   "p": 42,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.5625,
+   "novelty_prompt_post_onset": 0.5447,
+   "novelty_state": 0.0391,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 10,
+   "orbit_period": 18
+  },
+  {
+   "p": 43,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.1406,
+   "novelty_prompt_post_onset": 0.12,
+   "novelty_state": 0.0234,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 6,
+   "orbit_period": 47
+  },
+  {
+   "p": 44,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.2188,
+   "novelty_prompt_post_onset": 0.1968,
+   "novelty_state": 0.0273,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 7,
+   "orbit_period": 33
+  },
+  {
+   "p": 45,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.3281,
+   "novelty_prompt_post_onset": 0.3092,
+   "novelty_state": 0.0273,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 7,
+   "orbit_period": 22
+  },
+  {
+   "p": 46,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.1172,
+   "novelty_prompt_post_onset": 0.096,
+   "novelty_state": 0.0234,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 6,
+   "orbit_period": 57
+  },
+  {
+   "p": 47,
+   "novelty_training": 0.9839,
+   "novelty_prompt": 0.1953,
+   "novelty_prompt_post_onset": 0.1626,
+   "novelty_state": 0.0391,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 10,
+   "orbit_period": 57
+  },
+  {
+   "p": 48,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.2344,
+   "novelty_prompt_post_onset": 0.2191,
+   "novelty_state": 0.0195,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 5,
+   "orbit_period": 22
+  },
+  {
+   "p": 49,
+   "novelty_training": 0.8594,
+   "novelty_prompt": 1.0,
+   "novelty_prompt_post_onset": 1.0,
+   "novelty_state": 0.0469,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 12,
+   "orbit_period": 7
+  },
+  {
+   "p": 50,
+   "novelty_training": 0.7671,
+   "novelty_prompt": 1.0,
+   "novelty_prompt_post_onset": 1.0,
+   "novelty_state": 0.0547,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 14,
+   "orbit_period": 13
+  },
+  {
+   "p": 51,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.1367,
+   "novelty_prompt_post_onset": 0.1124,
+   "novelty_state": 0.0273,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 7,
+   "orbit_period": 61
+  },
+  {
+   "p": 52,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.4727,
+   "novelty_prompt_post_onset": 0.4556,
+   "novelty_state": 0.0312,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 8,
+   "orbit_period": 17
+  },
+  {
+   "p": 53,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.0977,
+   "novelty_prompt_post_onset": 0.0797,
+   "novelty_state": 0.0195,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 5,
+   "orbit_period": 61
+  },
+  {
+   "p": 54,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.2109,
+   "novelty_prompt_post_onset": 0.1822,
+   "novelty_state": 0.0352,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 9,
+   "orbit_period": 44
+  },
+  {
+   "p": 55,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.8906,
+   "novelty_prompt_post_onset": 0.8871,
+   "novelty_state": 0.0312,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 8,
+   "orbit_period": 9
+  },
+  {
+   "p": 56,
+   "novelty_training": 0.9639,
+   "novelty_prompt": 0.4297,
+   "novelty_prompt_post_onset": 0.4041,
+   "novelty_state": 0.043,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 11,
+   "orbit_period": 26
+  },
+  {
+   "p": 57,
+   "novelty_training": 1.0,
+   "novelty_prompt": 0.3125,
+   "novelty_prompt_post_onset": 0.2988,
+   "novelty_state": 0.0195,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 5,
+   "orbit_period": 16
+  },
+  {
+   "p": 58,
+   "novelty_training": 0.9839,
+   "novelty_prompt": 0.2344,
+   "novelty_prompt_post_onset": 0.1967,
+   "novelty_state": 0.0469,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 12,
+   "orbit_period": 57
+  },
+  {
+   "p": 59,
+   "novelty_training": 1.0,
+   "novelty_prompt": 1.0,
+   "novelty_prompt_post_onset": 1.0,
+   "novelty_state": 0.0391,
+   "novelty_state_post_onset": 0.0,
+   "novelty_relation": null,
+   "onset": 10,
+   "orbit_period": 7
+  }
+ ],
+ "reading": "Training novelty 98.6% against prompt novelty 34.6%: the gap of 64.0 points is prompt-sourced recombination, not linguistic exploration. Post-onset state novelty 0.0% restates the attractor as a rate. The recorded M-2 conclusion is therefore the narrow one: finite prompt-local deterministic resolver => eventual attractor \u2014 a property of the arbitration layer, not of the canonical Fibonacci dynamics."
+}

@@ -1,0 +1,28 @@
+digraph G {
+  graph [rankdir=TB, bgcolor="white", pad="0.25", nodesep="0.35", ranksep="0.48", splines=ortho];
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=10, color="#334155", fillcolor="#f8fafc", margin="0.12,0.08"];
+  edge [color="#64748b", arrowsize=0.7, penwidth=1.2];
+
+  corpus [label="FineWeb runtime evidence surface\n14 → 64 records | 4 → 9 logical shards\nviewer-derived summaries + cached/preview records", fillcolor="#eef2ff"];
+  index [label="CASLO hierarchy + StructuralSemanticIndex\n209 hierarchy nodes | 145 semantic records"];
+  q [label="COMPOUND QUESTION\nWhich number is larger ... and by how many?", fillcolor="#fefce8"];
+  split [label="RecursiveStateAnswerer.ask()\nsplit compound question into independent evidence leaves", fillcolor="#fef3c7"];
+  a [label="LEAF A — nations at the Nuclear Security Summit\nretrieved 47 | Zeck bits 10100000\nshard: fineweb-viewer-preview-news", fillcolor="#ecfeff"];
+  b [label="LEAF B — experiments in the Magic School Bus polymer science kit\nretrieved 20 | Zeck bits 101010\nshard: fineweb-runtime-science_health", fillcolor="#ecfeff"];
+  fold [label="fold_ordered(A,B)\nsemantic structural id 9496\nphysical fold bits 100010101\n4 rules | 3 cycles", fillcolor="#f0fdf4"];
+  recurse [label="RECURSIVE STATE-SPACE DYNAMICS\nC₀=101010 (20)   D₀=0\nCₖ₊₁=Can(Cₖ+F₂)\nDₖ₊₁=Can(Dₖ+F₂)\nstop when C=10100000 (47)", fillcolor="#fff7ed"];
+  steps [label="27 recursive calls\ncomparison: 28 rules / 28 cycles / 73 touched-sum\ndifference accumulator: 24 rules / 24 cycles / 65 touched-sum", fillcolor="#fffbeb"];
+  diff [label="CONSTRUCTED RELATION\nD₂₇ = 1001001 = 27\nnot copied from either evidence record", fillcolor="#dcfce7"];
+  batch [label="CONFLUENCE CONTROL\nCan(20 + 27·F₂) → 10100000 = 47\n41 rules | 35 cycles | 8 unique touched\nsemantic landing equal = true", fillcolor="#f1f5f9"];
+  render [label="Novel answer renderer\nNations at the nuclear security summit is larger: 47 versus 20, a difference of 27.", fillcolor="#e0f2fe"];
+  answerrec [label="Recursive token commit\nAₜ₊₁ = Can(Aₜ + Δ(tokenₜ, scheduleₜ))\n32 lexical tokens | 86 rules | 79 cycles\n216 touched-sum", fillcolor="#ede9fe"];
+  final [label="FINAL ANSWER STATE\n10100101001000100010000000000000000000000000000000", fillcolor="#fae8ff"];
+  trace [label="Trace / replay / audit\nper-leaf evidence + every bit transition + schedule", fillcolor="#f8fafc"];
+  fpga [label="FPGA handoff\nsame N + Δ + schedule → RTL canonicalizer → trace FIFO/UART\nrequire physical N′ = reference N′", fillcolor="#f1f5f9"];
+
+  corpus -> index -> q -> split;
+  split -> a; split -> b;
+  a -> fold; b -> fold;
+  fold -> recurse -> steps -> diff -> render -> answerrec -> final -> trace -> fpga;
+  recurse -> batch [style=dashed]; batch -> diff [style=dashed];
+}

@@ -169,3 +169,39 @@ The next proposition is no longer merely “can ordinary text use the hierarchy?
 **COUNTEREXAMPLE / LIMIT.** The semantic search surface in this run contains 2,424 unique structures derived mostly from repeated local project prose plus four FineWeb examples. This is not representative of a full FineWeb shard and the scoring law is lexical/structural rather than a learned embedding or general semantic representation.
 
 **CONSEQUENCE.** Exact-prefix lookup is no longer necessary for the demonstrated long-range continuation. The next unresolved proposition is whether a corpus-scale learned structural relation law preserves useful retrieval and held-out language quality on a representative FineWeb shard while keeping active query work sublinear in context.
+
+---
+
+## Recursive multi-evidence answer construction
+
+### DEFINITION
+
+A recursive evidence relation is an ordered composition of independently retrieved evidence leaves whose derived relation is represented by canonical state transitions rather than only by host-language arithmetic.
+
+### NECESSITY
+
+Extractive QA can answer facts already present in one passage, but it does not demonstrate construction of a new answer from multiple memories. A compositional model must expose what state transition created the new relation.
+
+### CONSTRUCTION
+
+For the first theorem, retrieve two exact numeric quantities from independent evidence records. Preserve their order with `fold_ordered`. Let the smaller value initialize comparison state `C_0`; initialize difference state `D_0=0`. Recursively inject one `F2` unit into both canonical states until `C` reaches the larger value:
+
+`C_(k+1)=Can(C_k+F2)` and `D_(k+1)=Can(D_k+F2)`.
+
+Render the answer from the two evidence leaves and final `D` state. Recursively commit every answer token through the standard schedule-aware candidate interaction.
+
+### PROPOSITION
+
+For admitted nonnegative integer evidence leaves `a<=b`, the recursion terminates after `b-a` calls, `C` lands at `Zeck(b)`, and `D` lands at `Zeck(b-a)`.
+
+### DEMONSTRATION
+
+On the expanded 64-record runtime FineWeb evidence surface, the main comparison retrieved 47 nations and 20 experiments from different shards. Starting at `C0=Zeck(20)=101010`, `D0=0`, exactly 27 recursive transitions produced `C27=Zeck(47)=10100000` and `D27=Zeck(27)=1001001`. A batched `27*F2` confluence control landed at the same canonical 47 state. Four curated cross-shard compositions passed. Recursive answer-token commitment matched an iterative loop at every intermediate canonical state. See `results/RECURSIVE_QA_FINEWEB64_REPORT.md`.
+
+### COUNTEREXAMPLE / BOUNDARY
+
+The grammar currently handles only a numeric comparison relation. Unit stepping is transparent but is not an efficient subtraction algorithm. The runtime expansion uses viewer-derived summaries, not raw FineWeb parquet shards. No physical FPGA capture exists for the recursive composition path.
+
+### CONSEQUENCE
+
+CASLO has crossed from evidence extraction to a tested form of novel multi-evidence answer construction in which the derived relation itself has an inspectable bit-state trajectory. The next missing definition is a typed heterogeneous relation algebra for entities, times, locations, quantities, and causal links with contradiction-preserving composition.

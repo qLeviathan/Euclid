@@ -1,0 +1,8 @@
+{
+  "source": "HuggingFaceFW/fineweb public Dataset Viewer preview; short derived summaries retained for runtime QA testing",
+  "rows": [
+    {"id":"fineweb-preview-kilimanjaro","title":"Spencer West climb","text":"Spencer West, born with sacral agenesis and later losing his legs, climbed Mount Kilimanjaro on his hands.","derived_summary":true,"source_lines":"turn511808view1:L192-L193"},
+    {"id":"fineweb-preview-rx","title":"Reactive Extensions","text":"Reactive Extensions for .NET came out of the Cloud Programmability Division at Microsoft and supports asynchronous and parallel programming.","derived_summary":true,"source_lines":"turn511808view1:L202-L203"},
+    {"id":"fineweb-preview-pneumonia","title":"Pneumonia severity scores","text":"Clinicians may use the Pneumonia Severity Index, CURB-65, or SMART-COP when assessing pneumonia severity.","derived_summary":true,"source_lines":"turn511808view1:L210-L211"}
+  ]
+}

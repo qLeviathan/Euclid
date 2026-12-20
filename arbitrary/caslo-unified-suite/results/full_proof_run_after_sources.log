@@ -1,0 +1,73 @@
+.........................                                                [100%]
+25 passed in 15.08s
+{
+  "prompt": "Alice ",
+  "generated": "was beginning to get very tired ",
+  "generated_token_ids": [
+    119,
+    97,
+    115,
+    32,
+    98,
+    101,
+    103,
+    105,
+    110,
+    110,
+    105,
+    110,
+    103,
+    32,
+    116,
+    111,
+    32,
+    103,
+    101,
+    116,
+    32,
+    118,
+    101,
+    114,
+    121,
+    32,
+    116,
+    105,
+    114,
+    101,
+    100,
+    32
+  ],
+  "corpus_tokens": 592,
+  "memory_nodes": 3251,
+  "trace_steps": 32,
+  "replay": {
+    "ok": true,
+    "errors": [],
+    "final_hash32": 776958435,
+    "steps": 32
+  }
+}
+{
+  "ok": true,
+  "prompt": "Alice ",
+  "generated": "was begi",
+  "generated_token_ids": [
+    119,
+    97,
+    115,
+    32,
+    98,
+    101,
+    103,
+    105
+  ],
+  "parity_steps": 15,
+  "parity_failures": 0,
+  "device_audit_ok": true,
+  "device_trace_records": 132,
+  "audit_error": null,
+  "memory_nodes": 3251,
+  "note": "Device is SimulatedDevice in this runtime. Replace with SerialDevice for physical FPGA parity."
+}
+
+Proof run complete. Read results/FINAL_REPORT.md for claim boundaries and open theorems.

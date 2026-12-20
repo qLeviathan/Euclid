@@ -1,0 +1,429 @@
+{
+  "bundle": "/mnt/data/caslo-monolith-work/caslo-unified-suite/models/caslo_default",
+  "programs": [
+    {
+      "program_id": "ticket_bundle_coupon_four_cases",
+      "question": "Rollins adult admission is $7 and senior/student admission is $5. If a MicroCenter coupon is worth $15, how much larger is the coupon than the two admissions combined, and what is that gap across four equal cases?",
+      "zeck_chunk": {
+        "supported": true,
+        "answer": "The two Rollins admissions sum to $12; the $15 coupon is $3 larger, and across four equal cases that gap totals $12.",
+        "output": {
+          "name": "four_case_gap",
+          "value": 12,
+          "bits": "10101",
+          "unit": "dollars",
+          "provenance": {
+            "op": "multiply",
+            "parents": [
+              "coupon_gap",
+              "cases"
+            ],
+            "repetitions": 3
+          }
+        },
+        "latency_ms": 3.9805679998607957,
+        "math_steps": 3,
+        "state_transitions": 8,
+        "rules": 9,
+        "cycles": 8,
+        "touched_sum": 25
+      },
+      "unit": {
+        "supported": true,
+        "answer": "The two Rollins admissions sum to $12; the $15 coupon is $3 larger, and across four equal cases that gap totals $12.",
+        "output": {
+          "name": "four_case_gap",
+          "value": 12,
+          "bits": "10101",
+          "unit": "dollars",
+          "provenance": {
+            "op": "multiply",
+            "parents": [
+              "coupon_gap",
+              "cases"
+            ],
+            "repetitions": 3
+          }
+        },
+        "latency_ms": 2.84256899999491,
+        "math_steps": 3,
+        "state_transitions": 10,
+        "rules": 12,
+        "cycles": 12,
+        "touched_sum": 33
+      },
+      "semantic_parity": true
+    },
+    {
+      "program_id": "percentage_gap_of_gaps",
+      "question": "What is the numerical difference between the private-vs-public central-city percentage-point gap and the Ewatches-vs-cancer-risk percentage-point gap?",
+      "zeck_chunk": {
+        "supported": true,
+        "answer": "The school-location gap is 18 percentage points and the second numeric gap is 70; the difference between those gaps is 52 percentage points.",
+        "output": {
+          "name": "gap_difference",
+          "value": 52,
+          "bits": "10101000",
+          "unit": "percent",
+          "provenance": {
+            "op": "difference",
+            "parents": [
+              "other_gap",
+              "school_gap"
+            ],
+            "larger": 70
+          }
+        },
+        "latency_ms": 3.9545770000586344,
+        "math_steps": 3,
+        "state_transitions": 8,
+        "rules": 14,
+        "cycles": 13,
+        "touched_sum": 43
+      },
+      "unit": {
+        "supported": true,
+        "answer": "The school-location gap is 18 percentage points and the second numeric gap is 70; the difference between those gaps is 52 percentage points.",
+        "output": {
+          "name": "gap_difference",
+          "value": 52,
+          "bits": "10101000",
+          "unit": "percent",
+          "provenance": {
+            "op": "difference",
+            "parents": [
+              "other_gap",
+              "school_gap"
+            ],
+            "larger": 70
+          }
+        },
+        "latency_ms": 32.81555300009131,
+        "math_steps": 3,
+        "state_transitions": 140,
+        "rules": 272,
+        "cycles": 272,
+        "touched_sum": 717
+      },
+      "semantic_parity": true
+    },
+    {
+      "program_id": "miracle_pneumonia_pairings",
+      "question": "How many date-by-scoring-system pairings are possible from the corroborated Miracle Worker dates and the pneumonia severity systems named in both shards?",
+      "zeck_chunk": {
+        "supported": true,
+        "answer": "There are 3 unique corroborated dates and 3 unique scoring systems, giving 9 date-system pairings.",
+        "output": {
+          "name": "pairings",
+          "value": 9,
+          "bits": "10001",
+          "unit": "dates*systems",
+          "provenance": {
+            "op": "multiply",
+            "parents": [
+              "dates",
+              "systems"
+            ],
+            "repetitions": 3
+          }
+        },
+        "latency_ms": 6.235059000118781,
+        "math_steps": 1,
+        "state_transitions": 3,
+        "rules": 2,
+        "cycles": 2,
+        "touched_sum": 7
+      },
+      "unit": {
+        "supported": true,
+        "answer": "There are 3 unique corroborated dates and 3 unique scoring systems, giving 9 date-system pairings.",
+        "output": {
+          "name": "pairings",
+          "value": 9,
+          "bits": "10001",
+          "unit": "dates*systems",
+          "provenance": {
+            "op": "multiply",
+            "parents": [
+              "dates",
+              "systems"
+            ],
+            "repetitions": 3
+          }
+        },
+        "latency_ms": 3.3374360000379966,
+        "math_steps": 1,
+        "state_transitions": 3,
+        "rules": 2,
+        "cycles": 2,
+        "touched_sum": 7
+      },
+      "semantic_parity": true
+    },
+    {
+      "program_id": "polymer_experiment_date_slots",
+      "question": "If each Magic School Bus polymer experiment were scheduled on each corroborated Miracle Worker date, how many experiment-date slots would there be?",
+      "zeck_chunk": {
+        "supported": true,
+        "answer": "The kit has 20 experiments and there are 3 corroborated dates, so the Cartesian experiment-date schedule has 60 slots.",
+        "output": {
+          "name": "slots",
+          "value": 60,
+          "bits": "100001000",
+          "unit": "experiments*dates",
+          "provenance": {
+            "op": "multiply",
+            "parents": [
+              "experiments",
+              "dates"
+            ],
+            "repetitions": 3
+          }
+        },
+        "latency_ms": 3.1175620001704374,
+        "math_steps": 1,
+        "state_transitions": 9,
+        "rules": 13,
+        "cycles": 12,
+        "touched_sum": 33
+      },
+      "unit": {
+        "supported": true,
+        "answer": "The kit has 20 experiments and there are 3 corroborated dates, so the Cartesian experiment-date schedule has 60 slots.",
+        "output": {
+          "name": "slots",
+          "value": 60,
+          "bits": "100001000",
+          "unit": "experiments*dates",
+          "provenance": {
+            "op": "multiply",
+            "parents": [
+              "experiments",
+              "dates"
+            ],
+            "repetitions": 3
+          }
+        },
+        "latency_ms": 2.949004999891258,
+        "math_steps": 1,
+        "state_transitions": 9,
+        "rules": 13,
+        "cycles": 12,
+        "touched_sum": 33
+      },
+      "semantic_parity": true
+    },
+    {
+      "program_id": "summit_experiment_gap_doubled",
+      "question": "How large is the count gap between Nuclear Security Summit nations and polymer-kit experiments, and what is twice that gap?",
+      "zeck_chunk": {
+        "supported": true,
+        "answer": "The count gap is 27; twice that gap is 54.",
+        "output": {
+          "name": "double_gap",
+          "value": 54,
+          "bits": "10101010",
+          "unit": "count",
+          "provenance": {
+            "op": "multiply",
+            "parents": [
+              "gap",
+              "two"
+            ],
+            "repetitions": 2
+          }
+        },
+        "latency_ms": 1.8798870000864554,
+        "math_steps": 2,
+        "state_transitions": 9,
+        "rules": 9,
+        "cycles": 9,
+        "touched_sum": 28
+      },
+      "unit": {
+        "supported": true,
+        "answer": "The count gap is 27; twice that gap is 54.",
+        "output": {
+          "name": "double_gap",
+          "value": 54,
+          "bits": "10101010",
+          "unit": "count",
+          "provenance": {
+            "op": "multiply",
+            "parents": [
+              "gap",
+              "two"
+            ],
+            "repetitions": 2
+          }
+        },
+        "latency_ms": 7.329491000064081,
+        "math_steps": 2,
+        "state_transitions": 33,
+        "rules": 55,
+        "cycles": 55,
+        "touched_sum": 149
+      },
+      "semantic_parity": true
+    },
+    {
+      "program_id": "pedrosa_race_count_scaled",
+      "question": "Add the reported Repsol Honda season wins to races remaining, then triple that combined count as an arithmetic control.",
+      "zeck_chunk": {
+        "supported": true,
+        "answer": "The reported counts sum to 9 races; tripling that arithmetic control gives 27.",
+        "output": {
+          "name": "scaled",
+          "value": 27,
+          "bits": "1001001",
+          "unit": "races",
+          "provenance": {
+            "op": "multiply",
+            "parents": [
+              "combined_races",
+              "three"
+            ],
+            "repetitions": 3
+          }
+        },
+        "latency_ms": 1.5806190001512732,
+        "math_steps": 2,
+        "state_transitions": 8,
+        "rules": 6,
+        "cycles": 6,
+        "touched_sum": 18
+      },
+      "unit": {
+        "supported": true,
+        "answer": "The reported counts sum to 9 races; tripling that arithmetic control gives 27.",
+        "output": {
+          "name": "scaled",
+          "value": 27,
+          "bits": "1001001",
+          "unit": "races",
+          "provenance": {
+            "op": "multiply",
+            "parents": [
+              "combined_races",
+              "three"
+            ],
+            "repetitions": 3
+          }
+        },
+        "latency_ms": 1.6008779998628597,
+        "math_steps": 2,
+        "state_transitions": 8,
+        "rules": 6,
+        "cycles": 6,
+        "touched_sum": 18
+      },
+      "semantic_parity": true
+    },
+    {
+      "program_id": "currency_nested_control",
+      "question": "Find the difference between the MicroCenter coupon and Rollins adult admission, then add that difference to the steer sale price.",
+      "zeck_chunk": {
+        "supported": true,
+        "answer": "The coupon-admission difference is $8; adding it to the $20,000 steer sale gives $20008.",
+        "output": {
+          "name": "adjusted_sale",
+          "value": 20008,
+          "bits": "100001010001000000001",
+          "unit": "dollars",
+          "provenance": {
+            "op": "add",
+            "parents": [
+              "steer_sale",
+              "small_gap"
+            ]
+          }
+        },
+        "latency_ms": 1.5229039997848304,
+        "math_steps": 2,
+        "state_transitions": 2,
+        "rules": 4,
+        "cycles": 4,
+        "touched_sum": 11
+      },
+      "unit": {
+        "supported": true,
+        "answer": "The coupon-admission difference is $8; adding it to the $20,000 steer sale gives $20008.",
+        "output": {
+          "name": "adjusted_sale",
+          "value": 20008,
+          "bits": "100001010001000000001",
+          "unit": "dollars",
+          "provenance": {
+            "op": "add",
+            "parents": [
+              "steer_sale",
+              "small_gap"
+            ]
+          }
+        },
+        "latency_ms": 2.8683079999609618,
+        "math_steps": 2,
+        "state_transitions": 9,
+        "rules": 18,
+        "cycles": 18,
+        "touched_sum": 47
+      },
+      "semantic_parity": true
+    },
+    {
+      "program_id": "deep_cross_evidence_control",
+      "question": "Compute the school central-city percentage gap, triple it, compute the Ewatches-vs-risk percentage gap, then find the difference between those derived quantities.",
+      "zeck_chunk": {
+        "supported": true,
+        "answer": "The school gap is 18; tripled it is 54. The second gap is 70, leaving a final difference of 16 percentage points.",
+        "output": {
+          "name": "final_gap",
+          "value": 16,
+          "bits": "100100",
+          "unit": "percent",
+          "provenance": {
+            "op": "difference",
+            "parents": [
+              "other_gap",
+              "triple_school_gap"
+            ],
+            "larger": 70
+          }
+        },
+        "latency_ms": 4.055668999853879,
+        "math_steps": 4,
+        "state_transitions": 13,
+        "rules": 21,
+        "cycles": 19,
+        "touched_sum": 60
+      },
+      "unit": {
+        "supported": true,
+        "answer": "The school gap is 18; tripled it is 54. The second gap is 70, leaving a final difference of 16 percentage points.",
+        "output": {
+          "name": "final_gap",
+          "value": 16,
+          "bits": "100100",
+          "unit": "percent",
+          "provenance": {
+            "op": "difference",
+            "parents": [
+              "other_gap",
+              "triple_school_gap"
+            ],
+            "larger": 70
+          }
+        },
+        "latency_ms": 28.917856000134634,
+        "math_steps": 4,
+        "state_transitions": 110,
+        "rules": 207,
+        "cycles": 207,
+        "touched_sum": 549
+      },
+      "semantic_parity": true
+    }
+  ],
+  "parity_passed": 8,
+  "total": 8
+}

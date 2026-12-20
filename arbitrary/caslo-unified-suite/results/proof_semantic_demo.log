@@ -1,0 +1,9 @@
+{
+  "context_tokens": 10849,
+  "all_retrievals": true,
+  "exact_anchor_found": false,
+  "generated_token_count": 8,
+  "exact": true,
+  "physical": true,
+  "out": "/mnt/data/caslo-recursive-work/caslo-unified-suite/results/proof_semantic_demo.json"
+}

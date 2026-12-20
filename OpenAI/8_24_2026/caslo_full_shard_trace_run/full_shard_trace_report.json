@@ -1,0 +1,75 @@
+{
+  "source": "caslo_current_session_uart_capture.txt",
+  "header": {
+    "corpus_bytes": 54280,
+    "seed_len": 8,
+    "encoded_steps": 54272,
+    "roundtrip_claim": true,
+    "hits_claim": 46124,
+    "misses_claim": 8148,
+    "hit_rate_claim": "11531/13568",
+    "unit_ratio_claim": "13570/15607"
+  },
+  "records": 54272,
+  "seed_hex": "0ae2978f20496e74",
+  "stream_bytes": 54280,
+  "hits": 46124,
+  "misses": 8148,
+  "hit_rate": 0.8498673349056604,
+  "contract": {
+    "parse_fail_lines": 0,
+    "error_counts": {},
+    "error_examples": {},
+    "stream_out_equals_true": true,
+    "length_matches_header": true,
+    "record_count_matches_header": true,
+    "hit_count_matches_header": true,
+    "miss_count_matches_header": true,
+    "tick_start": 8,
+    "tick_end": 54279
+  },
+  "order_histogram": {
+    "0": 13887,
+    "8": 40385
+  },
+  "channel_histogram": {
+    "LUCAS": 118,
+    "CTX_CASCADE": 54019,
+    "POINT": 25,
+    "CTX_LUCAS": 108,
+    "HARMONIC": 2
+  },
+  "shell_count_histogram": {
+    "1": 25,
+    "2": 367,
+    "3": 2640,
+    "4": 11545,
+    "5": 14693,
+    "6": 9531,
+    "7": 15258,
+    "8": 213
+  },
+  "physical_trace": {
+    "mean_shell_toggles": 2.883786921191797,
+    "p50_shell_toggles": 3,
+    "p99_shell_toggles": 9,
+    "max_shell_toggles": 13,
+    "mean_abs_nq_delta": 30.329936798658583,
+    "max_abs_nq_delta": 216
+  },
+  "context_memory": {
+    "distinct_context_keys": 25891,
+    "context_bearing_records": 40385,
+    "trace_pred_supported_by_full_stream_context_memory": 40385,
+    "trace_pred_support_rate": 1.0,
+    "unique_continuation_records": 40385,
+    "ambiguous_continuation_records": 0
+  },
+  "canonical_state_memory": {
+    "unique_states": 3117,
+    "states_with_single_observed_next": 823,
+    "states_with_multiple_observed_next": 2294
+  },
+  "stream_preview_utf8": "\n\u25cf Intelligence gathered and the new preflight.py verified live (all gates PASS, VERDICT READY). Full report follows.\n\n  ---\n  \u2b22 SITREP \u2014 REPOSITORY test_harness\n\n  Classification: INTERNAL // RESEARCH\n  As of: 2026-06-24 \u00b7 AO: /mnt/c/Users/casma/test_harness\n  Branch: main (clean-tracking origin/main) \u00b7 Remote: github.com/qLeviathan/test_harness\n                                                                                                                                                        ---\n  1. BLUF (Bottom Line Up Front)\n\n  The repository is an integer-only, zero-floating-point language-model substrate built on Zeckendorf (golden-ratio Fibonacci) arithmetic, with a\n  validated software kernel and a working FPGA silicon line. Core physics is proven and self-consistent; the program has correctly falsified its own  \n  dead-ends (holographic address key, prime \"signatures\") and named exactly one real frontier: the bigram order ceiling (64.7%).\n\n  Operational readiness: GREEN on substrate, AMBER on silicon claims. The math is exact and reproduced on hardware. Full multi-board determinism and  \n  FineWeb-scale claims remain gated by named blockers. The only new uncommi",
+  "stream_tail_utf8": "ating, confluent,\n  mass\u2011conserving); channel and the key are decidable; recall is a constructed single\u2011valued witness; generate is its unfold. The only non\u2011total spot is recall       \n  off\u2011corpus \u2014 and \u00a78 names exactly the construction that would close it.\n\n  Status\n  - Wrote the LM as a pure constructive\u2011logic tower (\u00a70\u2013\u00a78): inductive carriers, total functions with explicit builds + termination/decidability, generation as\n  guarded corecursion; PPL=1 reframed as \u201cunique constructed witness, not a measure.\u201d\n  - Sourced from WIKI, AI_MODEL_LOGIC (R1\u2013R75), MASTER_CONTROL (33\u00a7), full EQUATIONS tree, successor PHYSICS/VARIABLE_ORDER, caslo_lm FSM, ZECKENDORF_LOGIC, Castillo\n  derivations (4 parallel readers + inventory).\n  - Applied one correction: used the corrected Lucas\u2011channel product\u2011to\u2011sum, not WIKI\u2019s flagged F(m+n)/2 form; kept all \u03c6/\u03c8/\u221a5 symbolic (no decimals).\n  - No files written, no memory saved. If you want this as a doc (e.g. EQUATIONS/ capstone or CONSTRUCTIVE_LM.md), say where and I\u2019ll commit it; I can also expand any\n  single \u00a7into its full normalization/termination proof.\n                                                         "
+}

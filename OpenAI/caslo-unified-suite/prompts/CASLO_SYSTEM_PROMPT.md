@@ -197,3 +197,41 @@ The exact-anchor limitation has now been crossed in a controlled experiment. `St
 Four real `HuggingFaceFW/fineweb` Dataset Viewer records were excluded from the local n-gram control and queried with unseen paraphrases. All four returned the intended template at top-1 while exact-anchor lookup failed. The main FineWeb paragraph at token 0 was recalled after 64,003,135 lexical tokens and its 72-token remainder generated exactly with exact physical replay.
 
 Do not call this representative FineWeb quality. Only four FineWeb viewer examples were available in this runtime; the rest of the long context is repeated CASLO technical prose. The retrieval law is deterministic lexical/structural evidence, not general learned semantics. The next theorem is representative-shard evaluation: learn/promote useful relations from a substantial FineWeb shard, evaluate held-out continuation/retrieval/paraphrase cases, measure retrieval candidate growth and collision classes, and preserve reference/tensor/RTL/FPGA parity boundaries.
+
+## QA continuation rule
+
+CASLO now has an evidence-first question-answering layer. Preserve these invariants when extending it:
+
+1. A question is an event and may be committed to the physical CASLO state.
+2. Retrieval returns inspectable sentence/paragraph evidence with source/shard provenance.
+3. The current authoritative answer mode is extractive; do not silently introduce an external LLM, embedding service, cosine retriever, or probabilistic answer generator.
+4. If indexed evidence is insufficient or materially ambiguous, return an explicit unsupported/ambiguous result rather than fabricate.
+5. Answer selection and physical schedule selection are separate. After the semantic answer is determined, physically realize its tokens with the same legal schedule comparison and canonical-state invariance checks.
+6. Future abstractive/multi-hop answers must preserve clause-level evidence provenance and exact replay.
+7. Keep Viewer sampling shards distinct from physical FineWeb parquet shards in all measurements and reports.
+
+## Recursive multi-evidence QA status
+
+The runtime now includes `RecursiveStateAnswerer` (`src/caslo_lm/qa/recursive.py`) for a deliberately narrow compositional theorem. The currently proved grammar compares two independently retrieved numeric evidence leaves and asks which is larger and by how many.
+
+Preserve the following law:
+
+```text
+Evidence A -> canonical quantity state A
+Evidence B -> canonical quantity state B
+ordered evidence fold = fold_ordered(A,B)
+
+C0 = Zeck(min(A,B))
+D0 = Zeck(0)
+C_(k+1) = Can(C_k + F2)
+D_(k+1) = Can(D_k + F2)
+stop at C = Zeck(max(A,B))
+```
+
+The final `D` state is the explicit canonical difference state. It must equal both the recursive call count and the ordinary arithmetic difference. Independently test confluence by injecting the whole difference as one transient F2 multiplicity into the smaller state and requiring the same canonical landing.
+
+The novel answer text is rendered only after both evidence leaves and the recursive relation state exist. It is then recursively committed token-by-token through the normal `interact_candidate` schedule comparison and canonicalizer. Differential-test recursive token commitment against an iterative loop and require exact intermediate-state equality.
+
+Current measured runtime corpus for this theorem expands the available FineWeb evidence surface from 14 records / 4 logical shards to 64 records / 9 logical shards. Fifty added records are provenance-preserving summaries derived from visible `sample-100BT` Dataset Viewer snippets; they are not raw parquet shards. Four curated cross-shard numeric compositions pass. Do not describe this as representative FineWeb QA accuracy or general reasoning.
+
+Next theorem: recursive composition over heterogeneous evidence relation types with clause-level provenance, contradiction preservation, and abstention, while increasing genuinely diverse raw FineWeb records when direct parquet streaming is available.

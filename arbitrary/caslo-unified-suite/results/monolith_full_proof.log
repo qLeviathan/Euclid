@@ -1,0 +1,65 @@
+{
+  "format": "caslo-monolith-bundle-v1",
+  "records": 84,
+  "shards": 10,
+  "tokenizer": "lexical",
+  "pack_stats": {
+    "records": 84,
+    "shards": 10,
+    "tokens_including_docsep": 3668,
+    "lexical_tokens": 3584,
+    "vocab_size": 1169,
+    "docsep": 65535,
+    "tape_dtype": "uint16",
+    "source_utf8_bytes": 11229,
+    "forward": {
+      "tokens_bytes": 14672,
+      "sa_bytes": 29352,
+      "bwt_bytes": 29352,
+      "rank_position_bytes": 29352,
+      "total_runtime_bytes": 102728
+    },
+    "reverse": {
+      "tokens_bytes": 14672,
+      "sa_bytes": 29352,
+      "bwt_bytes": 29352,
+      "rank_position_bytes": 29352,
+      "total_runtime_bytes": 102728
+    },
+    "runtime_index_bytes": 198120,
+    "runtime_bytes_per_lexical_token": 55.279017857142854
+  },
+  "relation_stats": {
+    "relations": 484,
+    "subjects": 103,
+    "objects": 367,
+    "predicates": 49,
+    "shards": 10,
+    "source_records": 84
+  },
+  "compile_seconds": {
+    "pack": 0.018830055000080392,
+    "relations": 0.009135707000041293,
+    "total": 0.037129500999981246
+  },
+  "source_text_embedded": false,
+  "serving_contract": "mmap compiled pack + compiled relation store; keep process resident",
+  "bundle_dir": "/mnt/data/caslo-monolith-work/caslo-unified-suite/models/caslo_default",
+  "relation_store": {
+    "format": "caslo-relation-store-v1",
+    "relations": 484,
+    "strings": 629,
+    "stats": {
+      "relations": 484,
+      "subjects": 103,
+      "objects": 367,
+      "predicates": 49,
+      "shards": 10,
+      "source_records": 84
+    }
+  }
+}
+.......................                                                  [100%]
+23 passed in 11.81s
+................                                                         [100%]
+16 passed in 11.22s

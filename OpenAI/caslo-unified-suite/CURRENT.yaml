@@ -1,5 +1,5 @@
 project: CASLO Unified Language Runtime
-version: 0.7.0
+version: 0.10.0
 authoritative:
   mathematical_reference:
     zeckendorf: src/caslo_lm/algebra/zeckendorf.py
@@ -9,8 +9,16 @@ authoritative:
     hierarchical_context: src/caslo_lm/memory/hierarchical.py
     natural_hierarchy: src/caslo_lm/memory/natural_hierarchy.py
     structural_semantic_retrieval: src/caslo_lm/memory/semantic_retrieve.py
+    corpus_shards: src/caslo_lm/corpus/shards.py
+    question_answering: src/caslo_lm/qa/model.py
+    recursive_multi_evidence_qa: src/caslo_lm/qa/recursive.py
+    typed_relation_graph: src/caslo_lm/qa/typed_relations.py
+    recursive_typed_relation_qa: src/caslo_lm/qa/typed_reasoner.py
+    question_intent: src/caslo_lm/qa/intent.py
+    answer_extraction: src/caslo_lm/qa/extract.py
     natural_tokenizer: src/caslo_lm/corpus/natural.py
     local_control_memory: src/caslo_lm/memory/compact_ngram.py
+    nm_deltagram_ladder: src/caslo_lm/memory/backoff_ladder.py
     retrieval: src/caslo_lm/memory/retrieve.py
     candidate_interaction: src/caslo_lm/generation/interact.py
     resolution: src/caslo_lm/generation/resolve.py
@@ -35,17 +43,25 @@ authoritative:
     rtl_trace: rtl/caslo_trace_tap.sv
     rtl_uart: rtl/caslo_uart_trace_tx.sv
 status:
-  reference_tests: 32_passed_current_runtime
+  reference_tests: 44_passed_current_runtime
   tensor_tests: executable_cpu_int64
   live_simulator: executable
   uart_host: implemented_requires_pyserial
   rtl_source: implemented_uncompiled_in_current_runtime
   physical_fpga: requires_board_bitstream_and_capture
-  fineweb: pipeline_implemented;_four_real_dataset_viewer_rows_used_for_semantic_retrieval_experiment;_no_full_shard_mounted
+  fineweb: pipeline_implemented;_84_runtime_evidence_records_across_10_logical_shards;_added_20_are_public_fineweb_100BT_viewer-derived_summaries_not_raw_parquet;_no_physical_parquet_shard_mounted
   longest_verified_context: 64003135_tokens_real_FineWeb_viewer_source_paraphrase_retrieval;_64009978_tokens_natural_text_exact_anchor;_67108864_tokens_synthetic_ordered_associative
   hyperscale_context: integrated_model_and_component_benchmarks_passed
-open_proposition: representative_FineWeb_shard_evaluation_with_learned_semantic_relations_and_held_out_language_quality
+open_proposition: automatic_open_domain_typed_relation_induction_and_larger_raw_FineWeb_shards
 
 sources:
   primary_zeckendorf_arithmetic: docs/ZECKENDORF_SOURCE_MAP.md
   paper_algorithm_parity: results/paper_arithmetic_parity.json
+
+free_run_m2:
+  status: measured_2026-08-25
+  basis: frozen_backoff_ladder_no_live_tier;_interact_resolve_physical_activity_tiebreak;_fabric_commit_best_schedule
+  protocol: m2_prompts_100x256;_train_1M_gpt2;_mixed_false_ram_law_in_docstring
+  headline: loop_rate_0.03_vs_1.00_euclid_paired;_novelty_training_0.000;_novelty_prompt_1.000;_phys_decided_60_of_201_ties
+  reading: suite_basis_is_the_exact-corpus_retrieval_pole;_euclid_live-first_is_the_attractor_pole;_domain3_arbitration_is_the_open_synthesis
+  artifacts: results/free_run_m2.json;_results/free_run_m2.ndjson.gz;_experiments/free_run_m2.py

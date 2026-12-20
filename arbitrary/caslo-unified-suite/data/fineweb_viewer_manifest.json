@@ -1,0 +1,12 @@
+{
+  "dataset": "HuggingFaceFW/fineweb",
+  "config": "default",
+  "split": "train",
+  "dataset_viewer_rows": [
+    {"id": "fineweb-clara", "offset": 2},
+    {"id": "fineweb-49ers", "offset": 14},
+    {"id": "fineweb-motorcycle", "offset": 23},
+    {"id": "fineweb-insurance", "offset": 26}
+  ],
+  "note": "Run scripts/fetch_fineweb_viewer_fixture.py to materialize source text locally. The measured 64M result used a small captured/trimmed viewer fixture; a fresh fetch may change exact token counts while testing the same mechanism."
+}

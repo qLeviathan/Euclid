@@ -1,0 +1,79 @@
+{
+  "frame_only_replay": {
+    "bytes": 54280,
+    "equals_out_stream": true,
+    "equals_true_stream": true
+  },
+  "order8_memory_snapshot": {
+    "distinct_contexts": 25891,
+    "cases": 40385,
+    "ambiguous_lookups": 0,
+    "prediction_mismatches": 0
+  },
+  "order0": {
+    "records": 13887,
+    "hits": 5739,
+    "misses": 8148,
+    "channels": {
+      "CTX_CASCADE": 13816,
+      "CTX_LUCAS": 36,
+      "LUCAS": 29,
+      "POINT": 5,
+      "HARMONIC": 1
+    },
+    "true_byte_top10": [
+      [
+        32,
+        5739
+      ],
+      [
+        128,
+        4921
+      ],
+      [
+        105,
+        188
+      ],
+      [
+        116,
+        164
+      ],
+      [
+        115,
+        163
+      ],
+      [
+        111,
+        148
+      ],
+      [
+        97,
+        147
+      ],
+      [
+        10,
+        146
+      ],
+      [
+        226,
+        141
+      ],
+      [
+        99,
+        127
+      ]
+    ]
+  },
+  "order8": {
+    "records": 40385,
+    "hits": 40385,
+    "misses": 0,
+    "channels": {
+      "LUCAS": 89,
+      "CTX_CASCADE": 40203,
+      "POINT": 20,
+      "CTX_LUCAS": 72,
+      "HARMONIC": 1
+    }
+  }
+}

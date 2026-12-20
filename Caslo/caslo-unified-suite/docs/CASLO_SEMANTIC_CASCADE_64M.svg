@@ -1,0 +1,246 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1720 760" width="1720" height="760">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#222}.t{font-size:26px;font-weight:700}.s{font-size:15px}.h{font-size:22px;font-weight:700}.m{font-size:13px}.panel{fill:#fafafa;stroke:#aaa;stroke-width:1.5}.winner{fill:none;stroke:#111;stroke-width:3}.grid{stroke:#ddd;stroke-width:1}.edge{stroke:#777;stroke-width:2}.pt{fill:#777}.inj{fill:#111}</style>
+<text x="28" y="36" class="t">CASLO semantic State Cascade — measured at 64,003,135 lexical tokens</text>
+<text x="28" y="66" class="s">Paraphrase query; exact lexical anchor = false · FineWeb source at token 0 · structural score 6285 · semantic depth 16</text>
+<text x="28" y="92" class="s">All four paraphrase controls top-1 correct · 72/72 source continuation tokens exact · physical replay exact</text>
+<text x="28" y="122" class="s">Each panel is the real first-token physical path after the same prompt state.</text>
+<rect x="25" y="155" width="400" height="555" rx="12" class="panel"/>
+<rect x="25" y="155" width="400" height="555" rx="12" class="winner"/>
+<text x="41" y="189" class="h">&#x27;Or&#x27;</text>
+<text x="41" y="214" class="m">hierarchy · depth 16 · support 6285</text>
+<text x="41" y="237" class="m">high_to_low · activity 13 · cycles 2 · rules 2 · touched 5</text>
+<line x1="53.0" y1="273" x2="53.0" y2="600" class="grid"/>
+<text x="53.0" y="620" class="m" text-anchor="middle">F36</text>
+<line x1="111.0" y1="273" x2="111.0" y2="600" class="grid"/>
+<text x="111.0" y="620" class="m" text-anchor="middle">F37</text>
+<line x1="169.0" y1="273" x2="169.0" y2="600" class="grid"/>
+<text x="169.0" y="620" class="m" text-anchor="middle">F38</text>
+<line x1="227.0" y1="273" x2="227.0" y2="600" class="grid"/>
+<text x="227.0" y="620" class="m" text-anchor="middle">F39</text>
+<line x1="285.0" y1="273" x2="285.0" y2="600" class="grid"/>
+<text x="285.0" y="620" class="m" text-anchor="middle">F40</text>
+<line x1="343.0" y1="273" x2="343.0" y2="600" class="grid"/>
+<text x="343.0" y="620" class="m" text-anchor="middle">F41</text>
+<line x1="401.0" y1="273" x2="401.0" y2="600" class="grid"/>
+<text x="401.0" y="620" class="m" text-anchor="middle">F42</text>
+<line x1="53" y1="273.0" x2="401" y2="273.0" class="grid"/>
+<text x="47" y="277.0" class="m" text-anchor="end">c0</text>
+<line x1="53" y1="436.5" x2="401" y2="436.5" class="grid"/>
+<text x="47" y="440.5" class="m" text-anchor="end">c1</text>
+<line x1="53" y1="600.0" x2="401" y2="600.0" class="grid"/>
+<text x="47" y="604.0" class="m" text-anchor="end">c2</text>
+<circle cx="285.0" cy="273.0" r="6" class="inj"/>
+<text x="294.0" y="266.0" class="m">INJECT</text>
+<circle cx="285.0" cy="436.5" r="8" class="pt"/>
+<text x="294.0" y="429.5" class="m">SPLIT</text>
+<line x1="285.0" y1="442.5" x2="169.0" y2="594.0" class="edge"/>
+<line x1="285.0" y1="442.5" x2="343.0" y2="594.0" class="edge"/>
+<circle cx="111.0" cy="600.0" r="8" class="pt"/>
+<text x="120.0" y="593.0" class="m">CARRY</text>
+<line x1="111.0" y1="606.0" x2="169.0" y2="594.0" class="edge"/>
+<line x1="111.0" y1="606.0" x2="227.0" y2="594.0" class="edge"/>
+<circle cx="111.0" cy="600.0" r="6" class="inj"/>
+<text x="120.0" y="593.0" class="m">INJECT</text>
+<text x="41" y="665" class="m">Δ positions [35, 38]</text>
+<text x="41" y="693" class="s" font-weight="700">SEMANTIC WINNER → canonical commit</text>
+<rect x="445" y="155" width="400" height="555" rx="12" class="panel"/>
+<text x="461" y="189" class="h">&#x27;”&#x27;</text>
+<text x="461" y="214" class="m">local · depth 1 · support 1</text>
+<text x="461" y="237" class="m">simultaneous · activity 16 · cycles 2 · rules 2 · touched 7</text>
+<line x1="473.0" y1="273" x2="473.0" y2="600" class="grid"/>
+<text x="473.0" y="620" class="m" text-anchor="middle">F33</text>
+<line x1="504.6" y1="273" x2="504.6" y2="600" class="grid"/>
+<text x="504.6" y="620" class="m" text-anchor="middle">F34</text>
+<line x1="536.3" y1="273" x2="536.3" y2="600" class="grid"/>
+<text x="536.3" y="620" class="m" text-anchor="middle">F35</text>
+<line x1="567.9" y1="273" x2="567.9" y2="600" class="grid"/>
+<text x="567.9" y="620" class="m" text-anchor="middle">F36</text>
+<line x1="599.5" y1="273" x2="599.5" y2="600" class="grid"/>
+<text x="599.5" y="620" class="m" text-anchor="middle">F37</text>
+<line x1="631.2" y1="273" x2="631.2" y2="600" class="grid"/>
+<text x="631.2" y="620" class="m" text-anchor="middle">F38</text>
+<line x1="662.8" y1="273" x2="662.8" y2="600" class="grid"/>
+<text x="662.8" y="620" class="m" text-anchor="middle">F39</text>
+<line x1="694.5" y1="273" x2="694.5" y2="600" class="grid"/>
+<text x="694.5" y="620" class="m" text-anchor="middle">F40</text>
+<line x1="726.1" y1="273" x2="726.1" y2="600" class="grid"/>
+<text x="726.1" y="620" class="m" text-anchor="middle">F41</text>
+<line x1="757.7" y1="273" x2="757.7" y2="600" class="grid"/>
+<text x="757.7" y="620" class="m" text-anchor="middle">F42</text>
+<line x1="789.4" y1="273" x2="789.4" y2="600" class="grid"/>
+<text x="789.4" y="620" class="m" text-anchor="middle">F43</text>
+<line x1="821.0" y1="273" x2="821.0" y2="600" class="grid"/>
+<text x="821.0" y="620" class="m" text-anchor="middle">F44</text>
+<line x1="473" y1="273.0" x2="821" y2="273.0" class="grid"/>
+<text x="467" y="277.0" class="m" text-anchor="end">c0</text>
+<line x1="473" y1="436.5" x2="821" y2="436.5" class="grid"/>
+<text x="467" y="440.5" class="m" text-anchor="end">c1</text>
+<line x1="473" y1="600.0" x2="821" y2="600.0" class="grid"/>
+<text x="467" y="604.0" class="m" text-anchor="end">c2</text>
+<circle cx="504.6" cy="273.0" r="6" class="inj"/>
+<text x="513.6" y="266.0" class="m">INJECT</text>
+<circle cx="631.2" cy="273.0" r="6" class="inj"/>
+<text x="640.2" y="266.0" class="m">INJECT</text>
+<circle cx="789.4" cy="273.0" r="6" class="inj"/>
+<text x="798.4" y="266.0" class="m">INJECT</text>
+<circle cx="599.5" cy="436.5" r="8" class="pt"/>
+<text x="608.5" y="429.5" class="m">CARRY</text>
+<line x1="599.5" y1="442.5" x2="631.2" y2="594.0" class="edge"/>
+<line x1="599.5" y1="442.5" x2="662.8" y2="594.0" class="edge"/>
+<circle cx="662.8" cy="600.0" r="8" class="pt"/>
+<text x="671.8" y="593.0" class="m">CARRY</text>
+<line x1="662.8" y1="606.0" x2="694.5" y2="594.0" class="edge"/>
+<line x1="662.8" y1="606.0" x2="726.1" y2="594.0" class="edge"/>
+<text x="461" y="665" class="m">Δ positions [32, 36, 41]</text>
+<rect x="865" y="155" width="400" height="555" rx="12" class="panel"/>
+<text x="881" y="189" class="h">&#x27;\n\n&#x27;</text>
+<text x="881" y="214" class="m">local · depth 1 · support 1</text>
+<text x="881" y="237" class="m">high_to_low · activity 22 · cycles 3 · rules 3 · touched 9</text>
+<line x1="893.0" y1="273" x2="893.0" y2="600" class="grid"/>
+<text x="893.0" y="620" class="m" text-anchor="middle">F34</text>
+<line x1="919.8" y1="273" x2="919.8" y2="600" class="grid"/>
+<text x="919.8" y="620" class="m" text-anchor="middle">F35</text>
+<line x1="946.5" y1="273" x2="946.5" y2="600" class="grid"/>
+<text x="946.5" y="620" class="m" text-anchor="middle">F36</text>
+<line x1="973.3" y1="273" x2="973.3" y2="600" class="grid"/>
+<line x1="1000.1" y1="273" x2="1000.1" y2="600" class="grid"/>
+<text x="1000.1" y="620" class="m" text-anchor="middle">F38</text>
+<line x1="1026.8" y1="273" x2="1026.8" y2="600" class="grid"/>
+<text x="1026.8" y="620" class="m" text-anchor="middle">F39</text>
+<line x1="1053.6" y1="273" x2="1053.6" y2="600" class="grid"/>
+<text x="1053.6" y="620" class="m" text-anchor="middle">F40</text>
+<line x1="1080.4" y1="273" x2="1080.4" y2="600" class="grid"/>
+<text x="1080.4" y="620" class="m" text-anchor="middle">F41</text>
+<line x1="1107.2" y1="273" x2="1107.2" y2="600" class="grid"/>
+<text x="1107.2" y="620" class="m" text-anchor="middle">F42</text>
+<line x1="1133.9" y1="273" x2="1133.9" y2="600" class="grid"/>
+<text x="1133.9" y="620" class="m" text-anchor="middle">F43</text>
+<line x1="1160.7" y1="273" x2="1160.7" y2="600" class="grid"/>
+<text x="1160.7" y="620" class="m" text-anchor="middle">F44</text>
+<line x1="1187.5" y1="273" x2="1187.5" y2="600" class="grid"/>
+<line x1="1214.2" y1="273" x2="1214.2" y2="600" class="grid"/>
+<text x="1214.2" y="620" class="m" text-anchor="middle">F46</text>
+<line x1="1241.0" y1="273" x2="1241.0" y2="600" class="grid"/>
+<line x1="893" y1="273.0" x2="1241" y2="273.0" class="grid"/>
+<text x="887" y="277.0" class="m" text-anchor="end">c0</text>
+<line x1="893" y1="338.4" x2="1241" y2="338.4" class="grid"/>
+<text x="887" y="342.4" class="m" text-anchor="end">c1</text>
+<line x1="893" y1="403.8" x2="1241" y2="403.8" class="grid"/>
+<text x="887" y="407.8" class="m" text-anchor="end">c2</text>
+<line x1="893" y1="469.2" x2="1241" y2="469.2" class="grid"/>
+<text x="887" y="473.2" class="m" text-anchor="end">c3</text>
+<line x1="893" y1="534.6" x2="1241" y2="534.6" class="grid"/>
+<text x="887" y="538.6" class="m" text-anchor="end">c4</text>
+<line x1="893" y1="600.0" x2="1241" y2="600.0" class="grid"/>
+<text x="887" y="604.0" class="m" text-anchor="end">c5</text>
+<circle cx="1133.9" cy="273.0" r="6" class="inj"/>
+<text x="1142.9" y="266.0" class="m">INJECT</text>
+<circle cx="1080.4" cy="338.4" r="6" class="inj"/>
+<text x="1089.4" y="331.4" class="m">INJECT</text>
+<circle cx="1053.6" cy="403.8" r="8" class="pt"/>
+<text x="1062.6" y="396.8" class="m">CARRY</text>
+<line x1="1053.6" y1="409.8" x2="1080.4" y2="463.2" class="edge"/>
+<line x1="1053.6" y1="409.8" x2="1107.2" y2="463.2" class="edge"/>
+<circle cx="1107.2" cy="469.2" r="8" class="pt"/>
+<text x="1116.2" y="462.2" class="m">CARRY</text>
+<line x1="1107.2" y1="475.2" x2="1133.9" y2="528.6" class="edge"/>
+<line x1="1107.2" y1="475.2" x2="1160.7" y2="528.6" class="edge"/>
+<circle cx="1160.7" cy="534.6" r="8" class="pt"/>
+<text x="1169.7" y="527.6" class="m">CARRY</text>
+<line x1="1160.7" y1="540.6" x2="1187.5" y2="594.0" class="edge"/>
+<line x1="1160.7" y1="540.6" x2="1214.2" y2="594.0" class="edge"/>
+<circle cx="1026.8" cy="534.6" r="6" class="inj"/>
+<text x="1035.8" y="527.6" class="m">INJECT</text>
+<circle cx="919.8" cy="600.0" r="6" class="inj"/>
+<text x="928.8" y="593.0" class="m">INJECT</text>
+<text x="881" y="665" class="m">Δ positions [33, 37, 39, 41]</text>
+<rect x="1285" y="155" width="400" height="555" rx="12" class="panel"/>
+<text x="1301" y="189" class="h">&#x27;\n\n\n&#x27;</text>
+<text x="1301" y="214" class="m">local · depth 1 · support 1</text>
+<text x="1301" y="237" class="m">simultaneous · activity 42 · cycles 5 · rules 7 · touched 18</text>
+<line x1="1313.0" y1="273" x2="1313.0" y2="600" class="grid"/>
+<text x="1313.0" y="620" class="m" text-anchor="middle">F34</text>
+<line x1="1328.8" y1="273" x2="1328.8" y2="600" class="grid"/>
+<text x="1328.8" y="620" class="m" text-anchor="middle">F35</text>
+<line x1="1344.6" y1="273" x2="1344.6" y2="600" class="grid"/>
+<line x1="1360.5" y1="273" x2="1360.5" y2="600" class="grid"/>
+<text x="1360.5" y="620" class="m" text-anchor="middle">F37</text>
+<line x1="1376.3" y1="273" x2="1376.3" y2="600" class="grid"/>
+<line x1="1392.1" y1="273" x2="1392.1" y2="600" class="grid"/>
+<line x1="1407.9" y1="273" x2="1407.9" y2="600" class="grid"/>
+<text x="1407.9" y="620" class="m" text-anchor="middle">F40</text>
+<line x1="1423.7" y1="273" x2="1423.7" y2="600" class="grid"/>
+<line x1="1439.5" y1="273" x2="1439.5" y2="600" class="grid"/>
+<line x1="1455.4" y1="273" x2="1455.4" y2="600" class="grid"/>
+<text x="1455.4" y="620" class="m" text-anchor="middle">F43</text>
+<line x1="1471.2" y1="273" x2="1471.2" y2="600" class="grid"/>
+<line x1="1487.0" y1="273" x2="1487.0" y2="600" class="grid"/>
+<line x1="1502.8" y1="273" x2="1502.8" y2="600" class="grid"/>
+<text x="1502.8" y="620" class="m" text-anchor="middle">F46</text>
+<line x1="1518.6" y1="273" x2="1518.6" y2="600" class="grid"/>
+<line x1="1534.5" y1="273" x2="1534.5" y2="600" class="grid"/>
+<text x="1534.5" y="620" class="m" text-anchor="middle">F48</text>
+<line x1="1550.3" y1="273" x2="1550.3" y2="600" class="grid"/>
+<text x="1550.3" y="620" class="m" text-anchor="middle">F49</text>
+<line x1="1566.1" y1="273" x2="1566.1" y2="600" class="grid"/>
+<line x1="1581.9" y1="273" x2="1581.9" y2="600" class="grid"/>
+<line x1="1597.7" y1="273" x2="1597.7" y2="600" class="grid"/>
+<text x="1597.7" y="620" class="m" text-anchor="middle">F52</text>
+<line x1="1613.5" y1="273" x2="1613.5" y2="600" class="grid"/>
+<line x1="1629.4" y1="273" x2="1629.4" y2="600" class="grid"/>
+<line x1="1645.2" y1="273" x2="1645.2" y2="600" class="grid"/>
+<text x="1645.2" y="620" class="m" text-anchor="middle">F55</text>
+<line x1="1661.0" y1="273" x2="1661.0" y2="600" class="grid"/>
+<line x1="1313" y1="273.0" x2="1661" y2="273.0" class="grid"/>
+<text x="1307" y="277.0" class="m" text-anchor="end">c0</text>
+<line x1="1313" y1="338.4" x2="1661" y2="338.4" class="grid"/>
+<text x="1307" y="342.4" class="m" text-anchor="end">c1</text>
+<line x1="1313" y1="403.8" x2="1661" y2="403.8" class="grid"/>
+<text x="1307" y="407.8" class="m" text-anchor="end">c2</text>
+<line x1="1313" y1="469.2" x2="1661" y2="469.2" class="grid"/>
+<text x="1307" y="473.2" class="m" text-anchor="end">c3</text>
+<line x1="1313" y1="534.6" x2="1661" y2="534.6" class="grid"/>
+<text x="1307" y="538.6" class="m" text-anchor="end">c4</text>
+<line x1="1313" y1="600.0" x2="1661" y2="600.0" class="grid"/>
+<text x="1307" y="604.0" class="m" text-anchor="end">c5</text>
+<circle cx="1328.8" cy="273.0" r="6" class="inj"/>
+<text x="1337.8" y="266.0" class="m">INJECT</text>
+<circle cx="1407.9" cy="273.0" r="6" class="inj"/>
+<text x="1416.9" y="266.0" class="m">INJECT</text>
+<circle cx="1455.4" cy="273.0" r="6" class="inj"/>
+<text x="1464.4" y="266.0" class="m">INJECT</text>
+<circle cx="1502.8" cy="273.0" r="6" class="inj"/>
+<text x="1511.8" y="266.0" class="m">INJECT</text>
+<circle cx="1534.5" cy="273.0" r="6" class="inj"/>
+<text x="1543.5" y="266.0" class="m">INJECT</text>
+<circle cx="1407.9" cy="338.4" r="8" class="pt"/>
+<text x="1416.9" y="331.4" class="m">SPLIT</text>
+<line x1="1407.9" y1="344.4" x2="1376.3" y2="397.8" class="edge"/>
+<line x1="1407.9" y1="344.4" x2="1423.7" y2="397.8" class="edge"/>
+<circle cx="1487.0" cy="338.4" r="8" class="pt"/>
+<text x="1496.0" y="331.4" class="m">CARRY</text>
+<line x1="1487.0" y1="344.4" x2="1502.8" y2="397.8" class="edge"/>
+<line x1="1487.0" y1="344.4" x2="1518.6" y2="397.8" class="edge"/>
+<circle cx="1360.5" cy="403.8" r="8" class="pt"/>
+<text x="1369.5" y="396.8" class="m">CARRY</text>
+<line x1="1360.5" y1="409.8" x2="1376.3" y2="463.2" class="edge"/>
+<line x1="1360.5" y1="409.8" x2="1392.1" y2="463.2" class="edge"/>
+<circle cx="1518.6" cy="403.8" r="8" class="pt"/>
+<text x="1527.6" y="396.8" class="m">CARRY</text>
+<line x1="1518.6" y1="409.8" x2="1534.5" y2="463.2" class="edge"/>
+<line x1="1518.6" y1="409.8" x2="1550.3" y2="463.2" class="edge"/>
+<circle cx="1550.3" cy="469.2" r="8" class="pt"/>
+<text x="1559.3" y="462.2" class="m">CARRY</text>
+<line x1="1550.3" y1="475.2" x2="1566.1" y2="528.6" class="edge"/>
+<line x1="1550.3" y1="475.2" x2="1581.9" y2="528.6" class="edge"/>
+<circle cx="1581.9" cy="534.6" r="8" class="pt"/>
+<text x="1590.9" y="527.6" class="m">CARRY</text>
+<line x1="1581.9" y1="540.6" x2="1597.7" y2="594.0" class="edge"/>
+<line x1="1581.9" y1="540.6" x2="1613.5" y2="594.0" class="edge"/>
+<circle cx="1613.5" cy="600.0" r="8" class="pt"/>
+<text x="1622.5" y="593.0" class="m">CARRY</text>
+<line x1="1613.5" y1="606.0" x2="1629.4" y2="594.0" class="edge"/>
+<line x1="1613.5" y1="606.0" x2="1645.2" y2="594.0" class="edge"/>
+<text x="1301" y="665" class="m">Δ positions [33, 38, 41, 44, 46]</text>
+</svg>

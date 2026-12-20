@@ -4,6 +4,6 @@
   "device": "cpu",
   "batch": 2000,
   "width": 32,
-  "seconds": 0.0027071229997090995,
-  "values_per_sec": 738791.6988681027
+  "seconds": 0.004028192999953717,
+  "values_per_sec": 496500.54007416713
 }

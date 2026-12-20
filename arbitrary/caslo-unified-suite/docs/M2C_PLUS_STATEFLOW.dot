@@ -1,0 +1,55 @@
+digraph G {
+  graph [rankdir=TB, bgcolor="#0b0d10", pad="0.3", nodesep="0.34", ranksep="0.5", splines=ortho, fontname="DejaVu Sans"];
+  node [shape=box, style="rounded,filled", fillcolor="#171b21", color="#5d6673", fontcolor="#f1f3f5", fontname="DejaVu Sans", fontsize=10, margin="0.12,0.08"];
+  edge [color="#7d8794", fontcolor="#c7ccd2", fontname="DejaVu Sans", fontsize=8, arrowsize=0.7];
+
+  prompt [label="UNSEEN PROMPT / QUESTION\n\nFree-run example:\nNow This Is a Unique Motorcycle Trick …\n\nProof example:\nWhat did Knox College host … who directs\nits Lincoln Studies Center?"];
+
+  live [label="DOMAIN 1 — LIVE / WORKING\nFrozenLiveOverlay\nprompt-local exact windows, K≤8\n\nFrozen M-2: live first\nmeasured attractor = arbitration property"];
+  fm [label="DOMAIN 2 — EXACT CORPUS\nCorpusPack\nDOCSEP token sequence\nforward FM + reverse FM\nexact count / continuation / source span\nnovelty = FMCount(window)==0"];
+  struct [label="DOMAIN 3A — HIERARCHY BRIDGE\nStructuralBridge\ninteger structural-semantic retrieval\nopened only after measured orbit repeat in v2\nnew hierarchy node admitted once/run"];
+  reason [label="DOMAIN 3B — TYPED / PROOF\nRecursiveTypedRelationAnswerer\n484 interned typed relations\ncompact proof-node ID + parent pointers\nrecursive numeric state where required"];
+
+  prompt -> live;
+  prompt -> fm;
+  prompt -> struct;
+  prompt -> reason;
+
+  candidates [label="CANDIDATE UNION\nper token:\ndomain membership + exact support + structural depth\n+ FM interval/source spans + proof provenance"];
+  live -> candidates; fm -> candidates; struct -> candidates; reason -> candidates;
+
+  arb [label="ARBITRATION\n\nfrozen control:\nLIVE → CORPUS → POOL\n\nv1:\nproof obligation → LIVE∪CORPUS → pool\n\nv2:\nproof → orbit-triggered STRUCTURE → LIVE∪CORPUS → pool\n\nExisting structural/support/physical resolver unchanged\ninside each admitted set"];
+  candidates -> arb;
+
+  delta [label="PHYSICAL CANDIDATE INTERACTION\ninteract_candidate(N, token, support, depth)\n\nZeckendorf token Δ\ncompare schedules:\nsimultaneous / low→high / high→low"];
+  arb -> delta;
+
+  can [label="CANONICAL FABRIC\nN' = Can(N + Δ)\nR1: F(k)+F(k+1)→F(k+2)\nR3: 2F(k)→F(k+1)+F(k−2)\n\nsemantic landing invariant across legal schedules"];
+  delta -> can;
+
+  info [label="INFORMATION TRACE\nmanifest/shard → DOCSEP span → FM interval\n→ source locator → hierarchy → typed relation\n→ proof DAG → answer clause"];
+  phys [label="PHYSICAL TRACE\nN → Δ → schedule → every R1/R3 event\n→ N' → CRC → emitted token"];
+  can -> phys;
+  candidates -> info;
+
+  out [label="EMITTED TEXT + RECURSION\nanswer/free-run token appended\nnext resolver state measured\ntraining/prompt/state/relation novelty\norbit period meter"];
+  info -> out; phys -> out;
+  out -> candidates [label="next token", constraint=false];
+
+  subgraph cluster_measure {
+    label="MEASURED CALIBRATION — THIS RELEASE"; color="#343b45"; fontcolor="#d7dbe0";
+    m1 [label="FM ORACLE\n21,018 / 21,018 candidate dicts\n3,239 / 3,239 novelty checks\n0 failures"];
+    m2 [label="FREE RUN — 6 prompts × 128\nFrozen: 6/6 loop, 42.5 mean states\nv1: 5/6 loop, 73.3 states\nv2: 5/6 loop, 86.2 states\n\nDomain 3 opens state space;\nfree coherence still OPEN"];
+    m3 [label="PROOF RUN — KNOX\n6 evidence relations\n54 emitted lexical tokens\n8/8 typed QA controls exact\nfirst token ‘Knox’:\nlow→high, 7 rules, 6 cycles, 15 touched"];
+    m4 [label="CAUSAL INTERVENTION\nreasoning ON:\n‘Knox College hosted the fifth …’\n\nreasoning OFF:\nunrelated root-pool continuation\n\noutputs not byte-equal"];
+    m1 -> m2 [style=invis]; m2 -> m3 [style=invis]; m3 -> m4 [style=invis];
+  }
+
+  fm -> m1 [style=dashed, color="#4f9b78"];
+  arb -> m2 [style=dashed, color="#4f9b78"];
+  reason -> m3 [style=dashed, color="#4f9b78"];
+  m3 -> m4 [style=dashed, color="#4f9b78", constraint=false];
+
+  oracle [label="CROSS-VALIDATION CHAIN\ngreedy = sparse settle = Ahlbach three-pass\n= tensor = RTL = ECP5 = iCE40\n\nN' equality mandatory\ncycles/activity architecture-dependent\nboard energy pending synchronized meter"];
+  can -> oracle;
+}

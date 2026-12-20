@@ -1,0 +1,1525 @@
+{
+  "experiment": "caslo-multishard-evidence-qa-v1",
+  "manifest": "data/qa_available_manifest.json",
+  "build_seconds": 0.20716176900077699,
+  "corpus": {
+    "records": 20,
+    "shards": 10,
+    "shard_ids": [
+      "caslo-hyperscale",
+      "caslo-natural",
+      "caslo-production",
+      "caslo-semantic",
+      "caslo-sources",
+      "caslo-stateflow",
+      "fineweb-viewer-cached",
+      "fineweb-viewer-preview-lifestyle",
+      "fineweb-viewer-preview-news",
+      "fineweb-viewer-preview-science-tech"
+    ],
+    "hierarchy": {
+      "tokens": 15324,
+      "templates": 20,
+      "document_instances": 20,
+      "paragraph_nodes": 277,
+      "sentence_nodes": 588,
+      "total_nodes": 885,
+      "paragraph_anchors": 197,
+      "sentence_anchors": 329,
+      "anchor_len": 12
+    },
+    "semantic_index_records": 865,
+    "vocab_size": 1796
+  },
+  "questions": 17,
+  "passed": 16,
+  "accuracy": 0.9411764705882353,
+  "rows": [
+    {
+      "id": "fineweb-clara",
+      "question": "What fundraiser was arranged to help Clara Woodward?",
+      "answer": "Car Wash",
+      "supported": true,
+      "expected_contains": "Car Wash",
+      "pass": true,
+      "seconds": 0.20828627099945152,
+      "evidence_top3": [
+        {
+          "rank": 1,
+          "node_id": 16,
+          "template_id": "fineweb-clara",
+          "kind": "paragraph",
+          "source_position": 239,
+          "score": 2175,
+          "semantic_depth": 5,
+          "matched_terms": [
+            "clara",
+            "woodward"
+          ],
+          "matched_entities": [
+            "clara woodward"
+          ],
+          "text": "Car Wash For Clara! 2 year old Clara Woodward has Cancer. A Car Wash will be held Saturday July 23, 11am-2pm at Java Jet in Kennewick.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_sample.json",
+          "shard_id": "fineweb-viewer-cached"
+        },
+        {
+          "rank": 2,
+          "node_id": 18,
+          "template_id": "fineweb-clara",
+          "kind": "sentence",
+          "source_position": 248,
+          "score": 2175,
+          "semantic_depth": 5,
+          "matched_terms": [
+            "clara",
+            "woodward"
+          ],
+          "matched_entities": [
+            "clara woodward"
+          ],
+          "text": "2 year old Clara Woodward has Cancer.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_sample.json",
+          "shard_id": "fineweb-viewer-cached"
+        },
+        {
+          "rank": 3,
+          "node_id": 158,
+          "template_id": "caslo-semantic-report",
+          "kind": "paragraph",
+          "source_position": 3436,
+          "score": 2079,
+          "semantic_depth": 3,
+          "matched_terms": [
+            "clara",
+            "woodward"
+          ],
+          "matched_entities": [],
+          "text": "| FineWeb example | Exact anchor | Top-1 correct | Score | Semantic depth | Matched structure |\n|---|---:|---:|---:|---:|---|\n| `fineweb-motorcycle` | False | True | 6285 | 16 | terms: brand, man, motorcycle, new, spin, take; entities: — |\n| `fineweb-49ers` | False | True | 7443 | 24 | terms: 49er, cornerback, knee, left, ligament, shawntae, spencer; entities: shawntae spencer |\n| `fineweb-insurance` | False | True | 4251 | 9 | terms: alive, george, johannesen, letter; entities: george johannesen |\n| `fineweb-clara` | False | True | 5334 | 16 | terms: cancer, clara, old, woodward, year; entities: clara woodward |",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/../results/SEMANTIC_FINEWEB_REPORT.md",
+          "shard_id": "caslo-semantic"
+        }
+      ],
+      "intent": {
+        "kind": "event",
+        "content_terms": [
+          "fundraiser",
+          "arrang",
+          "help",
+          "clara",
+          "woodward"
+        ],
+        "entities": [
+          "clara woodward"
+        ],
+        "numbers": [],
+        "question_text": "What fundraiser was arranged to help Clara Woodward?"
+      },
+      "reason": "supported by indexed evidence",
+      "physical_summary": {
+        "events": 19,
+        "question_tokens": 16,
+        "answer_tokens": 3,
+        "cycles": 56,
+        "rules": 81,
+        "touched_sum": 182
+      }
+    },
+    {
+      "id": "fineweb-spencer",
+      "question": "What happened to Shawntae Spencer's season after his knee injury?",
+      "answer": "San Francisco 49ers cornerback Shawntae Spencer will miss the rest of the season with a torn ligament in his left knee.",
+      "supported": true,
+      "expected_contains": "miss the rest of the season",
+      "pass": true,
+      "seconds": 0.5929610570001387,
+      "evidence_top3": [
+        {
+          "rank": 1,
+          "node_id": 8,
+          "template_id": "fineweb-49ers",
+          "kind": "paragraph",
+          "source_position": 121,
+          "score": 4254,
+          "semantic_depth": 10,
+          "matched_terms": [
+            "knee",
+            "season",
+            "shawntae",
+            "spencer"
+          ],
+          "matched_entities": [
+            "shawntae spencer"
+          ],
+          "text": "San Francisco 49ers cornerback Shawntae Spencer will miss the rest of the season with a torn ligament in his left knee. Spencer will be placed on injured reserve after surgery.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_sample.json",
+          "shard_id": "fineweb-viewer-cached"
+        },
+        {
+          "rank": 2,
+          "node_id": 9,
+          "template_id": "fineweb-49ers",
+          "kind": "sentence",
+          "source_position": 121,
+          "score": 4254,
+          "semantic_depth": 10,
+          "matched_terms": [
+            "knee",
+            "season",
+            "shawntae",
+            "spencer"
+          ],
+          "matched_entities": [
+            "shawntae spencer"
+          ],
+          "text": "San Francisco 49ers cornerback Shawntae Spencer will miss the rest of the season with a torn ligament in his left knee.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_sample.json",
+          "shard_id": "fineweb-viewer-cached"
+        },
+        {
+          "rank": 3,
+          "node_id": 158,
+          "template_id": "caslo-semantic-report",
+          "kind": "paragraph",
+          "source_position": 3436,
+          "score": 3111,
+          "semantic_depth": 4,
+          "matched_terms": [
+            "knee",
+            "shawntae",
+            "spencer"
+          ],
+          "matched_entities": [],
+          "text": "| FineWeb example | Exact anchor | Top-1 correct | Score | Semantic depth | Matched structure |\n|---|---:|---:|---:|---:|---|\n| `fineweb-motorcycle` | False | True | 6285 | 16 | terms: brand, man, motorcycle, new, spin, take; entities: — |\n| `fineweb-49ers` | False | True | 7443 | 24 | terms: 49er, cornerback, knee, left, ligament, shawntae, spencer; entities: shawntae spencer |\n| `fineweb-insurance` | False | True | 4251 | 9 | terms: alive, george, johannesen, letter; entities: george johannesen |\n| `fineweb-clara` | False | True | 5334 | 16 | terms: cancer, clara, old, woodward, year; entities: clara woodward |",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/../results/SEMANTIC_FINEWEB_REPORT.md",
+          "shard_id": "caslo-semantic"
+        }
+      ],
+      "intent": {
+        "kind": "what",
+        "content_terms": [
+          "happen",
+          "shawntae",
+          "spencer",
+          "season",
+          "knee",
+          "injury"
+        ],
+        "entities": [
+          "shawntae spencer"
+        ],
+        "numbers": [],
+        "question_text": "What happened to Shawntae Spencer's season after his knee injury?"
+      },
+      "reason": "supported by indexed evidence",
+      "physical_summary": {
+        "events": 64,
+        "question_tokens": 22,
+        "answer_tokens": 42,
+        "cycles": 149,
+        "rules": 202,
+        "touched_sum": 484
+      }
+    },
+    {
+      "id": "fineweb-insurance",
+      "question": "Why was George Johannesen surprised by a letter from his insurance company?",
+      "answer": "He received a letter addressed “To the Estate of George Johannesen” from his insurance company.",
+      "supported": true,
+      "expected_contains": "Estate of George Johannesen",
+      "pass": true,
+      "seconds": 0.5461424209997858,
+      "evidence_top3": [
+        {
+          "rank": 1,
+          "node_id": 14,
+          "template_id": "fineweb-insurance",
+          "kind": "sentence",
+          "source_position": 207,
+          "score": 5304,
+          "semantic_depth": 13,
+          "matched_terms": [
+            "company",
+            "george",
+            "insurance",
+            "johannesen",
+            "letter"
+          ],
+          "matched_entities": [
+            "george johannesen"
+          ],
+          "text": "He received a letter addressed “To the Estate of George Johannesen” from his insurance company.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_sample.json",
+          "shard_id": "fineweb-viewer-cached"
+        },
+        {
+          "rank": 2,
+          "node_id": 12,
+          "template_id": "fineweb-insurance",
+          "kind": "paragraph",
+          "source_position": 182,
+          "score": 5292,
+          "semantic_depth": 11,
+          "matched_terms": [
+            "company",
+            "george",
+            "insurance",
+            "johannesen",
+            "letter"
+          ],
+          "matched_entities": [
+            "george johannesen"
+          ],
+          "text": "Insurance Company Declares Living Man Dead George Johannesen is very much alive. He received a letter addressed “To the Estate of George Johannesen” from his insurance company.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_sample.json",
+          "shard_id": "fineweb-viewer-cached"
+        },
+        {
+          "rank": 3,
+          "node_id": 13,
+          "template_id": "fineweb-insurance",
+          "kind": "sentence",
+          "source_position": 182,
+          "score": 4158,
+          "semantic_depth": 7,
+          "matched_terms": [
+            "company",
+            "george",
+            "insurance",
+            "johannesen"
+          ],
+          "matched_entities": [],
+          "text": "Insurance Company Declares Living Man Dead George Johannesen is very much alive.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_sample.json",
+          "shard_id": "fineweb-viewer-cached"
+        }
+      ],
+      "intent": {
+        "kind": "why",
+        "content_terms": [
+          "george",
+          "johannesen",
+          "surpris",
+          "letter",
+          "insurance",
+          "company"
+        ],
+        "entities": [
+          "george johannesen"
+        ],
+        "numbers": [],
+        "question_text": "Why was George Johannesen surprised by a letter from his insurance company?"
+      },
+      "reason": "supported by indexed evidence",
+      "physical_summary": {
+        "events": 56,
+        "question_tokens": 24,
+        "answer_tokens": 32,
+        "cycles": 132,
+        "rules": 156,
+        "touched_sum": 374
+      }
+    },
+    {
+      "id": "fineweb-motorcycle",
+      "question": "What did the motorcycle rider actually do?",
+      "answer": "Actually, the fellow does take the bike for a pretty intense ride, but just not in the way you’d expect.",
+      "supported": true,
+      "expected_contains": "intense ride",
+      "pass": true,
+      "seconds": 0.5552567869999621,
+      "evidence_top3": [
+        {
+          "rank": 1,
+          "node_id": 2,
+          "template_id": "fineweb-motorcycle",
+          "kind": "paragraph",
+          "source_position": 0,
+          "score": 2067,
+          "semantic_depth": 2,
+          "matched_terms": [
+            "actually",
+            "motorcycle"
+          ],
+          "matched_entities": [],
+          "text": "Now This Is a Unique Motorcycle Trick [VIDEO] Here we have a man about to take his brand new motorcycle for a spin. Or so you think. Actually, the fellow does take the bike for a pretty intense ride, but just not in the way you’d expect. Check it out below: [via The Daily What]",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_sample.json",
+          "shard_id": "fineweb-viewer-cached"
+        },
+        {
+          "rank": 2,
+          "node_id": 3,
+          "template_id": "fineweb-motorcycle",
+          "kind": "sentence",
+          "source_position": 0,
+          "score": 1032,
+          "semantic_depth": 1,
+          "matched_terms": [
+            "motorcycle"
+          ],
+          "matched_entities": [],
+          "text": "Now This Is a Unique Motorcycle Trick [VIDEO] Here we have a man about to take his brand new motorcycle for a spin.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_sample.json",
+          "shard_id": "fineweb-viewer-cached"
+        },
+        {
+          "rank": 3,
+          "node_id": 5,
+          "template_id": "fineweb-motorcycle",
+          "kind": "sentence",
+          "source_position": 58,
+          "score": 1032,
+          "semantic_depth": 1,
+          "matched_terms": [
+            "actually"
+          ],
+          "matched_entities": [],
+          "text": "Actually, the fellow does take the bike for a pretty intense ride, but just not in the way you’d expect.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_sample.json",
+          "shard_id": "fineweb-viewer-cached"
+        }
+      ],
+      "intent": {
+        "kind": "what",
+        "content_terms": [
+          "motorcycle",
+          "rider",
+          "actually"
+        ],
+        "entities": [],
+        "numbers": [],
+        "question_text": "What did the motorcycle rider actually do?"
+      },
+      "reason": "supported by indexed evidence",
+      "physical_summary": {
+        "events": 58,
+        "question_tokens": 14,
+        "answer_tokens": 44,
+        "cycles": 163,
+        "rules": 181,
+        "touched_sum": 406
+      }
+    },
+    {
+      "id": "caslo-context",
+      "question": "How many context tokens were in the largest hyperscale run?",
+      "answer": "67,108,864",
+      "supported": true,
+      "expected_contains": "67,108,864 tokens",
+      "pass": false,
+      "seconds": 0.34336009999969974,
+      "evidence_top3": [
+        {
+          "rank": 1,
+          "node_id": 58,
+          "template_id": "caslo-hyperscale-report",
+          "kind": "paragraph",
+          "source_position": 667,
+          "score": 1870,
+          "semantic_depth": 8,
+          "matched_terms": [
+            "context",
+            "largest",
+            "run",
+            "token"
+          ],
+          "matched_entities": [],
+          "text": "The runtime now executes a streaming hierarchical CASLO context construction and a schedule-aware generated step without retaining the full prompt as an in-memory token list. The largest run completed in this environment was **67,108,864 context tokens (64 Mi tokens)**. The test relation was inserted at the beginning of the context and queried at the end. The generated next token was correct.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/../results/HYPERSCALE_REPORT.md",
+          "shard_id": "caslo-hyperscale"
+        },
+        {
+          "rank": 2,
+          "node_id": 79,
+          "template_id": "caslo-hyperscale-report",
+          "kind": "sentence",
+          "source_position": 722,
+          "score": 1858,
+          "semantic_depth": 6,
+          "matched_terms": [
+            "context",
+            "largest",
+            "run",
+            "token"
+          ],
+          "matched_entities": [],
+          "text": "The largest run completed in this environment was **67,108,864 context tokens (64 Mi tokens)**.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/../results/HYPERSCALE_REPORT.md",
+          "shard_id": "caslo-hyperscale"
+        },
+        {
+          "rank": 3,
+          "node_id": 818,
+          "template_id": "caslo-production-status",
+          "kind": "paragraph",
+          "source_position": 14342,
+          "score": 1858,
+          "semantic_depth": 6,
+          "matched_terms": [
+            "context",
+            "largest",
+            "run",
+            "token"
+          ],
+          "matched_entities": [],
+          "text": "- Exact lexical tokenizer + automatic document/paragraph/sentence span construction: executable.\n- Natural hierarchy memory + exact ordered-anchor retrieval: executable.\n- Natural hierarchy candidate merged with local control candidates and committed through schedule-aware Fibbinary physical engine: executable.\n- Full repository test suite after integration: **31/31 passed**.\n- Largest natural-text exact-anchor run executed here: **64,009,978 lexical context tokens**.\n- Generated continuation: 80/80 lexical tokens exactly matched the source continuation.\n- Final physical state matched independent additive replay.\n- Peak RSS of the 64M run: about **2.19 GiB**; corpus priming about **3.18M lexical tokens/s** in this Python runtime.\n- Source passage was observed once and excluded from the local n-gram control; filler was real CASLO prose repeated for distance.\n- Claim boundary: this proves exact ordered-span long-distance retrieval and physical integration, not general semantic retrieval, FineWeb held-out quality, or energy savings.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/../PRODUCTION_STATUS.md",
+          "shard_id": "caslo-production"
+        }
+      ],
+      "intent": {
+        "kind": "quantity",
+        "content_terms": [
+          "many",
+          "context",
+          "token",
+          "largest",
+          "hyperscale",
+          "run"
+        ],
+        "entities": [],
+        "numbers": [],
+        "question_text": "How many context tokens were in the largest hyperscale run?"
+      },
+      "reason": "supported by indexed evidence",
+      "physical_summary": {
+        "events": 25,
+        "question_tokens": 20,
+        "answer_tokens": 5,
+        "cycles": 87,
+        "rules": 110,
+        "touched_sum": 248
+      }
+    },
+    {
+      "id": "caslo-nodes",
+      "question": "How many hierarchy nodes were used in the 67 million token run?",
+      "answer": "279,620",
+      "supported": true,
+      "expected_contains": "279,620",
+      "pass": true,
+      "seconds": 0.3458267320002051,
+      "evidence_top3": [
+        {
+          "rank": 1,
+          "node_id": 256,
+          "template_id": "caslo-natural-report",
+          "kind": "paragraph",
+          "source_position": 6084,
+          "score": 1993,
+          "semantic_depth": 5,
+          "matched_terms": [
+            "hierarchy",
+            "million",
+            "run",
+            "token"
+          ],
+          "matched_entities": [],
+          "text": "1. Real text is deterministically segmented into exact lexical tokens and document/paragraph/sentence objects.\n2. An ordered natural-text span observed once at the start can be recovered after tens of millions of intervening lexical tokens without scanning those intervening tokens.\n3. The distant hierarchy can introduce the winning continuation even when the source passage is absent from the local n-gram control memory.\n4. The retrieved continuation drives recursive generation; every emitted token still passes through CASLO candidate interaction, schedule comparison, resolution, canonical physical commit, and trace emission.\n5. The 64M run generated 80 exact source tokens and ended in the independently expected Fibbinary landing.\n6. The State Cascade can visualize the actual competing candidate traces rather than a schematic approximation.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/../results/NATURAL_LONG_CONTEXT_REPORT.md",
+          "shard_id": "caslo-natural"
+        },
+        {
+          "rank": 2,
+          "node_id": 61,
+          "template_id": "caslo-hyperscale-report",
+          "kind": "paragraph",
+          "source_position": 899,
+          "score": 1933,
+          "semantic_depth": 7,
+          "matched_terms": [
+            "67",
+            "hierarchy",
+            "node",
+            "token"
+          ],
+          "matched_entities": [],
+          "text": "| Context tokens | Hierarchy nodes | Active roots | Roots touched | Mean lookup | Peak RSS | Physical width | Avg cycles/token | Avg touched/token |\n|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n| 2,048 | 8 | 8 | 8 | 2.91 µs | 109.7 MiB | 58 | 3.81 | 11.07 |\n| 131,072 | 546 | 2 | 2 | 2.63 µs | 109.8 MiB | 66 | 3.82 | 10.95 |\n| 1,048,576 | 4,369 | 1 | 1 | 2.74 µs | 110.9 MiB | 70 | 3.82 | 10.91 |\n| 16,777,216 | 69,905 | 1 | 1 | 2.98 µs | 134.4 MiB | 76 | 3.86 | 11.10 |\n| 67,108,864 | 279,620 | 4 | 4 | 3.29 µs | 200.9 MiB | 79 | 3.81 | 10.81 |",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/../results/HYPERSCALE_REPORT.md",
+          "shard_id": "caslo-hyperscale"
+        },
+        {
+          "rank": 3,
+          "node_id": 67,
+          "template_id": "caslo-hyperscale-report",
+          "kind": "paragraph",
+          "source_position": 1666,
+          "score": 1930,
+          "semantic_depth": 7,
+          "matched_terms": [
+            "67",
+            "hierarchy",
+            "node",
+            "token"
+          ],
+          "matched_entities": [],
+          "text": "- Context primed: **67,108,864 tokens**\n- Prime throughput: **1,985,284 tokens/s** in Python\n- Peak RSS: **199.5 MiB**\n- Full-history Python token list retained: **no**; bounded live tail held **6 tokens** at generation time\n- Hierarchy nodes: **279,620**\n- Distant relation touched: **4 roots**\n- Recall distance: **67,108,864 tokens**\n- Generated next token: **82 (`R`)**\n- Retrieval source: **hierarchy**\n- Schedule selected: **low_to_high**\n- Evidence-grade generated commit: **7 rules, 7 cycles, 13 touched positions**\n- Generated-step wall time: **18.09 ms**",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/../results/HYPERSCALE_REPORT.md",
+          "shard_id": "caslo-hyperscale"
+        }
+      ],
+      "intent": {
+        "kind": "quantity",
+        "content_terms": [
+          "many",
+          "hierarchy",
+          "node",
+          "used",
+          "67",
+          "million",
+          "token",
+          "run"
+        ],
+        "entities": [],
+        "numbers": [
+          "67"
+        ],
+        "question_text": "How many hierarchy nodes were used in the 67 million token run?"
+      },
+      "reason": "supported by indexed evidence",
+      "physical_summary": {
+        "events": 27,
+        "question_tokens": 24,
+        "answer_tokens": 3,
+        "cycles": 87,
+        "rules": 111,
+        "touched_sum": 257
+      }
+    },
+    {
+      "id": "caslo-schedule",
+      "question": "Which schedule was selected in the 67 million token integrated run?",
+      "answer": "low_to_high",
+      "supported": true,
+      "expected_contains": "low_to_high",
+      "pass": true,
+      "seconds": 0.2937045290000242,
+      "evidence_top3": [
+        {
+          "rank": 1,
+          "node_id": 67,
+          "template_id": "caslo-hyperscale-report",
+          "kind": "paragraph",
+          "source_position": 1666,
+          "score": 2266,
+          "semantic_depth": 7,
+          "matched_terms": [
+            "67",
+            "schedule",
+            "select",
+            "token"
+          ],
+          "matched_entities": [],
+          "text": "- Context primed: **67,108,864 tokens**\n- Prime throughput: **1,985,284 tokens/s** in Python\n- Peak RSS: **199.5 MiB**\n- Full-history Python token list retained: **no**; bounded live tail held **6 tokens** at generation time\n- Hierarchy nodes: **279,620**\n- Distant relation touched: **4 roots**\n- Recall distance: **67,108,864 tokens**\n- Generated next token: **82 (`R`)**\n- Retrieval source: **hierarchy**\n- Schedule selected: **low_to_high**\n- Evidence-grade generated commit: **7 rules, 7 cycles, 13 touched positions**\n- Generated-step wall time: **18.09 ms**",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/../results/HYPERSCALE_REPORT.md",
+          "shard_id": "caslo-hyperscale"
+        },
+        {
+          "rank": 2,
+          "node_id": 816,
+          "template_id": "caslo-production-status",
+          "kind": "paragraph",
+          "source_position": 14116,
+          "score": 2195,
+          "semantic_depth": 4,
+          "matched_terms": [
+            "67",
+            "integrat",
+            "token"
+          ],
+          "matched_entities": [],
+          "text": "- `HierarchicalContext` and `HierarchicalCASLOModel` are implemented and tested.\n- `SparseMetricsCanonicalizer` is a trace-free bulk-measurement twin differential-tested against the full trace canonicalizer.\n- 29/29 repository tests pass in this runtime with `PYTHONPATH=src:.`.\n- Longest integrated synthetic ordered-associative context actually executed here: **67,108,864 tokens**.\n- Longest dense-fact benchmark: 67,108,864 tokens with 16,384 promoted fact observations; 256 validation relations checked, zero failures and zero reversed-key collisions.\n- These are structural/context-scaling results, not FineWeb held-out language-quality results and not physical energy measurements.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/../PRODUCTION_STATUS.md",
+          "shard_id": "caslo-production"
+        },
+        {
+          "rank": 3,
+          "node_id": 858,
+          "template_id": "caslo-production-status",
+          "kind": "sentence",
+          "source_position": 14201,
+          "score": 2195,
+          "semantic_depth": 4,
+          "matched_terms": [
+            "67",
+            "integrat",
+            "token"
+          ],
+          "matched_entities": [],
+          "text": "- Longest integrated synthetic ordered-associative context actually executed here: **67,108,864 tokens**.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/../PRODUCTION_STATUS.md",
+          "shard_id": "caslo-production"
+        }
+      ],
+      "intent": {
+        "kind": "schedule",
+        "content_terms": [
+          "schedule",
+          "select",
+          "67",
+          "million",
+          "token",
+          "integrat",
+          "run"
+        ],
+        "entities": [],
+        "numbers": [
+          "67"
+        ],
+        "question_text": "Which schedule was selected in the 67 million token integrated run?"
+      },
+      "reason": "supported by indexed evidence",
+      "physical_summary": {
+        "events": 23,
+        "question_tokens": 22,
+        "answer_tokens": 1,
+        "cycles": 79,
+        "rules": 87,
+        "touched_sum": 202
+      }
+    },
+    {
+      "id": "fineweb-kilimanjaro",
+      "question": "Who climbed Mount Kilimanjaro on his hands?",
+      "answer": "Spencer West",
+      "supported": true,
+      "expected_contains": "Spencer West",
+      "pass": true,
+      "seconds": 0.20718591500008188,
+      "evidence_top3": [
+        {
+          "rank": 1,
+          "node_id": 37,
+          "template_id": "fineweb-preview-kilimanjaro",
+          "kind": "paragraph",
+          "source_position": 447,
+          "score": 4278,
+          "semantic_depth": 12,
+          "matched_terms": [
+            "climb",
+            "hand",
+            "kilimanjaro",
+            "mount"
+          ],
+          "matched_entities": [
+            "mount kilimanjaro"
+          ],
+          "text": "Spencer West, born with sacral agenesis and later losing his legs, climbed Mount Kilimanjaro on his hands.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_science_tech.json",
+          "shard_id": "fineweb-viewer-preview-science-tech"
+        },
+        {
+          "rank": 2,
+          "node_id": 38,
+          "template_id": "fineweb-preview-kilimanjaro",
+          "kind": "sentence",
+          "source_position": 447,
+          "score": 4278,
+          "semantic_depth": 12,
+          "matched_terms": [
+            "climb",
+            "hand",
+            "kilimanjaro",
+            "mount"
+          ],
+          "matched_entities": [
+            "mount kilimanjaro"
+          ],
+          "text": "Spencer West, born with sacral agenesis and later losing his legs, climbed Mount Kilimanjaro on his hands.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_science_tech.json",
+          "shard_id": "fineweb-viewer-preview-science-tech"
+        },
+        {
+          "rank": 3,
+          "node_id": 75,
+          "template_id": "caslo-hyperscale-report",
+          "kind": "paragraph",
+          "source_position": 2510,
+          "score": 1032,
+          "semantic_depth": 1,
+          "matched_terms": [
+            "mount"
+          ],
+          "matched_entities": [],
+          "text": "For a denser associative control, increase `--facts`. For natural-language scaling, mount a FineWeb shard and replace the synthetic relation extractor with the derived sentence/paragraph/document promotion law before interpreting results as language quality.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/../results/HYPERSCALE_REPORT.md",
+          "shard_id": "caslo-hyperscale"
+        }
+      ],
+      "intent": {
+        "kind": "who",
+        "content_terms": [
+          "climb",
+          "mount",
+          "kilimanjaro",
+          "hand"
+        ],
+        "entities": [
+          "mount kilimanjaro"
+        ],
+        "numbers": [],
+        "question_text": "Who climbed Mount Kilimanjaro on his hands?"
+      },
+      "reason": "supported by indexed evidence",
+      "physical_summary": {
+        "events": 17,
+        "question_tokens": 14,
+        "answer_tokens": 3,
+        "cycles": 39,
+        "rules": 64,
+        "touched_sum": 142
+      }
+    },
+    {
+      "id": "fineweb-nations",
+      "question": "How many nations convened for the Nuclear Security Summit?",
+      "answer": "47 nations",
+      "supported": true,
+      "expected_contains": "47 nations",
+      "pass": true,
+      "seconds": 0.26748524399954476,
+      "evidence_top3": [
+        {
+          "rank": 1,
+          "node_id": 24,
+          "template_id": "fineweb-preview-nuclear",
+          "kind": "paragraph",
+          "source_position": 331,
+          "score": 5322,
+          "semantic_depth": 15,
+          "matched_terms": [
+            "conven",
+            "nation",
+            "nuclear",
+            "security",
+            "summit"
+          ],
+          "matched_entities": [
+            "nuclear security summit"
+          ],
+          "text": "World leaders from 47 nations convened in Washington, D.C. for the Nuclear Security Summit about nuclear security threats.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_news.json",
+          "shard_id": "fineweb-viewer-preview-news"
+        },
+        {
+          "rank": 2,
+          "node_id": 27,
+          "template_id": "fineweb-preview-nuclear",
+          "kind": "sentence",
+          "source_position": 353,
+          "score": 3225,
+          "semantic_depth": 8,
+          "matched_terms": [
+            "nuclear",
+            "security",
+            "summit"
+          ],
+          "matched_entities": [
+            "nuclear security summit"
+          ],
+          "text": "for the Nuclear Security Summit about nuclear security threats.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_news.json",
+          "shard_id": "fineweb-viewer-preview-news"
+        },
+        {
+          "rank": 3,
+          "node_id": 25,
+          "template_id": "fineweb-preview-nuclear",
+          "kind": "sentence",
+          "source_position": 331,
+          "score": 2079,
+          "semantic_depth": 3,
+          "matched_terms": [
+            "conven",
+            "nation"
+          ],
+          "matched_entities": [],
+          "text": "World leaders from 47 nations convened in Washington, D.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_news.json",
+          "shard_id": "fineweb-viewer-preview-news"
+        }
+      ],
+      "intent": {
+        "kind": "quantity",
+        "content_terms": [
+          "many",
+          "nation",
+          "conven",
+          "nuclear",
+          "security",
+          "summit"
+        ],
+        "entities": [
+          "nuclear security summit"
+        ],
+        "numbers": [],
+        "question_text": "How many nations convened for the Nuclear Security Summit?"
+      },
+      "reason": "supported by indexed evidence",
+      "physical_summary": {
+        "events": 21,
+        "question_tokens": 18,
+        "answer_tokens": 3,
+        "cycles": 68,
+        "rules": 79,
+        "touched_sum": 180
+      }
+    },
+    {
+      "id": "fineweb-summit-location",
+      "question": "Where did world leaders convene for the Nuclear Security Summit?",
+      "answer": "Washington",
+      "supported": true,
+      "expected_contains": "Washington",
+      "pass": true,
+      "seconds": 0.2556077839999489,
+      "evidence_top3": [
+        {
+          "rank": 1,
+          "node_id": 24,
+          "template_id": "fineweb-preview-nuclear",
+          "kind": "paragraph",
+          "source_position": 331,
+          "score": 5322,
+          "semantic_depth": 15,
+          "matched_terms": [
+            "leader",
+            "nuclear",
+            "security",
+            "summit",
+            "world"
+          ],
+          "matched_entities": [
+            "nuclear security summit"
+          ],
+          "text": "World leaders from 47 nations convened in Washington, D.C. for the Nuclear Security Summit about nuclear security threats.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_news.json",
+          "shard_id": "fineweb-viewer-preview-news"
+        },
+        {
+          "rank": 2,
+          "node_id": 27,
+          "template_id": "fineweb-preview-nuclear",
+          "kind": "sentence",
+          "source_position": 353,
+          "score": 3225,
+          "semantic_depth": 8,
+          "matched_terms": [
+            "nuclear",
+            "security",
+            "summit"
+          ],
+          "matched_entities": [
+            "nuclear security summit"
+          ],
+          "text": "for the Nuclear Security Summit about nuclear security threats.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_news.json",
+          "shard_id": "fineweb-viewer-preview-news"
+        },
+        {
+          "rank": 3,
+          "node_id": 25,
+          "template_id": "fineweb-preview-nuclear",
+          "kind": "sentence",
+          "source_position": 331,
+          "score": 2079,
+          "semantic_depth": 3,
+          "matched_terms": [
+            "leader",
+            "world"
+          ],
+          "matched_entities": [],
+          "text": "World leaders from 47 nations convened in Washington, D.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_news.json",
+          "shard_id": "fineweb-viewer-preview-news"
+        }
+      ],
+      "intent": {
+        "kind": "where",
+        "content_terms": [
+          "world",
+          "leader",
+          "convene",
+          "nuclear",
+          "security",
+          "summit"
+        ],
+        "entities": [
+          "nuclear security summit"
+        ],
+        "numbers": [],
+        "question_text": "Where did world leaders convene for the Nuclear Security Summit?"
+      },
+      "reason": "supported by indexed evidence",
+      "physical_summary": {
+        "events": 21,
+        "question_tokens": 20,
+        "answer_tokens": 1,
+        "cycles": 62,
+        "rules": 73,
+        "touched_sum": 171
+      }
+    },
+    {
+      "id": "fineweb-johnson-date",
+      "question": "When did Dr. Milton Johnson Jr. die?",
+      "answer": "July 27",
+      "supported": true,
+      "expected_contains": "July 27",
+      "pass": true,
+      "seconds": 0.229127741999946,
+      "evidence_top3": [
+        {
+          "rank": 1,
+          "node_id": 29,
+          "template_id": "fineweb-preview-johnson",
+          "kind": "paragraph",
+          "source_position": 371,
+          "score": 4374,
+          "semantic_depth": 14,
+          "matched_terms": [
+            "dr",
+            "johnson",
+            "jr",
+            "milton"
+          ],
+          "matched_entities": [
+            "dr",
+            "milton johnson jr"
+          ],
+          "text": "Dr. Milton Johnson Jr., former head of Louisiana Tech Electrical Engineering, died July 27 after forty years on the faculty.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_news.json",
+          "shard_id": "fineweb-viewer-preview-news"
+        },
+        {
+          "rank": 2,
+          "node_id": 31,
+          "template_id": "fineweb-preview-johnson",
+          "kind": "sentence",
+          "source_position": 374,
+          "score": 3225,
+          "semantic_depth": 8,
+          "matched_terms": [
+            "johnson",
+            "jr",
+            "milton"
+          ],
+          "matched_entities": [
+            "milton johnson jr"
+          ],
+          "text": "Milton Johnson Jr.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_news.json",
+          "shard_id": "fineweb-viewer-preview-news"
+        },
+        {
+          "rank": 3,
+          "node_id": 30,
+          "template_id": "fineweb-preview-johnson",
+          "kind": "sentence",
+          "source_position": 371,
+          "score": 1128,
+          "semantic_depth": 3,
+          "matched_terms": [
+            "dr"
+          ],
+          "matched_entities": [
+            "dr"
+          ],
+          "text": "Dr.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_news.json",
+          "shard_id": "fineweb-viewer-preview-news"
+        }
+      ],
+      "intent": {
+        "kind": "when",
+        "content_terms": [
+          "dr",
+          "milton",
+          "johnson",
+          "jr",
+          "die"
+        ],
+        "entities": [
+          "dr",
+          "milton johnson jr"
+        ],
+        "numbers": [],
+        "question_text": "When did Dr. Milton Johnson Jr. die?"
+      },
+      "reason": "supported by indexed evidence",
+      "physical_summary": {
+        "events": 19,
+        "question_tokens": 16,
+        "answer_tokens": 3,
+        "cycles": 48,
+        "rules": 81,
+        "touched_sum": 182
+      }
+    },
+    {
+      "id": "fineweb-acem-sessions",
+      "question": "How many sessions does an Acem beginner meditation course usually have?",
+      "answer": "2-4 sessions",
+      "supported": true,
+      "expected_contains": "2-4 sessions",
+      "pass": true,
+      "seconds": 0.32808728400050313,
+      "evidence_top3": [
+        {
+          "rank": 1,
+          "node_id": 47,
+          "template_id": "fineweb-preview-acem",
+          "kind": "paragraph",
+          "source_position": 556,
+          "score": 6366,
+          "semantic_depth": 17,
+          "matched_terms": [
+            "acem",
+            "beginner",
+            "course",
+            "meditation",
+            "session",
+            "usually"
+          ],
+          "matched_entities": [
+            "acem"
+          ],
+          "text": "An Acem beginner meditation course usually consists of 2-4 sessions with personal practice and group discussion.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_lifestyle.json",
+          "shard_id": "fineweb-viewer-preview-lifestyle"
+        },
+        {
+          "rank": 2,
+          "node_id": 48,
+          "template_id": "fineweb-preview-acem",
+          "kind": "sentence",
+          "source_position": 556,
+          "score": 6366,
+          "semantic_depth": 17,
+          "matched_terms": [
+            "acem",
+            "beginner",
+            "course",
+            "meditation",
+            "session",
+            "usually"
+          ],
+          "matched_entities": [
+            "acem"
+          ],
+          "text": "An Acem beginner meditation course usually consists of 2-4 sessions with personal practice and group discussion.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_lifestyle.json",
+          "shard_id": "fineweb-viewer-preview-lifestyle"
+        },
+        {
+          "rank": 3,
+          "node_id": 452,
+          "template_id": "caslo-semantic-stateflow",
+          "kind": "paragraph",
+          "source_position": 9262,
+          "score": 1032,
+          "semantic_depth": 1,
+          "matched_terms": [
+            "many"
+          ],
+          "matched_entities": [],
+          "text": "`NaturalHierarchyMemory.nodes: dict[int, NaturalNode]`\n: Every observed document/paragraph/sentence instance receives provenance coordinates. Repeated template text can therefore have many historical nodes without duplicating the retrieval template.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/../docs/STATEFLOW_SEMANTIC_FINEWEB.md",
+          "shard_id": "caslo-stateflow"
+        }
+      ],
+      "intent": {
+        "kind": "quantity",
+        "content_terms": [
+          "many",
+          "session",
+          "acem",
+          "beginner",
+          "meditation",
+          "course",
+          "usually"
+        ],
+        "entities": [
+          "acem"
+        ],
+        "numbers": [],
+        "question_text": "How many sessions does an Acem beginner meditation course usually have?"
+      },
+      "reason": "supported by indexed evidence",
+      "physical_summary": {
+        "events": 27,
+        "question_tokens": 22,
+        "answer_tokens": 5,
+        "cycles": 79,
+        "rules": 99,
+        "touched_sum": 235
+      }
+    },
+    {
+      "id": "fineweb-rx-project",
+      "question": "What programming project came out of the Cloud Programmability Division at Microsoft?",
+      "answer": "Reactive Extensions for .NET",
+      "supported": true,
+      "expected_contains": "Reactive Extensions for .NET",
+      "pass": true,
+      "seconds": 0.35569381500044983,
+      "evidence_top3": [
+        {
+          "rank": 1,
+          "node_id": 40,
+          "template_id": "fineweb-preview-rx",
+          "kind": "paragraph",
+          "source_position": 483,
+          "score": 6462,
+          "semantic_depth": 19,
+          "matched_terms": [
+            "came",
+            "cloud",
+            "division",
+            "microsoft",
+            "programm",
+            "programmability"
+          ],
+          "matched_entities": [
+            "cloud programmability division",
+            "microsoft"
+          ],
+          "text": "Reactive Extensions for .NET came out of the Cloud Programmability Division at Microsoft and supports asynchronous and parallel programming.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_science_tech.json",
+          "shard_id": "fineweb-viewer-preview-science-tech"
+        },
+        {
+          "rank": 2,
+          "node_id": 42,
+          "template_id": "fineweb-preview-rx",
+          "kind": "sentence",
+          "source_position": 490,
+          "score": 6462,
+          "semantic_depth": 19,
+          "matched_terms": [
+            "came",
+            "cloud",
+            "division",
+            "microsoft",
+            "programm",
+            "programmability"
+          ],
+          "matched_entities": [
+            "cloud programmability division",
+            "microsoft"
+          ],
+          "text": "NET came out of the Cloud Programmability Division at Microsoft and supports asynchronous and parallel programming.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_science_tech.json",
+          "shard_id": "fineweb-viewer-preview-science-tech"
+        },
+        {
+          "rank": 3,
+          "node_id": 440,
+          "template_id": "caslo-semantic-stateflow",
+          "kind": "paragraph",
+          "source_position": 8920,
+          "score": 1032,
+          "semantic_depth": 1,
+          "matched_terms": [
+            "project"
+          ],
+          "matched_entities": [],
+          "text": "Intervening CASLO prose\n: Repeated project/research documents used to create long context while preserving reproducibility.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/../docs/STATEFLOW_SEMANTIC_FINEWEB.md",
+          "shard_id": "caslo-stateflow"
+        }
+      ],
+      "intent": {
+        "kind": "project",
+        "content_terms": [
+          "programm",
+          "project",
+          "came",
+          "cloud",
+          "programmability",
+          "division",
+          "microsoft"
+        ],
+        "entities": [
+          "cloud programmability division",
+          "microsoft"
+        ],
+        "numbers": [],
+        "question_text": "What programming project came out of the Cloud Programmability Division at Microsoft?"
+      },
+      "reason": "supported by indexed evidence",
+      "physical_summary": {
+        "events": 32,
+        "question_tokens": 24,
+        "answer_tokens": 8,
+        "cycles": 95,
+        "rules": 111,
+        "touched_sum": 246
+      }
+    },
+    {
+      "id": "fineweb-walmart",
+      "question": "What were Bella Vista residents opposing?",
+      "answer": "Bella Vista residents opposed rezoning intended to make way for a Walmart store in their neighborhood.",
+      "supported": true,
+      "expected_contains": "opposed rezoning",
+      "pass": true,
+      "seconds": 0.45390920599948004,
+      "evidence_top3": [
+        {
+          "rank": 1,
+          "node_id": 34,
+          "template_id": "fineweb-preview-walmart",
+          "kind": "paragraph",
+          "source_position": 415,
+          "score": 4278,
+          "semantic_depth": 12,
+          "matched_terms": [
+            "bella",
+            "oppos",
+            "resident",
+            "vista"
+          ],
+          "matched_entities": [
+            "bella vista"
+          ],
+          "text": "Bella Vista residents opposed rezoning intended to make way for a Walmart store in their neighborhood.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_news.json",
+          "shard_id": "fineweb-viewer-preview-news"
+        },
+        {
+          "rank": 2,
+          "node_id": 35,
+          "template_id": "fineweb-preview-walmart",
+          "kind": "sentence",
+          "source_position": 415,
+          "score": 4278,
+          "semantic_depth": 12,
+          "matched_terms": [
+            "bella",
+            "oppos",
+            "resident",
+            "vista"
+          ],
+          "matched_entities": [
+            "bella vista"
+          ],
+          "text": "Bella Vista residents opposed rezoning intended to make way for a Walmart store in their neighborhood.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_news.json",
+          "shard_id": "fineweb-viewer-preview-news"
+        }
+      ],
+      "intent": {
+        "kind": "what",
+        "content_terms": [
+          "bella",
+          "vista",
+          "resident",
+          "oppos"
+        ],
+        "entities": [
+          "bella vista"
+        ],
+        "numbers": [],
+        "question_text": "What were Bella Vista residents opposing?"
+      },
+      "reason": "supported by indexed evidence",
+      "physical_summary": {
+        "events": 44,
+        "question_tokens": 12,
+        "answer_tokens": 32,
+        "cycles": 120,
+        "rules": 153,
+        "touched_sum": 358
+      }
+    },
+    {
+      "id": "fineweb-gymbag",
+      "question": "What is the gym bag intended to transport?",
+      "answer": "A water-resistant nylon gym bag was advertised for transporting damp gym clothes.",
+      "supported": true,
+      "expected_contains": "damp gym clothes",
+      "pass": true,
+      "seconds": 0.43131140300010884,
+      "evidence_top3": [
+        {
+          "rank": 1,
+          "node_id": 50,
+          "template_id": "fineweb-preview-gymbag",
+          "kind": "paragraph",
+          "source_position": 590,
+          "score": 3117,
+          "semantic_depth": 5,
+          "matched_terms": [
+            "bag",
+            "gym",
+            "transport"
+          ],
+          "matched_entities": [],
+          "text": "A water-resistant nylon gym bag was advertised for transporting damp gym clothes.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_lifestyle.json",
+          "shard_id": "fineweb-viewer-preview-lifestyle"
+        },
+        {
+          "rank": 2,
+          "node_id": 51,
+          "template_id": "fineweb-preview-gymbag",
+          "kind": "sentence",
+          "source_position": 590,
+          "score": 3117,
+          "semantic_depth": 5,
+          "matched_terms": [
+            "bag",
+            "gym",
+            "transport"
+          ],
+          "matched_entities": [],
+          "text": "A water-resistant nylon gym bag was advertised for transporting damp gym clothes.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_lifestyle.json",
+          "shard_id": "fineweb-viewer-preview-lifestyle"
+        },
+        {
+          "rank": 3,
+          "node_id": 34,
+          "template_id": "fineweb-preview-walmart",
+          "kind": "paragraph",
+          "source_position": 415,
+          "score": 1032,
+          "semantic_depth": 1,
+          "matched_terms": [
+            "intend"
+          ],
+          "matched_entities": [],
+          "text": "Bella Vista residents opposed rezoning intended to make way for a Walmart store in their neighborhood.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_news.json",
+          "shard_id": "fineweb-viewer-preview-news"
+        }
+      ],
+      "intent": {
+        "kind": "what",
+        "content_terms": [
+          "gym",
+          "bag",
+          "intend",
+          "transport"
+        ],
+        "entities": [],
+        "numbers": [],
+        "question_text": "What is the gym bag intended to transport?"
+      },
+      "reason": "supported by indexed evidence",
+      "physical_summary": {
+        "events": 42,
+        "question_tokens": 16,
+        "answer_tokens": 26,
+        "cycles": 108,
+        "rules": 135,
+        "touched_sum": 302
+      }
+    },
+    {
+      "id": "fineweb-whiskey",
+      "question": "What does the whiskey writer say whiskey is about?",
+      "answer": "The whiskey writer says whiskey is first and foremost about stories and anecdotes rather than only tasting alcohol.",
+      "supported": true,
+      "expected_contains": "stories and anecdotes",
+      "pass": true,
+      "seconds": 0.5040692669999771,
+      "evidence_top3": [
+        {
+          "rank": 1,
+          "node_id": 53,
+          "template_id": "fineweb-preview-whiskey",
+          "kind": "paragraph",
+          "source_position": 616,
+          "score": 2079,
+          "semantic_depth": 3,
+          "matched_terms": [
+            "whiskey",
+            "writer"
+          ],
+          "matched_entities": [],
+          "text": "The whiskey writer says whiskey is first and foremost about stories and anecdotes rather than only tasting alcohol.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_lifestyle.json",
+          "shard_id": "fineweb-viewer-preview-lifestyle"
+        },
+        {
+          "rank": 2,
+          "node_id": 54,
+          "template_id": "fineweb-preview-whiskey",
+          "kind": "sentence",
+          "source_position": 616,
+          "score": 2079,
+          "semantic_depth": 3,
+          "matched_terms": [
+            "whiskey",
+            "writer"
+          ],
+          "matched_entities": [],
+          "text": "The whiskey writer says whiskey is first and foremost about stories and anecdotes rather than only tasting alcohol.",
+          "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_lifestyle.json",
+          "shard_id": "fineweb-viewer-preview-lifestyle"
+        }
+      ],
+      "intent": {
+        "kind": "what",
+        "content_terms": [
+          "whiskey",
+          "writer",
+          "say",
+          "whiskey"
+        ],
+        "entities": [],
+        "numbers": [],
+        "question_text": "What does the whiskey writer say whiskey is about?"
+      },
+      "reason": "supported by indexed evidence",
+      "physical_summary": {
+        "events": 54,
+        "question_tokens": 18,
+        "answer_tokens": 36,
+        "cycles": 119,
+        "rules": 158,
+        "touched_sum": 375
+      }
+    },
+    {
+      "id": "unsupported",
+      "question": "What is the capital of Mars?",
+      "answer": "Not supported by indexed data.",
+      "supported": false,
+      "expected_contains": "Not supported",
+      "pass": true,
+      "seconds": 0.1298066130002553,
+      "evidence_top3": [],
+      "intent": {
+        "kind": "what",
+        "content_terms": [
+          "capital",
+          "mars"
+        ],
+        "entities": [
+          "mars"
+        ],
+        "numbers": [],
+        "question_text": "What is the capital of Mars?"
+      },
+      "reason": "no semantic evidence matched",
+      "physical_summary": {
+        "events": 12,
+        "question_tokens": 12,
+        "answer_tokens": 0,
+        "cycles": 32,
+        "rules": 45,
+        "touched_sum": 108
+      }
+    }
+  ],
+  "claims": {
+    "answer_mode": "extractive/evidence-first; no embeddings or external answer model",
+    "question_and_answer_physically_event_sourced": true,
+    "unsupported_queries_can_abstain": true,
+    "fineweb_full_shard_claim": false,
+    "note": "Current runtime manifest combines the cached FineWeb viewer fixture with independent CASLO text shards. The included fetcher expands this to arbitrary FineWeb Viewer offset blocks when outbound dataset access is available."
+  }
+}

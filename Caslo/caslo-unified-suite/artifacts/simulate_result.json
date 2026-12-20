@@ -1,0 +1,15 @@
+{
+  "audit_ok": true,
+  "records": 549,
+  "error": null,
+  "summary": {
+    "records": 549,
+    "logical_events": 64,
+    "commits": 64,
+    "inject_records": 198,
+    "splits": 135,
+    "carries": 152,
+    "max_cycle": 12,
+    "unique_positions": 107
+  }
+}

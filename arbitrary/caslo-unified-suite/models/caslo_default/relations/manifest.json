@@ -1,0 +1,13 @@
+{
+  "format": "caslo-relation-store-v1",
+  "relations": 484,
+  "strings": 629,
+  "stats": {
+    "relations": 484,
+    "subjects": 103,
+    "objects": 367,
+    "predicates": 49,
+    "shards": 10,
+    "source_records": 84
+  }
+}

@@ -1,0 +1,5123 @@
+{
+  "experiment": "CASLO M-2C+ three-domain calibration",
+  "data_source": {
+    "manifest": "data/fineweb_runtime84_manifest.json",
+    "records": 84,
+    "shards": 10,
+    "record_ids": [
+      "fineweb-motorcycle",
+      "fineweb-49ers",
+      "fineweb-insurance",
+      "fineweb-clara",
+      "fineweb-preview-kstate",
+      "fineweb-preview-nuclear",
+      "fineweb-preview-johnson",
+      "fineweb-preview-walmart",
+      "fineweb-preview-kilimanjaro",
+      "fineweb-preview-rx",
+      "fineweb-preview-pneumonia",
+      "fineweb-preview-acem",
+      "fineweb-preview-gymbag",
+      "fineweb-preview-whiskey",
+      "derived:2505093815804187023",
+      "derived:192920961997299665",
+      "derived:6308744409492460257",
+      "derived:6648785950641521362",
+      "derived:8621149213766735305",
+      "derived:4768098793947942126",
+      "derived:8637982978550069962",
+      "derived:4376911001221027389",
+      "derived:1213359042053268061",
+      "derived:6346881262999425183",
+      "derived:1431301561090456020",
+      "derived:3405850279003023220",
+      "derived:3754723256509536958",
+      "derived:6856804431600070652",
+      "derived:899958165571888634",
+      "derived:8578318216722577625",
+      "derived:4108639193539282955",
+      "derived:2269130822985675022",
+      "derived:1016597800382048009",
+      "derived:3574024390360463858",
+      "derived:8250869308525059931",
+      "derived:6886911548629930109",
+      "derived:1262984197785569345",
+      "derived:3729361597626584988",
+      "derived:6647917802337991339",
+      "derived:1019729071262503444",
+      "derived:7571390182646426617",
+      "derived:8042843151650742778",
+      "derived:2379424257209850022",
+      "derived:1294684812998991573",
+      "derived:887935598082329668",
+      "derived:9052551271948743976",
+      "derived:6435996873323916988",
+      "derived:2046196438415919030",
+      "derived:6394378560840814308",
+      "derived:4675172671407434838",
+      "derived:971880896367210864",
+      "derived:3349004215942410962",
+      "derived:1588343226762722879",
+      "derived:3393898616261364606",
+      "derived:3561421136399039394",
+      "derived:3950215712402881359",
+      "derived:5234917978196350037",
+      "derived:8568460512156314353",
+      "derived:2464199470942932476",
+      "derived:1014772738956224480",
+      "derived:8414481820691779976",
+      "derived:2436018330101960223",
+      "derived:8363049125845913980",
+      "derived:464354870055858836",
+      "fw100bt:bikefest",
+      "fw100bt:soundscape",
+      "fw100bt:scarjo",
+      "fw100bt:ryan",
+      "fw100bt:steer",
+      "fw100bt:fabric",
+      "fw100bt:rails",
+      "fw100bt:rodneyking",
+      "fw100bt:wisconsin",
+      "fw100bt:binarytree",
+      "fw100bt:schools",
+      "fw100bt:orchard",
+      "fw100bt:saks",
+      "fw100bt:nairobi",
+      "fw100bt:knox",
+      "fw100bt:intel",
+      "fw100bt:redcross",
+      "fw100bt:saatva",
+      "fw100bt:stamps",
+      "fw100bt:china"
+    ],
+    "source_files": [
+      "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_sample.json",
+      "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_lifestyle.json",
+      "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_news.json",
+      "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_science_tech.json",
+      "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_business_consumer.json",
+      "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_civic_education.json",
+      "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_public_100bt20.json",
+      "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_science_health.json",
+      "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_sports_events.json",
+      "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_tech_infrastructure.json"
+    ]
+  },
+  "corpus_pack": {
+    "build_seconds": 0.016889255000023695,
+    "stats": {
+      "records": 84,
+      "shards": 10,
+      "tokens_including_docsep": 3668,
+      "lexical_tokens": 3584,
+      "vocab_size": 1219,
+      "docsep": 65535,
+      "tape_dtype": "uint16",
+      "source_utf8_bytes": 11229,
+      "forward": {
+        "tokens_bytes": 14672,
+        "sa_bytes": 29352,
+        "bwt_bytes": 29352,
+        "rank_position_bytes": 29352,
+        "total_runtime_bytes": 102728
+      },
+      "reverse": {
+        "tokens_bytes": 14672,
+        "sa_bytes": 29352,
+        "bwt_bytes": 29352,
+        "rank_position_bytes": 29352,
+        "total_runtime_bytes": 102728
+      },
+      "runtime_index_bytes": 198120,
+      "runtime_bytes_per_lexical_token": 55.279017857142854
+    },
+    "serialized_bytes": 119214,
+    "directory": "artifacts/m2cplus_reference_pack",
+    "implementation_note": "reference differential FM pack; estate euclid/memory/fmindex.py remains the measured compact 32M/7.306 B-token implementation"
+  },
+  "fm_oracle_parity": {
+    "candidate_dict_checks": 21018,
+    "candidate_dict_failures": 0,
+    "novelty_checks": 3239,
+    "novelty_failures": 0
+  },
+  "threepass_oracle": {
+    "pairs": 10000,
+    "failures": 0,
+    "mean_rewrites": 42.765,
+    "mean_windows": 347.9387
+  },
+  "typed_graph": {
+    "relations": 484,
+    "subjects": 103,
+    "objects": 367,
+    "predicates": 49,
+    "shards": 10,
+    "source_records": 84
+  },
+  "relation_id_law": "compact interned sequential IDs; no SHA-derived IDs on M-2C+ branch",
+  "free_run": {
+    "detail": [
+      {
+        "record_id": "fineweb-motorcycle",
+        "policy": "frozen_m2_live_first",
+        "steps": 128,
+        "orbit": {
+          "states_seen": 53,
+          "first_repeat_step": 27,
+          "period": 27,
+          "repeat_count": 75
+        },
+        "novelty": {
+          "training": 30,
+          "prompt": 35,
+          "state": 53,
+          "relation": 0,
+          "steps": 128
+        },
+        "winner_domains": {
+          "corpus": 5,
+          "live": 5,
+          "corpus+live": 118
+        },
+        "post_onset_domains": {
+          "corpus": 4,
+          "live": 4,
+          "corpus+live": 93
+        },
+        "generated_prefix": " a man about to take his brand new motorcycle for a spin. Or a spin. Or a man about to take his brand new motorcycle for a spin. Or a Unique Motorcycle Trick [VIDEO] Here we have a man about to take his brand new motorcycle for a spin. Or a"
+      },
+      {
+        "record_id": "fineweb-motorcycle",
+        "policy": "tri_domain_v1",
+        "steps": 128,
+        "orbit": {
+          "states_seen": 104,
+          "first_repeat_step": 104,
+          "period": 104,
+          "repeat_count": 24
+        },
+        "novelty": {
+          "training": 6,
+          "prompt": 101,
+          "state": 104,
+          "relation": 0,
+          "steps": 128
+        },
+        "winner_domains": {
+          "corpus": 86,
+          "corpus+live": 42
+        },
+        "post_onset_domains": {
+          "corpus": 22,
+          "corpus+live": 2
+        },
+        "generated_prefix": " so you think. Actually, the fellow does take the bike for a pretty intense ride, but just not in the way you’d expect. Check it out below: [via The Daily What] Here we have a man about to take his brand new motorcycle for a spin. Or so you"
+      },
+      {
+        "record_id": "fineweb-motorcycle",
+        "policy": "tri_domain_v2_structure_escape",
+        "steps": 128,
+        "orbit": {
+          "states_seen": 110,
+          "first_repeat_step": 104,
+          "period": 104,
+          "repeat_count": 18
+        },
+        "novelty": {
+          "training": 12,
+          "prompt": 101,
+          "state": 110,
+          "relation": 1,
+          "steps": 128
+        },
+        "winner_domains": {
+          "corpus": 64,
+          "corpus+live": 40,
+          "corpus+structure": 21,
+          "structure": 1,
+          "corpus+live+structure": 2
+        },
+        "post_onset_domains": {
+          "corpus+structure": 21,
+          "structure": 1,
+          "corpus+live+structure": 2
+        },
+        "generated_prefix": " so you think. Actually, the fellow does take the bike for a pretty intense ride, but just not in the way you’d expect. Check it out below: [via The Daily What] Here we have a man about to take his brand new motorcycle for a spin. Or Or so "
+      },
+      {
+        "record_id": "fineweb-49ers",
+        "policy": "frozen_m2_live_first",
+        "steps": 128,
+        "orbit": {
+          "states_seen": 35,
+          "first_repeat_step": 35,
+          "period": 35,
+          "repeat_count": 93
+        },
+        "novelty": {
+          "training": 42,
+          "prompt": 46,
+          "state": 35,
+          "relation": 0,
+          "steps": 128
+        },
+        "winner_domains": {
+          "corpus": 7,
+          "live": 7,
+          "corpus+live": 114
+        },
+        "post_onset_domains": {
+          "corpus": 5,
+          "live": 5,
+          "corpus+live": 83
+        },
+        "generated_prefix": " will be placed the season with a torn ligament in his left knee. Spencer will be placed the season with a torn ligament in his left knee. Spencer will be placed will be placed the season with a torn ligament in his left knee. Spencer will "
+      },
+      {
+        "record_id": "fineweb-49ers",
+        "policy": "tri_domain_v1",
+        "steps": 128,
+        "orbit": {
+          "states_seen": 19,
+          "first_repeat_step": 19,
+          "period": 19,
+          "repeat_count": 109
+        },
+        "novelty": {
+          "training": 39,
+          "prompt": 116,
+          "state": 19,
+          "relation": 0,
+          "steps": 128
+        },
+        "winner_domains": {
+          "corpus": 77,
+          "corpus+live": 51
+        },
+        "post_onset_domains": {
+          "corpus": 66,
+          "corpus+live": 43
+        },
+        "generated_prefix": " on injured reserve after surgery. Spencer will be placed on injured reserve after surgery. Spencer will be placed on injured reserve after surgery. Spencer will be placed on injured reserve after surgery. Spencer will be placed on injured "
+      },
+      {
+        "record_id": "fineweb-49ers",
+        "policy": "tri_domain_v2_structure_escape",
+        "steps": 128,
+        "orbit": {
+          "states_seen": 25,
+          "first_repeat_step": 19,
+          "period": 19,
+          "repeat_count": 103
+        },
+        "novelty": {
+          "training": 42,
+          "prompt": 115,
+          "state": 25,
+          "relation": 2,
+          "steps": 128
+        },
+        "winner_domains": {
+          "corpus": 50,
+          "corpus+live": 40,
+          "corpus+structure": 23,
+          "live+structure": 1,
+          "corpus+live+structure": 14
+        },
+        "post_onset_domains": {
+          "corpus+structure": 23,
+          "live+structure": 1,
+          "corpus+live+structure": 14,
+          "corpus+live": 32,
+          "corpus": 39
+        },
+        "generated_prefix": " on injured reserve after surgery. Spencer will be placed Spencer will be placed on injured reserve after surgery. Spencer will be placed on injured reserve after surgery. Spencer will be placed on injured reserve after surgery. Spencer wil"
+      },
+      {
+        "record_id": "fineweb-insurance",
+        "policy": "frozen_m2_live_first",
+        "steps": 128,
+        "orbit": {
+          "states_seen": 39,
+          "first_repeat_step": 39,
+          "period": 39,
+          "repeat_count": 89
+        },
+        "novelty": {
+          "training": 24,
+          "prompt": 28,
+          "state": 39,
+          "relation": 0,
+          "steps": 128
+        },
+        "winner_domains": {
+          "corpus": 4,
+          "live": 4,
+          "corpus+live": 120
+        },
+        "post_onset_domains": {
+          "corpus": 3,
+          "live": 3,
+          "corpus+live": 83
+        },
+        "generated_prefix": " George Johannesen is very much alive. He received a letter addressed “To the Estate of George Johannesen” from George Johannesen is very much alive. He received a letter addressed “To the Estate of George Johannesen” from George Johannesen"
+      },
+      {
+        "record_id": "fineweb-insurance",
+        "policy": "tri_domain_v1",
+        "steps": 128,
+        "orbit": {
+          "states_seen": 33,
+          "first_repeat_step": 33,
+          "period": 33,
+          "repeat_count": 95
+        },
+        "novelty": {
+          "training": 24,
+          "prompt": 52,
+          "state": 33,
+          "relation": 0,
+          "steps": 128
+        },
+        "winner_domains": {
+          "corpus": 28,
+          "corpus+live": 100
+        },
+        "post_onset_domains": {
+          "corpus": 21,
+          "corpus+live": 74
+        },
+        "generated_prefix": " his insurance company. He received a letter addressed “To the Estate of George Johannesen” from his insurance company. He received a letter addressed “To the Estate of George Johannesen” from his insurance company. He received a letter add"
+      },
+      {
+        "record_id": "fineweb-insurance",
+        "policy": "tri_domain_v2_structure_escape",
+        "steps": 128,
+        "orbit": {
+          "states_seen": 67,
+          "first_repeat_step": 33,
+          "period": 33,
+          "repeat_count": 61
+        },
+        "novelty": {
+          "training": 24,
+          "prompt": 69,
+          "state": 67,
+          "relation": 3,
+          "steps": 128
+        },
+        "winner_domains": {
+          "corpus": 7,
+          "corpus+live": 26,
+          "corpus+structure": 38,
+          "structure": 1,
+          "corpus+live+structure": 56
+        },
+        "post_onset_domains": {
+          "corpus+structure": 38,
+          "structure": 1,
+          "corpus+live+structure": 56
+        },
+        "generated_prefix": " his insurance company. He received a letter addressed “To the Estate of George Johannesen” from He received a letter addressed “To the Estate of George Johannesen” from his insurance company. He received a letter addressed “To the Estate o"
+      },
+      {
+        "record_id": "fineweb-clara",
+        "policy": "frozen_m2_live_first",
+        "steps": 128,
+        "orbit": {
+          "states_seen": 42,
+          "first_repeat_step": 23,
+          "period": 23,
+          "repeat_count": 86
+        },
+        "novelty": {
+          "training": 30,
+          "prompt": 35,
+          "state": 42,
+          "relation": 0,
+          "steps": 128
+        },
+        "winner_domains": {
+          "corpus": 5,
+          "live": 5,
+          "corpus+live": 118
+        },
+        "post_onset_domains": {
+          "corpus": 4,
+          "live": 4,
+          "corpus+live": 97
+        },
+        "generated_prefix": " Wash will be held Saturday July 23, 11am-2pm at Java Clara Woodward has Cancer. A Car Wash will be held Saturday July 23, 11am-2pm at Java Wash will be held Saturday July 23, 11am-2pm at Java Clara Woodward has Cancer. A Car Wash will be h"
+      },
+      {
+        "record_id": "fineweb-clara",
+        "policy": "tri_domain_v1",
+        "steps": 128,
+        "orbit": {
+          "states_seen": 34,
+          "first_repeat_step": 34,
+          "period": 34,
+          "repeat_count": 94
+        },
+        "novelty": {
+          "training": 24,
+          "prompt": 52,
+          "state": 34,
+          "relation": 0,
+          "steps": 128
+        },
+        "winner_domains": {
+          "corpus": 28,
+          "corpus+live": 100
+        },
+        "post_onset_domains": {
+          "corpus": 21,
+          "corpus+live": 73
+        },
+        "generated_prefix": " Jet in Kennewick. A Car Wash will be held Saturday July 23, 11am-2pm at Java Jet in Kennewick. A Car Wash will be held Saturday July 23, 11am-2pm at Java Jet in Kennewick. A Car Wash will be held Saturday July 23, 11am-2pm at Java Jet in K"
+      },
+      {
+        "record_id": "fineweb-clara",
+        "policy": "tri_domain_v2_structure_escape",
+        "steps": 128,
+        "orbit": {
+          "states_seen": 60,
+          "first_repeat_step": 34,
+          "period": 34,
+          "repeat_count": 68
+        },
+        "novelty": {
+          "training": 25,
+          "prompt": 47,
+          "state": 60,
+          "relation": 3,
+          "steps": 128
+        },
+        "winner_domains": {
+          "corpus": 7,
+          "corpus+live": 27,
+          "corpus+structure": 15,
+          "live+structure": 1,
+          "corpus+live+structure": 77,
+          "structure": 1
+        },
+        "post_onset_domains": {
+          "corpus+structure": 15,
+          "live+structure": 1,
+          "corpus+live+structure": 77,
+          "structure": 1
+        },
+        "generated_prefix": " Jet in Kennewick. A Car Wash will be held Saturday July 23, 11am-2pm at Java 2 year old Clara Woodward has Cancer. A Car Wash will be held Saturday July 23, 11am-2pm at Java Jet in Kennewick. A Car Wash will be held Saturday July 23, 11am-"
+      },
+      {
+        "record_id": "derived:192920961997299665",
+        "policy": "frozen_m2_live_first",
+        "steps": 128,
+        "orbit": {
+          "states_seen": 49,
+          "first_repeat_step": 33,
+          "period": 33,
+          "repeat_count": 79
+        },
+        "novelty": {
+          "training": 24,
+          "prompt": 28,
+          "state": 49,
+          "relation": 0,
+          "steps": 128
+        },
+        "winner_domains": {
+          "corpus": 4,
+          "live": 4,
+          "corpus+live": 120
+        },
+        "post_onset_domains": {
+          "corpus": 3,
+          "live": 3,
+          "corpus+live": 89
+        },
+        "generated_prefix": " in advanced ovarian cancer. Following WCRF and AICR lifestyle recommendations was associated with a 20 percent in advanced ovarian cancer. Following WCRF and AICR lifestyle recommendations was associated with a 20 percent in advanced ovari"
+      },
+      {
+        "record_id": "derived:192920961997299665",
+        "policy": "tri_domain_v1",
+        "steps": 128,
+        "orbit": {
+          "states_seen": 122,
+          "first_repeat_step": 122,
+          "period": 104,
+          "repeat_count": 6
+        },
+        "novelty": {
+          "training": 12,
+          "prompt": 128,
+          "state": 122,
+          "relation": 0,
+          "steps": 128
+        },
+        "winner_domains": {
+          "corpus": 118,
+          "corpus+live": 10
+        },
+        "post_onset_domains": {
+          "corpus": 5,
+          "corpus+live": 1
+        },
+        "generated_prefix": " lower risk of cancer death. Or so you think. Actually, the fellow does take the bike for a pretty intense ride, but just not in the way you’d expect. Check it out below: [via The Daily What] Here we have a man about to take his brand new m"
+      },
+      {
+        "record_id": "derived:192920961997299665",
+        "policy": "tri_domain_v2_structure_escape",
+        "steps": 128,
+        "orbit": {
+          "states_seen": 127,
+          "first_repeat_step": 122,
+          "period": 104,
+          "repeat_count": 1
+        },
+        "novelty": {
+          "training": 18,
+          "prompt": 128,
+          "state": 127,
+          "relation": 1,
+          "steps": 128
+        },
+        "winner_domains": {
+          "corpus": 117,
+          "corpus+live": 10,
+          "structure": 1
+        },
+        "post_onset_domains": {
+          "structure": 1,
+          "corpus": 4,
+          "corpus+live": 1
+        },
+        "generated_prefix": " lower risk of cancer death. Or so you think. Actually, the fellow does take the bike for a pretty intense ride, but just not in the way you’d expect. Check it out below: [via The Daily What] Here we have a man about to take his brand new m"
+      },
+      {
+        "record_id": "derived:8621149213766735305",
+        "policy": "frozen_m2_live_first",
+        "steps": 128,
+        "orbit": {
+          "states_seen": 37,
+          "first_repeat_step": 33,
+          "period": 33,
+          "repeat_count": 91
+        },
+        "novelty": {
+          "training": 30,
+          "prompt": 35,
+          "state": 37,
+          "relation": 0,
+          "steps": 128
+        },
+        "winner_domains": {
+          "corpus": 5,
+          "live": 5,
+          "corpus+live": 118
+        },
+        "post_onset_domains": {
+          "corpus": 4,
+          "live": 4,
+          "corpus+live": 87
+        },
+        "generated_prefix": " polymers through activities such as making goop, melting snow, extracting polymers from milk, and includes polymers from milk, and includes polymers through activities such as making goop, melting snow, extracting polymers from milk, and i"
+      },
+      {
+        "record_id": "derived:8621149213766735305",
+        "policy": "tri_domain_v1",
+        "steps": 128,
+        "orbit": {
+          "states_seen": 128,
+          "first_repeat_step": null,
+          "period": null,
+          "repeat_count": 0
+        },
+        "novelty": {
+          "training": 18,
+          "prompt": 128,
+          "state": 128,
+          "relation": 0,
+          "steps": 128
+        },
+        "winner_domains": {
+          "corpus": 124,
+          "corpus+live": 4
+        },
+        "post_onset_domains": {},
+        "generated_prefix": " 20 experiments. He received a letter addressed “To the Estate of George Johannesen” from his insurance company. Check it out below: [via The Daily What] Here we have a man about to take his brand new motorcycle for a spin. Or so you think."
+      },
+      {
+        "record_id": "derived:8621149213766735305",
+        "policy": "tri_domain_v2_structure_escape",
+        "steps": 128,
+        "orbit": {
+          "states_seen": 128,
+          "first_repeat_step": null,
+          "period": null,
+          "repeat_count": 0
+        },
+        "novelty": {
+          "training": 18,
+          "prompt": 128,
+          "state": 128,
+          "relation": 0,
+          "steps": 128
+        },
+        "winner_domains": {
+          "corpus": 124,
+          "corpus+live": 4
+        },
+        "post_onset_domains": {},
+        "generated_prefix": " 20 experiments. He received a letter addressed “To the Estate of George Johannesen” from his insurance company. Check it out below: [via The Daily What] Here we have a man about to take his brand new motorcycle for a spin. Or so you think."
+      }
+    ],
+    "aggregate": {
+      "frozen_m2_live_first": {
+        "runs": 6,
+        "looped": 6,
+        "median_first_repeat": 33.0,
+        "mean_states_seen": 42.5,
+        "training_novel_fraction": 0.234375,
+        "prompt_novel_fraction": 0.26953125,
+        "state_novel_fraction": 0.33203125
+      },
+      "tri_domain_v1": {
+        "runs": 6,
+        "looped": 5,
+        "median_first_repeat": 34,
+        "mean_states_seen": 73.33333333333333,
+        "training_novel_fraction": 0.16015625,
+        "prompt_novel_fraction": 0.7513020833333334,
+        "state_novel_fraction": 0.5729166666666666
+      },
+      "tri_domain_v2_structure_escape": {
+        "runs": 6,
+        "looped": 5,
+        "median_first_repeat": 34,
+        "mean_states_seen": 86.16666666666667,
+        "training_novel_fraction": 0.18098958333333334,
+        "prompt_novel_fraction": 0.765625,
+        "state_novel_fraction": 0.6731770833333334
+      }
+    }
+  },
+  "reasoning_runs": [
+    {
+      "question": "What did Knox College host in the Lincoln-Douglas story, when did it honor Lincoln, and who directs its Lincoln Studies Center?",
+      "supported": true,
+      "answer": "Knox College hosted the fifth Lincoln-Douglas debate, honored Abraham Lincoln in 1860, and houses the Lincoln Studies Center, directed by Rodney Davis, Douglas Wilson.",
+      "expected": "Knox College hosted the fifth Lincoln-Douglas debate, honored Abraham Lincoln in 1860, and houses the Lincoln Studies Center, directed by Rodney Davis, Douglas Wilson.",
+      "exact": true,
+      "steps": 54,
+      "orbit": {
+        "states_seen": 54,
+        "first_repeat_step": null,
+        "period": null,
+        "repeat_count": 0
+      },
+      "novelty": {
+        "training": 29,
+        "prompt": 54,
+        "state": 54,
+        "relation": 1,
+        "steps": 54
+      },
+      "proof_kind": "typed_multihop",
+      "relations": [
+        {
+          "subject": "Knox College",
+          "predicate": "hosted",
+          "object": "fifth Lincoln-Douglas debate",
+          "subject_type": "college",
+          "object_type": "event",
+          "record_id": "fw100bt:knox",
+          "shard_id": "fineweb-runtime-public-100bt20",
+          "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+          "relation_id": 450,
+          "state_bits": "1000100101000"
+        },
+        {
+          "subject": "Knox College",
+          "predicate": "honored",
+          "object": "Abraham Lincoln",
+          "subject_type": "college",
+          "object_type": "person",
+          "record_id": "fw100bt:knox",
+          "shard_id": "fineweb-runtime-public-100bt20",
+          "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+          "relation_id": 451,
+          "state_bits": "1000100101001"
+        },
+        {
+          "subject": "Knox College",
+          "predicate": "honor_year",
+          "object": "1860",
+          "subject_type": "college",
+          "object_type": "year",
+          "record_id": "fw100bt:knox",
+          "shard_id": "fineweb-runtime-public-100bt20",
+          "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+          "relation_id": 452,
+          "state_bits": "1000100101010"
+        },
+        {
+          "subject": "Knox College",
+          "predicate": "houses",
+          "object": "Lincoln Studies Center",
+          "subject_type": "college",
+          "object_type": "organization",
+          "record_id": "fw100bt:knox",
+          "shard_id": "fineweb-runtime-public-100bt20",
+          "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+          "relation_id": 453,
+          "state_bits": "1000101000000"
+        },
+        {
+          "subject": "Lincoln Studies Center",
+          "predicate": "directed_by",
+          "object": "Rodney Davis",
+          "subject_type": "organization",
+          "object_type": "person",
+          "record_id": "fw100bt:knox",
+          "shard_id": "fineweb-runtime-public-100bt20",
+          "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+          "relation_id": 454,
+          "state_bits": "1000101000001"
+        },
+        {
+          "subject": "Lincoln Studies Center",
+          "predicate": "directed_by",
+          "object": "Douglas Wilson",
+          "subject_type": "organization",
+          "object_type": "person",
+          "record_id": "fw100bt:knox",
+          "shard_id": "fineweb-runtime-public-100bt20",
+          "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+          "relation_id": 455,
+          "state_bits": "1000101000010"
+        }
+      ],
+      "first_decision": {
+        "winner_token_id": 1048,
+        "policy": "tri_domain_v1",
+        "reason": "supported recursive proof cursor active; reasoning domain is the current semantic obligation",
+        "winning_domains": [
+          "reasoning"
+        ],
+        "considered": [
+          {
+            "token_id": 1048,
+            "support": 6,
+            "support_address": "1001",
+            "context_depth": 14,
+            "token_address": "100000100001010",
+            "best_schedule": "low_to_high",
+            "activity_proxy": 39,
+            "cycles": 6,
+            "rules": 7,
+            "touched": 15,
+            "resulting_state": "10000100010001000000001001000",
+            "schedules": {
+              "invariant": true,
+              "best": "low_to_high",
+              "schedules": [
+                {
+                  "schedule": "simultaneous",
+                  "phases": 1,
+                  "cycles": 7,
+                  "rules": 10,
+                  "touched": 17,
+                  "injections": 4,
+                  "activity_proxy": 48,
+                  "final_state": "10000100010001000000001001000"
+                },
+                {
+                  "schedule": "low_to_high",
+                  "phases": 4,
+                  "cycles": 6,
+                  "rules": 7,
+                  "touched": 15,
+                  "injections": 4,
+                  "activity_proxy": 39,
+                  "final_state": "10000100010001000000001001000"
+                },
+                {
+                  "schedule": "high_to_low",
+                  "phases": 4,
+                  "cycles": 8,
+                  "rules": 8,
+                  "touched": 15,
+                  "injections": 4,
+                  "activity_proxy": 43,
+                  "final_state": "10000100010001000000001001000"
+                }
+              ]
+            },
+            "domains": [
+              "reasoning"
+            ],
+            "domain_support": {
+              "reasoning": 6
+            },
+            "domain_depth": {
+              "reasoning": 14
+            },
+            "provenance": {
+              "reasoning": {
+                "proof_kind": "typed_multihop",
+                "relations": [
+                  {
+                    "subject": "Knox College",
+                    "predicate": "hosted",
+                    "object": "fifth Lincoln-Douglas debate",
+                    "subject_type": "college",
+                    "object_type": "event",
+                    "record_id": "fw100bt:knox",
+                    "shard_id": "fineweb-runtime-public-100bt20",
+                    "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+                    "relation_id": 450,
+                    "state_bits": "1000100101000"
+                  },
+                  {
+                    "subject": "Knox College",
+                    "predicate": "honored",
+                    "object": "Abraham Lincoln",
+                    "subject_type": "college",
+                    "object_type": "person",
+                    "record_id": "fw100bt:knox",
+                    "shard_id": "fineweb-runtime-public-100bt20",
+                    "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+                    "relation_id": 451,
+                    "state_bits": "1000100101001"
+                  },
+                  {
+                    "subject": "Knox College",
+                    "predicate": "honor_year",
+                    "object": "1860",
+                    "subject_type": "college",
+                    "object_type": "year",
+                    "record_id": "fw100bt:knox",
+                    "shard_id": "fineweb-runtime-public-100bt20",
+                    "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+                    "relation_id": 452,
+                    "state_bits": "1000100101010"
+                  },
+                  {
+                    "subject": "Knox College",
+                    "predicate": "houses",
+                    "object": "Lincoln Studies Center",
+                    "subject_type": "college",
+                    "object_type": "organization",
+                    "record_id": "fw100bt:knox",
+                    "shard_id": "fineweb-runtime-public-100bt20",
+                    "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+                    "relation_id": 453,
+                    "state_bits": "1000101000000"
+                  },
+                  {
+                    "subject": "Lincoln Studies Center",
+                    "predicate": "directed_by",
+                    "object": "Rodney Davis",
+                    "subject_type": "organization",
+                    "object_type": "person",
+                    "record_id": "fw100bt:knox",
+                    "shard_id": "fineweb-runtime-public-100bt20",
+                    "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+                    "relation_id": 454,
+                    "state_bits": "1000101000001"
+                  },
+                  {
+                    "subject": "Lincoln Studies Center",
+                    "predicate": "directed_by",
+                    "object": "Douglas Wilson",
+                    "subject_type": "organization",
+                    "object_type": "person",
+                    "record_id": "fw100bt:knox",
+                    "shard_id": "fineweb-runtime-public-100bt20",
+                    "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+                    "relation_id": 455,
+                    "state_bits": "1000101000010"
+                  }
+                ],
+                "branches": [],
+                "recursive_state": {
+                  "relation_count": 6,
+                  "semantic_structural_id": 6,
+                  "semantic_state_bits": "1001",
+                  "proof_nodes": [
+                    {
+                      "node_id": 1,
+                      "parent_node_id": 0,
+                      "relation_id": 450,
+                      "relation": {
+                        "subject": "Knox College",
+                        "predicate": "hosted",
+                        "object": "fifth Lincoln-Douglas debate",
+                        "subject_type": "college",
+                        "object_type": "event",
+                        "record_id": "fw100bt:knox",
+                        "shard_id": "fineweb-runtime-public-100bt20",
+                        "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+                        "relation_id": 450,
+                        "state_bits": "1000100101000"
+                      }
+                    },
+                    {
+                      "node_id": 2,
+                      "parent_node_id": 1,
+                      "relation_id": 451,
+                      "relation": {
+                        "subject": "Knox College",
+                        "predicate": "honored",
+                        "object": "Abraham Lincoln",
+                        "subject_type": "college",
+                        "object_type": "person",
+                        "record_id": "fw100bt:knox",
+                        "shard_id": "fineweb-runtime-public-100bt20",
+                        "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+                        "relation_id": 451,
+                        "state_bits": "1000100101001"
+                      }
+                    },
+                    {
+                      "node_id": 3,
+                      "parent_node_id": 2,
+                      "relation_id": 452,
+                      "relation": {
+                        "subject": "Knox College",
+                        "predicate": "honor_year",
+                        "object": "1860",
+                        "subject_type": "college",
+                        "object_type": "year",
+                        "record_id": "fw100bt:knox",
+                        "shard_id": "fineweb-runtime-public-100bt20",
+                        "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+                        "relation_id": 452,
+                        "state_bits": "1000100101010"
+                      }
+                    },
+                    {
+                      "node_id": 4,
+                      "parent_node_id": 3,
+                      "relation_id": 453,
+                      "relation": {
+                        "subject": "Knox College",
+                        "predicate": "houses",
+                        "object": "Lincoln Studies Center",
+                        "subject_type": "college",
+                        "object_type": "organization",
+                        "record_id": "fw100bt:knox",
+                        "shard_id": "fineweb-runtime-public-100bt20",
+                        "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+                        "relation_id": 453,
+                        "state_bits": "1000101000000"
+                      }
+                    },
+                    {
+                      "node_id": 5,
+                      "parent_node_id": 4,
+                      "relation_id": 454,
+                      "relation": {
+                        "subject": "Lincoln Studies Center",
+                        "predicate": "directed_by",
+                        "object": "Rodney Davis",
+                        "subject_type": "organization",
+                        "object_type": "person",
+                        "record_id": "fw100bt:knox",
+                        "shard_id": "fineweb-runtime-public-100bt20",
+                        "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+                        "relation_id": 454,
+                        "state_bits": "1000101000001"
+                      }
+                    },
+                    {
+                      "node_id": 6,
+                      "parent_node_id": 5,
+                      "relation_id": 455,
+                      "relation": {
+                        "subject": "Lincoln Studies Center",
+                        "predicate": "directed_by",
+                        "object": "Douglas Wilson",
+                        "subject_type": "organization",
+                        "object_type": "person",
+                        "record_id": "fw100bt:knox",
+                        "shard_id": "fineweb-runtime-public-100bt20",
+                        "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+                        "relation_id": 455,
+                        "state_bits": "1000101000010"
+                      }
+                    }
+                  ],
+                  "physical_final_bits": "100000010100100000000000000000000000000000000000000000000000000000000000000000000",
+                  "cycles": 23,
+                  "rules": 41,
+                  "touched_sum": 70,
+                  "addressing_law": "compact proof-node address + ordered parent-pointer provenance"
+                },
+                "answer_offset": 0,
+                "answer": "Knox College hosted the fifth Lincoln-Douglas debate, honored Abraham Lincoln in 1860, and houses the Lincoln Studies Center, directed by Rodney Davis, Douglas Wilson."
+              }
+            }
+          }
+        ]
+      },
+      "first_physical": {
+        "token_id": 1048,
+        "token_text": "Knox",
+        "schedule": "low_to_high",
+        "positions": [
+          9,
+          11,
+          16,
+          22
+        ],
+        "before": "10000001001010000100101001000",
+        "after": "10000100010001000000001001000",
+        "state_hash32": 3115114526,
+        "rules": 7,
+        "cycles": 6,
+        "touched": 15,
+        "events": [
+          {
+            "seq": 356,
+            "event_id": 73,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 9,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 1,
+            "state_hash32": 3311448337
+          },
+          {
+            "seq": 357,
+            "event_id": 73,
+            "cycle": 1,
+            "rule": "CARRY",
+            "position": 8,
+            "before": 1,
+            "after": 0,
+            "aux_a": 9,
+            "aux_b": 10,
+            "frontier_size": 1,
+            "state_hash32": 3896478097
+          },
+          {
+            "seq": 358,
+            "event_id": 73,
+            "cycle": 2,
+            "rule": "CARRY",
+            "position": 10,
+            "before": 1,
+            "after": 0,
+            "aux_a": 11,
+            "aux_b": 12,
+            "frontier_size": 1,
+            "state_hash32": 1462334571
+          },
+          {
+            "seq": 359,
+            "event_id": 73,
+            "cycle": 2,
+            "rule": "COMMIT",
+            "position": 9,
+            "before": 0,
+            "after": 0,
+            "aux_a": 2,
+            "aux_b": 5,
+            "frontier_size": 0,
+            "state_hash32": 1462334571
+          },
+          {
+            "seq": 360,
+            "event_id": 74,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 11,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 1,
+            "state_hash32": 3095118474
+          },
+          {
+            "seq": 361,
+            "event_id": 74,
+            "cycle": 1,
+            "rule": "CARRY",
+            "position": 11,
+            "before": 1,
+            "after": 0,
+            "aux_a": 12,
+            "aux_b": 13,
+            "frontier_size": 1,
+            "state_hash32": 2129079993
+          },
+          {
+            "seq": 362,
+            "event_id": 74,
+            "cycle": 1,
+            "rule": "COMMIT",
+            "position": 11,
+            "before": 0,
+            "after": 0,
+            "aux_a": 1,
+            "aux_b": 3,
+            "frontier_size": 0,
+            "state_hash32": 2129079993
+          },
+          {
+            "seq": 363,
+            "event_id": 75,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 16,
+            "before": 1,
+            "after": 2,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 1,
+            "state_hash32": 3274523255
+          },
+          {
+            "seq": 364,
+            "event_id": 75,
+            "cycle": 1,
+            "rule": "SPLIT",
+            "position": 16,
+            "before": 2,
+            "after": 0,
+            "aux_a": 14,
+            "aux_b": 17,
+            "frontier_size": 1,
+            "state_hash32": 2167365819
+          },
+          {
+            "seq": 365,
+            "event_id": 75,
+            "cycle": 2,
+            "rule": "CARRY",
+            "position": 13,
+            "before": 1,
+            "after": 0,
+            "aux_a": 14,
+            "aux_b": 15,
+            "frontier_size": 2,
+            "state_hash32": 3193582373
+          },
+          {
+            "seq": 366,
+            "event_id": 75,
+            "cycle": 2,
+            "rule": "CARRY",
+            "position": 17,
+            "before": 1,
+            "after": 0,
+            "aux_a": 18,
+            "aux_b": 19,
+            "frontier_size": 2,
+            "state_hash32": 3193582373
+          },
+          {
+            "seq": 367,
+            "event_id": 75,
+            "cycle": 2,
+            "rule": "COMMIT",
+            "position": 16,
+            "before": 0,
+            "after": 0,
+            "aux_a": 3,
+            "aux_b": 7,
+            "frontier_size": 0,
+            "state_hash32": 3193582373
+          },
+          {
+            "seq": 368,
+            "event_id": 76,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 22,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 1,
+            "state_hash32": 405616785
+          },
+          {
+            "seq": 369,
+            "event_id": 76,
+            "cycle": 1,
+            "rule": "CARRY",
+            "position": 21,
+            "before": 1,
+            "after": 0,
+            "aux_a": 22,
+            "aux_b": 23,
+            "frontier_size": 1,
+            "state_hash32": 3115114526
+          },
+          {
+            "seq": 370,
+            "event_id": 76,
+            "cycle": 1,
+            "rule": "COMMIT",
+            "position": 22,
+            "before": 0,
+            "after": 0,
+            "aux_a": 1,
+            "aux_b": 3,
+            "frontier_size": 0,
+            "state_hash32": 3115114526
+          }
+        ]
+      }
+    },
+    {
+      "question": "What did Justin Rattner demonstrate about wireless energy, where was it demonstrated, and what might it eliminate by 2050?",
+      "supported": true,
+      "answer": "Justin Rattner demonstrated Intel's Wireless Energy Resonant Link at the Intel 2008 developer forum; its 2050 vision was to eliminate chargers, wall outlets, batteries.",
+      "expected": "Justin Rattner demonstrated Intel's Wireless Energy Resonant Link at the Intel 2008 developer forum; its 2050 vision was to eliminate chargers, wall outlets, batteries.",
+      "exact": true,
+      "steps": 53,
+      "orbit": {
+        "states_seen": 53,
+        "first_repeat_step": null,
+        "period": null,
+        "repeat_count": 0
+      },
+      "novelty": {
+        "training": 38,
+        "prompt": 53,
+        "state": 53,
+        "relation": 1,
+        "steps": 53
+      },
+      "proof_kind": "typed_multihop",
+      "relations": [
+        {
+          "subject": "Justin Rattner",
+          "predicate": "demonstrated",
+          "object": "Wireless Energy Resonant Link",
+          "subject_type": "person",
+          "object_type": "technology",
+          "record_id": "fw100bt:intel",
+          "shard_id": "fineweb-runtime-public-100bt20",
+          "evidence": "Justin Rattner demonstrated Intel's Wireless Energy Resonant Link at its 2008 developer forum; the concept aimed to eliminate chargers, outlets, and batteries by 2050.",
+          "relation_id": 462,
+          "state_bits": "1000101010001"
+        },
+        {
+          "subject": "Wireless Energy Resonant Link",
+          "predicate": "developed_by",
+          "object": "Intel",
+          "subject_type": "technology",
+          "object_type": "organization",
+          "record_id": "fw100bt:intel",
+          "shard_id": "fineweb-runtime-public-100bt20",
+          "evidence": "Justin Rattner demonstrated Intel's Wireless Energy Resonant Link at its 2008 developer forum; the concept aimed to eliminate chargers, outlets, and batteries by 2050.",
+          "relation_id": 463,
+          "state_bits": "1000101010010"
+        },
+        {
+          "subject": "Wireless Energy Resonant Link",
+          "predicate": "demonstrated_at",
+          "object": "Intel 2008 developer forum",
+          "subject_type": "technology",
+          "object_type": "event",
+          "record_id": "fw100bt:intel",
+          "shard_id": "fineweb-runtime-public-100bt20",
+          "evidence": "Justin Rattner demonstrated Intel's Wireless Energy Resonant Link at its 2008 developer forum; the concept aimed to eliminate chargers, outlets, and batteries by 2050.",
+          "relation_id": 464,
+          "state_bits": "1000101010100"
+        },
+        {
+          "subject": "Wireless Energy Resonant Link",
+          "predicate": "target_year",
+          "object": "2050",
+          "subject_type": "technology",
+          "object_type": "year",
+          "record_id": "fw100bt:intel",
+          "shard_id": "fineweb-runtime-public-100bt20",
+          "evidence": "Justin Rattner demonstrated Intel's Wireless Energy Resonant Link at its 2008 developer forum; the concept aimed to eliminate chargers, outlets, and batteries by 2050.",
+          "relation_id": 465,
+          "state_bits": "1000101010101"
+        },
+        {
+          "subject": "Wireless Energy Resonant Link",
+          "predicate": "may_eliminate",
+          "object": "chargers",
+          "subject_type": "technology",
+          "object_type": "infrastructure",
+          "record_id": "fw100bt:intel",
+          "shard_id": "fineweb-runtime-public-100bt20",
+          "evidence": "Justin Rattner demonstrated Intel's Wireless Energy Resonant Link at its 2008 developer forum; the concept aimed to eliminate chargers, outlets, and batteries by 2050.",
+          "relation_id": 466,
+          "state_bits": "1001000000000"
+        },
+        {
+          "subject": "Wireless Energy Resonant Link",
+          "predicate": "may_eliminate",
+          "object": "wall outlets",
+          "subject_type": "technology",
+          "object_type": "infrastructure",
+          "record_id": "fw100bt:intel",
+          "shard_id": "fineweb-runtime-public-100bt20",
+          "evidence": "Justin Rattner demonstrated Intel's Wireless Energy Resonant Link at its 2008 developer forum; the concept aimed to eliminate chargers, outlets, and batteries by 2050.",
+          "relation_id": 467,
+          "state_bits": "1001000000001"
+        },
+        {
+          "subject": "Wireless Energy Resonant Link",
+          "predicate": "may_eliminate",
+          "object": "batteries",
+          "subject_type": "technology",
+          "object_type": "infrastructure",
+          "record_id": "fw100bt:intel",
+          "shard_id": "fineweb-runtime-public-100bt20",
+          "evidence": "Justin Rattner demonstrated Intel's Wireless Energy Resonant Link at its 2008 developer forum; the concept aimed to eliminate chargers, outlets, and batteries by 2050.",
+          "relation_id": 468,
+          "state_bits": "1001000000010"
+        }
+      ],
+      "first_decision": {
+        "winner_token_id": 1061,
+        "policy": "tri_domain_v1",
+        "reason": "supported recursive proof cursor active; reasoning domain is the current semantic obligation",
+        "winning_domains": [
+          "reasoning"
+        ],
+        "considered": [
+          {
+            "token_id": 1061,
+            "support": 7,
+            "support_address": "1010",
+            "context_depth": 15,
+            "token_address": "100000100101010",
+            "best_schedule": "simultaneous",
+            "activity_proxy": 28,
+            "cycles": 4,
+            "rules": 4,
+            "touched": 11,
+            "resulting_state": "1010010010010101010100100000",
+            "schedules": {
+              "invariant": true,
+              "best": "simultaneous",
+              "schedules": [
+                {
+                  "schedule": "simultaneous",
+                  "phases": 1,
+                  "cycles": 4,
+                  "rules": 4,
+                  "touched": 11,
+                  "injections": 5,
+                  "activity_proxy": 28,
+                  "final_state": "1010010010010101010100100000"
+                },
+                {
+                  "schedule": "low_to_high",
+                  "phases": 5,
+                  "cycles": 4,
+                  "rules": 4,
+                  "touched": 11,
+                  "injections": 5,
+                  "activity_proxy": 28,
+                  "final_state": "1010010010010101010100100000"
+                },
+                {
+                  "schedule": "high_to_low",
+                  "phases": 5,
+                  "cycles": 4,
+                  "rules": 4,
+                  "touched": 11,
+                  "injections": 5,
+                  "activity_proxy": 28,
+                  "final_state": "1010010010010101010100100000"
+                }
+              ]
+            },
+            "domains": [
+              "reasoning"
+            ],
+            "domain_support": {
+              "reasoning": 7
+            },
+            "domain_depth": {
+              "reasoning": 15
+            },
+            "provenance": {
+              "reasoning": {
+                "proof_kind": "typed_multihop",
+                "relations": [
+                  {
+                    "subject": "Justin Rattner",
+                    "predicate": "demonstrated",
+                    "object": "Wireless Energy Resonant Link",
+                    "subject_type": "person",
+                    "object_type": "technology",
+                    "record_id": "fw100bt:intel",
+                    "shard_id": "fineweb-runtime-public-100bt20",
+                    "evidence": "Justin Rattner demonstrated Intel's Wireless Energy Resonant Link at its 2008 developer forum; the concept aimed to eliminate chargers, outlets, and batteries by 2050.",
+                    "relation_id": 462,
+                    "state_bits": "1000101010001"
+                  },
+                  {
+                    "subject": "Wireless Energy Resonant Link",
+                    "predicate": "developed_by",
+                    "object": "Intel",
+                    "subject_type": "technology",
+                    "object_type": "organization",
+                    "record_id": "fw100bt:intel",
+                    "shard_id": "fineweb-runtime-public-100bt20",
+                    "evidence": "Justin Rattner demonstrated Intel's Wireless Energy Resonant Link at its 2008 developer forum; the concept aimed to eliminate chargers, outlets, and batteries by 2050.",
+                    "relation_id": 463,
+                    "state_bits": "1000101010010"
+                  },
+                  {
+                    "subject": "Wireless Energy Resonant Link",
+                    "predicate": "demonstrated_at",
+                    "object": "Intel 2008 developer forum",
+                    "subject_type": "technology",
+                    "object_type": "event",
+                    "record_id": "fw100bt:intel",
+                    "shard_id": "fineweb-runtime-public-100bt20",
+                    "evidence": "Justin Rattner demonstrated Intel's Wireless Energy Resonant Link at its 2008 developer forum; the concept aimed to eliminate chargers, outlets, and batteries by 2050.",
+                    "relation_id": 464,
+                    "state_bits": "1000101010100"
+                  },
+                  {
+                    "subject": "Wireless Energy Resonant Link",
+                    "predicate": "target_year",
+                    "object": "2050",
+                    "subject_type": "technology",
+                    "object_type": "year",
+                    "record_id": "fw100bt:intel",
+                    "shard_id": "fineweb-runtime-public-100bt20",
+                    "evidence": "Justin Rattner demonstrated Intel's Wireless Energy Resonant Link at its 2008 developer forum; the concept aimed to eliminate chargers, outlets, and batteries by 2050.",
+                    "relation_id": 465,
+                    "state_bits": "1000101010101"
+                  },
+                  {
+                    "subject": "Wireless Energy Resonant Link",
+                    "predicate": "may_eliminate",
+                    "object": "chargers",
+                    "subject_type": "technology",
+                    "object_type": "infrastructure",
+                    "record_id": "fw100bt:intel",
+                    "shard_id": "fineweb-runtime-public-100bt20",
+                    "evidence": "Justin Rattner demonstrated Intel's Wireless Energy Resonant Link at its 2008 developer forum; the concept aimed to eliminate chargers, outlets, and batteries by 2050.",
+                    "relation_id": 466,
+                    "state_bits": "1001000000000"
+                  },
+                  {
+                    "subject": "Wireless Energy Resonant Link",
+                    "predicate": "may_eliminate",
+                    "object": "wall outlets",
+                    "subject_type": "technology",
+                    "object_type": "infrastructure",
+                    "record_id": "fw100bt:intel",
+                    "shard_id": "fineweb-runtime-public-100bt20",
+                    "evidence": "Justin Rattner demonstrated Intel's Wireless Energy Resonant Link at its 2008 developer forum; the concept aimed to eliminate chargers, outlets, and batteries by 2050.",
+                    "relation_id": 467,
+                    "state_bits": "1001000000001"
+                  },
+                  {
+                    "subject": "Wireless Energy Resonant Link",
+                    "predicate": "may_eliminate",
+                    "object": "batteries",
+                    "subject_type": "technology",
+                    "object_type": "infrastructure",
+                    "record_id": "fw100bt:intel",
+                    "shard_id": "fineweb-runtime-public-100bt20",
+                    "evidence": "Justin Rattner demonstrated Intel's Wireless Energy Resonant Link at its 2008 developer forum; the concept aimed to eliminate chargers, outlets, and batteries by 2050.",
+                    "relation_id": 468,
+                    "state_bits": "1001000000010"
+                  }
+                ],
+                "branches": [],
+                "recursive_state": {
+                  "relation_count": 7,
+                  "semantic_structural_id": 7,
+                  "semantic_state_bits": "1010",
+                  "proof_nodes": [
+                    {
+                      "node_id": 1,
+                      "parent_node_id": 0,
+                      "relation_id": 462,
+                      "relation": {
+                        "subject": "Justin Rattner",
+                        "predicate": "demonstrated",
+                        "object": "Wireless Energy Resonant Link",
+                        "subject_type": "person",
+                        "object_type": "technology",
+                        "record_id": "fw100bt:intel",
+                        "shard_id": "fineweb-runtime-public-100bt20",
+                        "evidence": "Justin Rattner demonstrated Intel's Wireless Energy Resonant Link at its 2008 developer forum; the concept aimed to eliminate chargers, outlets, and batteries by 2050.",
+                        "relation_id": 462,
+                        "state_bits": "1000101010001"
+                      }
+                    },
+                    {
+                      "node_id": 2,
+                      "parent_node_id": 1,
+                      "relation_id": 463,
+                      "relation": {
+                        "subject": "Wireless Energy Resonant Link",
+                        "predicate": "developed_by",
+                        "object": "Intel",
+                        "subject_type": "technology",
+                        "object_type": "organization",
+                        "record_id": "fw100bt:intel",
+                        "shard_id": "fineweb-runtime-public-100bt20",
+                        "evidence": "Justin Rattner demonstrated Intel's Wireless Energy Resonant Link at its 2008 developer forum; the concept aimed to eliminate chargers, outlets, and batteries by 2050.",
+                        "relation_id": 463,
+                        "state_bits": "1000101010010"
+                      }
+                    },
+                    {
+                      "node_id": 3,
+                      "parent_node_id": 2,
+                      "relation_id": 464,
+                      "relation": {
+                        "subject": "Wireless Energy Resonant Link",
+                        "predicate": "demonstrated_at",
+                        "object": "Intel 2008 developer forum",
+                        "subject_type": "technology",
+                        "object_type": "event",
+                        "record_id": "fw100bt:intel",
+                        "shard_id": "fineweb-runtime-public-100bt20",
+                        "evidence": "Justin Rattner demonstrated Intel's Wireless Energy Resonant Link at its 2008 developer forum; the concept aimed to eliminate chargers, outlets, and batteries by 2050.",
+                        "relation_id": 464,
+                        "state_bits": "1000101010100"
+                      }
+                    },
+                    {
+                      "node_id": 4,
+                      "parent_node_id": 3,
+                      "relation_id": 465,
+                      "relation": {
+                        "subject": "Wireless Energy Resonant Link",
+                        "predicate": "target_year",
+                        "object": "2050",
+                        "subject_type": "technology",
+                        "object_type": "year",
+                        "record_id": "fw100bt:intel",
+                        "shard_id": "fineweb-runtime-public-100bt20",
+                        "evidence": "Justin Rattner demonstrated Intel's Wireless Energy Resonant Link at its 2008 developer forum; the concept aimed to eliminate chargers, outlets, and batteries by 2050.",
+                        "relation_id": 465,
+                        "state_bits": "1000101010101"
+                      }
+                    },
+                    {
+                      "node_id": 5,
+                      "parent_node_id": 4,
+                      "relation_id": 466,
+                      "relation": {
+                        "subject": "Wireless Energy Resonant Link",
+                        "predicate": "may_eliminate",
+                        "object": "chargers",
+                        "subject_type": "technology",
+                        "object_type": "infrastructure",
+                        "record_id": "fw100bt:intel",
+                        "shard_id": "fineweb-runtime-public-100bt20",
+                        "evidence": "Justin Rattner demonstrated Intel's Wireless Energy Resonant Link at its 2008 developer forum; the concept aimed to eliminate chargers, outlets, and batteries by 2050.",
+                        "relation_id": 466,
+                        "state_bits": "1001000000000"
+                      }
+                    },
+                    {
+                      "node_id": 6,
+                      "parent_node_id": 5,
+                      "relation_id": 467,
+                      "relation": {
+                        "subject": "Wireless Energy Resonant Link",
+                        "predicate": "may_eliminate",
+                        "object": "wall outlets",
+                        "subject_type": "technology",
+                        "object_type": "infrastructure",
+                        "record_id": "fw100bt:intel",
+                        "shard_id": "fineweb-runtime-public-100bt20",
+                        "evidence": "Justin Rattner demonstrated Intel's Wireless Energy Resonant Link at its 2008 developer forum; the concept aimed to eliminate chargers, outlets, and batteries by 2050.",
+                        "relation_id": 467,
+                        "state_bits": "1001000000001"
+                      }
+                    },
+                    {
+                      "node_id": 7,
+                      "parent_node_id": 6,
+                      "relation_id": 468,
+                      "relation": {
+                        "subject": "Wireless Energy Resonant Link",
+                        "predicate": "may_eliminate",
+                        "object": "batteries",
+                        "subject_type": "technology",
+                        "object_type": "infrastructure",
+                        "record_id": "fw100bt:intel",
+                        "shard_id": "fineweb-runtime-public-100bt20",
+                        "evidence": "Justin Rattner demonstrated Intel's Wireless Energy Resonant Link at its 2008 developer forum; the concept aimed to eliminate chargers, outlets, and batteries by 2050.",
+                        "relation_id": 468,
+                        "state_bits": "1001000000010"
+                      }
+                    }
+                  ],
+                  "physical_final_bits": "100100001000010010100000000000000000000000000000000000000000000000000000000000000",
+                  "cycles": 27,
+                  "rules": 50,
+                  "touched_sum": 78,
+                  "addressing_law": "compact proof-node address + ordered parent-pointer provenance"
+                },
+                "answer_offset": 0,
+                "answer": "Justin Rattner demonstrated Intel's Wireless Energy Resonant Link at the Intel 2008 developer forum; its 2050 vision was to eliminate chargers, wall outlets, batteries."
+              }
+            }
+          }
+        ]
+      },
+      "first_physical": {
+        "token_id": 1061,
+        "token_text": "Justin",
+        "schedule": "simultaneous",
+        "positions": [
+          9,
+          11,
+          13,
+          16,
+          22
+        ],
+        "before": "1010000010000010000010000000",
+        "after": "1010010010010101010100100000",
+        "state_hash32": 2467737941,
+        "rules": 4,
+        "cycles": 4,
+        "touched": 11,
+        "events": [
+          {
+            "seq": 322,
+            "event_id": 72,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 9,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 5,
+            "state_hash32": 269345061
+          },
+          {
+            "seq": 323,
+            "event_id": 72,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 11,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 5,
+            "state_hash32": 2544577126
+          },
+          {
+            "seq": 324,
+            "event_id": 72,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 13,
+            "before": 1,
+            "after": 2,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 5,
+            "state_hash32": 2262188063
+          },
+          {
+            "seq": 325,
+            "event_id": 72,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 16,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 5,
+            "state_hash32": 494079088
+          },
+          {
+            "seq": 326,
+            "event_id": 72,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 22,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 5,
+            "state_hash32": 3593461717
+          },
+          {
+            "seq": 327,
+            "event_id": 72,
+            "cycle": 1,
+            "rule": "SPLIT",
+            "position": 13,
+            "before": 2,
+            "after": 0,
+            "aux_a": 11,
+            "aux_b": 14,
+            "frontier_size": 1,
+            "state_hash32": 2956776630
+          },
+          {
+            "seq": 328,
+            "event_id": 72,
+            "cycle": 2,
+            "rule": "SPLIT",
+            "position": 11,
+            "before": 2,
+            "after": 0,
+            "aux_a": 9,
+            "aux_b": 12,
+            "frontier_size": 1,
+            "state_hash32": 1765692233
+          },
+          {
+            "seq": 329,
+            "event_id": 72,
+            "cycle": 3,
+            "rule": "SPLIT",
+            "position": 9,
+            "before": 2,
+            "after": 0,
+            "aux_a": 7,
+            "aux_b": 10,
+            "frontier_size": 1,
+            "state_hash32": 2311479738
+          },
+          {
+            "seq": 330,
+            "event_id": 72,
+            "cycle": 4,
+            "rule": "SPLIT",
+            "position": 7,
+            "before": 2,
+            "after": 0,
+            "aux_a": 5,
+            "aux_b": 8,
+            "frontier_size": 1,
+            "state_hash32": 2467737941
+          },
+          {
+            "seq": 331,
+            "event_id": 72,
+            "cycle": 4,
+            "rule": "COMMIT",
+            "position": 9,
+            "before": 0,
+            "after": 0,
+            "aux_a": 4,
+            "aux_b": 11,
+            "frontier_size": 0,
+            "state_hash32": 2467737941
+          }
+        ]
+      }
+    },
+    {
+      "question": "Who exhibited the champion steer, what did it weigh, what did it sell for, who bought it, and where was it donated?",
+      "supported": true,
+      "answer": "Bailey Dent exhibited the 1,325-pound Grand Champion Steer; it sold for $20,000 to Edward Jones & Associates and was donated to the University of Missouri-Columbia.",
+      "expected": "Bailey Dent exhibited the 1,325-pound Grand Champion Steer; it sold for $20,000 to Edward Jones & Associates and was donated to the University of Missouri-Columbia.",
+      "exact": true,
+      "steps": 60,
+      "orbit": {
+        "states_seen": 60,
+        "first_repeat_step": null,
+        "period": null,
+        "repeat_count": 0
+      },
+      "novelty": {
+        "training": 37,
+        "prompt": 60,
+        "state": 60,
+        "relation": 1,
+        "steps": 60
+      },
+      "proof_kind": "typed_multihop",
+      "relations": [
+        {
+          "subject": "Grand Champion Steer",
+          "predicate": "exhibited_by",
+          "object": "Bailey Dent",
+          "subject_type": "animal",
+          "object_type": "person",
+          "record_id": "fw100bt:steer",
+          "shard_id": "fineweb-runtime-public-100bt20",
+          "evidence": "Bailey Dent exhibited a 1,325-pound steer sold for $20,000 to Edward Jones & Associates and donated to the University of Missouri-Columbia.",
+          "relation_id": 397,
+          "state_bits": "1000000101010"
+        },
+        {
+          "subject": "Grand Champion Steer",
+          "predicate": "weight_pounds",
+          "object": "1325",
+          "subject_type": "animal",
+          "object_type": "quantity",
+          "record_id": "fw100bt:steer",
+          "shard_id": "fineweb-runtime-public-100bt20",
+          "evidence": "Bailey Dent exhibited a 1,325-pound steer sold for $20,000 to Edward Jones & Associates and donated to the University of Missouri-Columbia.",
+          "relation_id": 398,
+          "state_bits": "1000001000000"
+        },
+        {
+          "subject": "Grand Champion Steer",
+          "predicate": "sold_for_dollars",
+          "object": "20000",
+          "subject_type": "animal",
+          "object_type": "quantity",
+          "record_id": "fw100bt:steer",
+          "shard_id": "fineweb-runtime-public-100bt20",
+          "evidence": "Bailey Dent exhibited a 1,325-pound steer sold for $20,000 to Edward Jones & Associates and donated to the University of Missouri-Columbia.",
+          "relation_id": 399,
+          "state_bits": "1000001000001"
+        },
+        {
+          "subject": "Grand Champion Steer",
+          "predicate": "sold_to",
+          "object": "Edward Jones & Associates",
+          "subject_type": "animal",
+          "object_type": "organization",
+          "record_id": "fw100bt:steer",
+          "shard_id": "fineweb-runtime-public-100bt20",
+          "evidence": "Bailey Dent exhibited a 1,325-pound steer sold for $20,000 to Edward Jones & Associates and donated to the University of Missouri-Columbia.",
+          "relation_id": 400,
+          "state_bits": "1000001000010"
+        },
+        {
+          "subject": "Grand Champion Steer",
+          "predicate": "donated_to",
+          "object": "University of Missouri-Columbia",
+          "subject_type": "animal",
+          "object_type": "organization",
+          "record_id": "fw100bt:steer",
+          "shard_id": "fineweb-runtime-public-100bt20",
+          "evidence": "Bailey Dent exhibited a 1,325-pound steer sold for $20,000 to Edward Jones & Associates and donated to the University of Missouri-Columbia.",
+          "relation_id": 401,
+          "state_bits": "1000001000100"
+        }
+      ],
+      "first_decision": {
+        "winner_token_id": 969,
+        "policy": "tri_domain_v1",
+        "reason": "supported recursive proof cursor active; reasoning domain is the current semantic obligation",
+        "winning_domains": [
+          "reasoning"
+        ],
+        "considered": [
+          {
+            "token_id": 969,
+            "support": 5,
+            "support_address": "1000",
+            "context_depth": 13,
+            "token_address": "10101010000101",
+            "best_schedule": "simultaneous",
+            "activity_proxy": 44,
+            "cycles": 4,
+            "rules": 9,
+            "touched": 16,
+            "resulting_state": "10000010001000000010010100000",
+            "schedules": {
+              "invariant": true,
+              "best": "simultaneous",
+              "schedules": [
+                {
+                  "schedule": "simultaneous",
+                  "phases": 1,
+                  "cycles": 4,
+                  "rules": 9,
+                  "touched": 16,
+                  "injections": 6,
+                  "activity_proxy": 44,
+                  "final_state": "10000010001000000010010100000"
+                },
+                {
+                  "schedule": "low_to_high",
+                  "phases": 6,
+                  "cycles": 10,
+                  "rules": 10,
+                  "touched": 16,
+                  "injections": 6,
+                  "activity_proxy": 52,
+                  "final_state": "10000010001000000010010100000"
+                },
+                {
+                  "schedule": "high_to_low",
+                  "phases": 6,
+                  "cycles": 9,
+                  "rules": 9,
+                  "touched": 16,
+                  "injections": 6,
+                  "activity_proxy": 49,
+                  "final_state": "10000010001000000010010100000"
+                }
+              ]
+            },
+            "domains": [
+              "reasoning"
+            ],
+            "domain_support": {
+              "reasoning": 5
+            },
+            "domain_depth": {
+              "reasoning": 13
+            },
+            "provenance": {
+              "reasoning": {
+                "proof_kind": "typed_multihop",
+                "relations": [
+                  {
+                    "subject": "Grand Champion Steer",
+                    "predicate": "exhibited_by",
+                    "object": "Bailey Dent",
+                    "subject_type": "animal",
+                    "object_type": "person",
+                    "record_id": "fw100bt:steer",
+                    "shard_id": "fineweb-runtime-public-100bt20",
+                    "evidence": "Bailey Dent exhibited a 1,325-pound steer sold for $20,000 to Edward Jones & Associates and donated to the University of Missouri-Columbia.",
+                    "relation_id": 397,
+                    "state_bits": "1000000101010"
+                  },
+                  {
+                    "subject": "Grand Champion Steer",
+                    "predicate": "weight_pounds",
+                    "object": "1325",
+                    "subject_type": "animal",
+                    "object_type": "quantity",
+                    "record_id": "fw100bt:steer",
+                    "shard_id": "fineweb-runtime-public-100bt20",
+                    "evidence": "Bailey Dent exhibited a 1,325-pound steer sold for $20,000 to Edward Jones & Associates and donated to the University of Missouri-Columbia.",
+                    "relation_id": 398,
+                    "state_bits": "1000001000000"
+                  },
+                  {
+                    "subject": "Grand Champion Steer",
+                    "predicate": "sold_for_dollars",
+                    "object": "20000",
+                    "subject_type": "animal",
+                    "object_type": "quantity",
+                    "record_id": "fw100bt:steer",
+                    "shard_id": "fineweb-runtime-public-100bt20",
+                    "evidence": "Bailey Dent exhibited a 1,325-pound steer sold for $20,000 to Edward Jones & Associates and donated to the University of Missouri-Columbia.",
+                    "relation_id": 399,
+                    "state_bits": "1000001000001"
+                  },
+                  {
+                    "subject": "Grand Champion Steer",
+                    "predicate": "sold_to",
+                    "object": "Edward Jones & Associates",
+                    "subject_type": "animal",
+                    "object_type": "organization",
+                    "record_id": "fw100bt:steer",
+                    "shard_id": "fineweb-runtime-public-100bt20",
+                    "evidence": "Bailey Dent exhibited a 1,325-pound steer sold for $20,000 to Edward Jones & Associates and donated to the University of Missouri-Columbia.",
+                    "relation_id": 400,
+                    "state_bits": "1000001000010"
+                  },
+                  {
+                    "subject": "Grand Champion Steer",
+                    "predicate": "donated_to",
+                    "object": "University of Missouri-Columbia",
+                    "subject_type": "animal",
+                    "object_type": "organization",
+                    "record_id": "fw100bt:steer",
+                    "shard_id": "fineweb-runtime-public-100bt20",
+                    "evidence": "Bailey Dent exhibited a 1,325-pound steer sold for $20,000 to Edward Jones & Associates and donated to the University of Missouri-Columbia.",
+                    "relation_id": 401,
+                    "state_bits": "1000001000100"
+                  }
+                ],
+                "branches": [],
+                "recursive_state": {
+                  "relation_count": 5,
+                  "semantic_structural_id": 5,
+                  "semantic_state_bits": "1000",
+                  "proof_nodes": [
+                    {
+                      "node_id": 1,
+                      "parent_node_id": 0,
+                      "relation_id": 397,
+                      "relation": {
+                        "subject": "Grand Champion Steer",
+                        "predicate": "exhibited_by",
+                        "object": "Bailey Dent",
+                        "subject_type": "animal",
+                        "object_type": "person",
+                        "record_id": "fw100bt:steer",
+                        "shard_id": "fineweb-runtime-public-100bt20",
+                        "evidence": "Bailey Dent exhibited a 1,325-pound steer sold for $20,000 to Edward Jones & Associates and donated to the University of Missouri-Columbia.",
+                        "relation_id": 397,
+                        "state_bits": "1000000101010"
+                      }
+                    },
+                    {
+                      "node_id": 2,
+                      "parent_node_id": 1,
+                      "relation_id": 398,
+                      "relation": {
+                        "subject": "Grand Champion Steer",
+                        "predicate": "weight_pounds",
+                        "object": "1325",
+                        "subject_type": "animal",
+                        "object_type": "quantity",
+                        "record_id": "fw100bt:steer",
+                        "shard_id": "fineweb-runtime-public-100bt20",
+                        "evidence": "Bailey Dent exhibited a 1,325-pound steer sold for $20,000 to Edward Jones & Associates and donated to the University of Missouri-Columbia.",
+                        "relation_id": 398,
+                        "state_bits": "1000001000000"
+                      }
+                    },
+                    {
+                      "node_id": 3,
+                      "parent_node_id": 2,
+                      "relation_id": 399,
+                      "relation": {
+                        "subject": "Grand Champion Steer",
+                        "predicate": "sold_for_dollars",
+                        "object": "20000",
+                        "subject_type": "animal",
+                        "object_type": "quantity",
+                        "record_id": "fw100bt:steer",
+                        "shard_id": "fineweb-runtime-public-100bt20",
+                        "evidence": "Bailey Dent exhibited a 1,325-pound steer sold for $20,000 to Edward Jones & Associates and donated to the University of Missouri-Columbia.",
+                        "relation_id": 399,
+                        "state_bits": "1000001000001"
+                      }
+                    },
+                    {
+                      "node_id": 4,
+                      "parent_node_id": 3,
+                      "relation_id": 400,
+                      "relation": {
+                        "subject": "Grand Champion Steer",
+                        "predicate": "sold_to",
+                        "object": "Edward Jones & Associates",
+                        "subject_type": "animal",
+                        "object_type": "organization",
+                        "record_id": "fw100bt:steer",
+                        "shard_id": "fineweb-runtime-public-100bt20",
+                        "evidence": "Bailey Dent exhibited a 1,325-pound steer sold for $20,000 to Edward Jones & Associates and donated to the University of Missouri-Columbia.",
+                        "relation_id": 400,
+                        "state_bits": "1000001000010"
+                      }
+                    },
+                    {
+                      "node_id": 5,
+                      "parent_node_id": 4,
+                      "relation_id": 401,
+                      "relation": {
+                        "subject": "Grand Champion Steer",
+                        "predicate": "donated_to",
+                        "object": "University of Missouri-Columbia",
+                        "subject_type": "animal",
+                        "object_type": "organization",
+                        "record_id": "fw100bt:steer",
+                        "shard_id": "fineweb-runtime-public-100bt20",
+                        "evidence": "Bailey Dent exhibited a 1,325-pound steer sold for $20,000 to Edward Jones & Associates and donated to the University of Missouri-Columbia.",
+                        "relation_id": 401,
+                        "state_bits": "1000001000100"
+                      }
+                    }
+                  ],
+                  "physical_final_bits": "10010000010000000000000000000000000000000000000000000000000000000000000000000000",
+                  "cycles": 11,
+                  "rules": 20,
+                  "touched_sum": 39,
+                  "addressing_law": "compact proof-node address + ordered parent-pointer provenance"
+                },
+                "answer_offset": 0,
+                "answer": "Bailey Dent exhibited the 1,325-pound Grand Champion Steer; it sold for $20,000 to Edward Jones & Associates and was donated to the University of Missouri-Columbia."
+              }
+            }
+          }
+        ]
+      },
+      "first_physical": {
+        "token_id": 969,
+        "token_text": "Bailey",
+        "schedule": "simultaneous",
+        "positions": [
+          8,
+          10,
+          15,
+          17,
+          19,
+          21
+        ],
+        "before": "10000000001000010101010100000",
+        "after": "10000010001000000010010100000",
+        "state_hash32": 1514512507,
+        "rules": 9,
+        "cycles": 4,
+        "touched": 16,
+        "events": [
+          {
+            "seq": 409,
+            "event_id": 86,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 8,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 6,
+            "state_hash32": 2421666879
+          },
+          {
+            "seq": 410,
+            "event_id": 86,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 10,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 6,
+            "state_hash32": 1203057767
+          },
+          {
+            "seq": 411,
+            "event_id": 86,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 15,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 6,
+            "state_hash32": 3669677329
+          },
+          {
+            "seq": 412,
+            "event_id": 86,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 17,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 6,
+            "state_hash32": 1092589950
+          },
+          {
+            "seq": 413,
+            "event_id": 86,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 19,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 6,
+            "state_hash32": 2933781056
+          },
+          {
+            "seq": 414,
+            "event_id": 86,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 21,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 6,
+            "state_hash32": 1652028126
+          },
+          {
+            "seq": 415,
+            "event_id": 86,
+            "cycle": 1,
+            "rule": "CARRY",
+            "position": 7,
+            "before": 1,
+            "after": 0,
+            "aux_a": 8,
+            "aux_b": 9,
+            "frontier_size": 3,
+            "state_hash32": 1260817692
+          },
+          {
+            "seq": 416,
+            "event_id": 86,
+            "cycle": 1,
+            "rule": "CARRY",
+            "position": 10,
+            "before": 1,
+            "after": 0,
+            "aux_a": 11,
+            "aux_b": 12,
+            "frontier_size": 3,
+            "state_hash32": 1260817692
+          },
+          {
+            "seq": 417,
+            "event_id": 86,
+            "cycle": 1,
+            "rule": "CARRY",
+            "position": 17,
+            "before": 1,
+            "after": 0,
+            "aux_a": 18,
+            "aux_b": 19,
+            "frontier_size": 3,
+            "state_hash32": 1260817692
+          },
+          {
+            "seq": 418,
+            "event_id": 86,
+            "cycle": 2,
+            "rule": "SPLIT",
+            "position": 9,
+            "before": 2,
+            "after": 0,
+            "aux_a": 7,
+            "aux_b": 10,
+            "frontier_size": 3,
+            "state_hash32": 1497110051
+          },
+          {
+            "seq": 419,
+            "event_id": 86,
+            "cycle": 2,
+            "rule": "SPLIT",
+            "position": 19,
+            "before": 2,
+            "after": 0,
+            "aux_a": 17,
+            "aux_b": 20,
+            "frontier_size": 3,
+            "state_hash32": 1497110051
+          },
+          {
+            "seq": 420,
+            "event_id": 86,
+            "cycle": 2,
+            "rule": "CARRY",
+            "position": 12,
+            "before": 1,
+            "after": 0,
+            "aux_a": 13,
+            "aux_b": 14,
+            "frontier_size": 3,
+            "state_hash32": 1497110051
+          },
+          {
+            "seq": 421,
+            "event_id": 86,
+            "cycle": 3,
+            "rule": "CARRY",
+            "position": 14,
+            "before": 1,
+            "after": 0,
+            "aux_a": 15,
+            "aux_b": 16,
+            "frontier_size": 2,
+            "state_hash32": 3724077649
+          },
+          {
+            "seq": 422,
+            "event_id": 86,
+            "cycle": 3,
+            "rule": "CARRY",
+            "position": 20,
+            "before": 1,
+            "after": 0,
+            "aux_a": 21,
+            "aux_b": 22,
+            "frontier_size": 2,
+            "state_hash32": 3724077649
+          },
+          {
+            "seq": 423,
+            "event_id": 86,
+            "cycle": 4,
+            "rule": "CARRY",
+            "position": 16,
+            "before": 1,
+            "after": 0,
+            "aux_a": 17,
+            "aux_b": 18,
+            "frontier_size": 1,
+            "state_hash32": 1514512507
+          },
+          {
+            "seq": 424,
+            "event_id": 86,
+            "cycle": 4,
+            "rule": "COMMIT",
+            "position": 8,
+            "before": 0,
+            "after": 0,
+            "aux_a": 9,
+            "aux_b": 16,
+            "frontier_size": 0,
+            "state_hash32": 1514512507
+          }
+        ]
+      }
+    },
+    {
+      "question": "How many percentage points higher was the central-city share of private schools than public schools?",
+      "supported": true,
+      "answer": "Private schools had a 42% central-city share versus 24% for public schools, a difference of 18 percentage points.",
+      "expected": "Private schools had a 42% central-city share versus 24% for public schools, a difference of 18 percentage points.",
+      "exact": true,
+      "steps": 41,
+      "orbit": {
+        "states_seen": 41,
+        "first_repeat_step": null,
+        "period": null,
+        "repeat_count": 0
+      },
+      "novelty": {
+        "training": 41,
+        "prompt": 41,
+        "state": 41,
+        "relation": 1,
+        "steps": 41
+      },
+      "proof_kind": "typed_plus_numeric_recursion",
+      "relations": [
+        {
+          "subject": "private schools",
+          "predicate": "central_city_share_percent",
+          "object": "42",
+          "subject_type": "school_group",
+          "object_type": "quantity",
+          "record_id": "fw100bt:schools",
+          "shard_id": "fineweb-runtime-public-100bt20",
+          "evidence": "Private schools were 42 percent central-city and public schools 24 percent central-city.",
+          "relation_id": 425,
+          "state_bits": "1000010100001"
+        },
+        {
+          "subject": "public schools",
+          "predicate": "central_city_share_percent",
+          "object": "24",
+          "subject_type": "school_group",
+          "object_type": "quantity",
+          "record_id": "fw100bt:schools",
+          "shard_id": "fineweb-runtime-public-100bt20",
+          "evidence": "Private schools were 42 percent central-city and public schools 24 percent central-city.",
+          "relation_id": 426,
+          "state_bits": "1000010100010"
+        }
+      ],
+      "first_decision": {
+        "winner_token_id": 448,
+        "policy": "tri_domain_v1",
+        "reason": "supported recursive proof cursor active; reasoning domain is the current semantic obligation",
+        "winning_domains": [
+          "reasoning"
+        ],
+        "considered": [
+          {
+            "token_id": 448,
+            "support": 2,
+            "support_address": "10",
+            "context_depth": 10,
+            "token_address": "1000100100101",
+            "best_schedule": "low_to_high",
+            "activity_proxy": 44,
+            "cycles": 8,
+            "rules": 8,
+            "touched": 15,
+            "resulting_state": "1001010000000001010000100000",
+            "schedules": {
+              "invariant": true,
+              "best": "low_to_high",
+              "schedules": [
+                {
+                  "schedule": "simultaneous",
+                  "phases": 1,
+                  "cycles": 7,
+                  "rules": 12,
+                  "touched": 15,
+                  "injections": 5,
+                  "activity_proxy": 51,
+                  "final_state": "1001010000000001010000100000"
+                },
+                {
+                  "schedule": "low_to_high",
+                  "phases": 5,
+                  "cycles": 8,
+                  "rules": 8,
+                  "touched": 15,
+                  "injections": 5,
+                  "activity_proxy": 44,
+                  "final_state": "1001010000000001010000100000"
+                },
+                {
+                  "schedule": "high_to_low",
+                  "phases": 5,
+                  "cycles": 13,
+                  "rules": 13,
+                  "touched": 15,
+                  "injections": 5,
+                  "activity_proxy": 59,
+                  "final_state": "1001010000000001010000100000"
+                }
+              ]
+            },
+            "domains": [
+              "reasoning"
+            ],
+            "domain_support": {
+              "reasoning": 2
+            },
+            "domain_depth": {
+              "reasoning": 10
+            },
+            "provenance": {
+              "reasoning": {
+                "proof_kind": "typed_plus_numeric_recursion",
+                "relations": [
+                  {
+                    "subject": "private schools",
+                    "predicate": "central_city_share_percent",
+                    "object": "42",
+                    "subject_type": "school_group",
+                    "object_type": "quantity",
+                    "record_id": "fw100bt:schools",
+                    "shard_id": "fineweb-runtime-public-100bt20",
+                    "evidence": "Private schools were 42 percent central-city and public schools 24 percent central-city.",
+                    "relation_id": 425,
+                    "state_bits": "1000010100001"
+                  },
+                  {
+                    "subject": "public schools",
+                    "predicate": "central_city_share_percent",
+                    "object": "24",
+                    "subject_type": "school_group",
+                    "object_type": "quantity",
+                    "record_id": "fw100bt:schools",
+                    "shard_id": "fineweb-runtime-public-100bt20",
+                    "evidence": "Private schools were 42 percent central-city and public schools 24 percent central-city.",
+                    "relation_id": 426,
+                    "state_bits": "1000010100010"
+                  }
+                ],
+                "branches": [],
+                "recursive_state": {
+                  "relation_count": 2,
+                  "semantic_structural_id": 2,
+                  "semantic_state_bits": "10",
+                  "proof_nodes": [
+                    {
+                      "node_id": 1,
+                      "parent_node_id": 0,
+                      "relation_id": 425,
+                      "relation": {
+                        "subject": "private schools",
+                        "predicate": "central_city_share_percent",
+                        "object": "42",
+                        "subject_type": "school_group",
+                        "object_type": "quantity",
+                        "record_id": "fw100bt:schools",
+                        "shard_id": "fineweb-runtime-public-100bt20",
+                        "evidence": "Private schools were 42 percent central-city and public schools 24 percent central-city.",
+                        "relation_id": 425,
+                        "state_bits": "1000010100001"
+                      }
+                    },
+                    {
+                      "node_id": 2,
+                      "parent_node_id": 1,
+                      "relation_id": 426,
+                      "relation": {
+                        "subject": "public schools",
+                        "predicate": "central_city_share_percent",
+                        "object": "24",
+                        "subject_type": "school_group",
+                        "object_type": "quantity",
+                        "record_id": "fw100bt:schools",
+                        "shard_id": "fineweb-runtime-public-100bt20",
+                        "evidence": "Private schools were 42 percent central-city and public schools 24 percent central-city.",
+                        "relation_id": 426,
+                        "state_bits": "1000010100010"
+                      }
+                    }
+                  ],
+                  "physical_final_bits": "101000000100000000000000000000000000000000000000000000000000000000000000000000",
+                  "cycles": 6,
+                  "rules": 9,
+                  "touched_sum": 18,
+                  "addressing_law": "compact proof-node address + ordered parent-pointer provenance"
+                },
+                "answer_offset": 0,
+                "answer": "Private schools had a 42% central-city share versus 24% for public schools, a difference of 18 percentage points."
+              }
+            }
+          }
+        ]
+      },
+      "first_physical": {
+        "token_id": 448,
+        "token_text": "Private",
+        "schedule": "low_to_high",
+        "positions": [
+          8,
+          10,
+          13,
+          16,
+          20
+        ],
+        "before": "1001000101000100101000100000",
+        "after": "1001010000000001010000100000",
+        "state_hash32": 1591623195,
+        "rules": 8,
+        "cycles": 8,
+        "touched": 15,
+        "events": [
+          {
+            "seq": 248,
+            "event_id": 49,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 8,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 1,
+            "state_hash32": 1610362949
+          },
+          {
+            "seq": 249,
+            "event_id": 49,
+            "cycle": 1,
+            "rule": "CARRY",
+            "position": 8,
+            "before": 1,
+            "after": 0,
+            "aux_a": 9,
+            "aux_b": 10,
+            "frontier_size": 1,
+            "state_hash32": 36388282
+          },
+          {
+            "seq": 250,
+            "event_id": 49,
+            "cycle": 2,
+            "rule": "CARRY",
+            "position": 10,
+            "before": 1,
+            "after": 0,
+            "aux_a": 11,
+            "aux_b": 12,
+            "frontier_size": 1,
+            "state_hash32": 3300381065
+          },
+          {
+            "seq": 251,
+            "event_id": 49,
+            "cycle": 2,
+            "rule": "COMMIT",
+            "position": 8,
+            "before": 0,
+            "after": 0,
+            "aux_a": 2,
+            "aux_b": 5,
+            "frontier_size": 0,
+            "state_hash32": 3300381065
+          },
+          {
+            "seq": 252,
+            "event_id": 50,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 10,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 1,
+            "state_hash32": 736454504
+          },
+          {
+            "seq": 253,
+            "event_id": 50,
+            "cycle": 0,
+            "rule": "COMMIT",
+            "position": 10,
+            "before": 0,
+            "after": 0,
+            "aux_a": 0,
+            "aux_b": 1,
+            "frontier_size": 0,
+            "state_hash32": 736454504
+          },
+          {
+            "seq": 254,
+            "event_id": 51,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 13,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 1,
+            "state_hash32": 2451487872
+          },
+          {
+            "seq": 255,
+            "event_id": 51,
+            "cycle": 1,
+            "rule": "CARRY",
+            "position": 12,
+            "before": 1,
+            "after": 0,
+            "aux_a": 13,
+            "aux_b": 14,
+            "frontier_size": 1,
+            "state_hash32": 4193047330
+          },
+          {
+            "seq": 256,
+            "event_id": 51,
+            "cycle": 2,
+            "rule": "SPLIT",
+            "position": 14,
+            "before": 2,
+            "after": 0,
+            "aux_a": 12,
+            "aux_b": 15,
+            "frontier_size": 1,
+            "state_hash32": 1803313051
+          },
+          {
+            "seq": 257,
+            "event_id": 51,
+            "cycle": 2,
+            "rule": "COMMIT",
+            "position": 13,
+            "before": 0,
+            "after": 0,
+            "aux_a": 2,
+            "aux_b": 4,
+            "frontier_size": 0,
+            "state_hash32": 1803313051
+          },
+          {
+            "seq": 258,
+            "event_id": 52,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 16,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 1,
+            "state_hash32": 4040758260
+          },
+          {
+            "seq": 259,
+            "event_id": 52,
+            "cycle": 1,
+            "rule": "CARRY",
+            "position": 15,
+            "before": 1,
+            "after": 0,
+            "aux_a": 16,
+            "aux_b": 17,
+            "frontier_size": 1,
+            "state_hash32": 2003065310
+          },
+          {
+            "seq": 260,
+            "event_id": 52,
+            "cycle": 2,
+            "rule": "CARRY",
+            "position": 17,
+            "before": 1,
+            "after": 0,
+            "aux_a": 18,
+            "aux_b": 19,
+            "frontier_size": 1,
+            "state_hash32": 1314126179
+          },
+          {
+            "seq": 261,
+            "event_id": 52,
+            "cycle": 3,
+            "rule": "CARRY",
+            "position": 19,
+            "before": 1,
+            "after": 0,
+            "aux_a": 20,
+            "aux_b": 21,
+            "frontier_size": 1,
+            "state_hash32": 871753226
+          },
+          {
+            "seq": 262,
+            "event_id": 52,
+            "cycle": 3,
+            "rule": "COMMIT",
+            "position": 16,
+            "before": 0,
+            "after": 0,
+            "aux_a": 3,
+            "aux_b": 7,
+            "frontier_size": 0,
+            "state_hash32": 871753226
+          },
+          {
+            "seq": 263,
+            "event_id": 53,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 20,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 1,
+            "state_hash32": 4284475028
+          },
+          {
+            "seq": 264,
+            "event_id": 53,
+            "cycle": 1,
+            "rule": "CARRY",
+            "position": 20,
+            "before": 1,
+            "after": 0,
+            "aux_a": 21,
+            "aux_b": 22,
+            "frontier_size": 1,
+            "state_hash32": 1591623195
+          },
+          {
+            "seq": 265,
+            "event_id": 53,
+            "cycle": 1,
+            "rule": "COMMIT",
+            "position": 20,
+            "before": 0,
+            "after": 0,
+            "aux_a": 1,
+            "aux_b": 3,
+            "frontier_size": 0,
+            "state_hash32": 1591623195
+          }
+        ]
+      }
+    },
+    {
+      "question": "What did the Cloud Programmability Division produce as Reactive Extensions, and what kinds of programming does Reactive Extensions for .NET support?",
+      "supported": true,
+      "answer": "The Cloud Programmability Division was at Microsoft; it produced Reactive Extensions for .NET, which supports asynchronous and parallel programming.",
+      "expected": "The Cloud Programmability Division was at Microsoft; it produced Reactive Extensions for .NET, which supports asynchronous and parallel programming.",
+      "exact": true,
+      "steps": 41,
+      "orbit": {
+        "states_seen": 41,
+        "first_repeat_step": null,
+        "period": null,
+        "repeat_count": 0
+      },
+      "novelty": {
+        "training": 36,
+        "prompt": 39,
+        "state": 41,
+        "relation": 1,
+        "steps": 41
+      },
+      "proof_kind": "typed_branch_composition",
+      "relations": [
+        {
+          "subject": "Cloud Programmability Division",
+          "predicate": "part_of",
+          "object": "Microsoft",
+          "subject_type": "organization_unit",
+          "object_type": "organization",
+          "record_id": "fineweb-preview-rx",
+          "shard_id": "fineweb-viewer-preview-science-tech",
+          "evidence": "Reactive Extensions for .NET came out of the Cloud Programmability Division at Microsoft and supports asynchronous and parallel programming.",
+          "relation_id": 62,
+          "state_bits": "100001010"
+        },
+        {
+          "subject": "Cloud Programmability Division",
+          "predicate": "produced",
+          "object": "Reactive Extensions for .NET",
+          "subject_type": "organization_unit",
+          "object_type": "software",
+          "record_id": "fineweb-preview-rx",
+          "shard_id": "fineweb-viewer-preview-science-tech",
+          "evidence": "Reactive Extensions for .NET came out of the Cloud Programmability Division at Microsoft and supports asynchronous and parallel programming.",
+          "relation_id": 63,
+          "state_bits": "100010000"
+        },
+        {
+          "subject": "Reactive Extensions for .NET",
+          "predicate": "supports",
+          "object": "asynchronous programming",
+          "subject_type": "software",
+          "object_type": "capability",
+          "record_id": "fineweb-preview-rx",
+          "shard_id": "fineweb-viewer-preview-science-tech",
+          "evidence": "Reactive Extensions for .NET came out of the Cloud Programmability Division at Microsoft and supports asynchronous and parallel programming.",
+          "relation_id": 64,
+          "state_bits": "100010001"
+        },
+        {
+          "subject": "Reactive Extensions for .NET",
+          "predicate": "supports",
+          "object": "parallel programming",
+          "subject_type": "software",
+          "object_type": "capability",
+          "record_id": "fineweb-preview-rx",
+          "shard_id": "fineweb-viewer-preview-science-tech",
+          "evidence": "Reactive Extensions for .NET came out of the Cloud Programmability Division at Microsoft and supports asynchronous and parallel programming.",
+          "relation_id": 65,
+          "state_bits": "100010010"
+        }
+      ],
+      "first_decision": {
+        "winner_token_id": 52,
+        "policy": "tri_domain_v1",
+        "reason": "supported recursive proof cursor active; reasoning domain is the current semantic obligation",
+        "winning_domains": [
+          "reasoning"
+        ],
+        "considered": [
+          {
+            "token_id": 52,
+            "support": 4,
+            "support_address": "101",
+            "context_depth": 12,
+            "token_address": "10101001",
+            "best_schedule": "low_to_high",
+            "activity_proxy": 37,
+            "cycles": 6,
+            "rules": 7,
+            "touched": 13,
+            "resulting_state": "100101000100010001010000000",
+            "schedules": {
+              "invariant": true,
+              "best": "low_to_high",
+              "schedules": [
+                {
+                  "schedule": "simultaneous",
+                  "phases": 1,
+                  "cycles": 7,
+                  "rules": 14,
+                  "touched": 13,
+                  "injections": 4,
+                  "activity_proxy": 52,
+                  "final_state": "100101000100010001010000000"
+                },
+                {
+                  "schedule": "low_to_high",
+                  "phases": 4,
+                  "cycles": 6,
+                  "rules": 7,
+                  "touched": 13,
+                  "injections": 4,
+                  "activity_proxy": 37,
+                  "final_state": "100101000100010001010000000"
+                },
+                {
+                  "schedule": "high_to_low",
+                  "phases": 4,
+                  "cycles": 9,
+                  "rules": 9,
+                  "touched": 13,
+                  "injections": 4,
+                  "activity_proxy": 44,
+                  "final_state": "100101000100010001010000000"
+                }
+              ]
+            },
+            "domains": [
+              "reasoning"
+            ],
+            "domain_support": {
+              "reasoning": 4
+            },
+            "domain_depth": {
+              "reasoning": 12
+            },
+            "provenance": {
+              "reasoning": {
+                "proof_kind": "typed_branch_composition",
+                "relations": [
+                  {
+                    "subject": "Cloud Programmability Division",
+                    "predicate": "part_of",
+                    "object": "Microsoft",
+                    "subject_type": "organization_unit",
+                    "object_type": "organization",
+                    "record_id": "fineweb-preview-rx",
+                    "shard_id": "fineweb-viewer-preview-science-tech",
+                    "evidence": "Reactive Extensions for .NET came out of the Cloud Programmability Division at Microsoft and supports asynchronous and parallel programming.",
+                    "relation_id": 62,
+                    "state_bits": "100001010"
+                  },
+                  {
+                    "subject": "Cloud Programmability Division",
+                    "predicate": "produced",
+                    "object": "Reactive Extensions for .NET",
+                    "subject_type": "organization_unit",
+                    "object_type": "software",
+                    "record_id": "fineweb-preview-rx",
+                    "shard_id": "fineweb-viewer-preview-science-tech",
+                    "evidence": "Reactive Extensions for .NET came out of the Cloud Programmability Division at Microsoft and supports asynchronous and parallel programming.",
+                    "relation_id": 63,
+                    "state_bits": "100010000"
+                  },
+                  {
+                    "subject": "Reactive Extensions for .NET",
+                    "predicate": "supports",
+                    "object": "asynchronous programming",
+                    "subject_type": "software",
+                    "object_type": "capability",
+                    "record_id": "fineweb-preview-rx",
+                    "shard_id": "fineweb-viewer-preview-science-tech",
+                    "evidence": "Reactive Extensions for .NET came out of the Cloud Programmability Division at Microsoft and supports asynchronous and parallel programming.",
+                    "relation_id": 64,
+                    "state_bits": "100010001"
+                  },
+                  {
+                    "subject": "Reactive Extensions for .NET",
+                    "predicate": "supports",
+                    "object": "parallel programming",
+                    "subject_type": "software",
+                    "object_type": "capability",
+                    "record_id": "fineweb-preview-rx",
+                    "shard_id": "fineweb-viewer-preview-science-tech",
+                    "evidence": "Reactive Extensions for .NET came out of the Cloud Programmability Division at Microsoft and supports asynchronous and parallel programming.",
+                    "relation_id": 65,
+                    "state_bits": "100010010"
+                  }
+                ],
+                "branches": [
+                  {
+                    "name": "organization path",
+                    "relations": [
+                      {
+                        "subject": "Cloud Programmability Division",
+                        "predicate": "part_of",
+                        "object": "Microsoft",
+                        "subject_type": "organization_unit",
+                        "object_type": "organization",
+                        "record_id": "fineweb-preview-rx",
+                        "shard_id": "fineweb-viewer-preview-science-tech",
+                        "evidence": "Reactive Extensions for .NET came out of the Cloud Programmability Division at Microsoft and supports asynchronous and parallel programming.",
+                        "relation_id": 62,
+                        "state_bits": "100001010"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "product capability path",
+                    "relations": [
+                      {
+                        "subject": "Cloud Programmability Division",
+                        "predicate": "produced",
+                        "object": "Reactive Extensions for .NET",
+                        "subject_type": "organization_unit",
+                        "object_type": "software",
+                        "record_id": "fineweb-preview-rx",
+                        "shard_id": "fineweb-viewer-preview-science-tech",
+                        "evidence": "Reactive Extensions for .NET came out of the Cloud Programmability Division at Microsoft and supports asynchronous and parallel programming.",
+                        "relation_id": 63,
+                        "state_bits": "100010000"
+                      },
+                      {
+                        "subject": "Reactive Extensions for .NET",
+                        "predicate": "supports",
+                        "object": "asynchronous programming",
+                        "subject_type": "software",
+                        "object_type": "capability",
+                        "record_id": "fineweb-preview-rx",
+                        "shard_id": "fineweb-viewer-preview-science-tech",
+                        "evidence": "Reactive Extensions for .NET came out of the Cloud Programmability Division at Microsoft and supports asynchronous and parallel programming.",
+                        "relation_id": 64,
+                        "state_bits": "100010001"
+                      },
+                      {
+                        "subject": "Reactive Extensions for .NET",
+                        "predicate": "supports",
+                        "object": "parallel programming",
+                        "subject_type": "software",
+                        "object_type": "capability",
+                        "record_id": "fineweb-preview-rx",
+                        "shard_id": "fineweb-viewer-preview-science-tech",
+                        "evidence": "Reactive Extensions for .NET came out of the Cloud Programmability Division at Microsoft and supports asynchronous and parallel programming.",
+                        "relation_id": 65,
+                        "state_bits": "100010010"
+                      }
+                    ]
+                  }
+                ],
+                "recursive_state": {
+                  "relation_count": 4,
+                  "semantic_structural_id": 4,
+                  "semantic_state_bits": "101",
+                  "proof_nodes": [
+                    {
+                      "node_id": 1,
+                      "parent_node_id": 0,
+                      "relation_id": 62,
+                      "relation": {
+                        "subject": "Cloud Programmability Division",
+                        "predicate": "part_of",
+                        "object": "Microsoft",
+                        "subject_type": "organization_unit",
+                        "object_type": "organization",
+                        "record_id": "fineweb-preview-rx",
+                        "shard_id": "fineweb-viewer-preview-science-tech",
+                        "evidence": "Reactive Extensions for .NET came out of the Cloud Programmability Division at Microsoft and supports asynchronous and parallel programming.",
+                        "relation_id": 62,
+                        "state_bits": "100001010"
+                      }
+                    },
+                    {
+                      "node_id": 2,
+                      "parent_node_id": 1,
+                      "relation_id": 63,
+                      "relation": {
+                        "subject": "Cloud Programmability Division",
+                        "predicate": "produced",
+                        "object": "Reactive Extensions for .NET",
+                        "subject_type": "organization_unit",
+                        "object_type": "software",
+                        "record_id": "fineweb-preview-rx",
+                        "shard_id": "fineweb-viewer-preview-science-tech",
+                        "evidence": "Reactive Extensions for .NET came out of the Cloud Programmability Division at Microsoft and supports asynchronous and parallel programming.",
+                        "relation_id": 63,
+                        "state_bits": "100010000"
+                      }
+                    },
+                    {
+                      "node_id": 3,
+                      "parent_node_id": 2,
+                      "relation_id": 64,
+                      "relation": {
+                        "subject": "Reactive Extensions for .NET",
+                        "predicate": "supports",
+                        "object": "asynchronous programming",
+                        "subject_type": "software",
+                        "object_type": "capability",
+                        "record_id": "fineweb-preview-rx",
+                        "shard_id": "fineweb-viewer-preview-science-tech",
+                        "evidence": "Reactive Extensions for .NET came out of the Cloud Programmability Division at Microsoft and supports asynchronous and parallel programming.",
+                        "relation_id": 64,
+                        "state_bits": "100010001"
+                      }
+                    },
+                    {
+                      "node_id": 4,
+                      "parent_node_id": 3,
+                      "relation_id": 65,
+                      "relation": {
+                        "subject": "Reactive Extensions for .NET",
+                        "predicate": "supports",
+                        "object": "parallel programming",
+                        "subject_type": "software",
+                        "object_type": "capability",
+                        "record_id": "fineweb-preview-rx",
+                        "shard_id": "fineweb-viewer-preview-science-tech",
+                        "evidence": "Reactive Extensions for .NET came out of the Cloud Programmability Division at Microsoft and supports asynchronous and parallel programming.",
+                        "relation_id": 65,
+                        "state_bits": "100010010"
+                      }
+                    }
+                  ],
+                  "physical_final_bits": "1000010000000000000000000000000000000000000000000000000000000000000000000000",
+                  "cycles": 9,
+                  "rules": 13,
+                  "touched_sum": 30,
+                  "addressing_law": "compact proof-node address + ordered parent-pointer provenance"
+                },
+                "answer_offset": 0,
+                "answer": "The Cloud Programmability Division was at Microsoft; it produced Reactive Extensions for .NET, which supports asynchronous and parallel programming."
+              }
+            }
+          }
+        ]
+      },
+      "first_physical": {
+        "token_id": 52,
+        "token_text": "The",
+        "schedule": "low_to_high",
+        "positions": [
+          8,
+          11,
+          13,
+          15
+        ],
+        "before": "100101000001010010100100000",
+        "after": "100101000100010001010000000",
+        "state_hash32": 3865432330,
+        "rules": 7,
+        "cycles": 6,
+        "touched": 13,
+        "events": [
+          {
+            "seq": 339,
+            "event_id": 67,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 8,
+            "before": 1,
+            "after": 2,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 1,
+            "state_hash32": 4228764302
+          },
+          {
+            "seq": 340,
+            "event_id": 67,
+            "cycle": 1,
+            "rule": "SPLIT",
+            "position": 8,
+            "before": 2,
+            "after": 0,
+            "aux_a": 6,
+            "aux_b": 9,
+            "frontier_size": 1,
+            "state_hash32": 4164018432
+          },
+          {
+            "seq": 341,
+            "event_id": 67,
+            "cycle": 2,
+            "rule": "CARRY",
+            "position": 5,
+            "before": 1,
+            "after": 0,
+            "aux_a": 6,
+            "aux_b": 7,
+            "frontier_size": 2,
+            "state_hash32": 3543716139
+          },
+          {
+            "seq": 342,
+            "event_id": 67,
+            "cycle": 2,
+            "rule": "CARRY",
+            "position": 9,
+            "before": 1,
+            "after": 0,
+            "aux_a": 10,
+            "aux_b": 11,
+            "frontier_size": 2,
+            "state_hash32": 3543716139
+          },
+          {
+            "seq": 343,
+            "event_id": 67,
+            "cycle": 2,
+            "rule": "COMMIT",
+            "position": 8,
+            "before": 0,
+            "after": 0,
+            "aux_a": 3,
+            "aux_b": 7,
+            "frontier_size": 0,
+            "state_hash32": 3543716139
+          },
+          {
+            "seq": 344,
+            "event_id": 68,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 11,
+            "before": 1,
+            "after": 2,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 1,
+            "state_hash32": 4210058713
+          },
+          {
+            "seq": 345,
+            "event_id": 68,
+            "cycle": 1,
+            "rule": "SPLIT",
+            "position": 11,
+            "before": 2,
+            "after": 0,
+            "aux_a": 9,
+            "aux_b": 12,
+            "frontier_size": 1,
+            "state_hash32": 737750451
+          },
+          {
+            "seq": 346,
+            "event_id": 68,
+            "cycle": 2,
+            "rule": "CARRY",
+            "position": 12,
+            "before": 1,
+            "after": 0,
+            "aux_a": 13,
+            "aux_b": 14,
+            "frontier_size": 1,
+            "state_hash32": 3533426344
+          },
+          {
+            "seq": 347,
+            "event_id": 68,
+            "cycle": 3,
+            "rule": "CARRY",
+            "position": 14,
+            "before": 1,
+            "after": 0,
+            "aux_a": 15,
+            "aux_b": 16,
+            "frontier_size": 1,
+            "state_hash32": 1428587650
+          },
+          {
+            "seq": 348,
+            "event_id": 68,
+            "cycle": 3,
+            "rule": "COMMIT",
+            "position": 11,
+            "before": 0,
+            "after": 0,
+            "aux_a": 3,
+            "aux_b": 7,
+            "frontier_size": 0,
+            "state_hash32": 1428587650
+          },
+          {
+            "seq": 349,
+            "event_id": 69,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 13,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 1,
+            "state_hash32": 3358156276
+          },
+          {
+            "seq": 350,
+            "event_id": 69,
+            "cycle": 0,
+            "rule": "COMMIT",
+            "position": 13,
+            "before": 0,
+            "after": 0,
+            "aux_a": 0,
+            "aux_b": 1,
+            "frontier_size": 0,
+            "state_hash32": 3358156276
+          },
+          {
+            "seq": 351,
+            "event_id": 70,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 15,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 1,
+            "state_hash32": 1401694619
+          },
+          {
+            "seq": 352,
+            "event_id": 70,
+            "cycle": 1,
+            "rule": "CARRY",
+            "position": 15,
+            "before": 1,
+            "after": 0,
+            "aux_a": 16,
+            "aux_b": 17,
+            "frontier_size": 1,
+            "state_hash32": 3865432330
+          },
+          {
+            "seq": 353,
+            "event_id": 70,
+            "cycle": 1,
+            "rule": "COMMIT",
+            "position": 15,
+            "before": 0,
+            "after": 0,
+            "aux_a": 1,
+            "aux_b": 3,
+            "frontier_size": 0,
+            "state_hash32": 3865432330
+          }
+        ]
+      }
+    },
+    {
+      "question": "How does the commuter rail battery charge and when is its stored energy reused?",
+      "supported": true,
+      "answer": "The commuter-rail battery is in Philadelphia; train braking charges it with excess electrical current, and the stored energy is reused when trains accelerate.",
+      "expected": "The commuter-rail battery is in Philadelphia; train braking charges it with excess electrical current, and the stored energy is reused when trains accelerate.",
+      "exact": true,
+      "steps": 50,
+      "orbit": {
+        "states_seen": 50,
+        "first_repeat_step": null,
+        "period": null,
+        "repeat_count": 0
+      },
+      "novelty": {
+        "training": 50,
+        "prompt": 50,
+        "state": 50,
+        "relation": 1,
+        "steps": 50
+      },
+      "proof_kind": "typed_branch_composition",
+      "relations": [
+        {
+          "subject": "commuter rail battery",
+          "predicate": "located_in",
+          "object": "Philadelphia",
+          "subject_type": "device",
+          "object_type": "location",
+          "record_id": "derived:2269130822985675022",
+          "shard_id": "fineweb-runtime-tech_infrastructure",
+          "evidence": "A battery bank beside Philadelphia commuter rail tracks captures excess electrical current when trains brake and stores that energy for reuse when trains accelerate.",
+          "relation_id": 183,
+          "state_bits": "10010001000"
+        },
+        {
+          "subject": "commuter rail battery",
+          "predicate": "charges_when",
+          "object": "trains brake",
+          "subject_type": "device",
+          "object_type": "event",
+          "record_id": "derived:2269130822985675022",
+          "shard_id": "fineweb-runtime-tech_infrastructure",
+          "evidence": "A battery bank beside Philadelphia commuter rail tracks captures excess electrical current when trains brake and stores that energy for reuse when trains accelerate.",
+          "relation_id": 184,
+          "state_bits": "10010001001"
+        },
+        {
+          "subject": "commuter rail battery",
+          "predicate": "stores",
+          "object": "excess electrical current",
+          "subject_type": "device",
+          "object_type": "energy",
+          "record_id": "derived:2269130822985675022",
+          "shard_id": "fineweb-runtime-tech_infrastructure",
+          "evidence": "A battery bank beside Philadelphia commuter rail tracks captures excess electrical current when trains brake and stores that energy for reuse when trains accelerate.",
+          "relation_id": 185,
+          "state_bits": "10010001010"
+        },
+        {
+          "subject": "commuter rail battery",
+          "predicate": "reuses_energy_when",
+          "object": "trains accelerate",
+          "subject_type": "device",
+          "object_type": "event",
+          "record_id": "derived:2269130822985675022",
+          "shard_id": "fineweb-runtime-tech_infrastructure",
+          "evidence": "A battery bank beside Philadelphia commuter rail tracks captures excess electrical current when trains brake and stores that energy for reuse when trains accelerate.",
+          "relation_id": 186,
+          "state_bits": "10010010000"
+        }
+      ],
+      "first_decision": {
+        "winner_token_id": 52,
+        "policy": "tri_domain_v1",
+        "reason": "supported recursive proof cursor active; reasoning domain is the current semantic obligation",
+        "winning_domains": [
+          "reasoning"
+        ],
+        "considered": [
+          {
+            "token_id": 52,
+            "support": 4,
+            "support_address": "101",
+            "context_depth": 12,
+            "token_address": "10101001",
+            "best_schedule": "low_to_high",
+            "activity_proxy": 33,
+            "cycles": 6,
+            "rules": 6,
+            "touched": 11,
+            "resulting_state": "100101000100000001000000000",
+            "schedules": {
+              "invariant": true,
+              "best": "low_to_high",
+              "schedules": [
+                {
+                  "schedule": "simultaneous",
+                  "phases": 1,
+                  "cycles": 5,
+                  "rules": 7,
+                  "touched": 11,
+                  "injections": 4,
+                  "activity_proxy": 34,
+                  "final_state": "100101000100000001000000000"
+                },
+                {
+                  "schedule": "low_to_high",
+                  "phases": 4,
+                  "cycles": 6,
+                  "rules": 6,
+                  "touched": 11,
+                  "injections": 4,
+                  "activity_proxy": 33,
+                  "final_state": "100101000100000001000000000"
+                },
+                {
+                  "schedule": "high_to_low",
+                  "phases": 4,
+                  "cycles": 7,
+                  "rules": 7,
+                  "touched": 11,
+                  "injections": 4,
+                  "activity_proxy": 36,
+                  "final_state": "100101000100000001000000000"
+                }
+              ]
+            },
+            "domains": [
+              "reasoning"
+            ],
+            "domain_support": {
+              "reasoning": 4
+            },
+            "domain_depth": {
+              "reasoning": 12
+            },
+            "provenance": {
+              "reasoning": {
+                "proof_kind": "typed_branch_composition",
+                "relations": [
+                  {
+                    "subject": "commuter rail battery",
+                    "predicate": "located_in",
+                    "object": "Philadelphia",
+                    "subject_type": "device",
+                    "object_type": "location",
+                    "record_id": "derived:2269130822985675022",
+                    "shard_id": "fineweb-runtime-tech_infrastructure",
+                    "evidence": "A battery bank beside Philadelphia commuter rail tracks captures excess electrical current when trains brake and stores that energy for reuse when trains accelerate.",
+                    "relation_id": 183,
+                    "state_bits": "10010001000"
+                  },
+                  {
+                    "subject": "commuter rail battery",
+                    "predicate": "charges_when",
+                    "object": "trains brake",
+                    "subject_type": "device",
+                    "object_type": "event",
+                    "record_id": "derived:2269130822985675022",
+                    "shard_id": "fineweb-runtime-tech_infrastructure",
+                    "evidence": "A battery bank beside Philadelphia commuter rail tracks captures excess electrical current when trains brake and stores that energy for reuse when trains accelerate.",
+                    "relation_id": 184,
+                    "state_bits": "10010001001"
+                  },
+                  {
+                    "subject": "commuter rail battery",
+                    "predicate": "stores",
+                    "object": "excess electrical current",
+                    "subject_type": "device",
+                    "object_type": "energy",
+                    "record_id": "derived:2269130822985675022",
+                    "shard_id": "fineweb-runtime-tech_infrastructure",
+                    "evidence": "A battery bank beside Philadelphia commuter rail tracks captures excess electrical current when trains brake and stores that energy for reuse when trains accelerate.",
+                    "relation_id": 185,
+                    "state_bits": "10010001010"
+                  },
+                  {
+                    "subject": "commuter rail battery",
+                    "predicate": "reuses_energy_when",
+                    "object": "trains accelerate",
+                    "subject_type": "device",
+                    "object_type": "event",
+                    "record_id": "derived:2269130822985675022",
+                    "shard_id": "fineweb-runtime-tech_infrastructure",
+                    "evidence": "A battery bank beside Philadelphia commuter rail tracks captures excess electrical current when trains brake and stores that energy for reuse when trains accelerate.",
+                    "relation_id": 186,
+                    "state_bits": "10010010000"
+                  }
+                ],
+                "branches": [],
+                "recursive_state": {
+                  "relation_count": 4,
+                  "semantic_structural_id": 4,
+                  "semantic_state_bits": "101",
+                  "proof_nodes": [
+                    {
+                      "node_id": 1,
+                      "parent_node_id": 0,
+                      "relation_id": 183,
+                      "relation": {
+                        "subject": "commuter rail battery",
+                        "predicate": "located_in",
+                        "object": "Philadelphia",
+                        "subject_type": "device",
+                        "object_type": "location",
+                        "record_id": "derived:2269130822985675022",
+                        "shard_id": "fineweb-runtime-tech_infrastructure",
+                        "evidence": "A battery bank beside Philadelphia commuter rail tracks captures excess electrical current when trains brake and stores that energy for reuse when trains accelerate.",
+                        "relation_id": 183,
+                        "state_bits": "10010001000"
+                      }
+                    },
+                    {
+                      "node_id": 2,
+                      "parent_node_id": 1,
+                      "relation_id": 184,
+                      "relation": {
+                        "subject": "commuter rail battery",
+                        "predicate": "charges_when",
+                        "object": "trains brake",
+                        "subject_type": "device",
+                        "object_type": "event",
+                        "record_id": "derived:2269130822985675022",
+                        "shard_id": "fineweb-runtime-tech_infrastructure",
+                        "evidence": "A battery bank beside Philadelphia commuter rail tracks captures excess electrical current when trains brake and stores that energy for reuse when trains accelerate.",
+                        "relation_id": 184,
+                        "state_bits": "10010001001"
+                      }
+                    },
+                    {
+                      "node_id": 3,
+                      "parent_node_id": 2,
+                      "relation_id": 185,
+                      "relation": {
+                        "subject": "commuter rail battery",
+                        "predicate": "stores",
+                        "object": "excess electrical current",
+                        "subject_type": "device",
+                        "object_type": "energy",
+                        "record_id": "derived:2269130822985675022",
+                        "shard_id": "fineweb-runtime-tech_infrastructure",
+                        "evidence": "A battery bank beside Philadelphia commuter rail tracks captures excess electrical current when trains brake and stores that energy for reuse when trains accelerate.",
+                        "relation_id": 185,
+                        "state_bits": "10010001010"
+                      }
+                    },
+                    {
+                      "node_id": 4,
+                      "parent_node_id": 3,
+                      "relation_id": 186,
+                      "relation": {
+                        "subject": "commuter rail battery",
+                        "predicate": "reuses_energy_when",
+                        "object": "trains accelerate",
+                        "subject_type": "device",
+                        "object_type": "event",
+                        "record_id": "derived:2269130822985675022",
+                        "shard_id": "fineweb-runtime-tech_infrastructure",
+                        "evidence": "A battery bank beside Philadelphia commuter rail tracks captures excess electrical current when trains brake and stores that energy for reuse when trains accelerate.",
+                        "relation_id": 186,
+                        "state_bits": "10010010000"
+                      }
+                    }
+                  ],
+                  "physical_final_bits": "100010100010000000000000000000000000000000000000000000000000000000000000000000",
+                  "cycles": 15,
+                  "rules": 25,
+                  "touched_sum": 40,
+                  "addressing_law": "compact proof-node address + ordered parent-pointer provenance"
+                },
+                "answer_offset": 0,
+                "answer": "The commuter-rail battery is in Philadelphia; train braking charges it with excess electrical current, and the stored energy is reused when trains accelerate."
+              }
+            }
+          }
+        ]
+      },
+      "first_physical": {
+        "token_id": 52,
+        "token_text": "The",
+        "schedule": "low_to_high",
+        "positions": [
+          8,
+          11,
+          13,
+          15
+        ],
+        "before": "100101000001000010010000000",
+        "after": "100101000100000001000000000",
+        "state_hash32": 504171322,
+        "rules": 6,
+        "cycles": 6,
+        "touched": 11,
+        "events": [
+          {
+            "seq": 210,
+            "event_id": 46,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 8,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 1,
+            "state_hash32": 2954619607
+          },
+          {
+            "seq": 211,
+            "event_id": 46,
+            "cycle": 1,
+            "rule": "CARRY",
+            "position": 7,
+            "before": 1,
+            "after": 0,
+            "aux_a": 8,
+            "aux_b": 9,
+            "frontier_size": 1,
+            "state_hash32": 3989628712
+          },
+          {
+            "seq": 212,
+            "event_id": 46,
+            "cycle": 2,
+            "rule": "CARRY",
+            "position": 9,
+            "before": 1,
+            "after": 0,
+            "aux_a": 10,
+            "aux_b": 11,
+            "frontier_size": 1,
+            "state_hash32": 726666011
+          },
+          {
+            "seq": 213,
+            "event_id": 46,
+            "cycle": 2,
+            "rule": "COMMIT",
+            "position": 8,
+            "before": 0,
+            "after": 0,
+            "aux_a": 2,
+            "aux_b": 5,
+            "frontier_size": 0,
+            "state_hash32": 726666011
+          },
+          {
+            "seq": 214,
+            "event_id": 47,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 11,
+            "before": 1,
+            "after": 2,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 1,
+            "state_hash32": 43565033
+          },
+          {
+            "seq": 215,
+            "event_id": 47,
+            "cycle": 1,
+            "rule": "SPLIT",
+            "position": 11,
+            "before": 2,
+            "after": 0,
+            "aux_a": 9,
+            "aux_b": 12,
+            "frontier_size": 1,
+            "state_hash32": 3549558659
+          },
+          {
+            "seq": 216,
+            "event_id": 47,
+            "cycle": 1,
+            "rule": "COMMIT",
+            "position": 11,
+            "before": 0,
+            "after": 0,
+            "aux_a": 1,
+            "aux_b": 3,
+            "frontier_size": 0,
+            "state_hash32": 3549558659
+          },
+          {
+            "seq": 217,
+            "event_id": 48,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 13,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 1,
+            "state_hash32": 1318983413
+          },
+          {
+            "seq": 218,
+            "event_id": 48,
+            "cycle": 1,
+            "rule": "CARRY",
+            "position": 12,
+            "before": 1,
+            "after": 0,
+            "aux_a": 13,
+            "aux_b": 14,
+            "frontier_size": 1,
+            "state_hash32": 3086808558
+          },
+          {
+            "seq": 219,
+            "event_id": 48,
+            "cycle": 2,
+            "rule": "CARRY",
+            "position": 14,
+            "before": 1,
+            "after": 0,
+            "aux_a": 15,
+            "aux_b": 16,
+            "frontier_size": 1,
+            "state_hash32": 809615300
+          },
+          {
+            "seq": 220,
+            "event_id": 48,
+            "cycle": 2,
+            "rule": "COMMIT",
+            "position": 13,
+            "before": 0,
+            "after": 0,
+            "aux_a": 2,
+            "aux_b": 5,
+            "frontier_size": 0,
+            "state_hash32": 809615300
+          },
+          {
+            "seq": 221,
+            "event_id": 49,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 15,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 1,
+            "state_hash32": 2883908523
+          },
+          {
+            "seq": 222,
+            "event_id": 49,
+            "cycle": 1,
+            "rule": "CARRY",
+            "position": 15,
+            "before": 1,
+            "after": 0,
+            "aux_a": 16,
+            "aux_b": 17,
+            "frontier_size": 1,
+            "state_hash32": 504171322
+          },
+          {
+            "seq": 223,
+            "event_id": 49,
+            "cycle": 1,
+            "rule": "COMMIT",
+            "position": 15,
+            "before": 0,
+            "after": 0,
+            "aux_a": 1,
+            "aux_b": 3,
+            "frontier_size": 0,
+            "state_hash32": 504171322
+          }
+        ]
+      }
+    },
+    {
+      "question": "Do both shards corroborate the dates for The Miracle Worker?",
+      "supported": true,
+      "answer": "Both shards corroborate The Miracle Worker on November 8, November 9, and November 10.",
+      "expected": "Both shards corroborate The Miracle Worker on November 8, November 9, and November 10.",
+      "exact": true,
+      "steps": 30,
+      "orbit": {
+        "states_seen": 30,
+        "first_repeat_step": null,
+        "period": null,
+        "repeat_count": 0
+      },
+      "novelty": {
+        "training": 13,
+        "prompt": 30,
+        "state": 30,
+        "relation": 1,
+        "steps": 30
+      },
+      "proof_kind": "cross_shard_corroboration",
+      "relations": [
+        {
+          "subject": "The Miracle Worker",
+          "predicate": "scheduled_date",
+          "object": "November 8",
+          "subject_type": "production",
+          "object_type": "date",
+          "record_id": "derived:2505093815804187023",
+          "shard_id": "fineweb-runtime-science_health",
+          "evidence": "Students in Monroe grades 6 through 8 were scheduled to present The Miracle Worker on November 8, 9, and 10.",
+          "relation_id": 95,
+          "state_bits": "1000001001"
+        },
+        {
+          "subject": "The Miracle Worker",
+          "predicate": "scheduled_date",
+          "object": "November 9",
+          "subject_type": "production",
+          "object_type": "date",
+          "record_id": "derived:2505093815804187023",
+          "shard_id": "fineweb-runtime-science_health",
+          "evidence": "Students in Monroe grades 6 through 8 were scheduled to present The Miracle Worker on November 8, 9, and 10.",
+          "relation_id": 96,
+          "state_bits": "1000001010"
+        },
+        {
+          "subject": "The Miracle Worker",
+          "predicate": "scheduled_date",
+          "object": "November 10",
+          "subject_type": "production",
+          "object_type": "date",
+          "record_id": "derived:2505093815804187023",
+          "shard_id": "fineweb-runtime-science_health",
+          "evidence": "Students in Monroe grades 6 through 8 were scheduled to present The Miracle Worker on November 8, 9, and 10.",
+          "relation_id": 97,
+          "state_bits": "1000010000"
+        },
+        {
+          "subject": "The Miracle Worker",
+          "predicate": "scheduled_date",
+          "object": "November 8",
+          "subject_type": "production",
+          "object_type": "date",
+          "record_id": "derived:1294684812998991573",
+          "shard_id": "fineweb-runtime-sports_events",
+          "evidence": "The Miracle Worker student production was planned for three dates: November 8, November 9, and November 10.",
+          "relation_id": 273,
+          "state_bits": "100010001001"
+        },
+        {
+          "subject": "The Miracle Worker",
+          "predicate": "scheduled_date",
+          "object": "November 9",
+          "subject_type": "production",
+          "object_type": "date",
+          "record_id": "derived:1294684812998991573",
+          "shard_id": "fineweb-runtime-sports_events",
+          "evidence": "The Miracle Worker student production was planned for three dates: November 8, November 9, and November 10.",
+          "relation_id": 274,
+          "state_bits": "100010001010"
+        },
+        {
+          "subject": "The Miracle Worker",
+          "predicate": "scheduled_date",
+          "object": "November 10",
+          "subject_type": "production",
+          "object_type": "date",
+          "record_id": "derived:1294684812998991573",
+          "shard_id": "fineweb-runtime-sports_events",
+          "evidence": "The Miracle Worker student production was planned for three dates: November 8, November 9, and November 10.",
+          "relation_id": 275,
+          "state_bits": "100010010000"
+        }
+      ],
+      "first_decision": {
+        "winner_token_id": 1211,
+        "policy": "tri_domain_v1",
+        "reason": "supported recursive proof cursor active; reasoning domain is the current semantic obligation",
+        "winning_domains": [
+          "reasoning"
+        ],
+        "considered": [
+          {
+            "token_id": 1211,
+            "support": 6,
+            "support_address": "1001",
+            "context_depth": 14,
+            "token_address": "100010101001000",
+            "best_schedule": "low_to_high",
+            "activity_proxy": 39,
+            "cycles": 6,
+            "rules": 7,
+            "touched": 14,
+            "resulting_state": "100100001010010010000100000",
+            "schedules": {
+              "invariant": true,
+              "best": "low_to_high",
+              "schedules": [
+                {
+                  "schedule": "simultaneous",
+                  "phases": 1,
+                  "cycles": 7,
+                  "rules": 12,
+                  "touched": 14,
+                  "injections": 5,
+                  "activity_proxy": 50,
+                  "final_state": "100100001010010010000100000"
+                },
+                {
+                  "schedule": "low_to_high",
+                  "phases": 5,
+                  "cycles": 6,
+                  "rules": 7,
+                  "touched": 14,
+                  "injections": 5,
+                  "activity_proxy": 39,
+                  "final_state": "100100001010010010000100000"
+                },
+                {
+                  "schedule": "high_to_low",
+                  "phases": 5,
+                  "cycles": 8,
+                  "rules": 10,
+                  "touched": 14,
+                  "injections": 5,
+                  "activity_proxy": 47,
+                  "final_state": "100100001010010010000100000"
+                }
+              ]
+            },
+            "domains": [
+              "reasoning"
+            ],
+            "domain_support": {
+              "reasoning": 6
+            },
+            "domain_depth": {
+              "reasoning": 14
+            },
+            "provenance": {
+              "reasoning": {
+                "proof_kind": "cross_shard_corroboration",
+                "relations": [
+                  {
+                    "subject": "The Miracle Worker",
+                    "predicate": "scheduled_date",
+                    "object": "November 8",
+                    "subject_type": "production",
+                    "object_type": "date",
+                    "record_id": "derived:2505093815804187023",
+                    "shard_id": "fineweb-runtime-science_health",
+                    "evidence": "Students in Monroe grades 6 through 8 were scheduled to present The Miracle Worker on November 8, 9, and 10.",
+                    "relation_id": 95,
+                    "state_bits": "1000001001"
+                  },
+                  {
+                    "subject": "The Miracle Worker",
+                    "predicate": "scheduled_date",
+                    "object": "November 9",
+                    "subject_type": "production",
+                    "object_type": "date",
+                    "record_id": "derived:2505093815804187023",
+                    "shard_id": "fineweb-runtime-science_health",
+                    "evidence": "Students in Monroe grades 6 through 8 were scheduled to present The Miracle Worker on November 8, 9, and 10.",
+                    "relation_id": 96,
+                    "state_bits": "1000001010"
+                  },
+                  {
+                    "subject": "The Miracle Worker",
+                    "predicate": "scheduled_date",
+                    "object": "November 10",
+                    "subject_type": "production",
+                    "object_type": "date",
+                    "record_id": "derived:2505093815804187023",
+                    "shard_id": "fineweb-runtime-science_health",
+                    "evidence": "Students in Monroe grades 6 through 8 were scheduled to present The Miracle Worker on November 8, 9, and 10.",
+                    "relation_id": 97,
+                    "state_bits": "1000010000"
+                  },
+                  {
+                    "subject": "The Miracle Worker",
+                    "predicate": "scheduled_date",
+                    "object": "November 8",
+                    "subject_type": "production",
+                    "object_type": "date",
+                    "record_id": "derived:1294684812998991573",
+                    "shard_id": "fineweb-runtime-sports_events",
+                    "evidence": "The Miracle Worker student production was planned for three dates: November 8, November 9, and November 10.",
+                    "relation_id": 273,
+                    "state_bits": "100010001001"
+                  },
+                  {
+                    "subject": "The Miracle Worker",
+                    "predicate": "scheduled_date",
+                    "object": "November 9",
+                    "subject_type": "production",
+                    "object_type": "date",
+                    "record_id": "derived:1294684812998991573",
+                    "shard_id": "fineweb-runtime-sports_events",
+                    "evidence": "The Miracle Worker student production was planned for three dates: November 8, November 9, and November 10.",
+                    "relation_id": 274,
+                    "state_bits": "100010001010"
+                  },
+                  {
+                    "subject": "The Miracle Worker",
+                    "predicate": "scheduled_date",
+                    "object": "November 10",
+                    "subject_type": "production",
+                    "object_type": "date",
+                    "record_id": "derived:1294684812998991573",
+                    "shard_id": "fineweb-runtime-sports_events",
+                    "evidence": "The Miracle Worker student production was planned for three dates: November 8, November 9, and November 10.",
+                    "relation_id": 275,
+                    "state_bits": "100010010000"
+                  }
+                ],
+                "branches": [],
+                "recursive_state": {
+                  "relation_count": 6,
+                  "semantic_structural_id": 6,
+                  "semantic_state_bits": "1001",
+                  "proof_nodes": [
+                    {
+                      "node_id": 1,
+                      "parent_node_id": 0,
+                      "relation_id": 95,
+                      "relation": {
+                        "subject": "The Miracle Worker",
+                        "predicate": "scheduled_date",
+                        "object": "November 8",
+                        "subject_type": "production",
+                        "object_type": "date",
+                        "record_id": "derived:2505093815804187023",
+                        "shard_id": "fineweb-runtime-science_health",
+                        "evidence": "Students in Monroe grades 6 through 8 were scheduled to present The Miracle Worker on November 8, 9, and 10.",
+                        "relation_id": 95,
+                        "state_bits": "1000001001"
+                      }
+                    },
+                    {
+                      "node_id": 2,
+                      "parent_node_id": 1,
+                      "relation_id": 96,
+                      "relation": {
+                        "subject": "The Miracle Worker",
+                        "predicate": "scheduled_date",
+                        "object": "November 9",
+                        "subject_type": "production",
+                        "object_type": "date",
+                        "record_id": "derived:2505093815804187023",
+                        "shard_id": "fineweb-runtime-science_health",
+                        "evidence": "Students in Monroe grades 6 through 8 were scheduled to present The Miracle Worker on November 8, 9, and 10.",
+                        "relation_id": 96,
+                        "state_bits": "1000001010"
+                      }
+                    },
+                    {
+                      "node_id": 3,
+                      "parent_node_id": 2,
+                      "relation_id": 97,
+                      "relation": {
+                        "subject": "The Miracle Worker",
+                        "predicate": "scheduled_date",
+                        "object": "November 10",
+                        "subject_type": "production",
+                        "object_type": "date",
+                        "record_id": "derived:2505093815804187023",
+                        "shard_id": "fineweb-runtime-science_health",
+                        "evidence": "Students in Monroe grades 6 through 8 were scheduled to present The Miracle Worker on November 8, 9, and 10.",
+                        "relation_id": 97,
+                        "state_bits": "1000010000"
+                      }
+                    },
+                    {
+                      "node_id": 4,
+                      "parent_node_id": 3,
+                      "relation_id": 273,
+                      "relation": {
+                        "subject": "The Miracle Worker",
+                        "predicate": "scheduled_date",
+                        "object": "November 8",
+                        "subject_type": "production",
+                        "object_type": "date",
+                        "record_id": "derived:1294684812998991573",
+                        "shard_id": "fineweb-runtime-sports_events",
+                        "evidence": "The Miracle Worker student production was planned for three dates: November 8, November 9, and November 10.",
+                        "relation_id": 273,
+                        "state_bits": "100010001001"
+                      }
+                    },
+                    {
+                      "node_id": 5,
+                      "parent_node_id": 4,
+                      "relation_id": 274,
+                      "relation": {
+                        "subject": "The Miracle Worker",
+                        "predicate": "scheduled_date",
+                        "object": "November 9",
+                        "subject_type": "production",
+                        "object_type": "date",
+                        "record_id": "derived:1294684812998991573",
+                        "shard_id": "fineweb-runtime-sports_events",
+                        "evidence": "The Miracle Worker student production was planned for three dates: November 8, November 9, and November 10.",
+                        "relation_id": 274,
+                        "state_bits": "100010001010"
+                      }
+                    },
+                    {
+                      "node_id": 6,
+                      "parent_node_id": 5,
+                      "relation_id": 275,
+                      "relation": {
+                        "subject": "The Miracle Worker",
+                        "predicate": "scheduled_date",
+                        "object": "November 10",
+                        "subject_type": "production",
+                        "object_type": "date",
+                        "record_id": "derived:1294684812998991573",
+                        "shard_id": "fineweb-runtime-sports_events",
+                        "evidence": "The Miracle Worker student production was planned for three dates: November 8, November 9, and November 10.",
+                        "relation_id": 275,
+                        "state_bits": "100010010000"
+                      }
+                    }
+                  ],
+                  "physical_final_bits": "1000010100000000000000000000000000000000000000000000000000000000000000000000000",
+                  "cycles": 17,
+                  "rules": 26,
+                  "touched_sum": 55,
+                  "addressing_law": "compact proof-node address + ordered parent-pointer provenance"
+                },
+                "answer_offset": 0,
+                "answer": "Both shards corroborate The Miracle Worker on November 8, November 9, and November 10."
+              }
+            }
+          }
+        ]
+      },
+      "first_physical": {
+        "token_id": 1211,
+        "token_text": "Both",
+        "schedule": "low_to_high",
+        "positions": [
+          11,
+          14,
+          16,
+          18,
+          22
+        ],
+        "before": "100000101010100010000100000",
+        "after": "100100001010010010000100000",
+        "state_hash32": 246775862,
+        "rules": 7,
+        "cycles": 6,
+        "touched": 14,
+        "events": [
+          {
+            "seq": 166,
+            "event_id": 43,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 11,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 1,
+            "state_hash32": 4270802309
+          },
+          {
+            "seq": 167,
+            "event_id": 43,
+            "cycle": 1,
+            "rule": "CARRY",
+            "position": 10,
+            "before": 1,
+            "after": 0,
+            "aux_a": 11,
+            "aux_b": 12,
+            "frontier_size": 1,
+            "state_hash32": 1857733823
+          },
+          {
+            "seq": 168,
+            "event_id": 43,
+            "cycle": 1,
+            "rule": "COMMIT",
+            "position": 11,
+            "before": 0,
+            "after": 0,
+            "aux_a": 1,
+            "aux_b": 3,
+            "frontier_size": 0,
+            "state_hash32": 1857733823
+          },
+          {
+            "seq": 169,
+            "event_id": 44,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 14,
+            "before": 1,
+            "after": 2,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 1,
+            "state_hash32": 3547375729
+          },
+          {
+            "seq": 170,
+            "event_id": 44,
+            "cycle": 1,
+            "rule": "SPLIT",
+            "position": 14,
+            "before": 2,
+            "after": 0,
+            "aux_a": 12,
+            "aux_b": 15,
+            "frontier_size": 1,
+            "state_hash32": 972307244
+          },
+          {
+            "seq": 171,
+            "event_id": 44,
+            "cycle": 2,
+            "rule": "SPLIT",
+            "position": 12,
+            "before": 2,
+            "after": 0,
+            "aux_a": 10,
+            "aux_b": 13,
+            "frontier_size": 2,
+            "state_hash32": 1043486745
+          },
+          {
+            "seq": 172,
+            "event_id": 44,
+            "cycle": 2,
+            "rule": "CARRY",
+            "position": 15,
+            "before": 1,
+            "after": 0,
+            "aux_a": 16,
+            "aux_b": 17,
+            "frontier_size": 2,
+            "state_hash32": 1043486745
+          },
+          {
+            "seq": 173,
+            "event_id": 44,
+            "cycle": 3,
+            "rule": "CARRY",
+            "position": 17,
+            "before": 1,
+            "after": 0,
+            "aux_a": 18,
+            "aux_b": 19,
+            "frontier_size": 1,
+            "state_hash32": 169945082
+          },
+          {
+            "seq": 174,
+            "event_id": 44,
+            "cycle": 4,
+            "rule": "CARRY",
+            "position": 19,
+            "before": 1,
+            "after": 0,
+            "aux_a": 20,
+            "aux_b": 21,
+            "frontier_size": 1,
+            "state_hash32": 2879455093
+          },
+          {
+            "seq": 175,
+            "event_id": 44,
+            "cycle": 4,
+            "rule": "COMMIT",
+            "position": 14,
+            "before": 0,
+            "after": 0,
+            "aux_a": 5,
+            "aux_b": 11,
+            "frontier_size": 0,
+            "state_hash32": 2879455093
+          },
+          {
+            "seq": 176,
+            "event_id": 45,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 16,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 1,
+            "state_hash32": 1781407925
+          },
+          {
+            "seq": 177,
+            "event_id": 45,
+            "cycle": 0,
+            "rule": "COMMIT",
+            "position": 16,
+            "before": 0,
+            "after": 0,
+            "aux_a": 0,
+            "aux_b": 1,
+            "frontier_size": 0,
+            "state_hash32": 1781407925
+          },
+          {
+            "seq": 178,
+            "event_id": 46,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 18,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 1,
+            "state_hash32": 2102736118
+          },
+          {
+            "seq": 179,
+            "event_id": 46,
+            "cycle": 0,
+            "rule": "COMMIT",
+            "position": 18,
+            "before": 0,
+            "after": 0,
+            "aux_a": 0,
+            "aux_b": 1,
+            "frontier_size": 0,
+            "state_hash32": 2102736118
+          },
+          {
+            "seq": 180,
+            "event_id": 47,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 22,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 1,
+            "state_hash32": 1077222726
+          },
+          {
+            "seq": 181,
+            "event_id": 47,
+            "cycle": 1,
+            "rule": "CARRY",
+            "position": 21,
+            "before": 1,
+            "after": 0,
+            "aux_a": 22,
+            "aux_b": 23,
+            "frontier_size": 1,
+            "state_hash32": 246775862
+          },
+          {
+            "seq": 182,
+            "event_id": 47,
+            "cycle": 1,
+            "rule": "COMMIT",
+            "position": 22,
+            "before": 0,
+            "after": 0,
+            "aux_a": 1,
+            "aux_b": 3,
+            "frontier_size": 0,
+            "state_hash32": 246775862
+          }
+        ]
+      }
+    },
+    {
+      "question": "Which pneumonia severity systems are corroborated by both independent shards?",
+      "supported": true,
+      "answer": "Two independent shards name the same pneumonia severity systems: CURB-65, Pneumonia Severity Index, SMART-COP.",
+      "expected": "Two independent shards name the same pneumonia severity systems: CURB-65, Pneumonia Severity Index, SMART-COP.",
+      "exact": true,
+      "steps": 35,
+      "orbit": {
+        "states_seen": 35,
+        "first_repeat_step": null,
+        "period": null,
+        "repeat_count": 0
+      },
+      "novelty": {
+        "training": 34,
+        "prompt": 35,
+        "state": 35,
+        "relation": 1,
+        "steps": 35
+      },
+      "proof_kind": "cross_shard_intersection",
+      "relations": [
+        {
+          "subject": "pneumonia severity",
+          "predicate": "uses_score",
+          "object": "Pneumonia Severity Index",
+          "subject_type": "clinical_problem",
+          "object_type": "scoring_system",
+          "record_id": "fineweb-preview-pneumonia",
+          "shard_id": "fineweb-viewer-preview-science-tech",
+          "evidence": "Clinicians may use the Pneumonia Severity Index, CURB-65, or SMART-COP when assessing pneumonia severity.",
+          "relation_id": 73,
+          "state_bits": "100101000"
+        },
+        {
+          "subject": "pneumonia severity",
+          "predicate": "uses_score",
+          "object": "CURB-65",
+          "subject_type": "clinical_problem",
+          "object_type": "scoring_system",
+          "record_id": "fineweb-preview-pneumonia",
+          "shard_id": "fineweb-viewer-preview-science-tech",
+          "evidence": "Clinicians may use the Pneumonia Severity Index, CURB-65, or SMART-COP when assessing pneumonia severity.",
+          "relation_id": 74,
+          "state_bits": "100101001"
+        },
+        {
+          "subject": "pneumonia severity",
+          "predicate": "uses_score",
+          "object": "SMART-COP",
+          "subject_type": "clinical_problem",
+          "object_type": "scoring_system",
+          "record_id": "fineweb-preview-pneumonia",
+          "shard_id": "fineweb-viewer-preview-science-tech",
+          "evidence": "Clinicians may use the Pneumonia Severity Index, CURB-65, or SMART-COP when assessing pneumonia severity.",
+          "relation_id": 75,
+          "state_bits": "100101010"
+        },
+        {
+          "subject": "pneumonia severity",
+          "predicate": "uses_score",
+          "object": "Pneumonia Severity Index",
+          "subject_type": "clinical_problem",
+          "object_type": "scoring_system",
+          "record_id": "derived:4376911001221027389",
+          "shard_id": "fineweb-runtime-science_health",
+          "evidence": "Clinical pneumonia severity can be assessed with structured scoring systems such as the Pneumonia Severity Index, CURB-65, or SMART-COP.",
+          "relation_id": 132,
+          "state_bits": "1010010001"
+        },
+        {
+          "subject": "pneumonia severity",
+          "predicate": "uses_score",
+          "object": "CURB-65",
+          "subject_type": "clinical_problem",
+          "object_type": "scoring_system",
+          "record_id": "derived:4376911001221027389",
+          "shard_id": "fineweb-runtime-science_health",
+          "evidence": "Clinical pneumonia severity can be assessed with structured scoring systems such as the Pneumonia Severity Index, CURB-65, or SMART-COP.",
+          "relation_id": 133,
+          "state_bits": "1010010010"
+        },
+        {
+          "subject": "pneumonia severity",
+          "predicate": "uses_score",
+          "object": "SMART-COP",
+          "subject_type": "clinical_problem",
+          "object_type": "scoring_system",
+          "record_id": "derived:4376911001221027389",
+          "shard_id": "fineweb-runtime-science_health",
+          "evidence": "Clinical pneumonia severity can be assessed with structured scoring systems such as the Pneumonia Severity Index, CURB-65, or SMART-COP.",
+          "relation_id": 134,
+          "state_bits": "1010010100"
+        }
+      ],
+      "first_decision": {
+        "winner_token_id": 1216,
+        "policy": "tri_domain_v1",
+        "reason": "supported recursive proof cursor active; reasoning domain is the current semantic obligation",
+        "winning_domains": [
+          "reasoning"
+        ],
+        "considered": [
+          {
+            "token_id": 1216,
+            "support": 6,
+            "support_address": "1001",
+            "context_depth": 14,
+            "token_address": "100010101010010",
+            "best_schedule": "low_to_high",
+            "activity_proxy": 48,
+            "cycles": 8,
+            "rules": 8,
+            "touched": 18,
+            "resulting_state": "1000000001000000001000100000",
+            "schedules": {
+              "invariant": true,
+              "best": "low_to_high",
+              "schedules": [
+                {
+                  "schedule": "simultaneous",
+                  "phases": 1,
+                  "cycles": 6,
+                  "rules": 11,
+                  "touched": 18,
+                  "injections": 6,
+                  "activity_proxy": 52,
+                  "final_state": "1000000001000000001000100000"
+                },
+                {
+                  "schedule": "low_to_high",
+                  "phases": 6,
+                  "cycles": 8,
+                  "rules": 8,
+                  "touched": 18,
+                  "injections": 6,
+                  "activity_proxy": 48,
+                  "final_state": "1000000001000000001000100000"
+                },
+                {
+                  "schedule": "high_to_low",
+                  "phases": 6,
+                  "cycles": 11,
+                  "rules": 11,
+                  "touched": 18,
+                  "injections": 6,
+                  "activity_proxy": 57,
+                  "final_state": "1000000001000000001000100000"
+                }
+              ]
+            },
+            "domains": [
+              "reasoning"
+            ],
+            "domain_support": {
+              "reasoning": 6
+            },
+            "domain_depth": {
+              "reasoning": 14
+            },
+            "provenance": {
+              "reasoning": {
+                "proof_kind": "cross_shard_intersection",
+                "relations": [
+                  {
+                    "subject": "pneumonia severity",
+                    "predicate": "uses_score",
+                    "object": "Pneumonia Severity Index",
+                    "subject_type": "clinical_problem",
+                    "object_type": "scoring_system",
+                    "record_id": "fineweb-preview-pneumonia",
+                    "shard_id": "fineweb-viewer-preview-science-tech",
+                    "evidence": "Clinicians may use the Pneumonia Severity Index, CURB-65, or SMART-COP when assessing pneumonia severity.",
+                    "relation_id": 73,
+                    "state_bits": "100101000"
+                  },
+                  {
+                    "subject": "pneumonia severity",
+                    "predicate": "uses_score",
+                    "object": "CURB-65",
+                    "subject_type": "clinical_problem",
+                    "object_type": "scoring_system",
+                    "record_id": "fineweb-preview-pneumonia",
+                    "shard_id": "fineweb-viewer-preview-science-tech",
+                    "evidence": "Clinicians may use the Pneumonia Severity Index, CURB-65, or SMART-COP when assessing pneumonia severity.",
+                    "relation_id": 74,
+                    "state_bits": "100101001"
+                  },
+                  {
+                    "subject": "pneumonia severity",
+                    "predicate": "uses_score",
+                    "object": "SMART-COP",
+                    "subject_type": "clinical_problem",
+                    "object_type": "scoring_system",
+                    "record_id": "fineweb-preview-pneumonia",
+                    "shard_id": "fineweb-viewer-preview-science-tech",
+                    "evidence": "Clinicians may use the Pneumonia Severity Index, CURB-65, or SMART-COP when assessing pneumonia severity.",
+                    "relation_id": 75,
+                    "state_bits": "100101010"
+                  },
+                  {
+                    "subject": "pneumonia severity",
+                    "predicate": "uses_score",
+                    "object": "Pneumonia Severity Index",
+                    "subject_type": "clinical_problem",
+                    "object_type": "scoring_system",
+                    "record_id": "derived:4376911001221027389",
+                    "shard_id": "fineweb-runtime-science_health",
+                    "evidence": "Clinical pneumonia severity can be assessed with structured scoring systems such as the Pneumonia Severity Index, CURB-65, or SMART-COP.",
+                    "relation_id": 132,
+                    "state_bits": "1010010001"
+                  },
+                  {
+                    "subject": "pneumonia severity",
+                    "predicate": "uses_score",
+                    "object": "CURB-65",
+                    "subject_type": "clinical_problem",
+                    "object_type": "scoring_system",
+                    "record_id": "derived:4376911001221027389",
+                    "shard_id": "fineweb-runtime-science_health",
+                    "evidence": "Clinical pneumonia severity can be assessed with structured scoring systems such as the Pneumonia Severity Index, CURB-65, or SMART-COP.",
+                    "relation_id": 133,
+                    "state_bits": "1010010010"
+                  },
+                  {
+                    "subject": "pneumonia severity",
+                    "predicate": "uses_score",
+                    "object": "SMART-COP",
+                    "subject_type": "clinical_problem",
+                    "object_type": "scoring_system",
+                    "record_id": "derived:4376911001221027389",
+                    "shard_id": "fineweb-runtime-science_health",
+                    "evidence": "Clinical pneumonia severity can be assessed with structured scoring systems such as the Pneumonia Severity Index, CURB-65, or SMART-COP.",
+                    "relation_id": 134,
+                    "state_bits": "1010010100"
+                  }
+                ],
+                "branches": [],
+                "recursive_state": {
+                  "relation_count": 6,
+                  "semantic_structural_id": 6,
+                  "semantic_state_bits": "1001",
+                  "proof_nodes": [
+                    {
+                      "node_id": 1,
+                      "parent_node_id": 0,
+                      "relation_id": 73,
+                      "relation": {
+                        "subject": "pneumonia severity",
+                        "predicate": "uses_score",
+                        "object": "Pneumonia Severity Index",
+                        "subject_type": "clinical_problem",
+                        "object_type": "scoring_system",
+                        "record_id": "fineweb-preview-pneumonia",
+                        "shard_id": "fineweb-viewer-preview-science-tech",
+                        "evidence": "Clinicians may use the Pneumonia Severity Index, CURB-65, or SMART-COP when assessing pneumonia severity.",
+                        "relation_id": 73,
+                        "state_bits": "100101000"
+                      }
+                    },
+                    {
+                      "node_id": 2,
+                      "parent_node_id": 1,
+                      "relation_id": 74,
+                      "relation": {
+                        "subject": "pneumonia severity",
+                        "predicate": "uses_score",
+                        "object": "CURB-65",
+                        "subject_type": "clinical_problem",
+                        "object_type": "scoring_system",
+                        "record_id": "fineweb-preview-pneumonia",
+                        "shard_id": "fineweb-viewer-preview-science-tech",
+                        "evidence": "Clinicians may use the Pneumonia Severity Index, CURB-65, or SMART-COP when assessing pneumonia severity.",
+                        "relation_id": 74,
+                        "state_bits": "100101001"
+                      }
+                    },
+                    {
+                      "node_id": 3,
+                      "parent_node_id": 2,
+                      "relation_id": 75,
+                      "relation": {
+                        "subject": "pneumonia severity",
+                        "predicate": "uses_score",
+                        "object": "SMART-COP",
+                        "subject_type": "clinical_problem",
+                        "object_type": "scoring_system",
+                        "record_id": "fineweb-preview-pneumonia",
+                        "shard_id": "fineweb-viewer-preview-science-tech",
+                        "evidence": "Clinicians may use the Pneumonia Severity Index, CURB-65, or SMART-COP when assessing pneumonia severity.",
+                        "relation_id": 75,
+                        "state_bits": "100101010"
+                      }
+                    },
+                    {
+                      "node_id": 4,
+                      "parent_node_id": 3,
+                      "relation_id": 132,
+                      "relation": {
+                        "subject": "pneumonia severity",
+                        "predicate": "uses_score",
+                        "object": "Pneumonia Severity Index",
+                        "subject_type": "clinical_problem",
+                        "object_type": "scoring_system",
+                        "record_id": "derived:4376911001221027389",
+                        "shard_id": "fineweb-runtime-science_health",
+                        "evidence": "Clinical pneumonia severity can be assessed with structured scoring systems such as the Pneumonia Severity Index, CURB-65, or SMART-COP.",
+                        "relation_id": 132,
+                        "state_bits": "1010010001"
+                      }
+                    },
+                    {
+                      "node_id": 5,
+                      "parent_node_id": 4,
+                      "relation_id": 133,
+                      "relation": {
+                        "subject": "pneumonia severity",
+                        "predicate": "uses_score",
+                        "object": "CURB-65",
+                        "subject_type": "clinical_problem",
+                        "object_type": "scoring_system",
+                        "record_id": "derived:4376911001221027389",
+                        "shard_id": "fineweb-runtime-science_health",
+                        "evidence": "Clinical pneumonia severity can be assessed with structured scoring systems such as the Pneumonia Severity Index, CURB-65, or SMART-COP.",
+                        "relation_id": 133,
+                        "state_bits": "1010010010"
+                      }
+                    },
+                    {
+                      "node_id": 6,
+                      "parent_node_id": 5,
+                      "relation_id": 134,
+                      "relation": {
+                        "subject": "pneumonia severity",
+                        "predicate": "uses_score",
+                        "object": "SMART-COP",
+                        "subject_type": "clinical_problem",
+                        "object_type": "scoring_system",
+                        "record_id": "derived:4376911001221027389",
+                        "shard_id": "fineweb-runtime-science_health",
+                        "evidence": "Clinical pneumonia severity can be assessed with structured scoring systems such as the Pneumonia Severity Index, CURB-65, or SMART-COP.",
+                        "relation_id": 134,
+                        "state_bits": "1010010100"
+                      }
+                    }
+                  ],
+                  "physical_final_bits": "100000000101000000000000000000000000000000000000000000000000000000000000000000",
+                  "cycles": 29,
+                  "rules": 40,
+                  "touched_sum": 55,
+                  "addressing_law": "compact proof-node address + ordered parent-pointer provenance"
+                },
+                "answer_offset": 0,
+                "answer": "Two independent shards name the same pneumonia severity systems: CURB-65, Pneumonia Severity Index, SMART-COP."
+              }
+            }
+          }
+        ]
+      },
+      "first_physical": {
+        "token_id": 1216,
+        "token_text": "Two",
+        "schedule": "low_to_high",
+        "positions": [
+          9,
+          12,
+          14,
+          16,
+          18,
+          22
+        ],
+        "before": "101000101000000100000100000",
+        "after": "1000000001000000001000100000",
+        "state_hash32": 1411663565,
+        "rules": 8,
+        "cycles": 8,
+        "touched": 18,
+        "events": [
+          {
+            "seq": 183,
+            "event_id": 38,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 9,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 1,
+            "state_hash32": 2342605909
+          },
+          {
+            "seq": 184,
+            "event_id": 38,
+            "cycle": 0,
+            "rule": "COMMIT",
+            "position": 9,
+            "before": 0,
+            "after": 0,
+            "aux_a": 0,
+            "aux_b": 1,
+            "frontier_size": 0,
+            "state_hash32": 2342605909
+          },
+          {
+            "seq": 185,
+            "event_id": 39,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 12,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 1,
+            "state_hash32": 844795837
+          },
+          {
+            "seq": 186,
+            "event_id": 39,
+            "cycle": 1,
+            "rule": "CARRY",
+            "position": 11,
+            "before": 1,
+            "after": 0,
+            "aux_a": 12,
+            "aux_b": 13,
+            "frontier_size": 1,
+            "state_hash32": 3099993266
+          },
+          {
+            "seq": 187,
+            "event_id": 39,
+            "cycle": 1,
+            "rule": "COMMIT",
+            "position": 12,
+            "before": 0,
+            "after": 0,
+            "aux_a": 1,
+            "aux_b": 3,
+            "frontier_size": 0,
+            "state_hash32": 3099993266
+          },
+          {
+            "seq": 188,
+            "event_id": 40,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 14,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 1,
+            "state_hash32": 1699806519
+          },
+          {
+            "seq": 189,
+            "event_id": 40,
+            "cycle": 1,
+            "rule": "CARRY",
+            "position": 13,
+            "before": 1,
+            "after": 0,
+            "aux_a": 14,
+            "aux_b": 15,
+            "frontier_size": 1,
+            "state_hash32": 3194784171
+          },
+          {
+            "seq": 190,
+            "event_id": 40,
+            "cycle": 1,
+            "rule": "COMMIT",
+            "position": 14,
+            "before": 0,
+            "after": 0,
+            "aux_a": 1,
+            "aux_b": 3,
+            "frontier_size": 0,
+            "state_hash32": 3194784171
+          },
+          {
+            "seq": 191,
+            "event_id": 41,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 16,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 1,
+            "state_hash32": 2145539691
+          },
+          {
+            "seq": 192,
+            "event_id": 41,
+            "cycle": 1,
+            "rule": "CARRY",
+            "position": 15,
+            "before": 1,
+            "after": 0,
+            "aux_a": 16,
+            "aux_b": 17,
+            "frontier_size": 1,
+            "state_hash32": 3389763322
+          },
+          {
+            "seq": 193,
+            "event_id": 41,
+            "cycle": 2,
+            "rule": "CARRY",
+            "position": 17,
+            "before": 1,
+            "after": 0,
+            "aux_a": 18,
+            "aux_b": 19,
+            "frontier_size": 1,
+            "state_hash32": 4263039257
+          },
+          {
+            "seq": 194,
+            "event_id": 41,
+            "cycle": 3,
+            "rule": "CARRY",
+            "position": 19,
+            "before": 1,
+            "after": 0,
+            "aux_a": 20,
+            "aux_b": 21,
+            "frontier_size": 1,
+            "state_hash32": 1603864982
+          },
+          {
+            "seq": 195,
+            "event_id": 41,
+            "cycle": 3,
+            "rule": "COMMIT",
+            "position": 16,
+            "before": 0,
+            "after": 0,
+            "aux_a": 3,
+            "aux_b": 7,
+            "frontier_size": 0,
+            "state_hash32": 1603864982
+          },
+          {
+            "seq": 196,
+            "event_id": 42,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 18,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 1,
+            "state_hash32": 1222778325
+          },
+          {
+            "seq": 197,
+            "event_id": 42,
+            "cycle": 0,
+            "rule": "COMMIT",
+            "position": 18,
+            "before": 0,
+            "after": 0,
+            "aux_a": 0,
+            "aux_b": 1,
+            "frontier_size": 0,
+            "state_hash32": 1222778325
+          },
+          {
+            "seq": 198,
+            "event_id": 43,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 22,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 1,
+            "state_hash32": 1971467365
+          },
+          {
+            "seq": 199,
+            "event_id": 43,
+            "cycle": 1,
+            "rule": "CARRY",
+            "position": 21,
+            "before": 1,
+            "after": 0,
+            "aux_a": 22,
+            "aux_b": 23,
+            "frontier_size": 1,
+            "state_hash32": 990030101
+          },
+          {
+            "seq": 200,
+            "event_id": 43,
+            "cycle": 2,
+            "rule": "CARRY",
+            "position": 23,
+            "before": 1,
+            "after": 0,
+            "aux_a": 24,
+            "aux_b": 25,
+            "frontier_size": 1,
+            "state_hash32": 2607256838
+          },
+          {
+            "seq": 201,
+            "event_id": 43,
+            "cycle": 3,
+            "rule": "CARRY",
+            "position": 25,
+            "before": 1,
+            "after": 0,
+            "aux_a": 26,
+            "aux_b": 27,
+            "frontier_size": 1,
+            "state_hash32": 1411663565
+          },
+          {
+            "seq": 202,
+            "event_id": 43,
+            "cycle": 3,
+            "rule": "COMMIT",
+            "position": 22,
+            "before": 0,
+            "after": 0,
+            "aux_a": 3,
+            "aux_b": 7,
+            "frontier_size": 0,
+            "state_hash32": 1411663565
+          }
+        ]
+      }
+    }
+  ],
+  "reasoning_intervention": {
+    "question": "What did Knox College host in the Lincoln-Douglas story, when did it honor Lincoln, and who directs its Lincoln Studies Center?",
+    "reasoning_on": "Knox College hosted the fifth Lincoln-Douglas debate, honored Abraham Lincoln in 1860, and houses the Lincoln Studies Center, directed by Rodney Davis, Douglas Wilson.",
+    "reasoning_off": " and the Louisiana regular legislative session affecting postsecondary education. He received a letter addressed “To the Estate of George Johannesen” from his insurance company. for",
+    "byte_equal": false,
+    "first_domain_on": [
+      "reasoning"
+    ],
+    "first_domain_off": [
+      "pool"
+    ]
+  },
+  "trace_file": "results/m2cplus_trace.ndjson.gz",
+  "boundaries": [
+    "84-record runtime corpus is a mechanism fixture, not full FineWeb.",
+    "Reference FM builder uses in-memory prefix doubling and is not the estate production 10BT/full-FineWeb builder.",
+    "tri_domain_v1 is a new arbitration experiment; frozen_m2_live_first remains the immutable M-2 control.",
+    "logical activity/cycle/touched metrics are not joules.",
+    "ECP5/iCE40 semantic cross-validation and board power comparison remain external hardware gates."
+  ]
+}

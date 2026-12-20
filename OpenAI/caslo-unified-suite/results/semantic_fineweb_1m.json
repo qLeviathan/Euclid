@@ -1,0 +1,1829 @@
+{
+  "experiment": "semantic-fineweb-long-context-v1",
+  "source": {
+    "dataset": "HuggingFaceFW/fineweb",
+    "surface": "Hugging Face Dataset Viewer default/train preview",
+    "source_records": 4,
+    "source_ids": [
+      "fineweb-motorcycle",
+      "fineweb-49ers",
+      "fineweb-insurance",
+      "fineweb-clara"
+    ],
+    "fineweb_source_excluded_from_local_ngram": true
+  },
+  "context": {
+    "tokens_before_query": 1000571,
+    "target_tokens": 1000000,
+    "filler_instances": 298,
+    "prime_seconds": 0.16965036000010514,
+    "prime_tokens_per_sec": 5894476.144933498,
+    "hierarchy": {
+      "tokens": 1000571,
+      "templates": 14,
+      "document_instances": 302,
+      "paragraph_nodes": 26015,
+      "sentence_nodes": 44172,
+      "total_nodes": 70489,
+      "paragraph_anchors": 434,
+      "sentence_anchors": 542,
+      "anchor_len": 16
+    },
+    "semantic_index_records": 2361,
+    "semantic_index_seconds": 0.14441936399998667
+  },
+  "retrieval_controls": {
+    "fineweb-motorcycle": {
+      "query": "A man was about to take his brand new motorcycle for a spin, but the setup was misleading. What happened next?",
+      "exact_anchor_found": false,
+      "semantic": {
+        "found": true,
+        "node_id": 2,
+        "kind": "paragraph",
+        "source_position": 0,
+        "distance": 1000571,
+        "hierarchy_path": [
+          2,
+          1
+        ],
+        "hierarchy_kinds": [
+          "paragraph",
+          "document"
+        ],
+        "candidate_count": 76,
+        "score": 6285,
+        "semantic_depth": 16,
+        "matched_terms": [
+          "brand",
+          "man",
+          "motorcycle",
+          "new",
+          "spin",
+          "take"
+        ],
+        "matched_entities": [],
+        "matched_bigrams": 5,
+        "order_agreement": 11,
+        "query_text": "A man was about to take his brand new motorcycle for a spin, but the setup was misleading. What happened next?",
+        "exact_anchor_found": false
+      },
+      "top5": [
+        {
+          "node_id": 2,
+          "kind": "paragraph",
+          "template_id": "fineweb-motorcycle",
+          "score": 6285,
+          "semantic_depth": 16,
+          "matched_terms": [
+            "brand",
+            "man",
+            "motorcycle",
+            "new",
+            "spin",
+            "take"
+          ],
+          "matched_entities": [],
+          "matched_bigrams": 5,
+          "order_agreement": 11,
+          "source_position": 0
+        },
+        {
+          "node_id": 3,
+          "kind": "sentence",
+          "template_id": "fineweb-motorcycle",
+          "score": 6285,
+          "semantic_depth": 16,
+          "matched_terms": [
+            "brand",
+            "man",
+            "motorcycle",
+            "new",
+            "spin",
+            "take"
+          ],
+          "matched_entities": [],
+          "matched_bigrams": 5,
+          "order_agreement": 11,
+          "source_position": 0
+        },
+        {
+          "node_id": 5,
+          "kind": "sentence",
+          "template_id": "fineweb-motorcycle",
+          "score": 1032,
+          "semantic_depth": 1,
+          "matched_terms": [
+            "take"
+          ],
+          "matched_entities": [],
+          "matched_bigrams": 0,
+          "order_agreement": 0,
+          "source_position": 58
+        },
+        {
+          "node_id": 12,
+          "kind": "paragraph",
+          "template_id": "fineweb-insurance",
+          "score": 1032,
+          "semantic_depth": 1,
+          "matched_terms": [
+            "man"
+          ],
+          "matched_entities": [],
+          "matched_bigrams": 0,
+          "order_agreement": 0,
+          "source_position": 206
+        },
+        {
+          "node_id": 13,
+          "kind": "sentence",
+          "template_id": "fineweb-insurance",
+          "score": 1032,
+          "semantic_depth": 1,
+          "matched_terms": [
+            "man"
+          ],
+          "matched_entities": [],
+          "matched_bigrams": 0,
+          "order_agreement": 0,
+          "source_position": 206
+        }
+      ],
+      "correct_template": true
+    },
+    "fineweb-49ers": {
+      "query": "What happened after 49ers cornerback Shawntae Spencer tore a ligament in his left knee?",
+      "exact_anchor_found": false,
+      "semantic": {
+        "found": true,
+        "node_id": 8,
+        "kind": "paragraph",
+        "source_position": 121,
+        "distance": 1000450,
+        "hierarchy_path": [
+          8,
+          7
+        ],
+        "hierarchy_kinds": [
+          "paragraph",
+          "document"
+        ],
+        "candidate_count": 8,
+        "score": 7443,
+        "semantic_depth": 24,
+        "matched_terms": [
+          "49er",
+          "cornerback",
+          "knee",
+          "left",
+          "ligament",
+          "shawntae",
+          "spencer"
+        ],
+        "matched_entities": [
+          "shawntae spencer"
+        ],
+        "matched_bigrams": 5,
+        "order_agreement": 21,
+        "query_text": "What happened after 49ers cornerback Shawntae Spencer tore a ligament in his left knee?",
+        "exact_anchor_found": false
+      },
+      "top5": [
+        {
+          "node_id": 8,
+          "kind": "paragraph",
+          "template_id": "fineweb-49ers",
+          "score": 7443,
+          "semantic_depth": 24,
+          "matched_terms": [
+            "49er",
+            "cornerback",
+            "knee",
+            "left",
+            "ligament",
+            "shawntae",
+            "spencer"
+          ],
+          "matched_entities": [
+            "shawntae spencer"
+          ],
+          "matched_bigrams": 5,
+          "order_agreement": 21,
+          "source_position": 121
+        },
+        {
+          "node_id": 9,
+          "kind": "sentence",
+          "template_id": "fineweb-49ers",
+          "score": 7443,
+          "semantic_depth": 24,
+          "matched_terms": [
+            "49er",
+            "cornerback",
+            "knee",
+            "left",
+            "ligament",
+            "shawntae",
+            "spencer"
+          ],
+          "matched_entities": [
+            "shawntae spencer"
+          ],
+          "matched_bigrams": 5,
+          "order_agreement": 21,
+          "source_position": 121
+        },
+        {
+          "node_id": 10,
+          "kind": "sentence",
+          "template_id": "fineweb-49ers",
+          "score": 2067,
+          "semantic_depth": 2,
+          "matched_terms": [
+            "ligament",
+            "spencer"
+          ],
+          "matched_entities": [],
+          "matched_bigrams": 0,
+          "order_agreement": 1,
+          "source_position": 164
+        },
+        {
+          "node_id": 110,
+          "kind": "paragraph",
+          "template_id": "filler-0",
+          "score": 1032,
+          "semantic_depth": 1,
+          "matched_terms": [
+            "left"
+          ],
+          "matched_entities": [],
+          "matched_bigrams": 0,
+          "order_agreement": 0,
+          "source_position": 2430
+        },
+        {
+          "node_id": 578,
+          "kind": "sentence",
+          "template_id": "filler-0",
+          "score": 1032,
+          "semantic_depth": 1,
+          "matched_terms": [
+            "left"
+          ],
+          "matched_entities": [],
+          "matched_bigrams": 0,
+          "order_agreement": 0,
+          "source_position": 2430
+        }
+      ],
+      "correct_template": true
+    },
+    "fineweb-insurance": {
+      "query": "Why was George Johannesen surprised by a letter even though he was still alive?",
+      "exact_anchor_found": false,
+      "semantic": {
+        "found": true,
+        "node_id": 12,
+        "kind": "paragraph",
+        "source_position": 206,
+        "distance": 1000365,
+        "hierarchy_path": [
+          12,
+          11
+        ],
+        "hierarchy_kinds": [
+          "paragraph",
+          "document"
+        ],
+        "candidate_count": 14,
+        "score": 6336,
+        "semantic_depth": 15,
+        "matched_terms": [
+          "alive",
+          "even",
+          "george",
+          "johannesen",
+          "letter",
+          "surpris"
+        ],
+        "matched_entities": [
+          "george johannesen"
+        ],
+        "matched_bigrams": 1,
+        "order_agreement": 12,
+        "query_text": "Why was George Johannesen surprised by a letter even though he was still alive?",
+        "exact_anchor_found": false
+      },
+      "top5": [
+        {
+          "node_id": 12,
+          "kind": "paragraph",
+          "template_id": "fineweb-insurance",
+          "score": 6336,
+          "semantic_depth": 15,
+          "matched_terms": [
+            "alive",
+            "even",
+            "george",
+            "johannesen",
+            "letter",
+            "surpris"
+          ],
+          "matched_entities": [
+            "george johannesen"
+          ],
+          "matched_bigrams": 1,
+          "order_agreement": 12,
+          "source_position": 206
+        },
+        {
+          "node_id": 14,
+          "kind": "sentence",
+          "template_id": "fineweb-insurance",
+          "score": 4242,
+          "semantic_depth": 8,
+          "matched_terms": [
+            "george",
+            "johannesen",
+            "letter",
+            "surpris"
+          ],
+          "matched_entities": [
+            "george johannesen"
+          ],
+          "matched_bigrams": 1,
+          "order_agreement": 2,
+          "source_position": 231
+        },
+        {
+          "node_id": 13,
+          "kind": "sentence",
+          "template_id": "fineweb-insurance",
+          "score": 3117,
+          "semantic_depth": 5,
+          "matched_terms": [
+            "alive",
+            "george",
+            "johannesen"
+          ],
+          "matched_entities": [],
+          "matched_bigrams": 1,
+          "order_agreement": 3,
+          "source_position": 206
+        },
+        {
+          "node_id": 1461,
+          "kind": "paragraph",
+          "template_id": "filler-3",
+          "score": 2079,
+          "semantic_depth": 3,
+          "matched_terms": [
+            "even",
+            "though"
+          ],
+          "matched_entities": [],
+          "matched_bigrams": 1,
+          "order_agreement": 1,
+          "source_position": 19053
+        },
+        {
+          "node_id": 1599,
+          "kind": "sentence",
+          "template_id": "filler-3",
+          "score": 2079,
+          "semantic_depth": 3,
+          "matched_terms": [
+            "even",
+            "though"
+          ],
+          "matched_entities": [],
+          "matched_bigrams": 1,
+          "order_agreement": 1,
+          "source_position": 19171
+        }
+      ],
+      "correct_template": true
+    },
+    "fineweb-clara": {
+      "query": "What fundraiser was arranged to help two-year-old Clara Woodward after her cancer diagnosis?",
+      "exact_anchor_found": false,
+      "semantic": {
+        "found": true,
+        "node_id": 17,
+        "kind": "paragraph",
+        "source_position": 317,
+        "distance": 1000254,
+        "hierarchy_path": [
+          17,
+          16
+        ],
+        "hierarchy_kinds": [
+          "paragraph",
+          "document"
+        ],
+        "candidate_count": 19,
+        "score": 6372,
+        "semantic_depth": 18,
+        "matched_terms": [
+          "cancer",
+          "clara",
+          "help",
+          "old",
+          "woodward",
+          "year"
+        ],
+        "matched_entities": [
+          "clara woodward"
+        ],
+        "matched_bigrams": 4,
+        "order_agreement": 12,
+        "query_text": "What fundraiser was arranged to help two-year-old Clara Woodward after her cancer diagnosis?",
+        "exact_anchor_found": false
+      },
+      "top5": [
+        {
+          "node_id": 17,
+          "kind": "paragraph",
+          "template_id": "fineweb-clara",
+          "score": 6372,
+          "semantic_depth": 18,
+          "matched_terms": [
+            "cancer",
+            "clara",
+            "help",
+            "old",
+            "woodward",
+            "year"
+          ],
+          "matched_entities": [
+            "clara woodward"
+          ],
+          "matched_bigrams": 4,
+          "order_agreement": 12,
+          "source_position": 317
+        },
+        {
+          "node_id": 20,
+          "kind": "sentence",
+          "template_id": "fineweb-clara",
+          "score": 5334,
+          "semantic_depth": 16,
+          "matched_terms": [
+            "cancer",
+            "clara",
+            "old",
+            "woodward",
+            "year"
+          ],
+          "matched_entities": [
+            "clara woodward"
+          ],
+          "matched_bigrams": 4,
+          "order_agreement": 10,
+          "source_position": 339
+        },
+        {
+          "node_id": 8,
+          "kind": "paragraph",
+          "template_id": "fineweb-49ers",
+          "score": 1032,
+          "semantic_depth": 1,
+          "matched_terms": [
+            "year"
+          ],
+          "matched_entities": [],
+          "matched_bigrams": 0,
+          "order_agreement": 0,
+          "source_position": 121
+        },
+        {
+          "node_id": 10,
+          "kind": "sentence",
+          "template_id": "fineweb-49ers",
+          "score": 1032,
+          "semantic_depth": 1,
+          "matched_terms": [
+            "year"
+          ],
+          "matched_entities": [],
+          "matched_bigrams": 0,
+          "order_agreement": 0,
+          "source_position": 164
+        },
+        {
+          "node_id": 18,
+          "kind": "sentence",
+          "template_id": "fineweb-clara",
+          "score": 1032,
+          "semantic_depth": 1,
+          "matched_terms": [
+            "clara"
+          ],
+          "matched_entities": [],
+          "matched_bigrams": 0,
+          "order_agreement": 0,
+          "source_position": 317
+        }
+      ],
+      "correct_template": true
+    }
+  },
+  "main_query": {
+    "query": "A man was about to take his brand new motorcycle for a spin, but the setup was misleading. What happened next?",
+    "query_tokens": 44,
+    "exact_anchor_found": false,
+    "lookup": {
+      "found": true,
+      "node_id": 2,
+      "kind": "paragraph",
+      "source_position": 0,
+      "distance": 1000571,
+      "hierarchy_path": [
+        2,
+        1
+      ],
+      "hierarchy_kinds": [
+        "paragraph",
+        "document"
+      ],
+      "candidate_count": 76,
+      "score": 6285,
+      "semantic_depth": 16,
+      "matched_terms": [
+        "brand",
+        "man",
+        "motorcycle",
+        "new",
+        "spin",
+        "take"
+      ],
+      "matched_entities": [],
+      "matched_bigrams": 5,
+      "order_agreement": 11,
+      "query_text": "A man was about to take his brand new motorcycle for a spin, but the setup was misleading. What happened next?",
+      "exact_anchor_found": false
+    },
+    "ranked": [
+      {
+        "node_id": 2,
+        "kind": "paragraph",
+        "template_id": "fineweb-motorcycle",
+        "score": 6285,
+        "semantic_depth": 16,
+        "matched_terms": [
+          "brand",
+          "man",
+          "motorcycle",
+          "new",
+          "spin",
+          "take"
+        ],
+        "matched_entities": [],
+        "matched_bigrams": 5,
+        "order_agreement": 11,
+        "source_position": 0
+      },
+      {
+        "node_id": 3,
+        "kind": "sentence",
+        "template_id": "fineweb-motorcycle",
+        "score": 6285,
+        "semantic_depth": 16,
+        "matched_terms": [
+          "brand",
+          "man",
+          "motorcycle",
+          "new",
+          "spin",
+          "take"
+        ],
+        "matched_entities": [],
+        "matched_bigrams": 5,
+        "order_agreement": 11,
+        "source_position": 0
+      },
+      {
+        "node_id": 5,
+        "kind": "sentence",
+        "template_id": "fineweb-motorcycle",
+        "score": 1032,
+        "semantic_depth": 1,
+        "matched_terms": [
+          "take"
+        ],
+        "matched_entities": [],
+        "matched_bigrams": 0,
+        "order_agreement": 0,
+        "source_position": 58
+      },
+      {
+        "node_id": 12,
+        "kind": "paragraph",
+        "template_id": "fineweb-insurance",
+        "score": 1032,
+        "semantic_depth": 1,
+        "matched_terms": [
+          "man"
+        ],
+        "matched_entities": [],
+        "matched_bigrams": 0,
+        "order_agreement": 0,
+        "source_position": 206
+      },
+      {
+        "node_id": 13,
+        "kind": "sentence",
+        "template_id": "fineweb-insurance",
+        "score": 1032,
+        "semantic_depth": 1,
+        "matched_terms": [
+          "man"
+        ],
+        "matched_entities": [],
+        "matched_bigrams": 0,
+        "order_agreement": 0,
+        "source_position": 206
+      }
+    ],
+    "source_text_sha256": "8df35c3a58394f79da65b20540fe3c3b7f8c8a00c82cf7c04fc7fa1bc816827c"
+  },
+  "generation": {
+    "generated_tokens": [
+      25,
+      1,
+      26,
+      1,
+      27,
+      1,
+      28,
+      24,
+      1,
+      29,
+      30,
+      1,
+      31,
+      1,
+      32,
+      1,
+      33,
+      1,
+      17,
+      1,
+      31,
+      1,
+      34,
+      1,
+      22,
+      1,
+      4,
+      1
+    ],
+    "expected_tokens": [
+      25,
+      1,
+      26,
+      1,
+      27,
+      1,
+      28,
+      24,
+      1,
+      29,
+      30,
+      1,
+      31,
+      1,
+      32,
+      1,
+      33,
+      1,
+      17,
+      1,
+      31,
+      1,
+      34,
+      1,
+      22,
+      1,
+      4,
+      1
+    ],
+    "exact_source_continuation": true,
+    "physical_replay_exact": true,
+    "seconds": 0.8168462390001423,
+    "tokens_per_sec": 34.27817704623737,
+    "first_step": {
+      "step": 1000616,
+      "retrieval": {
+        "local": {
+          "depth": 1,
+          "candidates": [
+            {
+              "token_id": 174,
+              "support": 1
+            },
+            {
+              "token_id": 1504,
+              "support": 1
+            },
+            {
+              "token_id": 1641,
+              "support": 1
+            }
+          ],
+          "contexts_touched": 4
+        },
+        "hierarchy": {
+          "found": true,
+          "node_id": 2,
+          "kind": "paragraph",
+          "source_position": 0,
+          "distance": 1000571,
+          "hierarchy_path": [
+            2,
+            1
+          ],
+          "hierarchy_kinds": [
+            "paragraph",
+            "document"
+          ],
+          "candidate_count": 76,
+          "score": 6285,
+          "semantic_depth": 16,
+          "matched_terms": [
+            "brand",
+            "man",
+            "motorcycle",
+            "new",
+            "spin",
+            "take"
+          ],
+          "matched_entities": [],
+          "matched_bigrams": 5,
+          "order_agreement": 11,
+          "query_text": "A man was about to take his brand new motorcycle for a spin, but the setup was misleading. What happened next?",
+          "record_text": "Now This Is a Unique Motorcycle Trick [VIDEO] Here we have a man about to take his brand new motorcycle for a spin. Or so you think. Actually, the fellow does take the bike for a pretty intense ride, but just not in the way you’d expect. Check it out below: [via The Daily What]",
+          "exact_anchor_found": false,
+          "source_distance_at_generation": 1000615,
+          "cursor_offset": 0,
+          "record_tokens": 72
+        },
+        "hierarchy_expected_token": 25,
+        "hierarchy_followed": true
+      },
+      "candidates": [
+        {
+          "token_id": 174,
+          "support": 1,
+          "support_address": "1",
+          "context_depth": 1,
+          "token_address": "10001010010",
+          "best_schedule": "high_to_low",
+          "activity_proxy": 18,
+          "cycles": 2,
+          "rules": 2,
+          "touched": 8,
+          "resulting_state": "1010010100100000010010100101010001001001000010100101010001000100000000000",
+          "schedules": {
+            "invariant": true,
+            "best": "high_to_low",
+            "schedules": [
+              {
+                "schedule": "simultaneous",
+                "phases": 1,
+                "cycles": 2,
+                "rules": 3,
+                "touched": 8,
+                "injections": 4,
+                "activity_proxy": 20,
+                "final_state": "1010010100100000010010100101010001001001000010100101010001000100000000000"
+              },
+              {
+                "schedule": "low_to_high",
+                "phases": 4,
+                "cycles": 3,
+                "rules": 3,
+                "touched": 8,
+                "injections": 4,
+                "activity_proxy": 21,
+                "final_state": "1010010100100000010010100101010001001001000010100101010001000100000000000"
+              },
+              {
+                "schedule": "high_to_low",
+                "phases": 4,
+                "cycles": 2,
+                "rules": 2,
+                "touched": 8,
+                "injections": 4,
+                "activity_proxy": 18,
+                "final_state": "1010010100100000010010100101010001001001000010100101010001000100000000000"
+              }
+            ]
+          },
+          "token_text": "\n\n",
+          "source": "local"
+        },
+        {
+          "token_id": 1504,
+          "support": 1,
+          "support_address": "1",
+          "context_depth": 1,
+          "token_address": "101001010101000",
+          "best_schedule": "low_to_high",
+          "activity_proxy": 45,
+          "cycles": 8,
+          "rules": 8,
+          "touched": 15,
+          "resulting_state": "1010010100100000010010101010010000001001000010100101010001000100000000000",
+          "schedules": {
+            "invariant": true,
+            "best": "low_to_high",
+            "schedules": [
+              {
+                "schedule": "simultaneous",
+                "phases": 1,
+                "cycles": 6,
+                "rules": 12,
+                "touched": 15,
+                "injections": 6,
+                "activity_proxy": 51,
+                "final_state": "1010010100100000010010101010010000001001000010100101010001000100000000000"
+              },
+              {
+                "schedule": "low_to_high",
+                "phases": 6,
+                "cycles": 8,
+                "rules": 8,
+                "touched": 15,
+                "injections": 6,
+                "activity_proxy": 45,
+                "final_state": "1010010100100000010010101010010000001001000010100101010001000100000000000"
+              },
+              {
+                "schedule": "high_to_low",
+                "phases": 6,
+                "cycles": 10,
+                "rules": 10,
+                "touched": 15,
+                "injections": 6,
+                "activity_proxy": 51,
+                "final_state": "1010010100100000010010101010010000001001000010100101010001000100000000000"
+              }
+            ]
+          },
+          "token_text": "\n\n\n",
+          "source": "local"
+        },
+        {
+          "token_id": 1641,
+          "support": 1,
+          "support_address": "1",
+          "context_depth": 1,
+          "token_address": "1000000010010100",
+          "best_schedule": "simultaneous",
+          "activity_proxy": 34,
+          "cycles": 4,
+          "rules": 6,
+          "touched": 14,
+          "resulting_state": "1010010100100000010010101010100000000010000010100101010001000100000000000",
+          "schedules": {
+            "invariant": true,
+            "best": "simultaneous",
+            "schedules": [
+              {
+                "schedule": "simultaneous",
+                "phases": 1,
+                "cycles": 4,
+                "rules": 6,
+                "touched": 14,
+                "injections": 4,
+                "activity_proxy": 34,
+                "final_state": "1010010100100000010010101010100000000010000010100101010001000100000000000"
+              },
+              {
+                "schedule": "low_to_high",
+                "phases": 4,
+                "cycles": 6,
+                "rules": 6,
+                "touched": 14,
+                "injections": 4,
+                "activity_proxy": 36,
+                "final_state": "1010010100100000010010101010100000000010000010100101010001000100000000000"
+              },
+              {
+                "schedule": "high_to_low",
+                "phases": 4,
+                "cycles": 6,
+                "rules": 6,
+                "touched": 14,
+                "injections": 4,
+                "activity_proxy": 36,
+                "final_state": "1010010100100000010010101010100000000010000010100101010001000100000000000"
+              }
+            ]
+          },
+          "token_text": "”",
+          "source": "local"
+        },
+        {
+          "token_id": 25,
+          "support": 6285,
+          "support_address": "101001001010001010",
+          "context_depth": 16,
+          "token_address": "1001000",
+          "best_schedule": "simultaneous",
+          "activity_proxy": 9,
+          "cycles": 1,
+          "rules": 1,
+          "touched": 4,
+          "resulting_state": "1010010100100000010010100101000101000100000010100101010001000100000000000",
+          "schedules": {
+            "invariant": true,
+            "best": "simultaneous",
+            "schedules": [
+              {
+                "schedule": "simultaneous",
+                "phases": 1,
+                "cycles": 1,
+                "rules": 1,
+                "touched": 4,
+                "injections": 2,
+                "activity_proxy": 9,
+                "final_state": "1010010100100000010010100101000101000100000010100101010001000100000000000"
+              },
+              {
+                "schedule": "low_to_high",
+                "phases": 2,
+                "cycles": 1,
+                "rules": 1,
+                "touched": 4,
+                "injections": 2,
+                "activity_proxy": 9,
+                "final_state": "1010010100100000010010100101000101000100000010100101010001000100000000000"
+              },
+              {
+                "schedule": "high_to_low",
+                "phases": 2,
+                "cycles": 1,
+                "rules": 1,
+                "touched": 4,
+                "injections": 2,
+                "activity_proxy": 9,
+                "final_state": "1010010100100000010010100101000101000100000010100101010001000100000000000"
+              }
+            ]
+          },
+          "token_text": "Or",
+          "source": "hierarchy"
+        }
+      ],
+      "winner": {
+        "token_id": 25,
+        "support": 6285,
+        "support_address": "101001001010001010",
+        "context_depth": 16,
+        "token_address": "1001000",
+        "best_schedule": "simultaneous",
+        "activity_proxy": 9,
+        "cycles": 1,
+        "rules": 1,
+        "touched": 4,
+        "resulting_state": "1010010100100000010010100101000101000100000010100101010001000100000000000",
+        "schedules": {
+          "invariant": true,
+          "best": "simultaneous",
+          "schedules": [
+            {
+              "schedule": "simultaneous",
+              "phases": 1,
+              "cycles": 1,
+              "rules": 1,
+              "touched": 4,
+              "injections": 2,
+              "activity_proxy": 9,
+              "final_state": "1010010100100000010010100101000101000100000010100101010001000100000000000"
+            },
+            {
+              "schedule": "low_to_high",
+              "phases": 2,
+              "cycles": 1,
+              "rules": 1,
+              "touched": 4,
+              "injections": 2,
+              "activity_proxy": 9,
+              "final_state": "1010010100100000010010100101000101000100000010100101010001000100000000000"
+            },
+            {
+              "schedule": "high_to_low",
+              "phases": 2,
+              "cycles": 1,
+              "rules": 1,
+              "touched": 4,
+              "injections": 2,
+              "activity_proxy": 9,
+              "final_state": "1010010100100000010010100101000101000100000010100101010001000100000000000"
+            }
+          ]
+        },
+        "token_text": "Or",
+        "source": "hierarchy"
+      },
+      "commit": {
+        "token_id": 25,
+        "token_text": "Or",
+        "schedule": "simultaneous",
+        "positions": [
+          35,
+          38
+        ],
+        "before": "1010010100100000010010100101000100010000000010100101010001000100000000000",
+        "after": "1010010100100000010010100101000101000100000010100101010001000100000000000",
+        "state_hash32": 1748887147,
+        "metrics": {
+          "rules": 1,
+          "cycles": 1,
+          "touched": 4
+        },
+        "events": [
+          {
+            "seq": 0,
+            "event_id": 1,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 35,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 2,
+            "state_hash32": 3654247368
+          },
+          {
+            "seq": 1,
+            "event_id": 1,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 38,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 2,
+            "state_hash32": 374436864
+          },
+          {
+            "seq": 2,
+            "event_id": 1,
+            "cycle": 1,
+            "rule": "CARRY",
+            "position": 37,
+            "before": 1,
+            "after": 0,
+            "aux_a": 38,
+            "aux_b": 39,
+            "frontier_size": 1,
+            "state_hash32": 1748887147
+          },
+          {
+            "seq": 3,
+            "event_id": 1,
+            "cycle": 1,
+            "rule": "COMMIT",
+            "position": 35,
+            "before": 0,
+            "after": 0,
+            "aux_a": 1,
+            "aux_b": 4,
+            "frontier_size": 0,
+            "state_hash32": 1748887147
+          }
+        ]
+      },
+      "cascade_candidates": [
+        {
+          "schedule": "simultaneous",
+          "positions": [
+            35,
+            38
+          ],
+          "events": [
+            {
+              "seq": 0,
+              "event_id": 1,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 35,
+              "before": 0,
+              "after": 1,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 2,
+              "state_hash32": 3654247368
+            },
+            {
+              "seq": 1,
+              "event_id": 1,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 38,
+              "before": 0,
+              "after": 1,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 2,
+              "state_hash32": 374436864
+            },
+            {
+              "seq": 2,
+              "event_id": 1,
+              "cycle": 1,
+              "rule": "CARRY",
+              "position": 37,
+              "before": 1,
+              "after": 0,
+              "aux_a": 38,
+              "aux_b": 39,
+              "frontier_size": 1,
+              "state_hash32": 1748887147
+            },
+            {
+              "seq": 3,
+              "event_id": 1,
+              "cycle": 1,
+              "rule": "COMMIT",
+              "position": 35,
+              "before": 0,
+              "after": 0,
+              "aux_a": 1,
+              "aux_b": 4,
+              "frontier_size": 0,
+              "state_hash32": 1748887147
+            }
+          ],
+          "rules": 1,
+          "cycles": 1,
+          "touched_positions": [
+            35,
+            37,
+            38,
+            39
+          ],
+          "final_state": "1010010100100000010010100101000101000100000010100101010001000100000000000",
+          "token_id": 25,
+          "token_text": "Or",
+          "support": 6285,
+          "context_depth": 16,
+          "source": "hierarchy",
+          "activity_proxy": 9
+        },
+        {
+          "schedule": "high_to_low",
+          "positions": [
+            33,
+            36,
+            38,
+            42
+          ],
+          "events": [
+            {
+              "seq": 0,
+              "event_id": 1,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 42,
+              "before": 0,
+              "after": 1,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 1,
+              "state_hash32": 1520465659
+            },
+            {
+              "seq": 1,
+              "event_id": 1,
+              "cycle": 1,
+              "rule": "CARRY",
+              "position": 41,
+              "before": 1,
+              "after": 0,
+              "aux_a": 42,
+              "aux_b": 43,
+              "frontier_size": 1,
+              "state_hash32": 2583525512
+            },
+            {
+              "seq": 2,
+              "event_id": 1,
+              "cycle": 1,
+              "rule": "COMMIT",
+              "position": 42,
+              "before": 0,
+              "after": 0,
+              "aux_a": 1,
+              "aux_b": 3,
+              "frontier_size": 0,
+              "state_hash32": 2583525512
+            },
+            {
+              "seq": 3,
+              "event_id": 2,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 38,
+              "before": 0,
+              "after": 1,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 1,
+              "state_hash32": 1449357120
+            },
+            {
+              "seq": 4,
+              "event_id": 2,
+              "cycle": 1,
+              "rule": "CARRY",
+              "position": 37,
+              "before": 1,
+              "after": 0,
+              "aux_a": 38,
+              "aux_b": 39,
+              "frontier_size": 1,
+              "state_hash32": 672136491
+            },
+            {
+              "seq": 5,
+              "event_id": 2,
+              "cycle": 1,
+              "rule": "COMMIT",
+              "position": 38,
+              "before": 0,
+              "after": 0,
+              "aux_a": 1,
+              "aux_b": 3,
+              "frontier_size": 0,
+              "state_hash32": 672136491
+            },
+            {
+              "seq": 6,
+              "event_id": 3,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 36,
+              "before": 0,
+              "after": 1,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 1,
+              "state_hash32": 2835343924
+            },
+            {
+              "seq": 7,
+              "event_id": 3,
+              "cycle": 0,
+              "rule": "COMMIT",
+              "position": 36,
+              "before": 0,
+              "after": 0,
+              "aux_a": 0,
+              "aux_b": 1,
+              "frontier_size": 0,
+              "state_hash32": 2835343924
+            },
+            {
+              "seq": 8,
+              "event_id": 4,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 33,
+              "before": 0,
+              "after": 1,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 1,
+              "state_hash32": 129726579
+            },
+            {
+              "seq": 9,
+              "event_id": 4,
+              "cycle": 0,
+              "rule": "COMMIT",
+              "position": 33,
+              "before": 0,
+              "after": 0,
+              "aux_a": 0,
+              "aux_b": 1,
+              "frontier_size": 0,
+              "state_hash32": 129726579
+            }
+          ],
+          "rules": 2,
+          "cycles": 2,
+          "touched_positions": [
+            33,
+            36,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43
+          ],
+          "final_state": "1010010100100000010010100101010001001001000010100101010001000100000000000",
+          "token_id": 174,
+          "token_text": "\n\n",
+          "support": 1,
+          "context_depth": 1,
+          "source": "local",
+          "activity_proxy": 18
+        },
+        {
+          "schedule": "simultaneous",
+          "positions": [
+            34,
+            36,
+            39,
+            47
+          ],
+          "events": [
+            {
+              "seq": 0,
+              "event_id": 1,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 34,
+              "before": 0,
+              "after": 1,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 4,
+              "state_hash32": 449746307
+            },
+            {
+              "seq": 1,
+              "event_id": 1,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 36,
+              "before": 0,
+              "after": 1,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 4,
+              "state_hash32": 2587787932
+            },
+            {
+              "seq": 2,
+              "event_id": 1,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 39,
+              "before": 0,
+              "after": 1,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 4,
+              "state_hash32": 3200045994
+            },
+            {
+              "seq": 3,
+              "event_id": 1,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 47,
+              "before": 1,
+              "after": 2,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 4,
+              "state_hash32": 1290485330
+            },
+            {
+              "seq": 4,
+              "event_id": 1,
+              "cycle": 1,
+              "rule": "SPLIT",
+              "position": 47,
+              "before": 2,
+              "after": 0,
+              "aux_a": 45,
+              "aux_b": 48,
+              "frontier_size": 2,
+              "state_hash32": 619329110
+            },
+            {
+              "seq": 5,
+              "event_id": 1,
+              "cycle": 1,
+              "rule": "CARRY",
+              "position": 36,
+              "before": 1,
+              "after": 0,
+              "aux_a": 37,
+              "aux_b": 38,
+              "frontier_size": 2,
+              "state_hash32": 619329110
+            },
+            {
+              "seq": 6,
+              "event_id": 1,
+              "cycle": 2,
+              "rule": "SPLIT",
+              "position": 45,
+              "before": 2,
+              "after": 0,
+              "aux_a": 43,
+              "aux_b": 46,
+              "frontier_size": 2,
+              "state_hash32": 2827215400
+            },
+            {
+              "seq": 7,
+              "event_id": 1,
+              "cycle": 2,
+              "rule": "CARRY",
+              "position": 38,
+              "before": 1,
+              "after": 0,
+              "aux_a": 39,
+              "aux_b": 40,
+              "frontier_size": 2,
+              "state_hash32": 2827215400
+            },
+            {
+              "seq": 8,
+              "event_id": 1,
+              "cycle": 3,
+              "rule": "CARRY",
+              "position": 40,
+              "before": 1,
+              "after": 0,
+              "aux_a": 41,
+              "aux_b": 42,
+              "frontier_size": 1,
+              "state_hash32": 1632411552
+            },
+            {
+              "seq": 9,
+              "event_id": 1,
+              "cycle": 4,
+              "rule": "CARRY",
+              "position": 42,
+              "before": 1,
+              "after": 0,
+              "aux_a": 43,
+              "aux_b": 44,
+              "frontier_size": 1,
+              "state_hash32": 818695517
+            },
+            {
+              "seq": 10,
+              "event_id": 1,
+              "cycle": 4,
+              "rule": "COMMIT",
+              "position": 34,
+              "before": 0,
+              "after": 0,
+              "aux_a": 6,
+              "aux_b": 14,
+              "frontier_size": 0,
+              "state_hash32": 818695517
+            }
+          ],
+          "rules": 6,
+          "cycles": 4,
+          "touched_positions": [
+            34,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48
+          ],
+          "final_state": "1010010100100000010010101010100000000010000010100101010001000100000000000",
+          "token_id": 1641,
+          "token_text": "”",
+          "support": 1,
+          "context_depth": 1,
+          "source": "local",
+          "activity_proxy": 34
+        },
+        {
+          "schedule": "low_to_high",
+          "positions": [
+            35,
+            37,
+            39,
+            41,
+            44,
+            46
+          ],
+          "events": [
+            {
+              "seq": 0,
+              "event_id": 1,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 35,
+              "before": 0,
+              "after": 1,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 1,
+              "state_hash32": 3654247368
+            },
+            {
+              "seq": 1,
+              "event_id": 1,
+              "cycle": 0,
+              "rule": "COMMIT",
+              "position": 35,
+              "before": 0,
+              "after": 0,
+              "aux_a": 0,
+              "aux_b": 1,
+              "frontier_size": 0,
+              "state_hash32": 3654247368
+            },
+            {
+              "seq": 2,
+              "event_id": 2,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 37,
+              "before": 1,
+              "after": 2,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 1,
+              "state_hash32": 3173980214
+            },
+            {
+              "seq": 3,
+              "event_id": 2,
+              "cycle": 1,
+              "rule": "SPLIT",
+              "position": 37,
+              "before": 2,
+              "after": 0,
+              "aux_a": 35,
+              "aux_b": 38,
+              "frontier_size": 1,
+              "state_hash32": 3469320434
+            },
+            {
+              "seq": 4,
+              "event_id": 2,
+              "cycle": 2,
+              "rule": "SPLIT",
+              "position": 35,
+              "before": 2,
+              "after": 0,
+              "aux_a": 33,
+              "aux_b": 36,
+              "frontier_size": 1,
+              "state_hash32": 555604015
+            },
+            {
+              "seq": 5,
+              "event_id": 2,
+              "cycle": 2,
+              "rule": "COMMIT",
+              "position": 37,
+              "before": 0,
+              "after": 0,
+              "aux_a": 2,
+              "aux_b": 5,
+              "frontier_size": 0,
+              "state_hash32": 555604015
+            },
+            {
+              "seq": 6,
+              "event_id": 3,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 39,
+              "before": 0,
+              "after": 1,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 1,
+              "state_hash32": 94341401
+            },
+            {
+              "seq": 7,
+              "event_id": 3,
+              "cycle": 1,
+              "rule": "CARRY",
+              "position": 38,
+              "before": 1,
+              "after": 0,
+              "aux_a": 39,
+              "aux_b": 40,
+              "frontier_size": 1,
+              "state_hash32": 3631308564
+            },
+            {
+              "seq": 8,
+              "event_id": 3,
+              "cycle": 2,
+              "rule": "CARRY",
+              "position": 40,
+              "before": 1,
+              "after": 0,
+              "aux_a": 41,
+              "aux_b": 42,
+              "frontier_size": 1,
+              "state_hash32": 297673372
+            },
+            {
+              "seq": 9,
+              "event_id": 3,
+              "cycle": 2,
+              "rule": "COMMIT",
+              "position": 39,
+              "before": 0,
+              "after": 0,
+              "aux_a": 2,
+              "aux_b": 5,
+              "frontier_size": 0,
+              "state_hash32": 297673372
+            },
+            {
+              "seq": 10,
+              "event_id": 4,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 41,
+              "before": 0,
+              "after": 1,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 1,
+              "state_hash32": 3764660022
+            },
+            {
+              "seq": 11,
+              "event_id": 4,
+              "cycle": 1,
+              "rule": "CARRY",
+              "position": 41,
+              "before": 1,
+              "after": 0,
+              "aux_a": 42,
+              "aux_b": 43,
+              "frontier_size": 1,
+              "state_hash32": 590948677
+            },
+            {
+              "seq": 12,
+              "event_id": 4,
+              "cycle": 1,
+              "rule": "COMMIT",
+              "position": 41,
+              "before": 0,
+              "after": 0,
+              "aux_a": 1,
+              "aux_b": 3,
+              "frontier_size": 0,
+              "state_hash32": 590948677
+            },
+            {
+              "seq": 13,
+              "event_id": 5,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 44,
+              "before": 0,
+              "after": 1,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 1,
+              "state_hash32": 1077866593
+            },
+            {
+              "seq": 14,
+              "event_id": 5,
+              "cycle": 1,
+              "rule": "CARRY",
+              "position": 43,
+              "before": 1,
+              "after": 0,
+              "aux_a": 44,
+              "aux_b": 45,
+              "frontier_size": 1,
+              "state_hash32": 495439210
+            },
+            {
+              "seq": 15,
+              "event_id": 5,
+              "cycle": 2,
+              "rule": "SPLIT",
+              "position": 45,
+              "before": 2,
+              "after": 0,
+              "aux_a": 43,
+              "aux_b": 46,
+              "frontier_size": 1,
+              "state_hash32": 1275121433
+            },
+            {
+              "seq": 16,
+              "event_id": 5,
+              "cycle": 3,
+              "rule": "CARRY",
+              "position": 46,
+              "before": 1,
+              "after": 0,
+              "aux_a": 47,
+              "aux_b": 48,
+              "frontier_size": 1,
+              "state_hash32": 1612374721
+            },
+            {
+              "seq": 17,
+              "event_id": 5,
+              "cycle": 3,
+              "rule": "COMMIT",
+              "position": 44,
+              "before": 0,
+              "after": 0,
+              "aux_a": 3,
+              "aux_b": 6,
+              "frontier_size": 0,
+              "state_hash32": 1612374721
+            },
+            {
+              "seq": 18,
+              "event_id": 6,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 46,
+              "before": 0,
+              "after": 1,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 1,
+              "state_hash32": 244775296
+            },
+            {
+              "seq": 19,
+              "event_id": 6,
+              "cycle": 0,
+              "rule": "COMMIT",
+              "position": 46,
+              "before": 0,
+              "after": 0,
+              "aux_a": 0,
+              "aux_b": 1,
+              "frontier_size": 0,
+              "state_hash32": 244775296
+            }
+          ],
+          "rules": 8,
+          "cycles": 8,
+          "touched_positions": [
+            33,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48
+          ],
+          "final_state": "1010010100100000010010101010010000001001000010100101010001000100000000000",
+          "token_id": 1504,
+          "token_text": "\n\n\n",
+          "support": 1,
+          "context_depth": 1,
+          "source": "local",
+          "activity_proxy": 45
+        }
+      ]
+    },
+    "generated_text_sha256": "5bbf86f26a0c3de45b9f5e5d0f1742d6d4f7dd9ee1f34f4d0e91b060b94b387b"
+  },
+  "claims": {
+    "query_is_not_exact_anchor": true,
+    "all_four_paraphrase_retrievals_top1_correct": true,
+    "distant_structural_retrieval_changes_generation": true,
+    "held_out_fineweb_quality_claim": false,
+    "note": "FineWeb examples are real dataset-viewer rows; this is a paraphrase retrieval theorem, not a representative FineWeb shard benchmark."
+  }
+}

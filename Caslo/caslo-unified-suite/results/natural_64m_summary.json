@@ -1,0 +1,294 @@
+{
+  "context_tokens": 64009978,
+  "recall_distance": 64009978,
+  "source_start_token": 0,
+  "source_seen_once": true,
+  "source_excluded_from_local_control": true,
+  "prompt": "Alice was beginning to get very tired of sitting by her sister on the bank, ",
+  "generated_text": "and of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it, and what is the use of a book, thought Alice,",
+  "generated_lexical_tokens": 80,
+  "exact_source_continuation": true,
+  "physical_replay_exact": true,
+  "hierarchy": {
+    "tokens": 64009978,
+    "templates": 11,
+    "document_instances": 21112,
+    "paragraph_nodes": 1765264,
+    "sentence_nodes": 2877836,
+    "total_nodes": 4664212,
+    "paragraph_anchors": 230,
+    "sentence_anchors": 167,
+    "anchor_len": 31
+  },
+  "prime_tokens_per_sec": 3178387.2176950523,
+  "generation_tokens_per_sec": 36.777256763474334,
+  "peak_rss_mib": 2243.1171875,
+  "first_step": {
+    "winner": {
+      "token_id": 17,
+      "support": 38,
+      "support_address": "10000101",
+      "context_depth": 31,
+      "token_address": "101000",
+      "best_schedule": "low_to_high",
+      "activity_proxy": 22,
+      "cycles": 4,
+      "rules": 4,
+      "touched": 8,
+      "resulting_state": "1000010010100100010101001000100010010010100000001000001000000001000000100100100000",
+      "schedules": {
+        "invariant": true,
+        "best": "low_to_high",
+        "schedules": [
+          {
+            "schedule": "simultaneous",
+            "phases": 1,
+            "cycles": 5,
+            "rules": 5,
+            "touched": 8,
+            "injections": 2,
+            "activity_proxy": 25,
+            "final_state": "1000010010100100010101001000100010010010100000001000001000000001000000100100100000"
+          },
+          {
+            "schedule": "low_to_high",
+            "phases": 2,
+            "cycles": 4,
+            "rules": 4,
+            "touched": 8,
+            "injections": 2,
+            "activity_proxy": 22,
+            "final_state": "1000010010100100010101001000100010010010100000001000001000000001000000100100100000"
+          },
+          {
+            "schedule": "high_to_low",
+            "phases": 2,
+            "cycles": 5,
+            "rules": 5,
+            "touched": 8,
+            "injections": 2,
+            "activity_proxy": 25,
+            "final_state": "1000010010100100010101001000100010010010100000001000001000000001000000100100100000"
+          }
+        ]
+      },
+      "token_text": "and",
+      "source": "hierarchy"
+    },
+    "candidates": [
+      {
+        "token_id": 17,
+        "support": 38,
+        "support_address": "10000101",
+        "context_depth": 31,
+        "token_address": "101000",
+        "best_schedule": "low_to_high",
+        "activity_proxy": 22,
+        "cycles": 4,
+        "rules": 4,
+        "touched": 8,
+        "resulting_state": "1000010010100100010101001000100010010010100000001000001000000001000000100100100000",
+        "schedules": {
+          "invariant": true,
+          "best": "low_to_high",
+          "schedules": [
+            {
+              "schedule": "simultaneous",
+              "phases": 1,
+              "cycles": 5,
+              "rules": 5,
+              "touched": 8,
+              "injections": 2,
+              "activity_proxy": 25,
+              "final_state": "1000010010100100010101001000100010010010100000001000001000000001000000100100100000"
+            },
+            {
+              "schedule": "low_to_high",
+              "phases": 2,
+              "cycles": 4,
+              "rules": 4,
+              "touched": 8,
+              "injections": 2,
+              "activity_proxy": 22,
+              "final_state": "1000010010100100010101001000100010010010100000001000001000000001000000100100100000"
+            },
+            {
+              "schedule": "high_to_low",
+              "phases": 2,
+              "cycles": 5,
+              "rules": 5,
+              "touched": 8,
+              "injections": 2,
+              "activity_proxy": 25,
+              "final_state": "1000010010100100010101001000100010010010100000001000001000000001000000100100100000"
+            }
+          ]
+        },
+        "token_text": "and",
+        "source": "hierarchy"
+      },
+      {
+        "token_id": 170,
+        "support": 15,
+        "support_address": "100010",
+        "context_depth": 2,
+        "token_address": "10001001001",
+        "best_schedule": "simultaneous",
+        "activity_proxy": 29,
+        "cycles": 2,
+        "rules": 5,
+        "touched": 13,
+        "resulting_state": "1000010010100100010101001000100010010100100001010000001000000001000000100100100000",
+        "schedules": {
+          "invariant": true,
+          "best": "simultaneous",
+          "schedules": [
+            {
+              "schedule": "simultaneous",
+              "phases": 1,
+              "cycles": 2,
+              "rules": 5,
+              "touched": 13,
+              "injections": 4,
+              "activity_proxy": 29,
+              "final_state": "1000010010100100010101001000100010010100100001010000001000000001000000100100100000"
+            },
+            {
+              "schedule": "low_to_high",
+              "phases": 4,
+              "cycles": 6,
+              "rules": 7,
+              "touched": 13,
+              "injections": 4,
+              "activity_proxy": 37,
+              "final_state": "1000010010100100010101001000100010010100100001010000001000000001000000100100100000"
+            },
+            {
+              "schedule": "high_to_low",
+              "phases": 4,
+              "cycles": 5,
+              "rules": 5,
+              "touched": 13,
+              "injections": 4,
+              "activity_proxy": 32,
+              "final_state": "1000010010100100010101001000100010010100100001010000001000000001000000100100100000"
+            }
+          ]
+        },
+        "token_text": "not",
+        "source": "local"
+      },
+      {
+        "token_id": 1238,
+        "support": 10,
+        "support_address": "10010",
+        "context_depth": 2,
+        "token_address": "100100000101001",
+        "best_schedule": "high_to_low",
+        "activity_proxy": 44,
+        "cycles": 8,
+        "rules": 8,
+        "touched": 15,
+        "resulting_state": "1000010010100100010101001000100010101010100000010000001000000001000000100100100000",
+        "schedules": {
+          "invariant": true,
+          "best": "high_to_low",
+          "schedules": [
+            {
+              "schedule": "simultaneous",
+              "phases": 1,
+              "cycles": 6,
+              "rules": 12,
+              "touched": 16,
+              "injections": 5,
+              "activity_proxy": 51,
+              "final_state": "1000010010100100010101001000100010101010100000010000001000000001000000100100100000"
+            },
+            {
+              "schedule": "low_to_high",
+              "phases": 5,
+              "cycles": 10,
+              "rules": 11,
+              "touched": 16,
+              "injections": 5,
+              "activity_proxy": 53,
+              "final_state": "1000010010100100010101001000100010101010100000010000001000000001000000100100100000"
+            },
+            {
+              "schedule": "high_to_low",
+              "phases": 5,
+              "cycles": 8,
+              "rules": 8,
+              "touched": 15,
+              "injections": 5,
+              "activity_proxy": 44,
+              "final_state": "1000010010100100010101001000100010101010100000010000001000000001000000100100100000"
+            }
+          ]
+        },
+        "token_text": "`",
+        "source": "local"
+      }
+    ],
+    "hierarchy_retrieval": {
+      "found": true,
+      "node_id": 2,
+      "kind": "paragraph",
+      "source_position": 0,
+      "distance": 64009978,
+      "hierarchy_path": [
+        2,
+        1
+      ],
+      "hierarchy_kinds": [
+        "paragraph",
+        "document"
+      ],
+      "candidate_count": 1,
+      "anchor": [
+        0,
+        1,
+        2,
+        1,
+        3,
+        1,
+        4,
+        1,
+        5,
+        1,
+        6,
+        1,
+        7,
+        1,
+        8,
+        1,
+        9,
+        1,
+        10,
+        1,
+        11,
+        1,
+        12,
+        1,
+        13,
+        1,
+        14,
+        1,
+        15,
+        16,
+        1
+      ],
+      "source_distance_at_generation": 64010009,
+      "cursor_offset": 31,
+      "record_tokens": 120
+    }
+  },
+  "claim_boundary": {
+    "natural_text": true,
+    "automatic_document_paragraph_sentence_hierarchy": true,
+    "source_not_in_local_ngram_memory": true,
+    "distant_hierarchy_changed_continuation": true,
+    "fineweb_quality_claim": false,
+    "physical_energy_claim": false
+  }
+}

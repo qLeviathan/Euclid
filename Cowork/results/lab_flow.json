@@ -1,0 +1,61 @@
+{
+ "depth": "full",
+ "started": "2026-08-25T02:37:07Z",
+ "stages": {
+  "unit": {
+   "tail": "83 passed in 43.26s",
+   "seconds": 43.7,
+   "status": "PASS"
+  },
+  "selftest": {
+   "tail": "selftest: 9/9 PASS",
+   "seconds": 0.0,
+   "status": "PASS"
+  },
+  "rtl": {
+   "tail": [
+    "VECTORS=260 PASS=260 FAIL=0 ALL-PASS"
+   ],
+   "seconds": 1.0,
+   "status": "PASS"
+  },
+  "fpga_sim": {
+   "tail": [
+    "VECTORS 120 PASS 120 FAIL 0 FIRINGS 71  ALL-PASS"
+   ],
+   "seconds": 0.1,
+   "status": "PASS"
+  },
+  "m2": {
+   "prompts": 500,
+   "full_length_rate": 1.0,
+   "novel8_mean": 0.9859,
+   "longest_verbatim_max": 38,
+   "distinct_ratio_mean": 0.112,
+   "replay_exact": true,
+   "arms": {
+    "live": 126401,
+    "longterm": 1596,
+    "pool": 3
+   },
+   "seconds": 0.0,
+   "status": "PASS"
+  },
+  "geometry": {
+   "served": 19878,
+   "base_pct": 16.113,
+   "verdict": "best geometry variant D:desc changes top-1 by -0.005 points on 19,878 served steps with 4,766 decidable ties; geometry is classified a PHYSICAL EXECUTION/COST c",
+   "seconds": 59.4,
+   "status": "PASS"
+  },
+  "triad_prep": {
+   "runs": 20,
+   "steps": 5120,
+   "path": "results/triad_bundle.json",
+   "seconds": 1.2,
+   "status": "PASS"
+  }
+ },
+ "board": "board stages are manual at the bench: ecpdap program build/selftest_top.bit; ./go/uartcap_linux_amd64 -port /dev/ttyUSB0 -baud 115207 -seconds 30; then the M-3 replay of results/triad_bundle.json",
+ "verdict": "ALL-PASS"
+}

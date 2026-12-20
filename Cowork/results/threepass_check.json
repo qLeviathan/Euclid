@@ -1,0 +1,15 @@
+{
+ "domain": {
+  "exhaustive": "[0,600]^2 = 361201 pairs",
+  "structured": 1028,
+  "random": 100000,
+  "random_recurrence": "x <- (1103515245 x + 12345) mod 2^62, seed 12345, sizes to F(85)"
+ },
+ "tested": 462229,
+ "agree": 462229,
+ "sweep2_residual_firings": 0,
+ "max_climb_steps_single_add": 124,
+ "first_failure": null,
+ "seconds": 42.6,
+ "verdict": "PASS: threepass == greedy == settle on the whole domain; sweep 2 fired 0 times (zero means sweep 1 + climbs already eliminate all multiplicity and sweep 2 is purely the verification stage)"
+}

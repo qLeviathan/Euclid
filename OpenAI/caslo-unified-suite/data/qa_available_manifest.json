@@ -1,0 +1,71 @@
+{
+  "description": "QA corpus available in this runtime: cached FineWeb viewer fixture plus CASLO reports/docs as independent shards. FINAL_REPORT is intentionally excluded to prevent benchmark-question leakage after QA results are documented.",
+  "shards": [
+    {
+      "kind": "json",
+      "path": "fineweb_viewer_sample.json",
+      "shard_id": "fineweb-viewer-cached",
+      "rows_key": "rows"
+    },
+    {
+      "kind": "json",
+      "path": "fineweb_viewer_shards/preview_news.json",
+      "shard_id": "fineweb-viewer-preview-news",
+      "rows_key": "rows"
+    },
+    {
+      "kind": "json",
+      "path": "fineweb_viewer_shards/preview_science_tech.json",
+      "shard_id": "fineweb-viewer-preview-science-tech",
+      "rows_key": "rows"
+    },
+    {
+      "kind": "json",
+      "path": "fineweb_viewer_shards/preview_lifestyle.json",
+      "shard_id": "fineweb-viewer-preview-lifestyle",
+      "rows_key": "rows"
+    },
+    {
+      "kind": "text",
+      "path": "../results/HYPERSCALE_REPORT.md",
+      "shard_id": "caslo-hyperscale",
+      "record_id": "caslo-hyperscale-report",
+      "title": "CASLO Hyperscale Context Report"
+    },
+    {
+      "kind": "text",
+      "path": "../results/SEMANTIC_FINEWEB_REPORT.md",
+      "shard_id": "caslo-semantic",
+      "record_id": "caslo-semantic-report",
+      "title": "CASLO Semantic FineWeb Report"
+    },
+    {
+      "kind": "text",
+      "path": "../results/NATURAL_LONG_CONTEXT_REPORT.md",
+      "shard_id": "caslo-natural",
+      "record_id": "caslo-natural-report",
+      "title": "CASLO Natural Long Context Report"
+    },
+    {
+      "kind": "text",
+      "path": "../docs/ZECKENDORF_SOURCE_MAP.md",
+      "shard_id": "caslo-sources",
+      "record_id": "caslo-zeckendorf-sources",
+      "title": "Zeckendorf Source Map"
+    },
+    {
+      "kind": "text",
+      "path": "../docs/STATEFLOW_SEMANTIC_FINEWEB.md",
+      "shard_id": "caslo-stateflow",
+      "record_id": "caslo-semantic-stateflow",
+      "title": "CASLO Semantic Stateflow"
+    },
+    {
+      "kind": "text",
+      "path": "../PRODUCTION_STATUS.md",
+      "shard_id": "caslo-production",
+      "record_id": "caslo-production-status",
+      "title": "CASLO Production Status"
+    }
+  ]
+}

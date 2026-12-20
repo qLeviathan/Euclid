@@ -1,0 +1,44 @@
+digraph G {
+  graph [rankdir=TB, bgcolor="white", pad="0.25", nodesep="0.35", ranksep="0.55", fontname="Helvetica"];
+  node [shape=box, style="rounded,filled", fillcolor="#f7f7f7", color="#555555", fontname="Helvetica", fontsize=10, margin="0.12,0.08"];
+  edge [color="#666666", arrowsize=0.7, fontname="Helvetica", fontsize=9];
+
+  main [label="caslo.py\nONE CONTROL PLANE\nbuild | ingest | ask | math | generate | bench | serve | fpga-plan", fillcolor="#e8eef7"];
+  cfg [label="configs/monolith.json\ncorpus sources\ntokenizer\ncontext/live order\nreasoning depth + math mode\ngeneration\nstorage/prewarm\nFPGA batching"];
+  main -> cfg;
+
+  sources [label="CORPUS SOURCES\ndefault FineWeb fixture\n+ JSON / JSONL\n+ text/Markdown directories\n+ optional HF streaming datasets", fillcolor="#eef7ea"];
+  tok [label="TOKENIZER\nlexical (default) | UTF-8 byte"];
+  tape [label="DOCSEP TOKEN TAPE\nexact coordinates"];
+  sources -> tok -> tape;
+  cfg -> tok [style=dashed];
+
+  F [label="F — EXACT CORPUS PACK\nforward + reverse FM\nsaved BWT/rank postings\nsource locators\nmmap at startup", fillcolor="#fff4df"];
+  H [label="H — HIERARCHY\nsentence / paragraph / document\nnext: sealed mmap snapshot", fillcolor="#fff4df"];
+  R [label="R — TYPED RELATIONS\ncompiled integer columns\nsorted mmap indexes", fillcolor="#fff4df"];
+  P [label="P — PROVENANCE / PROOF DAG\ncompact proof node\nordered parent pointers", fillcolor="#fff4df"];
+  tape -> F; tape -> H; tape -> R; R -> P;
+
+  live [label="DOMAIN 1\nLIVE / WORKING\nfrozen prompt overlay"];
+  corpus [label="DOMAIN 2\nEXACT CORPUS\nFM candidate workset"];
+  reason [label="DOMAIN 3\nSTRUCTURE / REASONING\ntyped proof + recursive math"];
+  F -> corpus; H -> reason; R -> reason; P -> reason; main -> live [style=dashed];
+
+  math [label="RECURSIVE MATH PROGRAM\ntyped quantity leaves\n→ add/difference/multiply/sum\n→ canonical intermediate states\nunit F2 or zeck_chunk", fillcolor="#edf4ff"];
+  reason -> math;
+
+  arb [label="ARBITRATION\nsemantic support/depth/proof\nkept separate from physical cost"];
+  live -> arb; corpus -> arb; reason -> arb; math -> arb;
+
+  host [label="PERSISTENT RESIDENT DAEMON\nmodel already mmap'd\nUnix socket / HTTP\nno rebuild per request", fillcolor="#e8eef7"];
+  arb -> host;
+
+  packet [label="BOUNDED FPGA WORKSET\nN (W<=64)\n[token, support, depth, delta mask] × K\nnot the corpus"];
+  fpga [label="ECP5 HOT KERNEL\n3 schedule trials\nR1/R3 settle\nwinner + N' + CRC + metrics", fillcolor="#f4eaff"];
+  output [label="TOKEN / ANSWER\ninformation trace + physical trace"];
+  host -> packet -> fpga -> output;
+  fpga -> host [label="winner/result", constraint=false];
+
+  save [label="SEALED MODEL BUNDLE\ncorpus_pack/*.npy\nrelations/*.npy\nresolved config\nreasoning programs\nsource text NOT duplicated", fillcolor="#eef7ea"];
+  F -> save; R -> save; cfg -> save; save -> host [label="mmap once"];
+}

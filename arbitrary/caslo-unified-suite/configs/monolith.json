@@ -1,0 +1,62 @@
+{
+  "project": {
+    "name": "caslo-monolith",
+    "model_dir": "models/caslo_default"
+  },
+  "corpus": {
+    "sources": [
+      {
+        "kind": "manifest",
+        "path": "data/fineweb_runtime84_manifest.json"
+      }
+    ],
+    "max_records": null,
+    "max_source_tokens": null
+  },
+  "tokenizer": {
+    "method": "lexical",
+    "freeze_after_build": false
+  },
+  "context": {
+    "max_context_tokens": 131072,
+    "live_order": 8,
+    "hierarchy_block_size": 256,
+    "hierarchy_fanout": 16
+  },
+  "reasoning": {
+    "enabled": true,
+    "mode": "typed_recursive",
+    "max_proof_depth": 64,
+    "max_math_steps": 4096,
+    "math_transition_mode": "zeck_chunk",
+    "physicalize_intermediate": true,
+    "programs": "data/multistep_math_programs.json"
+  },
+  "generation": {
+    "policy": "tri_domain_v2_structure_escape",
+    "max_new_tokens": 256,
+    "top_k": 16,
+    "fabric_width": 64,
+    "temporal_base": 8
+  },
+  "storage": {
+    "bundle_dir": "models/caslo_default",
+    "mmap": true,
+    "prewarm": "metadata",
+    "save_relation_store": true
+  },
+  "serving": {
+    "transport": "unix",
+    "unix_socket": "/tmp/caslo.sock",
+    "http_host": "127.0.0.1",
+    "http_port": 8765
+  },
+  "fpga": {
+    "enabled": false,
+    "role": "canonicalize_and_schedule",
+    "transport": "udp_rgmii",
+    "candidate_batch": 32,
+    "trace_mode": "winner_plus_crc",
+    "hot_bram_policy": "live_overlay_and_candidate_fifo"
+  }
+}

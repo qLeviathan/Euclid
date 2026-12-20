@@ -1,0 +1,36 @@
+digraph CASLO_QA {
+  graph [rankdir=TB, bgcolor="white", pad="0.3", nodesep="0.35", ranksep="0.45", fontname="Helvetica"];
+  node [shape=box, style="rounded,filled", fillcolor="#f7f7f7", color="#444444", fontname="Helvetica", fontsize=10, margin="0.12,0.08"];
+  edge [color="#555555", fontname="Helvetica", fontsize=9, arrowsize=0.7];
+
+  sources [label="AVAILABLE DATA\nFineWeb viewer shards · JSON/JSONL · CASLO reports", fillcolor="#eef3f8"];
+  records [label="load_manifest()\nCorpusRecord[]\nrecord_id · shard_id · source · text"];
+  tok [label="ExactLexicalTokenizer.fit()\nreversible lexical token IDs"];
+  prep [label="prepare_document()\ndocument / paragraph / sentence spans"];
+  hier [label="NaturalHierarchyMemory.observe_document()\nprovenance DAG + Zeckendorf node addresses", fillcolor="#f2f0fb"];
+  index [label="StructuralSemanticIndex.build()\nterm_index · entity_index · df · order relations", fillcolor="#f2f0fb"];
+
+  q [label="USER QUESTION\nHow many hierarchy nodes were used\nin the 67 million token run?", fillcolor="#fff6dc"];
+  intent [label="classify_question()\nQuestionIntent = quantity"];
+  qphys [label="physicalize(question)\nquestion tokens -> Δ -> schedule -> CASLO Nq", fillcolor="#edf7ed"];
+  retrieve [label="StructuralSemanticIndex.retrieve()\nranked evidence nodes"];
+  evidence [label="Evidence[]\nHYPERSCALE_REPORT\nmatched: hierarchy · node · token · 67", fillcolor="#eaf4ff"];
+  gate [shape=diamond, label="support_gate()", fillcolor="#fff6dc"];
+  abstain [label="ABSTAIN\nNot supported by indexed data.", fillcolor="#fdecec"];
+  extract [label="extract_answer()\nquantity target = node\nnearest supported numeric span"];
+  answer [label="ANSWER\n279,620", fillcolor="#eaf8ef", fontsize=13];
+  aphys [label="physicalize(answer)\nper-token candidate interaction\nsimultaneous / low->high / high->low", fillcolor="#edf7ed"];
+  canon [label="Canonicalizer.inject_positions()\nsplit / carry frontier -> canonical N'", fillcolor="#edf7ed"];
+  trace [label="QAResult\nanswer + evidence + shard provenance\nquestion trace + answer trace + replay", fillcolor="#eef3f8"];
+  fpga [label="same TraceEvent contract\nUART / FPGA realization", fillcolor="#f8eeee"];
+
+  sources -> records -> tok -> prep -> hier -> index;
+  q -> intent -> qphys -> retrieve;
+  index -> retrieve;
+  retrieve -> evidence -> gate;
+  gate -> abstain [label=" insufficient"];
+  gate -> extract [label=" supported"];
+  extract -> answer -> aphys -> canon -> trace -> fpga;
+  qphys -> trace [style=dashed, label=" question provenance"];
+  evidence -> trace [style=dashed, label=" evidence provenance"];
+}

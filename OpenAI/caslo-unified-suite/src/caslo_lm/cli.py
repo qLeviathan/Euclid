@@ -72,6 +72,64 @@ def cmd_semantic_demo(a):
     env=dict(__import__("os").environ); root=Path(__file__).resolve().parents[2]; env["PYTHONPATH"]=f"{root/'src'}:{root}"
     raise SystemExit(subprocess.call(cmd,cwd=root,env=env))
 
+
+def cmd_qa(a):
+    from caslo_lm.corpus.shards import load_manifest
+    from caslo_lm.qa import CASLOQuestionAnswerer
+    root=Path(__file__).resolve().parents[2]
+    manifest=Path(a.manifest)
+    if not manifest.is_absolute(): manifest=root/manifest
+    records=load_manifest(manifest)
+    qa=CASLOQuestionAnswerer(records,anchor_len=a.anchor_len,width=a.width,temporal_base=a.temporal_base)
+    r=qa.ask(a.question,top_k=a.top_k,physicalize=not a.no_physical)
+    out={"corpus":qa.stats(),"result":r.to_dict()}
+    if a.out:
+        op=Path(a.out); op = op if op.is_absolute() else root/op; op.parent.mkdir(parents=True,exist_ok=True); op.write_text(json.dumps(out,indent=2,ensure_ascii=False),encoding='utf-8')
+    print(json.dumps(out,indent=2,ensure_ascii=False))
+
+def cmd_qa_bench(a):
+    script=Path(__file__).resolve().parents[2]/"experiments"/"qa_available_data.py"
+    cmd=[sys.executable,str(script),"--manifest",a.manifest,"--out",a.out]
+    if a.no_physical: cmd.append("--no-physical")
+    env=dict(__import__("os").environ); root=Path(__file__).resolve().parents[2]; env["PYTHONPATH"]=f"{root/'src'}:{root}"
+    raise SystemExit(subprocess.call(cmd,cwd=root,env=env))
+
+
+def cmd_recursive_qa(a):
+    from caslo_lm.corpus.shards import load_manifest
+    from caslo_lm.qa import CASLOQuestionAnswerer, RecursiveStateAnswerer
+    root=Path(__file__).resolve().parents[2]
+    manifest=Path(a.manifest); manifest=manifest if manifest.is_absolute() else root/manifest
+    qa=CASLOQuestionAnswerer(load_manifest(manifest),anchor_len=a.anchor_len,width=a.width,temporal_base=a.temporal_base)
+    result=RecursiveStateAnswerer(qa,width=a.width,temporal_base=a.temporal_base).ask(a.question)
+    out={"corpus":qa.stats(),"result":result.to_dict()}
+    if a.out:
+        op=Path(a.out); op=op if op.is_absolute() else root/op; op.parent.mkdir(parents=True,exist_ok=True); op.write_text(json.dumps(out,indent=2,ensure_ascii=False),encoding='utf-8')
+    print(json.dumps(out,indent=2,ensure_ascii=False))
+
+def cmd_recursive_qa_bench(a):
+    script=Path(__file__).resolve().parents[2]/"experiments"/"recursive_qa_fineweb64.py"
+    cmd=[sys.executable,str(script),"--manifest",a.manifest,"--out",a.out]
+    env=dict(__import__("os").environ); root=Path(__file__).resolve().parents[2]; env["PYTHONPATH"]=f"{root/'src'}:{root}"
+    raise SystemExit(subprocess.call(cmd,cwd=root,env=env))
+
+
+def cmd_typed_qa(a):
+    from caslo_lm.corpus.shards import load_manifest
+    from caslo_lm.qa import RecursiveTypedRelationAnswerer
+    root=Path(__file__).resolve().parents[2]; manifest=Path(a.manifest); manifest=manifest if manifest.is_absolute() else root/manifest
+    reasoner=RecursiveTypedRelationAnswerer(load_manifest(manifest),width=a.width,temporal_base=a.temporal_base)
+    result=reasoner.ask(a.question); out={"graph":reasoner.graph.stats(),"result":result.to_dict()}
+    if a.out:
+        op=Path(a.out); op=op if op.is_absolute() else root/op; op.parent.mkdir(parents=True,exist_ok=True); op.write_text(json.dumps(out,indent=2,ensure_ascii=False),encoding='utf-8')
+    print(json.dumps(out,indent=2,ensure_ascii=False))
+
+def cmd_typed_qa_bench(a):
+    script=Path(__file__).resolve().parents[2]/"experiments"/"typed_relation_fineweb84.py"
+    cmd=[sys.executable,str(script),"--manifest",a.manifest,"--out",a.out]
+    env=dict(__import__("os").environ); root=Path(__file__).resolve().parents[2]; env["PYTHONPATH"]=f"{root/'src'}:{root}"
+    raise SystemExit(subprocess.call(cmd,cwd=root,env=env))
+
 def cmd_env(_a):
     import importlib.util
     tools={x:shutil.which(x) for x in ('iverilog','verilator','yosys','nvidia-smi')}
@@ -100,6 +158,12 @@ def main(argv=None):
     s=sub.add_parser('hyperscale'); s.add_argument('--sizes',default='2048,8192,32768,131072,1048576,16777216,67108864'); s.add_argument('--block-size',type=int,default=256); s.add_argument('--fanout',type=int,default=16); s.add_argument('--facts',type=int,default=64); s.add_argument('--physical-sample',type=int,default=512); s.add_argument('--paper-sample',type=int,default=64); s.add_argument('--out',default='results/hyperscale_context.json'); s.set_defaults(fn=cmd_hyperscale)
     s=sub.add_parser('natural-demo'); s.add_argument('--target-tokens',type=int,default=1000000); s.add_argument('--max-new',type=int,default=80); s.add_argument('--anchor-len',type=int,default=31); s.add_argument('--out',default='results/natural_long_context_demo.json'); s.set_defaults(fn=cmd_natural_demo)
     s=sub.add_parser('semantic-demo'); s.add_argument('--target-tokens',type=int,default=1000000); s.add_argument('--max-new',type=int,default=72); s.add_argument('--out',default='results/semantic_fineweb_long_context.json'); s.set_defaults(fn=cmd_semantic_demo)
+    s=sub.add_parser('qa'); s.add_argument('--manifest',default='data/qa_available_manifest.json'); s.add_argument('--question',required=True); s.add_argument('--top-k',type=int,default=5); s.add_argument('--anchor-len',type=int,default=12); s.add_argument('--width',type=int,default=2048); s.add_argument('--temporal-base',type=int,default=32); s.add_argument('--no-physical',action='store_true'); s.add_argument('--out',default=''); s.set_defaults(fn=cmd_qa)
+    s=sub.add_parser('qa-bench'); s.add_argument('--manifest',default='data/qa_available_manifest.json'); s.add_argument('--out',default='results/qa/available_data_qa.json'); s.add_argument('--no-physical',action='store_true'); s.set_defaults(fn=cmd_qa_bench)
+    s=sub.add_parser('recursive-qa'); s.add_argument('--manifest',default='data/fineweb_runtime64_manifest.json'); s.add_argument('--question',required=True); s.add_argument('--anchor-len',type=int,default=8); s.add_argument('--width',type=int,default=2048); s.add_argument('--temporal-base',type=int,default=32); s.add_argument('--out',default=''); s.set_defaults(fn=cmd_recursive_qa)
+    s=sub.add_parser('recursive-qa-bench'); s.add_argument('--manifest',default='data/fineweb_runtime64_manifest.json'); s.add_argument('--out',default='results/recursive_qa_fineweb64.json'); s.set_defaults(fn=cmd_recursive_qa_bench)
+    s=sub.add_parser('typed-qa'); s.add_argument('--manifest',default='data/fineweb_runtime84_manifest.json'); s.add_argument('--question',required=True); s.add_argument('--width',type=int,default=2048); s.add_argument('--temporal-base',type=int,default=32); s.add_argument('--out',default=''); s.set_defaults(fn=cmd_typed_qa)
+    s=sub.add_parser('typed-qa-bench'); s.add_argument('--manifest',default='data/fineweb_runtime84_manifest.json'); s.add_argument('--out',default='results/typed_relation_fineweb84.json'); s.set_defaults(fn=cmd_typed_qa_bench)
     s=sub.add_parser('env'); s.set_defaults(fn=cmd_env)
     s=sub.add_parser('test'); s.add_argument('pytest_args',nargs='*'); s.set_defaults(fn=cmd_test)
     a=p.parse_args(argv); return a.fn(a) or 0

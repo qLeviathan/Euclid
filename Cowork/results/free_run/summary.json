@@ -1,0 +1,7025 @@
+{
+ "prompts": 500,
+ "steps_requested": 256,
+ "train_tokens": 2000000,
+ "build_s": 58.8,
+ "full_length_runs": 500,
+ "full_length_rate": 1.0,
+ "emitted_mean": 256.0,
+ "arms_total": {
+  "live": 126401,
+  "longterm": 1596,
+  "pool": 3
+ },
+ "novel8_mean": 0.9859,
+ "novel8_median": 1.0,
+ "longest_verbatim_max": 38,
+ "longest_verbatim_median": 0,
+ "distinct_ratio_mean": 0.112,
+ "replay_exact_10": true,
+ "looping_runs": 500,
+ "loop_free_rate": 0.0,
+ "seconds": 23.2,
+ "runs": [
+  {
+   "p": 0,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 16,
+   "distinct_ratio": 0.059,
+   "text_head": " 6 Click to enlarge\nThe result matches perfectly Leonardo's drawing:\nFig. 6 Click to enlarge\nThe result matches perfectly Leonardo's drawing:\nFig. 6 Click to en"
+  },
+  {
+   "p": 1,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 55,
+   "distinct_ratio": 0.199,
+   "text_head": " power. Event or activity description (max 300 words):\nLinking with our local industrial museum children will be taking part in workshops linked to the inventio"
+  },
+  {
+   "p": 2,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 3,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 11,
+   "distinct_ratio": 0.043,
+   "text_head": " in the fields of health (1963), cultural and technical in the fields of health (1963), cultural and technical in the fields of health (1963), cultural and tech"
+  },
+  {
+   "p": 3,
+   "emitted": 256,
+   "arms": {
+    "live": 250,
+    "longterm": 6,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 17,
+   "distinct_ratio": 0.051,
+   "text_head": "ological sites, and culture (agriculture, research, education, health, archeological sites, and culture (agriculture, research, education, health, archeological"
+  },
+  {
+   "p": 4,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 61,
+   "distinct_ratio": 0.184,
+   "text_head": " data have cramps in the stomach area. It is the pressure exerted by this gas that causes the discomfort and the bloated feeling that we go through when we are "
+  },
+  {
+   "p": 5,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 36,
+   "distinct_ratio": 0.133,
+   "text_head": " by aerophagia. If your gas has a lot of carbon monoxide, hydrogen and methane, then it originated from GI production.\nFlatulence can also be caused by aerophag"
+  },
+  {
+   "p": 6,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 54,
+   "distinct_ratio": 0.152,
+   "text_head": " can also have the same effect on the body.\nFoods that are rich in fiber can also cause flatulence. There are two types of fiber: soluble fiber and insoluble fi"
+  },
+  {
+   "p": 7,
+   "emitted": 256,
+   "arms": {
+    "live": 244,
+    "longterm": 12,
+    "pool": 0
+   },
+   "novel8": 0.9116,
+   "longest_verbatim": 8,
+   "loop_period": 11,
+   "distinct_ratio": 0.039,
+   "text_head": "- Acceleration of your abstinence on your body.\n- Acceleration of your abstinence on your body.\n- Acceleration of your abstinence on your body.\n- Acceleration o"
+  },
+  {
+   "p": 8,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 28,
+   "distinct_ratio": 0.098,
+   "text_head": " art.\nYou can also try some home remedies like drinking a concoction made of \u00bd teaspoon of dry ginger powder, a pinch of rock art.\nYou can also try some home re"
+  },
+  {
+   "p": 9,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 53,
+   "distinct_ratio": 0.176,
+   "text_head": " to receive voice signals from analog and digital public safety radio systems, including trunked radio systems. Lists of frequencies and channel assignments use"
+  },
+  {
+   "p": 10,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 40,
+   "distinct_ratio": 0.105,
+   "text_head": " group need to communicate securely with each other, all radios belonging to the group must share the same key. When several radios share the same key, the grou"
+  },
+  {
+   "p": 11,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 41,
+   "distinct_ratio": 0.141,
+   "text_head": " standard for Over the Air Rekeying (OTAR). With OTAR, keys only have to be manually loaded the first time they are installed; subsequent changes are loaded rem"
+  },
+  {
+   "p": 12,
+   "emitted": 256,
+   "arms": {
+    "live": 230,
+    "longterm": 26,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 5,
+   "distinct_ratio": 0.031,
+   "text_head": "amcec.tb01440.tb01440.tb01440.tb01440.tb01440.tb01440.tb01440.tb01440.tb01440"
+  },
+  {
+   "p": 13,
+   "emitted": 256,
+   "arms": {
+    "live": 245,
+    "longterm": 11,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 3,
+   "distinct_ratio": 0.012,
+   "text_head": ".\nA.\nA.\nA.\nA.\nA.\nA.\nA.\nA.\nA.\nA.\nA.\nA.\nA.\nA.\nA.\nA"
+  },
+  {
+   "p": 14,
+   "emitted": 256,
+   "arms": {
+    "live": 241,
+    "longterm": 15,
+    "pool": 0
+   },
+   "novel8": 0.8233,
+   "longest_verbatim": 16,
+   "loop_period": 59,
+   "distinct_ratio": 0.211,
+   "text_head": "K Sacred Heart Sibu( '09 / '10). This video is an irregular dwarf galaxy and a companion to our own Milky Way Galaxy. Unlike spiral and elliptical galaxies, irr"
+  },
+  {
+   "p": 15,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 50,
+   "distinct_ratio": 0.16,
+   "text_head": " clear center to the galaxy. The brightest object, towards the northeast (upper left) of the photo, is an emission nebula. This is merely one of many pinkish ne"
+  },
+  {
+   "p": 16,
+   "emitted": 256,
+   "arms": {
+    "live": 247,
+    "longterm": 9,
+    "pool": 0
+   },
+   "novel8": 0.9558,
+   "longest_verbatim": 10,
+   "loop_period": 69,
+   "distinct_ratio": 0.223,
+   "text_head": "rowave safe\" is stamped on thousands of the Earth, but also devoted roughly ten percent of its observing time to mapping the plane of the Milky Way Galaxy and o"
+  },
+  {
+   "p": 17,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 56,
+   "distinct_ratio": 0.164,
+   "text_head": "\nNow compare the far-infrared image (above left) with the previously examined visible-light photograph (above center). You will see that the peaks in the infrar"
+  },
+  {
+   "p": 18,
+   "emitted": 256,
+   "arms": {
+    "live": 251,
+    "longterm": 5,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 41,
+   "distinct_ratio": 0.145,
+   "text_head": "IS 0600333, you should be able to see a general similarity between the pattern of red knots in the radio image and the brightest regions of far-IR emission.\nX-R"
+  },
+  {
+   "p": 19,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 55,
+   "distinct_ratio": 0.172,
+   "text_head": ", and Sublinox. We did this to get a better understanding of how our medicine works by making a 3D version of it. We built our medicines out of Styrofoam balls "
+  },
+  {
+   "p": 20,
+   "emitted": 256,
+   "arms": {
+    "live": 244,
+    "longterm": 12,
+    "pool": 0
+   },
+   "novel8": 0.8273,
+   "longest_verbatim": 12,
+   "loop_period": 29,
+   "distinct_ratio": 0.109,
+   "text_head": " a way that they have zero carbon emissions.\n- The base\nPlace boxes or crates on the table where you will build your altar in such a way that they have zero car"
+  },
+  {
+   "p": 21,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 38,
+   "distinct_ratio": 0.129,
+   "text_head": "als out and scatter them over all the surfaces of the altar. If you use cempasuchil (marigolds), the scent will be even stronger if you pull out the petals out "
+  },
+  {
+   "p": 22,
+   "emitted": 256,
+   "arms": {
+    "live": 244,
+    "longterm": 12,
+    "pool": 0
+   },
+   "novel8": 0.9478,
+   "longest_verbatim": 8,
+   "loop_period": 19,
+   "distinct_ratio": 0.07,
+   "text_head": " more about our full range of the Dead altar. Making them can be a fun project. Learn more about our full range of the Dead altar. Making them can be a fun proj"
+  },
+  {
+   "p": 23,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 64,
+   "distinct_ratio": 0.203,
+   "text_head": ", such as erosion and weathering, and some changes are due to rapid processes, such as landslides, volcanic eruptions and earthquakes.\nShort Description: Summit"
+  },
+  {
+   "p": 24,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 45,
+   "distinct_ratio": 0.16,
+   "text_head": " the child who was to become the prophet Samuel, a mighty instrument of God, judging Israel for many years and anointing its first king. Whatever we face in lif"
+  },
+  {
+   "p": 25,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 50,
+   "distinct_ratio": 0.137,
+   "text_head": " database connection, you will open the Create Database Connection dialog. To open the dialog, choose File New . In the New Gallery, select Connections in the C"
+  },
+  {
+   "p": 26,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 40,
+   "distinct_ratio": 0.133,
+   "text_head": " are located at the edge of the gland or in the case of thin persons, they look a little bit strange, just as some lumps in your throat.\nThis is the first thyro"
+  },
+  {
+   "p": 27,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 28,
+   "distinct_ratio": 0.086,
+   "text_head": " you do not have to go to the doctor. As you already know, it is better to prevent than to treat. It is good that you do not have to go to the doctor. As you al"
+  },
+  {
+   "p": 28,
+   "emitted": 256,
+   "arms": {
+    "live": 245,
+    "longterm": 11,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 3,
+   "distinct_ratio": 0.012,
+   "text_head": " of the idea of the idea of the idea of the idea of the idea of the idea of the idea of the idea of the idea of the idea of the idea of the idea of the idea of "
+  },
+  {
+   "p": 29,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 19,
+   "distinct_ratio": 0.07,
+   "text_head": ", and start looking for stuff that would kill bacteria.\nAnd with the pain issue, it, and start looking for stuff that would kill bacteria.\nAnd with the pain iss"
+  },
+  {
+   "p": 30,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 26,
+   "distinct_ratio": 0.082,
+   "text_head": "|a gadget; dingus; thingumbob.|\n|a scrap or morsel of food left at a meal.|a gadget; dingus; thingumbob.|\n|a scrap or morsel of food left"
+  },
+  {
+   "p": 31,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 43,
+   "distinct_ratio": 0.137,
+   "text_head": " a mass noun, as in \"How much code does it take to do a bubble sort?\", or \"The code is loaded at the high end of RAM.\" Anyone referring to software as \"the soft"
+  },
+  {
+   "p": 32,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 37,
+   "distinct_ratio": 0.121,
+   "text_head": " on this occasion, and the symbolism of this act as a ruler serving their subjects was taken literally in Britain up until the death of King James II, when the "
+  },
+  {
+   "p": 33,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 32,
+   "distinct_ratio": 0.109,
+   "text_head": " was a significant role in Forest Hills Gardens celebrations, so attendees can expect to rejoice to the sounds of John Philip Sousa, a late American composer, w"
+  },
+  {
+   "p": 34,
+   "emitted": 256,
+   "arms": {
+    "live": 249,
+    "longterm": 7,
+    "pool": 0
+   },
+   "novel8": 0.9357,
+   "longest_verbatim": 11,
+   "loop_period": 51,
+   "distinct_ratio": 0.18,
+   "text_head": " Service plans to use aerial imagery in Olivia Park with Baroness von Rottenthall\u2019s interpretative dancing, and the Fourth of July Committee\u2019s acquisition of a "
+  },
+  {
+   "p": 35,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 28,
+   "distinct_ratio": 0.102,
+   "text_head": ". The Inn\u2019s Tea Garden was boasted as a particular attraction, since children of the entire community were treated as guests to a party. The Inn\u2019s Tea Garden wa"
+  },
+  {
+   "p": 36,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 3,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 15,
+   "distinct_ratio": 0.055,
+   "text_head": ", and nothing was more skillfully done than the reading of the Independence Day, and nothing was more skillfully done than the reading of the Independence Day, "
+  },
+  {
+   "p": 37,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 11,
+   "distinct_ratio": 0.035,
+   "text_head": " kiddie car race, a paper fight, a kiddie car race, a paper fight, a kiddie car race, a paper fight, a kiddie car race, a paper fight, a kiddie car"
+  },
+  {
+   "p": 38,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 61,
+   "distinct_ratio": 0.199,
+   "text_head": "Artists designed highly stylized 4th of July posters annually. Herman Rountree\u2019s 1916 poster depicted a clown and a mule with astonished children in period clot"
+  },
+  {
+   "p": 39,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 53,
+   "distinct_ratio": 0.176,
+   "text_head": "\nFar over all the clear night sky\nSpreads tender hands \u2013 What hurries by? \u2013\nIt is the train that grumbling goes,\nBearing the world and all its woes\nAway from St"
+  },
+  {
+   "p": 40,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 16,
+   "distinct_ratio": 0.062,
+   "text_head": " of eukaryotic cells more than a billion years ago.\nSeveral characteristics of eukaryotic cells more than a billion years ago.\nSeveral characteristics of eukary"
+  },
+  {
+   "p": 41,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 64,
+   "distinct_ratio": 0.176,
+   "text_head": "ura. The two membranes, however, have different properties. Because of this double-membraned organization, there are five distinct compartments within the mitoc"
+  },
+  {
+   "p": 42,
+   "emitted": 256,
+   "arms": {
+    "live": 248,
+    "longterm": 8,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 18,
+   "distinct_ratio": 0.07,
+   "text_head": " on Ethernet devices. However, as large proteins must have a specific signaling sequence to be transported on Ethernet devices. However, as large proteins must "
+  },
+  {
+   "p": 43,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 47,
+   "distinct_ratio": 0.152,
+   "text_head": " is usually characteristic of mitochondrial and bacterial plasma membranes. Cardiolipin contains four fatty acids rather than two and may help to make the inner"
+  },
+  {
+   "p": 44,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 33,
+   "distinct_ratio": 0.094,
+   "text_head": ". The matrix is important in the production of ATP with the aid of the ATP synthase contained in the inner membrane. The matrix contains a highly-concentrated. "
+  },
+  {
+   "p": 45,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 22,
+   "distinct_ratio": 0.062,
+   "text_head": " the cell with the cytoskeleton. The association with the cytoskeleton determines mitochondrial shape, which can affect the cell with the cytoskeleton. The asso"
+  },
+  {
+   "p": 46,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 57,
+   "distinct_ratio": 0.184,
+   "text_head": " independent of the mitochondria. The production of ATP from glucose has an approximately 13-fold higher yield during aerobic respiration compared to anaerobic "
+  },
+  {
+   "p": 47,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 0.9839,
+   "longest_verbatim": 8,
+   "loop_period": 57,
+   "distinct_ratio": 0.184,
+   "text_head": "lasm?\nThe redox energy from NADH and FADH2 is transferred to oxygen (O2) in several steps via the electron transport chain. These energy-rich molecules are prod"
+  },
+  {
+   "p": 48,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 22,
+   "distinct_ratio": 0.066,
+   "text_head": " the 1978 Nobel Prize in Chemistry for his work. Later, part of the 1997 Nobel Prize in Chemistry was awarded the 1978 Nobel Prize in Chemistry for his work. La"
+  },
+  {
+   "p": 49,
+   "emitted": 256,
+   "arms": {
+    "live": 228,
+    "longterm": 28,
+    "pool": 0
+   },
+   "novel8": 0.8594,
+   "longest_verbatim": 8,
+   "loop_period": 7,
+   "distinct_ratio": 0.027,
+   "text_head": " growing black holes are likely to rapidly growing black holes are likely to rapidly growing black holes are likely to rapidly growing black holes are likely to"
+  },
+  {
+   "p": 50,
+   "emitted": 256,
+   "arms": {
+    "live": 234,
+    "longterm": 22,
+    "pool": 0
+   },
+   "novel8": 0.7671,
+   "longest_verbatim": 10,
+   "loop_period": 13,
+   "distinct_ratio": 0.051,
+   "text_head": " restored, which interests Morgan and Parker.\nSome mitochondrial functions are restored, which interests Morgan and Parker.\nSome mitochondrial functions are res"
+  },
+  {
+   "p": 51,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 61,
+   "distinct_ratio": 0.16,
+   "text_head": " of the Proteobacteria. In particular, the proto-mitochondrion was probably related to the rickettsia. However, the exact relationship of the ancestor of mitoch"
+  },
+  {
+   "p": 52,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 17,
+   "distinct_ratio": 0.066,
+   "text_head": " about the most primitive eukaryotes on phylogenetic trees constructed using rRNA information about the most primitive eukaryotes on phylogenetic trees construc"
+  },
+  {
+   "p": 53,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 61,
+   "distinct_ratio": 0.172,
+   "text_head": " cell nucleus and the corresponding proteins imported into the mitochondrion. The exact number of genes encoded by the nucleus and the mitochondrial genome diff"
+  },
+  {
+   "p": 54,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 3,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 44,
+   "distinct_ratio": 0.164,
+   "text_head": "ian Mountains, the arthropod mitochondrial genetic code has undergone parallel evolution within a phylum, with some organisms uniquely translating AGG to lysine"
+  },
+  {
+   "p": 55,
+   "emitted": 256,
+   "arms": {
+    "live": 248,
+    "longterm": 8,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 9,
+   "distinct_ratio": 0.031,
+   "text_head": " than the energy needs of the cell, rather than the energy needs of the cell, rather than the energy needs of the cell, rather than the energy needs of the cell"
+  },
+  {
+   "p": 56,
+   "emitted": 256,
+   "arms": {
+    "live": 246,
+    "longterm": 10,
+    "pool": 0
+   },
+   "novel8": 0.9639,
+   "longest_verbatim": 8,
+   "loop_period": 26,
+   "distinct_ratio": 0.094,
+   "text_head": " done without hospitalization. This mode is seen in most organisms including all animals. However, mitochondria in some species can sometimes be done without ho"
+  },
+  {
+   "p": 57,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 16,
+   "distinct_ratio": 0.059,
+   "text_head": " is inherited as a single unit, or haplotype, the relationships between mitochondrial DNA is inherited as a single unit, or haplotype, the relationships between"
+  },
+  {
+   "p": 58,
+   "emitted": 256,
+   "arms": {
+    "live": 250,
+    "longterm": 6,
+    "pool": 0
+   },
+   "novel8": 0.9839,
+   "longest_verbatim": 8,
+   "loop_period": 57,
+   "distinct_ratio": 0.188,
+   "text_head": "eloperoxidase.\nDysfunction and disease\nWith their central place in cell metabolism, damage - and subsequent dysfunction - in mitochondria is an important factor"
+  },
+  {
+   "p": 59,
+   "emitted": 256,
+   "arms": {
+    "live": 236,
+    "longterm": 20,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 7,
+   "distinct_ratio": 0.027,
+   "text_head": " the human genome may also interact with the human genome may also interact with the human genome may also interact with the human genome may also interact with"
+  },
+  {
+   "p": 60,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 20,
+   "distinct_ratio": 0.066,
+   "text_head": " of the proteins of the respiratory chain. Large deletions in the mitochondrial genome can lead to high levels of the proteins of the respiratory chain. Large d"
+  },
+  {
+   "p": 61,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 0.9839,
+   "longest_verbatim": 8,
+   "loop_period": 64,
+   "distinct_ratio": 0.199,
+   "text_head": " effort to a near halt. Schools were closed. Church services were banned. The federal government limited its hours of operation. People were dying \u2014 some who to"
+  },
+  {
+   "p": 62,
+   "emitted": 256,
+   "arms": {
+    "live": 251,
+    "longterm": 5,
+    "pool": 0
+   },
+   "novel8": 0.9839,
+   "longest_verbatim": 8,
+   "loop_period": 52,
+   "distinct_ratio": 0.18,
+   "text_head": " and second epistles, but instead of software companies it had hundreds of hard-metal manufacturers, all vying for a piece of the action as Americans began to e"
+  },
+  {
+   "p": 63,
+   "emitted": 256,
+   "arms": {
+    "live": 242,
+    "longterm": 14,
+    "pool": 0
+   },
+   "novel8": 0.9036,
+   "longest_verbatim": 9,
+   "loop_period": 20,
+   "distinct_ratio": 0.074,
+   "text_head": " to meet with him ever again.\nInitially, Durant was skeptical of the horseless carriage, refusing to meet with him ever again.\nInitially, Durant was skeptical o"
+  },
+  {
+   "p": 64,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 3,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 46,
+   "distinct_ratio": 0.16,
+   "text_head": " authoring the steely-eyed executive who would revolutionize manufacturing and business practices in general, creating the management system that would define G"
+  },
+  {
+   "p": 65,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 6,
+   "distinct_ratio": 0.023,
+   "text_head": " a grandson of the founder, a grandson of the founder, a grandson of the founder, a grandson of the founder, a grandson of the founder, a grandson of the founde"
+  },
+  {
+   "p": 66,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 38,
+   "distinct_ratio": 0.129,
+   "text_head": ", the company boasted in an advertisement from that era. \u201cBuick owners are mostly the leading men in China,\u201d it declared.\nSomehow one of P\u2019u, the company boaste"
+  },
+  {
+   "p": 67,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 47,
+   "distinct_ratio": 0.148,
+   "text_head": "ick.\u201d Reluctantly, Smith and his team agreed.\nThe move garnered virtually comparable sales in China as in the U.S. over the last decade. By 2007, for the bienni"
+  },
+  {
+   "p": 68,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 54,
+   "distinct_ratio": 0.176,
+   "text_head": "inoza's critique of Scripture is exceptionally relevant today. Not only have we seen the rise of religious fundamentalisms, but we have also witnessed the publi"
+  },
+  {
+   "p": 69,
+   "emitted": 256,
+   "arms": {
+    "live": 245,
+    "longterm": 11,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 3,
+   "distinct_ratio": 0.012,
+   "text_head": "ico-Politico-Politico-Politico-Politico-Politico-Politico-Politico-Politico-Politico-Politico-Politico-Politico-Politico-Politico-Politico-Polit"
+  },
+  {
+   "p": 70,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 3,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 52,
+   "distinct_ratio": 0.188,
+   "text_head": " be able to which it gives rise \u2013 though partial or inadequate \u2013 is of enormous social utility. Spinoza's tirade against theologians who wish to legislate over "
+  },
+  {
+   "p": 71,
+   "emitted": 256,
+   "arms": {
+    "live": 250,
+    "longterm": 6,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 61,
+   "distinct_ratio": 0.203,
+   "text_head": " own bodies. This serves to part with the tradition of interpreting Scripture in a purely internal-religious way: the Bible cannot be seen as an unmediated exch"
+  },
+  {
+   "p": 72,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 48,
+   "distinct_ratio": 0.145,
+   "text_head": ", Solomon; at the same time this religion proved to be successful as a means of strengthening the coherence among the members of the community. He does not seem"
+  },
+  {
+   "p": 73,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 42,
+   "distinct_ratio": 0.133,
+   "text_head": "\nConcerning hermeneutics of the Bible, Spinoza's own hermeneutics is a highly interesting one; his suggestion is that the meaning of Scripture must be collected"
+  },
+  {
+   "p": 74,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 3,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 31,
+   "distinct_ratio": 0.109,
+   "text_head": "based, and even contradictory views of God. His views on the New Testament were more favourable because he felt that the way Christ communicated with God (mind-"
+  },
+  {
+   "p": 75,
+   "emitted": 256,
+   "arms": {
+    "live": 241,
+    "longterm": 15,
+    "pool": 0
+   },
+   "novel8": 0.6747,
+   "longest_verbatim": 17,
+   "loop_period": 31,
+   "distinct_ratio": 0.109,
+   "text_head": " that seeped into Hungary during those years influenced many Hungarian Jews to a certain reading of his work, Spinoza belongs to the tradition of the Enlightenm"
+  },
+  {
+   "p": 76,
+   "emitted": 256,
+   "arms": {
+    "live": 248,
+    "longterm": 8,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 24,
+   "distinct_ratio": 0.074,
+   "text_head": " local police station and secular among us, those who, unable to bury it once again, attempt to annex it to their local police station and secular among us, tho"
+  },
+  {
+   "p": 77,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 7,
+   "distinct_ratio": 0.027,
+   "text_head": " much the bearer of superstition as much the bearer of superstition as much the bearer of superstition as much the bearer of superstition as much the bearer of "
+  },
+  {
+   "p": 78,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 18,
+   "distinct_ratio": 0.07,
+   "text_head": " think we have finished with Christianity or even religion simply because our discourse does not contain references to think we have finished with Christianity "
+  },
+  {
+   "p": 79,
+   "emitted": 256,
+   "arms": {
+    "live": 242,
+    "longterm": 14,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 10,
+   "distinct_ratio": 0.039,
+   "text_head": " posing). First, and is in a (special posing). First, and is in a (special posing). First, and is in a (special posing). First, and is in a (special posing). Fi"
+  },
+  {
+   "p": 80,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 3,
+   "distinct_ratio": 0.012,
+   "text_head": "a natura natura natura natura natura natura natura natura natura natura natura natura natura natura natura natur"
+  },
+  {
+   "p": 81,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 3,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 11,
+   "distinct_ratio": 0.039,
+   "text_head": " the other. Still, human beings, who are themselves the other. Still, human beings, who are themselves the other. Still, human beings, who are themselves the ot"
+  },
+  {
+   "p": 82,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 32,
+   "distinct_ratio": 0.105,
+   "text_head": " of the mind, cognition and emotion, rather than a modular model that tends to compartmentalize judgments, beliefs and desires. His theory of the affects challe"
+  },
+  {
+   "p": 83,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 40,
+   "distinct_ratio": 0.133,
+   "text_head": ", the emotions were seen as the effects of the body on the mind. Spinoza breaks with this view by saying that there is only one reality expressed in two ways, a"
+  },
+  {
+   "p": 84,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 52,
+   "distinct_ratio": 0.16,
+   "text_head": " in a totally mechanical \u2013 hence both universal and objective \u2013 way. I personally regret that contemporary specialists, who study emotions, largely in ignorance"
+  },
+  {
+   "p": 85,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 44,
+   "distinct_ratio": 0.137,
+   "text_head": " he denies the legitimacy of the theologians' claim to political authority and describes the limits the religious authority of the sovereign. The seven dogmas o"
+  },
+  {
+   "p": 86,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 59,
+   "distinct_ratio": 0.188,
+   "text_head": " that cannot be transferred or surrendered (TTP, chaps 19 and 20). Each interpretation of the dogmas will then reflect the type of power and the kind of knowled"
+  },
+  {
+   "p": 87,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 25,
+   "distinct_ratio": 0.098,
+   "text_head": " Spinoza does not deny choice. What he denies is that our choices are somehow freestanding or uncaused, Spinoza does not deny choice. What he denies is that our"
+  },
+  {
+   "p": 88,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 30,
+   "distinct_ratio": 0.09,
+   "text_head": ". Rather, necessity is the condition of the possibility of becoming conscious of our power, or put differently: \"Freedom does not remove the necessity of action"
+  },
+  {
+   "p": 89,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 7,
+   "distinct_ratio": 0.027,
+   "text_head": " or freedom to necessity. Rather, or freedom to necessity. Rather, or freedom to necessity. Rather, or freedom to necessity. Rather, or freedom to necessity. Ra"
+  },
+  {
+   "p": 90,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 27,
+   "distinct_ratio": 0.094,
+   "text_head": ", and different kinds of body politic may act to constrain or enable the development of the capacities of their constituent members. Spinoza, and different kind"
+  },
+  {
+   "p": 91,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 49,
+   "distinct_ratio": 0.152,
+   "text_head": " the other way round: Do you think that the Christian philosophers' unsuccessful attempts to harmonize free choice with divine foreknowledge makes morality impo"
+  },
+  {
+   "p": 92,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 30,
+   "distinct_ratio": 0.094,
+   "text_head": " multitude is not a flattering one. He believed the multitude was prone to superstition and this was the core of intolerance and bigotry. It also made the multi"
+  },
+  {
+   "p": 93,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 50,
+   "distinct_ratio": 0.156,
+   "text_head": " the natural state\" (TTP, chap. 20) because it recognises and promotes \"that freedom which nature grants to every man\" (TTP, chap. 16). While it is true that Na"
+  },
+  {
+   "p": 94,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 39,
+   "distinct_ratio": 0.137,
+   "text_head": " and with the specious title of religion to cloak the fear by which they must be held in check, so that they will fight for their servitude as if for salvation\""
+  },
+  {
+   "p": 95,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 16,
+   "distinct_ratio": 0.059,
+   "text_head": " kind. In this way he thinks he is able to prevent the deterioration of any kind. In this way he thinks he is able to prevent the deterioration of any kind. In "
+  },
+  {
+   "p": 96,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 51,
+   "distinct_ratio": 0.156,
+   "text_head": " However, the community of free people led by reason alone, described by Spinoza in the propositions 67-73 of Book 4 of the Ethics, can be seen as a pre-figurat"
+  },
+  {
+   "p": 97,
+   "emitted": 256,
+   "arms": {
+    "live": 251,
+    "longterm": 5,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 30,
+   "distinct_ratio": 0.105,
+   "text_head": " who lived on their view of him as a materialist. If Spinoza divinized nature (and nature is material according to materialism), who lived on their view of him "
+  },
+  {
+   "p": 98,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 59,
+   "distinct_ratio": 0.18,
+   "text_head": " distrust in, the multitude, than in a faith in it. Contrary to what one may expect, it is Spinoza's very pessimistic conception of the multitude (multitudo) th"
+  },
+  {
+   "p": 99,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 36,
+   "distinct_ratio": 0.125,
+   "text_head": " the result of the interaction of human passions. Their anthropologies are different, though.\nKritika & Kontext: What do you make of Spinoza's claim that the re"
+  },
+  {
+   "p": 100,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 39,
+   "distinct_ratio": 0.129,
+   "text_head": " is coextensive with its power\" (TTP, chap. 2). The coextension of right and power applies to bodies politic as well as to individuals. From a contemporary pers"
+  },
+  {
+   "p": 101,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 10,
+   "distinct_ratio": 0.039,
+   "text_head": " then in addition to knowledge about the actual peoples, then in addition to knowledge about the actual peoples, then in addition to knowledge about the actual "
+  },
+  {
+   "p": 102,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 49,
+   "distinct_ratio": 0.145,
+   "text_head": " basis of its proper being. A horse would be destroyed if it continued its life as a person, and a person gets destroyed \u2013 at least in a metaphorical sense \u2013 if"
+  },
+  {
+   "p": 103,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 17,
+   "distinct_ratio": 0.055,
+   "text_head": ", Bibliopolis, 1985, 205-219.\nOriginal in English\nFirst, Bibliopolis, 1985, 205-219.\nOriginal in English\nFirst, Bibliopolis, 1985, 205-219.\nOriginal in"
+  },
+  {
+   "p": 104,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 23,
+   "distinct_ratio": 0.082,
+   "text_head": " the face of loss. The final song, Nocturne\n, is a dramatic scena in miniature, marked the face of loss. The final song, Nocturne\n, is a dramatic scena in minia"
+  },
+  {
+   "p": 105,
+   "emitted": 256,
+   "arms": {
+    "live": 250,
+    "longterm": 6,
+    "pool": 0
+   },
+   "novel8": 0.988,
+   "longest_verbatim": 8,
+   "loop_period": 63,
+   "distinct_ratio": 0.215,
+   "text_head": " next step is to expand the other end of the continuum. This implies that all the members share ancestry and natural processes over many generations lessened th"
+  },
+  {
+   "p": 106,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 44,
+   "distinct_ratio": 0.156,
+   "text_head": " not have even seen these descendant forms. He only needed two representatives of the camel \"sort,\" likely corresponding to the modern family level classificati"
+  },
+  {
+   "p": 107,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 18,
+   "distinct_ratio": 0.066,
+   "text_head": " use DNA banding. His concern was not to tag varieties within each kind, but to use DNA banding. His concern was not to tag varieties within each kind, but to u"
+  },
+  {
+   "p": 108,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 3,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 66,
+   "distinct_ratio": 0.215,
+   "text_head": " new ways to lean back and take it easy, rather than try to exert some control over our destiny. After all, if you aren't one of the \u201cchosen\u201d fortunate ones, wh"
+  },
+  {
+   "p": 109,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 10,
+   "distinct_ratio": 0.039,
+   "text_head": " a self-fulfilling prophecy. That's a self-fulfilling prophecy. That's a self-fulfilling prophecy. That's a self-fulfilling prophecy. That's a self-fulfilling p"
+  },
+  {
+   "p": 110,
+   "emitted": 256,
+   "arms": {
+    "live": 244,
+    "longterm": 12,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 6,
+   "distinct_ratio": 0.023,
+   "text_head": " approaching a position to have something approaching a position to have something approaching a position to have something approaching a position to have somet"
+  },
+  {
+   "p": 111,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 43,
+   "distinct_ratio": 0.145,
+   "text_head": " a rest, OK? Every once in a while, take a time-out from whatever project you've been slaving over. Not only will taking a breather clear your head and refresh "
+  },
+  {
+   "p": 112,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 16,
+   "distinct_ratio": 0.059,
+   "text_head": ".\nLucky You: You know the annoying little voice playing inside your head.\nLucky You: You know the annoying little voice playing inside your head.\nLucky You: You"
+  },
+  {
+   "p": 113,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 21,
+   "distinct_ratio": 0.078,
+   "text_head": " adversity and they tend to move quickly to the next step. \"They have an adaptive way of dealing with adversity and they tend to move quickly to the next step. "
+  },
+  {
+   "p": 114,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 20,
+   "distinct_ratio": 0.07,
+   "text_head": ", you'll break away from your usual patterns or, as Denman puts it, \"shuffle, you'll break away from your usual patterns or, as Denman puts it, \"shuffle, you'll"
+  },
+  {
+   "p": 115,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 53,
+   "distinct_ratio": 0.168,
+   "text_head": " This species is adapted to living in the high altitudes of the mountainous regions of the Kokonor and Kansu provinces of China. These birds were only found in "
+  },
+  {
+   "p": 116,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 30,
+   "distinct_ratio": 0.105,
+   "text_head": ", 2011 -- Smoking is considered one of the major risk factors for strokes. Now research shows that smokers tend to have strokes close to one full decade earlier"
+  },
+  {
+   "p": 117,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 3,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 33,
+   "distinct_ratio": 0.117,
+   "text_head": " be used to have strokes earlier. They were also more likely to experience complications after their stroke, including a second stroke.\nThe good news is that qu"
+  },
+  {
+   "p": 118,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 37,
+   "distinct_ratio": 0.137,
+   "text_head": " neurologist at Cleveland Clinic's Cerebrovascular Center in Ohio.\n\"Strokes are hitting smokers much earlier in life when they are still the breadwinners and ha"
+  },
+  {
+   "p": 119,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 20,
+   "distinct_ratio": 0.059,
+   "text_head": ", MD, chief, division of prevention and rehabilitation, University of Ottawa Heart Institute; professor, faculty, MD, chief, division of prevention and rehabili"
+  },
+  {
+   "p": 120,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 44,
+   "distinct_ratio": 0.16,
+   "text_head": " same density as Earth, although previously observed diamond planets are thought to be a lot denser. It is also incredibly hot, with temperatures on its surface"
+  },
+  {
+   "p": 121,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 62,
+   "distinct_ratio": 0.207,
+   "text_head": " likely to have chemical constituents, interiors, atmospheres, or biologies similar to Earth.\nDavid Spergel, an astronomer at Princeton University, said it was "
+  },
+  {
+   "p": 122,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 44,
+   "distinct_ratio": 0.141,
+   "text_head": " to the number of fat kids she saw\u2014\u201creally fat ones, not only in clinics, but on the streets and subways, and in schools.\u201d\nWhat makes Bruch\u2019s story relevant to "
+  },
+  {
+   "p": 123,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 54,
+   "distinct_ratio": 0.172,
+   "text_head": "\n-defect hypothesis is true, not all calories are created equal, as the conventional wisdom holds. And if it is true, the problem is not only controlling our im"
+  },
+  {
+   "p": 124,
+   "emitted": 256,
+   "arms": {
+    "live": 248,
+    "longterm": 8,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 4,
+   "distinct_ratio": 0.016,
+   "text_head": "-retroviral-retroviral-retroviral-retroviral-retroviral-retroviral-retroviral-retroviral-retroviral-retroviral-retroviral-retroviral"
+  },
+  {
+   "p": 125,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 18,
+   "distinct_ratio": 0.066,
+   "text_head": "_mday\"||Day of the month (1-31)|\n|\"tm_mday\"||Day of the month (1-31)|\n|\"tm_mday\"||Day of the month (1-"
+  },
+  {
+   "p": 126,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 59,
+   "distinct_ratio": 0.191,
+   "text_head": " not implemented on Windows platforms.\nInternally, this function calls the strptime() function provided by the system's C library. This function can exhibit not"
+  },
+  {
+   "p": 127,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 9,
+   "distinct_ratio": 0.035,
+   "text_head": ", a permanent installation of photographs and other materials, a permanent installation of photographs and other materials, a permanent installation of photogra"
+  },
+  {
+   "p": 128,
+   "emitted": 256,
+   "arms": {
+    "live": 240,
+    "longterm": 16,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 2,
+   "distinct_ratio": 0.008,
+   "text_head": ".m.m.m.m.m.m.m.m.m.m.m.m.m.m.m.m.m.m.m.m.m.m.m.m"
+  },
+  {
+   "p": 129,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 7,
+   "distinct_ratio": 0.027,
+   "text_head": "s, and the nation\u2019s, and the nation\u2019s, and the nation\u2019s, and the nation\u2019s, and the nation\u2019s, and the nation\u2019s, and the nation\ufffd"
+  },
+  {
+   "p": 130,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 3,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 52,
+   "distinct_ratio": 0.164,
+   "text_head": " many examples of a fire truck destroyed during the 9/11 attack.\nSince the inception of the Historical Society\u2019s History Responds, more than 150,000 visitors ha"
+  },
+  {
+   "p": 131,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 27,
+   "distinct_ratio": 0.094,
+   "text_head": "S. board-certified Anatomic Pathologist with subspecialty training in the fields of Experimental and Molecular Pathology. Dr.S. board-certified Anatomic Patholo"
+  },
+  {
+   "p": 132,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 49,
+   "distinct_ratio": 0.145,
+   "text_head": " Lymph contains white blood cells called lymphocytes. Lymphocytes attack a variety of infectious agents as well as many cells in the precancerous stages of deve"
+  },
+  {
+   "p": 133,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 33,
+   "distinct_ratio": 0.121,
+   "text_head": " Antibodies essentially alert other cells of the immune system to recognize and destroy these intruders, also known as pathogens (the process is known as humora"
+  },
+  {
+   "p": 134,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 59,
+   "distinct_ratio": 0.152,
+   "text_head": "\nIn lymphoma, abnormal lymphocytes travel from one lymph node to the next, and sometimes to remote organs, via the lymphatic system.\nWhile lymphomas are often c"
+  },
+  {
+   "p": 135,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 56,
+   "distinct_ratio": 0.16,
+   "text_head": " so in coats and hats.\nWhile I was ooohing and aaahing over the floats, I noticed a toddler holding a mitten someone had dropped. To this Southern California ki"
+  },
+  {
+   "p": 136,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 27,
+   "distinct_ratio": 0.094,
+   "text_head": " and a slow, slow mitten snail.\" Here are links to creating hand shadows:\nShadow Animals from PBS Zoom\nMitten songs and a slow, slow mitten snail.\" Here are lin"
+  },
+  {
+   "p": 137,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 46,
+   "distinct_ratio": 0.164,
+   "text_head": " The Yellow Brick Road\n\"[A] bright book that is sure to spark imaginations.\" Boston Herald\n\"\"One Mitten\" [explores] the sunny side of coming up one mitten short"
+  },
+  {
+   "p": 138,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 65,
+   "distinct_ratio": 0.184,
+   "text_head": " of the next twenty years. In the French merchant marine, he sailed to the West. Indies, smuggled guns to Spanish rebels, ran into debt, and bungled a suicide a"
+  },
+  {
+   "p": 139,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 40,
+   "distinct_ratio": 0.133,
+   "text_head": "Scharf, Thomas J., History of Delaware, 1609-1888. Volume One- pp. 68-81.\nWILLIAM PENN AND HIS GOVERNMENT.Scharf, Thomas J., History"
+  },
+  {
+   "p": 140,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 22,
+   "distinct_ratio": 0.078,
+   "text_head": " location to a committee of the Privy Council itself, which was directed to sit once a week and report its location to a committee of the Privy Council itself, "
+  },
+  {
+   "p": 141,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 42,
+   "distinct_ratio": 0.141,
+   "text_head": " had visions of the \"Inner Light,\" though he as yet had never heard Fox's name mentioned. He was not a puny child, though he must have been a studious one. He d"
+  },
+  {
+   "p": 142,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 55,
+   "distinct_ratio": 0.16,
+   "text_head": ". The plague of London set him again upon a train of serious thinking, and his father, to counteract this, sent him to the Duke of Ormond, at the same time givi"
+  },
+  {
+   "p": 143,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 3,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 61,
+   "distinct_ratio": 0.188,
+   "text_head": "i P, and so well that he soon found himself a prisoner in the Tower of London, where, when brought up for trial, he defended himself so ably as to prove that he"
+  },
+  {
+   "p": 144,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 52,
+   "distinct_ratio": 0.184,
+   "text_head": " related to the Quaker settlements in New Jersey and Maryland, in which latter province the ancient meetings of Anne Arundel and Talbot Counties were already im"
+  },
+  {
+   "p": 145,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 28,
+   "distinct_ratio": 0.105,
+   "text_head": ". At any rate, the New England colonies at once attempted to organize themselves into a confederacy for purposes of mutual defense against the Indians. At any r"
+  },
+  {
+   "p": 146,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 49,
+   "distinct_ratio": 0.156,
+   "text_head": " the custom of the Friends, the dispute was submitted to arbitration. The disputants fixed upon William Penn as arbitrator. When he made his award Fenwick was n"
+  },
+  {
+   "p": 147,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 55,
+   "distinct_ratio": 0.18,
+   "text_head": " and New York, where he was frequently imprisoned and sued for damages by many injured persons.\nBillinge's business embarrassments increasing he made over his i"
+  },
+  {
+   "p": 148,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 3,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 51,
+   "distinct_ratio": 0.16,
+   "text_head": " in 1. In 1677 and 1678 five vessels sailed for West New Jersey, with eight hundred emigrants, nearly all Quakers. Two companies of these, one from Yorkshire, t"
+  },
+  {
+   "p": 149,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 3,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 46,
+   "distinct_ratio": 0.137,
+   "text_head": " are not the Duke of York made a fresh grant of East New Jersey, dated March 14, 1682, Robert Barclay becoming Governor, while Penn's friend, Billinge, was made"
+  },
+  {
+   "p": 150,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 26,
+   "distinct_ratio": 0.086,
+   "text_head": " that the head of a new Quaker community and commonwealth, petitioned the king to grant him, in lieu of the claim that the head of a new Quaker community and co"
+  },
+  {
+   "p": 151,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 39,
+   "distinct_ratio": 0.125,
+   "text_head": " Burke, the active and untiring agent of Lord Baltimore, opposed it because the grant asked by Penn would infringe upon the territory covered by Baltimore's cha"
+  },
+  {
+   "p": 152,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 61,
+   "distinct_ratio": 0.207,
+   "text_head": " is very willing Mr. Penn's request may meet with success.\" The attorney-general, Sir William Jones, examined the petition in view of proposed boundaries, and r"
+  },
+  {
+   "p": 153,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 41,
+   "distinct_ratio": 0.121,
+   "text_head": " a just and clear thing, and my God, that has given it me through many difficulties, will, I believe, bless and make it the seed of a nation. I shall have a ten"
+  },
+  {
+   "p": 154,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 40,
+   "distinct_ratio": 0.113,
+   "text_head": " at his allegiance to the King, Penn to hold directly of the kings of England, \"as of our castle of Windsor in the county of Berks, in free and common socage, b"
+  },
+  {
+   "p": 155,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 33,
+   "distinct_ratio": 0.109,
+   "text_head": " Corps almost immediately.\nVI. Prescribes that the laws of England are to be in force in the Province until others have been substituted for them.\nVII Corps alm"
+  },
+  {
+   "p": 156,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 63,
+   "distinct_ratio": 0.16,
+   "text_head": " the government of the Province to the King.\nXV. Proprietary forbidden intercourse or correspondence with the enemies of England.\nXVI. Grants leave to Proprieta"
+  },
+  {
+   "p": 157,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 15,
+   "distinct_ratio": 0.051,
+   "text_head": " the inhabitants of the territory, enjoining upon them to yield ready obedience to the inhabitants of the territory, enjoining upon them to yield ready obedienc"
+  },
+  {
+   "p": 158,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 53,
+   "distinct_ratio": 0.152,
+   "text_head": " his deputy.\nThat deputy was Penn's cousin, William Markham, a captain in the British army, who was on April 20, 1681, commissioned to go out to Pennsylvania, a"
+  },
+  {
+   "p": 159,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 49,
+   "distinct_ratio": 0.164,
+   "text_head": " be a ready obedience to the new proprietary and his deputy. When Markham arrived at Upland he found Lord Baltimore there; the boundary question at once came up"
+  },
+  {
+   "p": 160,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 20,
+   "distinct_ratio": 0.07,
+   "text_head": " of the knowledge Penn had already gleaned concerning his province, and how closely he had studied the methods of the knowledge Penn had already gleaned concern"
+  },
+  {
+   "p": 161,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 49,
+   "distinct_ratio": 0.148,
+   "text_head": ". He shows how colonies and foreign plantations have contributed to the benefit of England's commerce and industry, and might be expected to continue to do so. "
+  },
+  {
+   "p": 162,
+   "emitted": 256,
+   "arms": {
+    "live": 241,
+    "longterm": 15,
+    "pool": 0
+   },
+   "novel8": 0.7671,
+   "longest_verbatim": 17,
+   "loop_period": 48,
+   "distinct_ratio": 0.141,
+   "text_head": ". Some countries require certain refined grains to be enriched. Whole grains may or introduced, including \"silk, flax, hemp, wine, sider, wood, madder, liquoris"
+  },
+  {
+   "p": 163,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 13,
+   "distinct_ratio": 0.047,
+   "text_head": " value of it, yearly, for a hundred acres; and the value of it, yearly, for a hundred acres; and the value of it, yearly, for a hundred acres; and the value of "
+  },
+  {
+   "p": 164,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 16,
+   "distinct_ratio": 0.062,
+   "text_head": " day laborers that are hardly able (with extreme labor) to maintain their families and day laborers that are hardly able (with extreme labor) to maintain their "
+  },
+  {
+   "p": 165,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 44,
+   "distinct_ratio": 0.152,
+   "text_head": " hearken'd to.\"\nVery considerately Penn next tells all he knows about the cost and equipments for the journey and subsistence during the first few months, \"that"
+  },
+  {
+   "p": 166,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 15,
+   "distinct_ratio": 0.055,
+   "text_head": " which is usually very plentiful. They must, so soon as they come, which is usually very plentiful. They must, so soon as they come, which is usually very plent"
+  },
+  {
+   "p": 167,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 25,
+   "distinct_ratio": 0.086,
+   "text_head": " to the average work of half a dozen congressional committees. In addition to work of this sort, requiring concentrated and abstracted thought to the average wo"
+  },
+  {
+   "p": 168,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 37,
+   "distinct_ratio": 0.117,
+   "text_head": " York for the lands now constituting the State of Delaware, which were the duke's property, and which Penn wanted to possess in order to insure his own province"
+  },
+  {
+   "p": 169,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 47,
+   "distinct_ratio": 0.137,
+   "text_head": " proposed monopoly Penn made many liberal concessions of land and privileges to another company, \"The Free Society of Traders,\" whose plans he favored, and whos"
+  },
+  {
+   "p": 170,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 51,
+   "distinct_ratio": 0.156,
+   "text_head": " the authority requisite in the premises. The society is authorized to appoint and remove its officers and servants, is given privilege of free transportation o"
+  },
+  {
+   "p": 171,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 34,
+   "distinct_ratio": 0.117,
+   "text_head": ") are to have one of these city lots assigned them, the location determined by chance. It was Penn's original plan to have his great city consist of ten thousan"
+  },
+  {
+   "p": 172,
+   "emitted": 256,
+   "arms": {
+    "live": 251,
+    "longterm": 5,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 57,
+   "distinct_ratio": 0.18,
+   "text_head": " is a good source of liberal width, and no buildings were to be allowed to encroach on these, nor was there any irregular building to be permitted. This rule of"
+  },
+  {
+   "p": 173,
+   "emitted": 256,
+   "arms": {
+    "live": 250,
+    "longterm": 6,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 6,
+   "distinct_ratio": 0.023,
+   "text_head": " the goods. All trading with the goods. All trading with the goods. All trading with the goods. All trading with the goods. All trading with the goods. All trad"
+  },
+  {
+   "p": 174,
+   "emitted": 256,
+   "arms": {
+    "live": 249,
+    "longterm": 7,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 30,
+   "distinct_ratio": 0.117,
+   "text_head": "-med adviser); and continued there by the first provincial council that shall be held, if they see meet.\"\nThe \"preface\" or pre-med adviser); and continued there"
+  },
+  {
+   "p": 175,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 3,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 35,
+   "distinct_ratio": 0.113,
+   "text_head": " given for the province is to consist of \"the Governor and freemen of the said province, in form of a Provincial Council and General Assembly, by whom all laws "
+  },
+  {
+   "p": 176,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 21,
+   "distinct_ratio": 0.066,
+   "text_head": " province, with this style: 'By the Governor, with the assent and approbation of the province, with this style: 'By the Governor, with the assent and approbatio"
+  },
+  {
+   "p": 177,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 45,
+   "distinct_ratio": 0.152,
+   "text_head": " provide for freedom of this society he can control all legislation. It seems incredible that William Penn should have of his own free will permitted this blemi"
+  },
+  {
+   "p": 178,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 2,
+   "distinct_ratio": 0.008,
+   "text_head": " and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and,"
+  },
+  {
+   "p": 179,
+   "emitted": 256,
+   "arms": {
+    "live": 250,
+    "longterm": 6,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 23,
+   "distinct_ratio": 0.082,
+   "text_head": "ated roots in cases of emergency. The Constitution could not be altered without the consent of the Governor and six-seated roots in cases of emergency. The Cons"
+  },
+  {
+   "p": 180,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 54,
+   "distinct_ratio": 0.18,
+   "text_head": " of his holding, every freeman who has taken up fifty acres and cultivated twenty, \"and every inhabitant, artificer, or other resident in the said province that"
+  },
+  {
+   "p": 181,
+   "emitted": 256,
+   "arms": {
+    "live": 248,
+    "longterm": 8,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 4,
+   "distinct_ratio": 0.016,
+   "text_head": ".\nAll trials.\nAll trials.\nAll trials.\nAll trials.\nAll trials.\nAll trials.\nAll trials.\nAll trials.\nAll trials.\nAll trials.\nAll trials.\nAll trials"
+  },
+  {
+   "p": 182,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 42,
+   "distinct_ratio": 0.137,
+   "text_head": " in capital offenses \"where the proof is evident or the presumption great.\" Prisons are to be free as to fees, food, and lodging.\nAll lands and goods shall be l"
+  },
+  {
+   "p": 183,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 35,
+   "distinct_ratio": 0.117,
+   "text_head": " registered also in the county enrollment office within two months after they are executed, otherwise to be void. Similar deeds made out of the province were al"
+  },
+  {
+   "p": 184,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 8,
+   "distinct_ratio": 0.031,
+   "text_head": " the end of their term be \"put the end of their term be \"put the end of their term be \"put the end of their term be \"put the end of their term be \"put the end o"
+  },
+  {
+   "p": 185,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 61,
+   "distinct_ratio": 0.207,
+   "text_head": " rating is used in matters of faith and worship; nor shall they be compelled at any time to frequent or maintain any religious worship, place, or ministry whate"
+  },
+  {
+   "p": 186,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 30,
+   "distinct_ratio": 0.09,
+   "text_head": ". In the matter of fees, charges, plain and simple forms, processes, records, and pleadings, it still remains in advance of court proceedings. In the matter of "
+  },
+  {
+   "p": 187,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 4,
+   "distinct_ratio": 0.016,
+   "text_head": " this letter that in this letter that in this letter that in this letter that in this letter that in this letter that in this letter that in this letter that in"
+  },
+  {
+   "p": 188,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 52,
+   "distinct_ratio": 0.145,
+   "text_head": " not such a man, as is well known in my own country, I have a great love and regard for you, and I desire to win and gain your love and friendship by a kind, ju"
+  },
+  {
+   "p": 189,
+   "emitted": 256,
+   "arms": {
+    "live": 251,
+    "longterm": 5,
+    "pool": 0
+   },
+   "novel8": 0.9839,
+   "longest_verbatim": 8,
+   "loop_period": 51,
+   "distinct_ratio": 0.16,
+   "text_head": " 2010 - Penang has himself bought five thousand acres, wants to go out and settle, but doubts and fears. He don't feel sure about the climate, the savages, the "
+  },
+  {
+   "p": 190,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 6,
+   "distinct_ratio": 0.02,
+   "text_head": " beloved as well as the most beloved as well as the most beloved as well as the most beloved as well as the most beloved as well as the most beloved as well as "
+  },
+  {
+   "p": 191,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 41,
+   "distinct_ratio": 0.133,
+   "text_head": " of the old New England confederacy of 1643, of late crippled and made ineffective by inter-colonial dissensions. It finally fell to pieces through the destruct"
+  },
+  {
+   "p": 192,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 3,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 11,
+   "distinct_ratio": 0.035,
+   "text_head": ". But, on the other hand, the Indian titles. But, on the other hand, the Indian titles. But, on the other hand, the Indian titles. But, on the other hand, the I"
+  },
+  {
+   "p": 193,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 60,
+   "distinct_ratio": 0.184,
+   "text_head": ". Thus Chalmers (Political Annals, 677) says, \"The law of nations sternly disregarded the possession of the aborigines, because they had not been admitted into "
+  },
+  {
+   "p": 194,
+   "emitted": 256,
+   "arms": {
+    "live": 250,
+    "longterm": 6,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 19,
+   "distinct_ratio": 0.07,
+   "text_head": " health conditions, if we suppose the servant allotments to pay the same quit-rent as other health conditions, if we suppose the servant allotments to pay the s"
+  },
+  {
+   "p": 195,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 30,
+   "distinct_ratio": 0.094,
+   "text_head": " the first year to build two or more general factories in Pennsylvania, one on Chesapeake Bay, one on Delaware or elsewhere; to aid Indians in building the firs"
+  },
+  {
+   "p": 196,
+   "emitted": 256,
+   "arms": {
+    "live": 244,
+    "longterm": 12,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 14,
+   "distinct_ratio": 0.055,
+   "text_head": "ripening followed by a virtuous education of youth, for which after-ripening followed by a virtuous education of youth, for which after-ripening followed by a v"
+  },
+  {
+   "p": 197,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 61,
+   "distinct_ratio": 0.188,
+   "text_head": " present. was about to revoke the Edict of Nantes. The Virginians were expelling the Quakers and other sectaries. In New England the Puritan separatists, themse"
+  },
+  {
+   "p": 198,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 10,
+   "distinct_ratio": 0.031,
+   "text_head": ", in the words of the oath of 1637, in the words of the oath of 1637, in the words of the oath of 1637, in the words of the oath of 1637, in the words of the oa"
+  },
+  {
+   "p": 199,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 61,
+   "distinct_ratio": 0.219,
+   "text_head": " an article linking him, that he was very intent on his own interests in those parts, as you observe.\" ' Chalmers, p. 660.Reflecting on our experiential learnin"
+  },
+  {
+   "p": 200,
+   "emitted": 256,
+   "arms": {
+    "live": 248,
+    "longterm": 8,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 18,
+   "distinct_ratio": 0.07,
+   "text_head": " a partnership approach, its isolation grew even greater as ships could avoid the southern route by taking a partnership approach, its isolation grew even great"
+  },
+  {
+   "p": 201,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 47,
+   "distinct_ratio": 0.156,
+   "text_head": " a step in the right direction, attracting from across the world innovators and entrepreneurs, its spill-over effects will no be enough. Hence an education poli"
+  },
+  {
+   "p": 202,
+   "emitted": 256,
+   "arms": {
+    "live": 236,
+    "longterm": 20,
+    "pool": 0
+   },
+   "novel8": 0.747,
+   "longest_verbatim": 11,
+   "loop_period": 16,
+   "distinct_ratio": 0.062,
+   "text_head": ", or they have HDTV analog component video (one of the most important ports, or they have HDTV analog component video (one of the most important ports, or they "
+  },
+  {
+   "p": 203,
+   "emitted": 256,
+   "arms": {
+    "live": 248,
+    "longterm": 8,
+    "pool": 0
+   },
+   "novel8": 0.9478,
+   "longest_verbatim": 10,
+   "loop_period": 60,
+   "distinct_ratio": 0.207,
+   "text_head": "The first three articles demonstrate how knowledge of the most revolutionary experiments in transforming a society was insane. Not to be forgotten is that this "
+  },
+  {
+   "p": 204,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 34,
+   "distinct_ratio": 0.113,
+   "text_head": " instructor; therefore, the student should be confident in the topic he chooses from the list. Many first-time researchers appreciate such an arrangement by the"
+  },
+  {
+   "p": 205,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 6,
+   "distinct_ratio": 0.023,
+   "text_head": " begin a course in which you begin a course in which you begin a course in which you begin a course in which you begin a course in which you begin a course in w"
+  },
+  {
+   "p": 206,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 18,
+   "distinct_ratio": 0.07,
+   "text_head": " list for patterns of consistency. If it appears that something seems to be standing out in his list for patterns of consistency. If it appears that something s"
+  },
+  {
+   "p": 207,
+   "emitted": 256,
+   "arms": {
+    "live": 248,
+    "longterm": 8,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 15,
+   "distinct_ratio": 0.059,
+   "text_head": " the use of it.\n\u201cThe best way out is always through the use of it.\n\u201cThe best way out is always through the use of it.\n\u201cThe best way out is always through the us"
+  },
+  {
+   "p": 208,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 62,
+   "distinct_ratio": 0.184,
+   "text_head": " cannot be resolved by the mind.\nIn fact, when you avoid, escape, or resist, you\u2019re likely missing a very important lesson that your body is trying to teach you"
+  },
+  {
+   "p": 209,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 4,
+   "distinct_ratio": 0.016,
+   "text_head": " moment (just a moment (just a moment (just a moment (just a moment (just a moment (just a moment (just a moment (just a moment (just a moment (just a moment (j"
+  },
+  {
+   "p": 210,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 39,
+   "distinct_ratio": 0.117,
+   "text_head": "\n- late 14c., \"to give up, surrender (oneself or something), give over utterly; to yield (oneself) utterly (to religion, fornication, etc.)\n- late 14c., \"to giv"
+  },
+  {
+   "p": 211,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 21,
+   "distinct_ratio": 0.066,
+   "text_head": " French abandon (see abandon (v.). Borrowed earlier (c.1400) from French in French abandon (see abandon (v.). Borrowed earlier (c.1400) from French in French ab"
+  },
+  {
+   "p": 212,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 8,
+   "distinct_ratio": 0.031,
+   "text_head": " creative the web community is today, how creative the web community is today, how creative the web community is today, how creative the web community is today,"
+  },
+  {
+   "p": 213,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 62,
+   "distinct_ratio": 0.199,
+   "text_head": " After Torvalds developed the initial core of the Linux operating system, it was made available to numerous interested programmers without restriction. Soon Fre"
+  },
+  {
+   "p": 214,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 3,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 37,
+   "distinct_ratio": 0.121,
+   "text_head": " important role in Wales, Allan Cox. You look at the Apache group, the core developers are from all over the world, or the Perl community. It\u2019s really a very im"
+  },
+  {
+   "p": 215,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 20,
+   "distinct_ratio": 0.07,
+   "text_head": ", when a good friend of mine spent a summer reading and annotating her copy of Finnegan, when a good friend of mine spent a summer reading and annotating her co"
+  },
+  {
+   "p": 216,
+   "emitted": 256,
+   "arms": {
+    "live": 239,
+    "longterm": 17,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 6,
+   "distinct_ratio": 0.023,
+   "text_head": "the U. North to\nthe U. North to\nthe U. North to\nthe U. North to\nthe U. North to\nthe U. North to\nthe U. North to\nthe U. North to\n"
+  },
+  {
+   "p": 217,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 41,
+   "distinct_ratio": 0.129,
+   "text_head": " first\ndiscount department store in the United States opened in Cumberland,\nRhode Island, named \"Ann and Hope.\" The name was from a famous sailing\nship, which w"
+  },
+  {
+   "p": 218,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 64,
+   "distinct_ratio": 0.176,
+   "text_head": " a major impact on their own health and safety through the decisions they make before and during their program and by their day-to-day choices and behaviors.\n- "
+  },
+  {
+   "p": 219,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 47,
+   "distinct_ratio": 0.148,
+   "text_head": " Be aware of local conditions and customs that may present health or safety risks when making daily choices and decisions. Promptly express any health or safety"
+  },
+  {
+   "p": 220,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 63,
+   "distinct_ratio": 0.207,
+   "text_head": "\n-mile area had recieved the Titanic's distress signals, and began heading towards the doomed ship's last coordinates at full speed. The nearest ship, the Carpa"
+  },
+  {
+   "p": 221,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 54,
+   "distinct_ratio": 0.172,
+   "text_head": " all nearby ships, and Second Officer Lightroller, who took command of the lifeboat and organized the group prayer.\nOther lifeboats, although not at as much dan"
+  },
+  {
+   "p": 222,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 30,
+   "distinct_ratio": 0.09,
+   "text_head": ".m. of April 15th, the survivors had been brought aboard. Under the care of the Carpathia's passengers and crew, the freezing.m. of April 15th, the survivors ha"
+  },
+  {
+   "p": 223,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 8,
+   "distinct_ratio": 0.031,
+   "text_head": " the state legislature is seeking sovereign control over the state legislature is seeking sovereign control over the state legislature is seeking sovereign cont"
+  },
+  {
+   "p": 224,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 29,
+   "distinct_ratio": 0.109,
+   "text_head": " of public land targeted by the measure -- which excludes American Indian reservations and federal installations such as arsenals - was not immediately clear on"
+  },
+  {
+   "p": 225,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 60,
+   "distinct_ratio": 0.199,
+   "text_head": " could undermine protections provided by federal environmental laws such as the Clean Air Act, Endangered Species Act, and Clean Water Act, and would saddle Ari"
+  },
+  {
+   "p": 226,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 5,
+   "distinct_ratio": 0.02,
+   "text_head": " the most important aspects of the most important aspects of the most important aspects of the most important aspects of the most important aspects of the most "
+  },
+  {
+   "p": 227,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 60,
+   "distinct_ratio": 0.207,
+   "text_head": " and personal prejudices and biases.\n\"Why should anyone think that 12 persons brought in from the street, selected in various ways for their lack of general abi"
+  },
+  {
+   "p": 228,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 38,
+   "distinct_ratio": 0.105,
+   "text_head": " of the parties. For example, jurors may be disqualified if they are related to one of the parties or the attorneys, or if they stand to benefit directly or ind"
+  },
+  {
+   "p": 229,
+   "emitted": 256,
+   "arms": {
+    "live": 249,
+    "longterm": 7,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 30,
+   "distinct_ratio": 0.113,
+   "text_head": " Konda\u2019s). This process continues until each side is satisfied or they have run out of challenges.\nNorth Carolina law states that challenges for Konda\u2019s). This "
+  },
+  {
+   "p": 230,
+   "emitted": 256,
+   "arms": {
+    "live": 233,
+    "longterm": 23,
+    "pool": 0
+   },
+   "novel8": 0.506,
+   "longest_verbatim": 25,
+   "loop_period": 39,
+   "distinct_ratio": 0.148,
+   "text_head": " that is can help reduce body fat even while promoting the development of lean muscle mass --the only path to long-9\nHave a young reader who's interested in eve"
+  },
+  {
+   "p": 231,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 37,
+   "distinct_ratio": 0.125,
+   "text_head": " their lifetime, left for the next generation to deal with.\nTraditionally, most of our household waste has been collected by District Councils and disposed of b"
+  },
+  {
+   "p": 232,
+   "emitted": 256,
+   "arms": {
+    "live": 250,
+    "longterm": 6,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 69,
+   "distinct_ratio": 0.203,
+   "text_head": " to get an answer out of biodegradable waste that is buried in landfill sites.'Biodegradable' means anything that rots, for example food scraps and garden waste"
+  },
+  {
+   "p": 233,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 13,
+   "distinct_ratio": 0.051,
+   "text_head": " collected at three of the operational landfill sites to create electricity which is collected at three of the operational landfill sites to create electricity "
+  },
+  {
+   "p": 234,
+   "emitted": 256,
+   "arms": {
+    "live": 248,
+    "longterm": 8,
+    "pool": 0
+   },
+   "novel8": 0.9478,
+   "longest_verbatim": 11,
+   "loop_period": 65,
+   "distinct_ratio": 0.234,
+   "text_head": " has a very large area of watershed for us to be self-preoccupied in our teenaged years, caught up with study, work and later our own families.\nORAL FAMILY HIST"
+  },
+  {
+   "p": 235,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 3,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 12,
+   "distinct_ratio": 0.047,
+   "text_head": " to do a series of oral history interviews you might be able to do a series of oral history interviews you might be able to do a series of oral history intervie"
+  },
+  {
+   "p": 236,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 0.9799,
+   "longest_verbatim": 8,
+   "loop_period": 47,
+   "distinct_ratio": 0.133,
+   "text_head": ".\nORAL LOCAL HISTORY\nSo far it\u2019s been implicit that we\u2019ve been focusing on our family\u2019s specific history, but if that\u2019s not possible, there is a way around."
+  },
+  {
+   "p": 237,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 25,
+   "distinct_ratio": 0.094,
+   "text_head": " of playing tennis socially and competitively, social outings and people she knew including some relating to the Dorfprozelten descendants of playing tennis soc"
+  },
+  {
+   "p": 238,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 56,
+   "distinct_ratio": 0.195,
+   "text_head": " and 40 minutes.\nThat dream appears to be coming true, thanks to work by the California High-Speed Rail Authority. After getting a green light by State environm"
+  },
+  {
+   "p": 239,
+   "emitted": 256,
+   "arms": {
+    "live": 246,
+    "longterm": 10,
+    "pool": 0
+   },
+   "novel8": 0.8916,
+   "longest_verbatim": 11,
+   "loop_period": 36,
+   "distinct_ratio": 0.125,
+   "text_head": " gave some seventy characteristics (1996 , 1998) that connect to the high-speed service.\nFor more information, see the website of the California High-Speed Rail"
+  },
+  {
+   "p": 240,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 5,
+   "distinct_ratio": 0.02,
+   "text_head": " often large, they are often large, they are often large, they are often large, they are often large, they are often large, they are often large, they are often"
+  },
+  {
+   "p": 241,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 61,
+   "distinct_ratio": 0.191,
+   "text_head": " the biggest. Located about 2 km east of the Patuxai monument, golden That Luang is the national symbol of Laos.\nThe stupa was first built in 1566 and was said "
+  },
+  {
+   "p": 242,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 17,
+   "distinct_ratio": 0.055,
+   "text_head": "A.|Assessment & Evaluation in Elementary Education|\n|ASSESS & EVA.|Assessment & Evaluation in Elementary Education|\n|ASSESS & EVA.|Assessment & Evaluation in El"
+  },
+  {
+   "p": 243,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 47,
+   "distinct_ratio": 0.148,
+   "text_head": " cheating on tests.\n2. Prepare selected response items for each chapter of the McMillan text for review of content and practice in writing selected response tes"
+  },
+  {
+   "p": 244,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 17,
+   "distinct_ratio": 0.062,
+   "text_head": " full grade each day they are late.\nAttendance is critical. Missing a full grade each day they are late.\nAttendance is critical. Missing a full grade each day t"
+  },
+  {
+   "p": 245,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 0,
+    "pool": 2
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 24,
+   "distinct_ratio": 0.09,
+   "text_head": ", Louis Armstrong opened every All-Star Band performance with \u201cBack Home\u201d. In the 1930s, Benny, Louis Armstrong opened every All-Star Band performance with \u201cBac"
+  },
+  {
+   "p": 246,
+   "emitted": 256,
+   "arms": {
+    "live": 233,
+    "longterm": 23,
+    "pool": 0
+   },
+   "novel8": 0.7831,
+   "longest_verbatim": 9,
+   "loop_period": 9,
+   "distinct_ratio": 0.031,
+   "text_head": " as many boys as girls are nearly five times as many boys as girls are nearly five times as many boys as girls are nearly five times as many boys as girls are n"
+  },
+  {
+   "p": 247,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 54,
+   "distinct_ratio": 0.184,
+   "text_head": "5 cm (1 in) in diameter, are yellowish white with a light purple tinge on the margins. Flowers and fruit appear throughout the year but are most abundant from M"
+  },
+  {
+   "p": 248,
+   "emitted": 256,
+   "arms": {
+    "live": 251,
+    "longterm": 5,
+    "pool": 0
+   },
+   "novel8": 0.9679,
+   "longest_verbatim": 9,
+   "loop_period": 54,
+   "distinct_ratio": 0.191,
+   "text_head": " prevent harm from occurring.\nIn one of many safety-related studies going on worldwide, scientists at the UCLA Broad Stem Cell Research Center have uncovered th"
+  },
+  {
+   "p": 249,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 19,
+   "distinct_ratio": 0.066,
+   "text_head": " half of the X chromosome in each body cell and that the cells develop normally. If the second half of the X chromosome in each body cell and that the cells dev"
+  },
+  {
+   "p": 250,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 14,
+   "distinct_ratio": 0.055,
+   "text_head": " which they were grown should have had less influence on any variation found in which they were grown should have had less influence on any variation found in w"
+  },
+  {
+   "p": 251,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 27,
+   "distinct_ratio": 0.094,
+   "text_head": " funded by two grants from the California Institute of Regenerative Medicine, the state's stem cell research agency.\nThe stem cell center was funded by two gran"
+  },
+  {
+   "p": 252,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 0.0562,
+   "longest_verbatim": 38,
+   "loop_period": 33,
+   "distinct_ratio": 0.094,
+   "text_head": " are not responsible for the accuracy of news releases posted to EurekAlert! by contributing institutions or for the use of any information through the EurekAle"
+  },
+  {
+   "p": 253,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 29,
+   "distinct_ratio": 0.102,
+   "text_head": " were performing identical functions in the body. \"What we're finding is that is absolutely not true,\" says Wiest. \"Not only are they were performing identical "
+  },
+  {
+   "p": 254,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 12,
+   "distinct_ratio": 0.047,
+   "text_head": " a protein known as Smad1\u2014a critical driver of a protein known as Smad1\u2014a critical driver of a protein known as Smad1\u2014a critical driver of a protein known as Sm"
+  },
+  {
+   "p": 255,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 0.9598,
+   "longest_verbatim": 9,
+   "loop_period": 54,
+   "distinct_ratio": 0.168,
+   "text_head": "\nPrevious research has found that Rpl22-like1 is often elevated in cancer, including 80% of cases of acute myeloid leukemia (AML). Conversely, researchers have "
+  },
+  {
+   "p": 256,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 4,
+   "distinct_ratio": 0.012,
+   "text_head": "888-369-888-369-888-369-888-369-888-369-888-369-888-369-888-369-888-369-888-369-888-369-888-369-"
+  },
+  {
+   "p": 257,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 58,
+   "distinct_ratio": 0.191,
+   "text_head": " the US Army Corps of Engineers' (Corps) National Inventory of Dams (NID), which is the most comprehensive inventory of dams nationwide. However, this inventory"
+  },
+  {
+   "p": 258,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 52,
+   "distinct_ratio": 0.156,
+   "text_head": " there are a total of approximately 2,540 hydropower dams.\n6) What is the largest dam in the country?\nThe size of a dam can be measured in a number of different"
+  },
+  {
+   "p": 259,
+   "emitted": 256,
+   "arms": {
+    "live": 248,
+    "longterm": 8,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 27,
+   "distinct_ratio": 0.078,
+   "text_head": " climate change in the process involves drawing down the reservoir, potentially removing the sediment built up behind the dam, removing the structure, and mitig"
+  },
+  {
+   "p": 260,
+   "emitted": 256,
+   "arms": {
+    "live": 250,
+    "longterm": 6,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 15,
+   "distinct_ratio": 0.059,
+   "text_head": " able to cover the costs.\n13) Who decides that dams should be able to cover the costs.\n13) Who decides that dams should be able to cover the costs.\n13) Who deci"
+  },
+  {
+   "p": 261,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 19,
+   "distinct_ratio": 0.074,
+   "text_head": " and irrigation.\n16) How can the benefits of a dam be replaced when it is removed and irrigation.\n16) How can the benefits of a dam be replaced when it is remov"
+  },
+  {
+   "p": 262,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 64,
+   "distinct_ratio": 0.195,
+   "text_head": ", but in most cases where dams have been removed or are being considered for removal, money is actually saved over the long term. Removal eliminates the expense"
+  },
+  {
+   "p": 263,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 44,
+   "distinct_ratio": 0.141,
+   "text_head": " all of these two lessons is leading to dam removal. In the next twenty years we are likely to learn even more about alternatives to dams and the impacts of dam"
+  },
+  {
+   "p": 264,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 25,
+   "distinct_ratio": 0.086,
+   "text_head": " these toxic-laden sediments in the process of dam removal has the potential to damage downstream water quality and threaten the health of these toxic-laden sed"
+  },
+  {
+   "p": 265,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 46,
+   "distinct_ratio": 0.168,
+   "text_head": " the concepts is needed to improve math scores among U.S. high school students, which have remained stagnant for more than 30 years.\nThe study, called \"Early Pr"
+  },
+  {
+   "p": 266,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 11,
+   "distinct_ratio": 0.043,
+   "text_head": " ahead\" and that those who \"start behind generally stay ahead\" and that those who \"start behind generally stay ahead\" and that those who \"start behind generally"
+  },
+  {
+   "p": 267,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 11,
+   "distinct_ratio": 0.043,
+   "text_head": " 10 was the strongest math predictor of algebra knowledge at age 10 was the strongest math predictor of algebra knowledge at age 10 was the strongest math predi"
+  },
+  {
+   "p": 268,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 0.9799,
+   "longest_verbatim": 8,
+   "loop_period": 53,
+   "distinct_ratio": 0.168,
+   "text_head": " 2006.S. Department of Education's Institute for Special Education Research, said of the study: \"The results provide important cues to educators and researchers"
+  },
+  {
+   "p": 269,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 38,
+   "distinct_ratio": 0.133,
+   "text_head": " Flag. In the Emancipation Proclamation, President Abraham Lincoln not only extended freedom to those still enslaved within rebellious areas, he also opened the"
+  },
+  {
+   "p": 270,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 22,
+   "distinct_ratio": 0.078,
+   "text_head": ", and created groundbreaking works of art and entertainment. To perfect our Union and provide a better life for their children, and created groundbreaking works"
+  },
+  {
+   "p": 271,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 19,
+   "distinct_ratio": 0.074,
+   "text_head": " the United States, do hereby proclaim February 2011 as National African American History Month. I call upon the United States, do hereby proclaim February 2011"
+  },
+  {
+   "p": 272,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 56,
+   "distinct_ratio": 0.172,
+   "text_head": " to enjoying an abstract game, and many many other good things.\nWhereas in machines, playing chess and conversing is a an imitation, playacting if you will, of "
+  },
+  {
+   "p": 273,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 63,
+   "distinct_ratio": 0.195,
+   "text_head": " familiarity and human likeness, familiarity drops precipitously, and we freak out. In the Uncanny Valley, certain things become like humans (zombies, bunraku p"
+  },
+  {
+   "p": 274,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 26,
+   "distinct_ratio": 0.086,
+   "text_head": " are multi-way classification problems, for example, that of protein function annotation. What is the function of a given protein? There are multi-way classific"
+  },
+  {
+   "p": 275,
+   "emitted": 256,
+   "arms": {
+    "live": 249,
+    "longterm": 7,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 5,
+   "distinct_ratio": 0.02,
+   "text_head": " of evidence codes. Evidence of evidence codes. Evidence of evidence codes. Evidence of evidence codes. Evidence of evidence codes. Evidence of evidence codes. "
+  },
+  {
+   "p": 276,
+   "emitted": 256,
+   "arms": {
+    "live": 245,
+    "longterm": 11,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 3,
+   "distinct_ratio": 0.012,
+   "text_head": ", in fact, in fact, in fact, in fact, in fact, in fact, in fact, in fact, in fact, in fact, in fact, in fact, in fact, in fact, in fact, in fact"
+  },
+  {
+   "p": 277,
+   "emitted": 256,
+   "arms": {
+    "live": 244,
+    "longterm": 12,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 11,
+   "distinct_ratio": 0.039,
+   "text_head": "' to record the new version that confirms the electronic annotation' to record the new version that confirms the electronic annotation' to record the new versio"
+  },
+  {
+   "p": 278,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 10,
+   "distinct_ratio": 0.035,
+   "text_head": " the annotation. The next figure shows the qualities of the annotation. The next figure shows the qualities of the annotation. The next figure shows the qualiti"
+  },
+  {
+   "p": 279,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 40,
+   "distinct_ratio": 0.137,
+   "text_head": " to those of annotations curated electronically (IEA). The predictive power of purely automated methods (IEA) is shown on the left, and results from inference b"
+  },
+  {
+   "p": 280,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 12,
+   "distinct_ratio": 0.047,
+   "text_head": " part of the reason humans are not performing better than electronic, part of the reason humans are not performing better than electronic, part of the reason hu"
+  },
+  {
+   "p": 281,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 38,
+   "distinct_ratio": 0.125,
+   "text_head": " saying very little, but you increase your chances on being right covering all different types of binding. If you are saying that a protein is \u201ctranscription fa"
+  },
+  {
+   "p": 282,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 3,
+    "pool": 0
+   },
+   "novel8": 0.9598,
+   "longest_verbatim": 9,
+   "loop_period": 52,
+   "distinct_ratio": 0.188,
+   "text_head": " a result of Computationally Inferred Gene Ontology Annotations PLoS Computational Biology, 8 (5) DOI: 10.1371/journal.pcbi.1002533It's Bottoms Up For Antarctic"
+  },
+  {
+   "p": 283,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 38,
+   "distinct_ratio": 0.129,
+   "text_head": ", and as Bell took a close look at her radar images of the ice piled high atop the mountains, she noticed some extraordinary, strange features \u2014 blobs that she "
+  },
+  {
+   "p": 284,
+   "emitted": 256,
+   "arms": {
+    "live": 248,
+    "longterm": 8,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 9,
+   "distinct_ratio": 0.035,
+   "text_head": " Greece to study the air bubbles, from ancient Greece to study the air bubbles, from ancient Greece to study the air bubbles, from ancient Greece to study the a"
+  },
+  {
+   "p": 285,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 15,
+   "distinct_ratio": 0.059,
+   "text_head": " and air so thin it feels like you're at an elevation of 14, and air so thin it feels like you're at an elevation of 14, and air so thin it feels like you're at"
+  },
+  {
+   "p": 286,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 42,
+   "distinct_ratio": 0.152,
+   "text_head": " as 10 microns across.\nThe CNSTM is an ambient Scanning Tunneling Microscope (STM) capable of obtaining atomic resolution imaging, point spectroscopy, nanomanip"
+  },
+  {
+   "p": 287,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 3,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 11,
+   "distinct_ratio": 0.039,
+   "text_head": ", that person may say that he or she feels fine, that person may say that he or she feels fine, that person may say that he or she feels fine, that person may s"
+  },
+  {
+   "p": 288,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 25,
+   "distinct_ratio": 0.086,
+   "text_head": "cipation anti-Semitism \u2013 anti-Semitism based on race, not religion \u2014 signaled a radical change. Even though Emancipation anti-Semitism \u2013 anti-Semitism based on "
+  },
+  {
+   "p": 289,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 41,
+   "distinct_ratio": 0.129,
+   "text_head": ", but my particular nose.\u201d\nThat was the new type of anti-Semitism. It was divorced from religion \u2013 even though religion was the root and antecedent of it.\nIn 18"
+  },
+  {
+   "p": 290,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 20,
+   "distinct_ratio": 0.07,
+   "text_head": " the French.\nAs the French reviewed and analyzed their loss, it became clear to a number of the French.\nAs the French reviewed and analyzed their loss, it becam"
+  },
+  {
+   "p": 291,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 11,
+   "distinct_ratio": 0.039,
+   "text_head": " press and the army, which now stood to redeem the press and the army, which now stood to redeem the press and the army, which now stood to redeem the press and"
+  },
+  {
+   "p": 292,
+   "emitted": 256,
+   "arms": {
+    "live": 251,
+    "longterm": 5,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 61,
+   "distinct_ratio": 0.168,
+   "text_head": " workers are protected under the trial. In order exonerate himself from that accusation he ordered the trial. And not only did he order it, but he said he had p"
+  },
+  {
+   "p": 293,
+   "emitted": 256,
+   "arms": {
+    "live": 250,
+    "longterm": 6,
+    "pool": 0
+   },
+   "novel8": 0.9839,
+   "longest_verbatim": 8,
+   "loop_period": 59,
+   "distinct_ratio": 0.188,
+   "text_head": " were innocent,\" he said.\nIndeed, Dreyfus would be tried a second time; and there would be other trials against Dreyfus supporters even until as last as 1906. I"
+  },
+  {
+   "p": 294,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 56,
+   "distinct_ratio": 0.172,
+   "text_head": "based, J\u2019Accuse, meaning \u201cI Accuse.\u201d\nZola\u2019s research uncovered the whole plot. He realized that Esterhazy and Henry were behind it all and that Mercier and the"
+  },
+  {
+   "p": 295,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 32,
+   "distinct_ratio": 0.113,
+   "text_head": ". The caption said, \u201cTruth rising from its source.\u201d\nThe Long Road to Vindication\nAfter Zola, attacks against the verdict. The caption said, \u201cTruth rising from i"
+  },
+  {
+   "p": 296,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 63,
+   "distinct_ratio": 0.195,
+   "text_head": "The court decided that it would sentence Dreyfus to the amount of years he had already served, in effect freeing him. They found him guilty, which saved French "
+  },
+  {
+   "p": 297,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 53,
+   "distinct_ratio": 0.176,
+   "text_head": " most unlikely heroes. He didn\u2019t see the forces that he unleashed \u2013 of which one of them was Zionism.\nAs for the French, they felt that their national soul had "
+  },
+  {
+   "p": 298,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 38,
+   "distinct_ratio": 0.133,
+   "text_head": " to Cactus Springs, Colorado.\nA few years after the Central Pacific and the Union Pacific joined rails at Promontory Summit on May 10, 1869 the Fountain Creek &"
+  },
+  {
+   "p": 299,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 29,
+   "distinct_ratio": 0.09,
+   "text_head": " area in 1541. French (1739) and Spanish (1795) forts briefly existed on the site, and in 1797 the area in 1541. French (1739) and Spanish (1795) forts briefly"
+  },
+  {
+   "p": 300,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 36,
+   "distinct_ratio": 0.117,
+   "text_head": " 12, and a new city charter was granted in 1893. Economic development was accelerated after World War II. During the 1960s the civil rights movement greatly aff"
+  },
+  {
+   "p": 301,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 52,
+   "distinct_ratio": 0.152,
+   "text_head": " to the problem. It is an important wholesale centre. Manufactures include electronics, medical products and equipment, and paper products. Services (including "
+  },
+  {
+   "p": 302,
+   "emitted": 256,
+   "arms": {
+    "live": 230,
+    "longterm": 26,
+    "pool": 0
+   },
+   "novel8": 0.5382,
+   "longest_verbatim": 16,
+   "loop_period": 20,
+   "distinct_ratio": 0.07,
+   "text_head": "\nSUBHUMID AND HUMID ZONES\nThough the public for tours in 1982).\nSUBHUMID AND HUMID ZONES\nThough the public for tours in 1982).\nSUBHUMID AND HUM"
+  },
+  {
+   "p": 303,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 14,
+   "distinct_ratio": 0.051,
+   "text_head": "S. Navy facility is located in Millington to the north.S. Navy facility is located in Millington to the north.S. Navy facility is located in Millington to the n"
+  },
+  {
+   "p": 304,
+   "emitted": 256,
+   "arms": {
+    "live": 245,
+    "longterm": 11,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 10,
+   "distinct_ratio": 0.039,
+   "text_head": " transmitted diseases, although females who are just becoming sexually transmitted diseases, although females who are just becoming sexually transmitted disease"
+  },
+  {
+   "p": 305,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 43,
+   "distinct_ratio": 0.148,
+   "text_head": " is rubbed, bacteria can be pushed into the urethra. You can get a bladder infection from oral sex too. Infections are also common in women who wear tight jeans"
+  },
+  {
+   "p": 306,
+   "emitted": 256,
+   "arms": {
+    "live": 250,
+    "longterm": 6,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 25,
+   "distinct_ratio": 0.098,
+   "text_head": " by mouth, the bladder cleanses itself a little bit more..\nVitamin C may also be recommended for you to take by mouth, the bladder cleanses itself a little bit "
+  },
+  {
+   "p": 307,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 45,
+   "distinct_ratio": 0.156,
+   "text_head": " the water. Avoid prolonged exposure to moisture in the genital area by not wearing nylon underwear or wet swimsuits. Remember that wearing underwear with cotto"
+  },
+  {
+   "p": 308,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 22,
+   "distinct_ratio": 0.082,
+   "text_head": "-Barr, Inflammatory Bowel and Peptic Ulcers and Bladder infection.\nPlease e-Barr, Inflammatory Bowel and Peptic Ulcers and Bladder infection.\nPlease e-Barr,"
+  },
+  {
+   "p": 309,
+   "emitted": 256,
+   "arms": {
+    "live": 240,
+    "longterm": 16,
+    "pool": 0
+   },
+   "novel8": 0.755,
+   "longest_verbatim": 14,
+   "loop_period": 28,
+   "distinct_ratio": 0.105,
+   "text_head": " the Perennial Classics 2003 paperback edition of Our Town. We cannot offer interpretations about citations as this is an automated procedure. Please refer to t"
+  },
+  {
+   "p": 310,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 27,
+   "distinct_ratio": 0.09,
+   "text_head": " a culture of the lower classes separate from and opposed to \"true education\" towards the end of the century, a usage that became established a culture of the l"
+  },
+  {
+   "p": 311,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 42,
+   "distinct_ratio": 0.141,
+   "text_head": " in the end up playing it over and over and over.\nBut Gaga- her sound is very late 80s mid 90s to a degree. In those cases you see a lot of \"Recycled in the end"
+  },
+  {
+   "p": 312,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 35,
+   "distinct_ratio": 0.117,
+   "text_head": " the year when a tree known as the sal is blossoming. Birds are sacrificed in a sacred grove after which the cult returns to the homr of the village shaman wher"
+  },
+  {
+   "p": 313,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 65,
+   "distinct_ratio": 0.199,
+   "text_head": "ation from the sun\u2019s glare, and will brighten slightly each morning. Venus is now out of sight, as it is passing around the far side of the sun from our perspec"
+  },
+  {
+   "p": 314,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 43,
+   "distinct_ratio": 0.141,
+   "text_head": ".\nAs we celebrate our independence this July 4, Earth will be at aphelion (at its greatest distance from the sun). The precise time is 10 a.m. Perihelion, the E"
+  },
+  {
+   "p": 315,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 54,
+   "distinct_ratio": 0.184,
+   "text_head": " most between 1995-2002. This historical information can give scientists clues about where it's likely to strike again. And with tornado, monsoon, and hurricane"
+  },
+  {
+   "p": 316,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 26,
+   "distinct_ratio": 0.09,
+   "text_head": ".\nThe upshot? Warmer areas over land tend to attract the most lightning. And the patterns seem to be quite predictable.\nThe upshot? Warmer areas over land tend "
+  },
+  {
+   "p": 317,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 31,
+   "distinct_ratio": 0.117,
+   "text_head": " the internet to look for health or medical information?\"\nIn surveys we conducted between 2003-2007 (and plan to repeat in coming months), respondents were prom"
+  },
+  {
+   "p": 318,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 22,
+   "distinct_ratio": 0.078,
+   "text_head": " thought\" to the coming presidential election, and many are going online to spread news and information about their candidate of thought\" to the coming presiden"
+  },
+  {
+   "p": 319,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 9,
+   "distinct_ratio": 0.035,
+   "text_head": ".\nNewly diagnosed e-patients.\nNewly diagnosed e-patients.\nNewly diagnosed e-patients.\nNewly diagnosed e-patients.\nNewly diagnosed e-patients.\nNew"
+  },
+  {
+   "p": 320,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 25,
+   "distinct_ratio": 0.09,
+   "text_head": " health front, there is a generalized fear of misinformation, but the Pew Internet Project has evidence that people are being smart about the health front, ther"
+  },
+  {
+   "p": 321,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 3,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 38,
+   "distinct_ratio": 0.129,
+   "text_head": " and long-one percent of e-patients say they or someone they know has been significantly helped by following medical advice or health information found on the i"
+  },
+  {
+   "p": 322,
+   "emitted": 256,
+   "arms": {
+    "live": 250,
+    "longterm": 6,
+    "pool": 0
+   },
+   "novel8": 0.8876,
+   "longest_verbatim": 9,
+   "loop_period": 18,
+   "distinct_ratio": 0.07,
+   "text_head": " will overshadow Charles Darwin described way back in his 1859 treatise On the Origin of Species will overshadow Charles Darwin described way back in his 1859 t"
+  },
+  {
+   "p": 323,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 17,
+   "distinct_ratio": 0.062,
+   "text_head": " and often detrimental, genetic variations that are suppressed in the wild can become common in captive and often detrimental, genetic variations that are suppr"
+  },
+  {
+   "p": 324,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 19,
+   "distinct_ratio": 0.066,
+   "text_head": " from an ecosystem can also trigger changes that makes the ecosystem itself less hospitable to the very species from an ecosystem can also trigger changes that "
+  },
+  {
+   "p": 325,
+   "emitted": 256,
+   "arms": {
+    "live": 247,
+    "longterm": 9,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 13,
+   "distinct_ratio": 0.047,
+   "text_head": "asons for the water while lathering in the shower.\nReasons for the water while lathering in the shower.\nReasons for the water while lathering in the shower.\nRea"
+  },
+  {
+   "p": 326,
+   "emitted": 256,
+   "arms": {
+    "live": 250,
+    "longterm": 6,
+    "pool": 0
+   },
+   "novel8": 0.9679,
+   "longest_verbatim": 9,
+   "loop_period": 55,
+   "distinct_ratio": 0.172,
+   "text_head": " m in height and having a high efficiency 4.8 lpf model (HET), or a dual 3/6 lpf model. Older models can use as much as 13 to 26 litres of water per flush. A fa"
+  },
+  {
+   "p": 327,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 37,
+   "distinct_ratio": 0.129,
+   "text_head": " ultra low flow 1.9 lpm or 0.5 gallon per minute devices.\nInsulate water pipes to reduce hot water delivery delay (and wasted water) experienced while waiting f"
+  },
+  {
+   "p": 328,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 60,
+   "distinct_ratio": 0.191,
+   "text_head": "-in into a sink garbage disposal system. Sink garbage disposal systems consume hundreds of litres of water each week to send matter down the drain, and increase"
+  },
+  {
+   "p": 329,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 39,
+   "distinct_ratio": 0.148,
+   "text_head": " anywhere between 100 \u2013 200 litres of water per load. Operate washing machines at full capacity and/or if your machine has a \"suds-saver\" feature, be sure to us"
+  },
+  {
+   "p": 330,
+   "emitted": 256,
+   "arms": {
+    "live": 245,
+    "longterm": 11,
+    "pool": 0
+   },
+   "novel8": 0.8835,
+   "longest_verbatim": 12,
+   "loop_period": 49,
+   "distinct_ratio": 0.172,
+   "text_head": " of the two domains may not be a bad thing.2 TgN yr\u22121 (9%), whereas isoprene emissions decrease by \u223c50 TgC yr\u22121 (\u221212%). The analysis shows increases in simulate"
+  },
+  {
+   "p": 331,
+   "emitted": 256,
+   "arms": {
+    "live": 246,
+    "longterm": 10,
+    "pool": 0
+   },
+   "novel8": 0.8876,
+   "longest_verbatim": 9,
+   "loop_period": 17,
+   "distinct_ratio": 0.062,
+   "text_head": " Date||March 1, and J. Lelieveld|\n|Publication Date||March 1, and J. Lelieveld|\n|Publication Date||March 1, and J. Lelieveld|\n"
+  },
+  {
+   "p": 332,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 45,
+   "distinct_ratio": 0.145,
+   "text_head": " and events.\n- Asking questions \u2013 4-H SET is a resource for becoming an engaged citizen in a democratic society resolving critical issues.\n- Getting excited abo"
+  },
+  {
+   "p": 333,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 3,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 11,
+   "distinct_ratio": 0.043,
+   "text_head": ".\n4-H leaders, interested volunteers and parents.\n4-H leaders, interested volunteers and parents.\n4-H leaders, interested volunteers and parents.\n4-H leaders, i"
+  },
+  {
+   "p": 334,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 34,
+   "distinct_ratio": 0.125,
+   "text_head": "\nRobert Penn Warren (1905-1989) was born in Guthrie, Kentucky, and attended Vanderbilt University, where he became a member of the Fugitive movement.\nRobert Pen"
+  },
+  {
+   "p": 335,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 39,
+   "distinct_ratio": 0.121,
+   "text_head": " judges at dog shows, which were fast gaining in popularity.\nA dog might win a class at Birmingham one week and come last at a show in London a month later.\nThe"
+  },
+  {
+   "p": 336,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 0.9839,
+   "longest_verbatim": 8,
+   "loop_period": 52,
+   "distinct_ratio": 0.188,
+   "text_head": " an external variable, said: \"The standard set by 'Mr Smith's Major' must surely be one of the most important milestones in the six-thousand-year-old relationsh"
+  },
+  {
+   "p": 337,
+   "emitted": 256,
+   "arms": {
+    "live": 251,
+    "longterm": 5,
+    "pool": 0
+   },
+   "novel8": 0.9759,
+   "longest_verbatim": 8,
+   "loop_period": 37,
+   "distinct_ratio": 0.125,
+   "text_head": "The most important feature of sizes and colours. But in the show ring they were expected to have a defined shape that aspired to the ideal set out in the breed "
+  },
+  {
+   "p": 338,
+   "emitted": 256,
+   "arms": {
+    "live": 240,
+    "longterm": 16,
+    "pool": 0
+   },
+   "novel8": 0.9357,
+   "longest_verbatim": 8,
+   "loop_period": 15,
+   "distinct_ratio": 0.059,
+   "text_head": "ridium spmgenes from the pancreas. Somatostridium spmgenes from the pancreas. Somatostridium spmgenes from the pancreas. Somatostridium sp"
+  },
+  {
+   "p": 339,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 25,
+   "distinct_ratio": 0.086,
+   "text_head": ".\nA hormone made by the delta cells of the pancreas (in areas called the islets of Langerh.\nA hormone made by the delta cells of the pancreas (in areas called t"
+  },
+  {
+   "p": 340,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 36,
+   "distinct_ratio": 0.121,
+   "text_head": "-coupled somatostatin receptors and inhibition of the release of numerous secondary hormones. Somatostatin has two active forms produced by alternative cleavage"
+  },
+  {
+   "p": 341,
+   "emitted": 256,
+   "arms": {
+    "live": 251,
+    "longterm": 5,
+    "pool": 0
+   },
+   "novel8": 0.9799,
+   "longest_verbatim": 8,
+   "loop_period": 42,
+   "distinct_ratio": 0.145,
+   "text_head": " XFEL begins, to form muscles, neurons and other bodily parts. Inside each cell's nucleus, genetic sequences known as enhancers act like remote controls, switch"
+  },
+  {
+   "p": 342,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 7,
+   "distinct_ratio": 0.027,
+   "text_head": " an enhancer and the presence of an enhancer and the presence of an enhancer and the presence of an enhancer and the presence of an enhancer and the presence of"
+  },
+  {
+   "p": 343,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 8,
+   "distinct_ratio": 0.023,
+   "text_head": ", Hittites, Perizzites, Hittites, Perizzites, Hittites, Perizzites, Hittites, Perizzites, Hittites, Perizzites, Hittites, Perizzites"
+  },
+  {
+   "p": 344,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 52,
+   "distinct_ratio": 0.152,
+   "text_head": " I am too ashamed and humiliated to raise my face to you, my God, for our wicked deeds are heaped up above our heads and our guilt reaches up to heaven. 7From t"
+  },
+  {
+   "p": 345,
+   "emitted": 256,
+   "arms": {
+    "live": 245,
+    "longterm": 11,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 3,
+   "distinct_ratio": 0.012,
+   "text_head": ". 12h. 12h. 12h. 12h. 12h. 12h. 12h. 12h. 12h. 12h. 12h. 12h. 12h. 12h. 12h. 12h"
+  },
+  {
+   "p": 346,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 3,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 11,
+   "distinct_ratio": 0.043,
+   "text_head": ". The allusion may be to a distinct social group. The allusion may be to a distinct social group. The allusion may be to a distinct social group. The allusion m"
+  },
+  {
+   "p": 347,
+   "emitted": 256,
+   "arms": {
+    "live": 246,
+    "longterm": 10,
+    "pool": 0
+   },
+   "novel8": 0.8916,
+   "longest_verbatim": 11,
+   "loop_period": 39,
+   "distinct_ratio": 0.141,
+   "text_head": "alogy and she said something that caught my attention.\nProf. Yoram Barak of Tel Aviv University's Sackler School of Medicine is engaged in the \"attempt to find "
+  },
+  {
+   "p": 348,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 64,
+   "distinct_ratio": 0.203,
+   "text_head": ".\nProf. Yoram Barak\nWe may be a long way off from being able to genetically engineer happiness, Prof. Barak says, but we can start by thinking positively. Much "
+  },
+  {
+   "p": 349,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 51,
+   "distinct_ratio": 0.168,
+   "text_head": " And we have been able to show that there is a stabilization of the neurological disability as well.\"\nFor healthy individuals, Prof. Barak says that his happine"
+  },
+  {
+   "p": 350,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 51,
+   "distinct_ratio": 0.18,
+   "text_head": " and emissions reduction and cheaper transport from shorter routes.\nThe Economic Lesson\nPerhaps one of the first environmentalists, Reverend Thomas Malthus told"
+  },
+  {
+   "p": 351,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 27,
+   "distinct_ratio": 0.094,
+   "text_head": " sides are a million interesting questions one can begin to address.\"\nThe researcher can now begin to determine what separates mammoths from their closest sides"
+  },
+  {
+   "p": 352,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 17,
+   "distinct_ratio": 0.062,
+   "text_head": " other work, researchers sequenced mitochondrial DNA from a mammoth, but that reveals only the other work, researchers sequenced mitochondrial DNA from a mammot"
+  },
+  {
+   "p": 353,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 48,
+   "distinct_ratio": 0.152,
+   "text_head": " other African animals to the American plains. And a Russian team has created a Pleistocene Park to investigate mysteries of the mammoth.\n\u00a9 2012 LiveScience.com"
+  },
+  {
+   "p": 354,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 61,
+   "distinct_ratio": 0.188,
+   "text_head": " one facing in and reciprocally. Basically because the extremity popinting out are hydrophilic and cannot cross the hydrophobic membrane.\nScience has proof with"
+  },
+  {
+   "p": 355,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 17,
+   "distinct_ratio": 0.059,
+   "text_head": " the water's surface.\nI think the use of the term \"traversing the water's surface.\nI think the use of the term \"traversing the water's surface.\nI think the use "
+  },
+  {
+   "p": 356,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 3,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 15,
+   "distinct_ratio": 0.055,
+   "text_head": " and Harry Busteed (they were known as 'The Three Harrys'), and Harry Busteed (they were known as 'The Three Harrys'), and Harry Busteed (they were known as 'Th"
+  },
+  {
+   "p": 357,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 34,
+   "distinct_ratio": 0.121,
+   "text_head": " week. An inventive genius, he is best known for the patented Sopwith-Kauper interrupter gear which synchronized the firing of a machine-gun through a week. An "
+  },
+  {
+   "p": 358,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 3,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 14,
+   "distinct_ratio": 0.055,
+   "text_head": ". He was a partner in the Adelaide Radio Co., manufacturing radio equipment. He was a partner in the Adelaide Radio Co., manufacturing radio equipment. He was a"
+  },
+  {
+   "p": 359,
+   "emitted": 256,
+   "arms": {
+    "live": 250,
+    "longterm": 6,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 13,
+   "distinct_ratio": 0.047,
+   "text_head": " S.\nAt the invitation of the director, Group Captain Eric S.\nAt the invitation of the director, Group Captain Eric S.\nAt the invitation of the director, Group C"
+  },
+  {
+   "p": 360,
+   "emitted": 256,
+   "arms": {
+    "live": 246,
+    "longterm": 10,
+    "pool": 0
+   },
+   "novel8": 0.9277,
+   "longest_verbatim": 12,
+   "loop_period": 70,
+   "distinct_ratio": 0.195,
+   "text_head": "aystack\nsearches for disease genes, 'Kauper, Henry Alexis (Harry) (1888\u20131942)', Australian Dictionary of Biography, National Centre of Biography, Australian Nat"
+  },
+  {
+   "p": 361,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 30,
+   "distinct_ratio": 0.094,
+   "text_head": " of the Jewish race, and to guard against any practice that might vitiate the purity of the race, or \u201cimpair the racial qualities of the Jewish race, and to gua"
+  },
+  {
+   "p": 362,
+   "emitted": 256,
+   "arms": {
+    "live": 236,
+    "longterm": 20,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 9,
+   "distinct_ratio": 0.035,
+   "text_head": " are giardia and found that the offenders are giardia and found that the offenders are giardia and found that the offenders are giardia and found that the offen"
+  },
+  {
+   "p": 363,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 39,
+   "distinct_ratio": 0.098,
+   "text_head": " encourage the reproduction of the good and \u201cblessed\u201d human protoplasm and the elimination of the impure and \u201ccursed\u201d human protoplasm. According to encourage t"
+  },
+  {
+   "p": 364,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 18,
+   "distinct_ratio": 0.07,
+   "text_head": " example,15 and surely deserves our pity when he departs from this earth.16 For example,15 and surely deserves our pity when he departs from this earth.16 For e"
+  },
+  {
+   "p": 365,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 54,
+   "distinct_ratio": 0.18,
+   "text_head": " same reason, the intermarriage between blonds or between dark-complexioned people was not countenanced.23 A number of precautions in sexual relations were pres"
+  },
+  {
+   "p": 366,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 39,
+   "distinct_ratio": 0.125,
+   "text_head": " the camels, that is the woman whom the Lord hath appointed for my master\u2019s son.\u201d Suppose that woman had some physical defects, would she have been a suitable m"
+  },
+  {
+   "p": 367,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 63,
+   "distinct_ratio": 0.199,
+   "text_head": " a young girl was condemned in unequivocal terms.36 Persons or families manifesting continuous antagonism to each other were advised not to intermarry.37 Great,"
+  },
+  {
+   "p": 368,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 3,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 14,
+   "distinct_ratio": 0.055,
+   "text_head": " the University of Minnesota, exclaimed: \u201cif I were to choose the University of Minnesota, exclaimed: \u201cif I were to choose the University of Minnesota, exclaime"
+  },
+  {
+   "p": 369,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 3,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 37,
+   "distinct_ratio": 0.129,
+   "text_head": " life off the truth, so well express by a modern student of eugenics, that \u201cReligion would be a more effective thing, if everybody had a healthy emotional natur"
+  },
+  {
+   "p": 370,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 16,
+   "distinct_ratio": 0.055,
+   "text_head": " other hand, married the daughter of Abinadab, and history records the other hand, married the daughter of Abinadab, and history records the other hand, married"
+  },
+  {
+   "p": 371,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 25,
+   "distinct_ratio": 0.07,
+   "text_head": " righteous and wicked who thrive and flourish, are usually the descendants of righteous parents, while those who suffer and fail materially are the righteous an"
+  },
+  {
+   "p": 372,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 32,
+   "distinct_ratio": 0.121,
+   "text_head": " the following suggestive quotation from a well-known eugenist clearly indicates. \u201cFamilies in which good and noble qualities of mind and body have become the f"
+  },
+  {
+   "p": 373,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 3,
+   "distinct_ratio": 0.012,
+   "text_head": "\n5.\n5.\n5.\n5.\n5.\n5.\n5.\n5.\n5.\n5.\n5.\n5.\n5.\n5.\n5.\n5."
+  },
+  {
+   "p": 374,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 29,
+   "distinct_ratio": 0.059,
+   "text_head": "\n15. Nedarim 64b.\n16. M. K. 27b.\n17. B. B. 110b.\n15. Nedarim 64b.\n16. M. K. 27b."
+  },
+  {
+   "p": 375,
+   "emitted": 256,
+   "arms": {
+    "live": 250,
+    "longterm": 6,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 6,
+   "distinct_ratio": 0.023,
+   "text_head": " to note that a late authority to note that a late authority to note that a late authority to note that a late authority to note that a late authority to note t"
+  },
+  {
+   "p": 376,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 26,
+   "distinct_ratio": 0.059,
+   "text_head": "b.\n48. Kiddushin 49b; cf. also Pesachim 49b.\n49 Pesachim 49b.\n48. Kiddushin 49b; cf. also Pesachim 49b.\n49"
+  },
+  {
+   "p": 377,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 33,
+   "distinct_ratio": 0.117,
+   "text_head": "-D printing of toys, iPhone covers, and jewelry continues to grab headlines (see \u201cThe Difference Between Makers and Manufacturers\u201d), much of 3-D printing of toy"
+  },
+  {
+   "p": 378,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 41,
+   "distinct_ratio": 0.137,
+   "text_head": "\ufffds first-generation printer. The new, faster machine will also find commercial use. Thiel says numerous medical, life sciences, and nanotechnology companies are"
+  },
+  {
+   "p": 379,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 59,
+   "distinct_ratio": 0.168,
+   "text_head": " do, and the Nanoscribe tool excels at it,\u201d Greer says. \u201cI don\u2019t think there is another company out there that is capable of such precision.\u201d Greer\u2019s research"
+  },
+  {
+   "p": 380,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 43,
+   "distinct_ratio": 0.113,
+   "text_head": "\n- To know the identity of your health care provider.\n- To know the contents of your medical record through interpretation by your health care provider.\nAs a pa"
+  },
+  {
+   "p": 381,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 27,
+   "distinct_ratio": 0.098,
+   "text_head": " which turned out to be\n> remarkably good insulation against cold - think of\n> birds huddling together in a burrow, which turned out to be\n> remarkably good ins"
+  },
+  {
+   "p": 382,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 38,
+   "distinct_ratio": 0.137,
+   "text_head": " to drug production, in the 21st century more and more medicines for different illnesses are being produced. This has had a positive effect on people\u2019s health, "
+  },
+  {
+   "p": 383,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 22,
+   "distinct_ratio": 0.078,
+   "text_head": " and medicine are rare, but do exist. One such example is Dr. Lindsay Rosenwald, who studied finance and medicine are rare, but do exist. One such example is Dr"
+  },
+  {
+   "p": 384,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 9,
+   "distinct_ratio": 0.035,
+   "text_head": ", they incur greater fuel consumption and add time, they incur greater fuel consumption and add time, they incur greater fuel consumption and add time, they inc"
+  },
+  {
+   "p": 385,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 17,
+   "distinct_ratio": 0.066,
+   "text_head": " the Atkins Project, a $4.6 million collaborative research and development project funded by the Atkins Project, a $4.6 million collaborative research and devel"
+  },
+  {
+   "p": 386,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 56,
+   "distinct_ratio": 0.18,
+   "text_head": ". For other polymer systems, there are support structures that are either land-filled or dissolved into waste water again.\u201d\nDepending on the product in question"
+  },
+  {
+   "p": 387,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 56,
+   "distinct_ratio": 0.203,
+   "text_head": " but it needs continual mixing with fresh powder (roughly a 60:40 ratio). This inevitably leads to a large amount of waste. By comparison, support structures in"
+  },
+  {
+   "p": 388,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 48,
+   "distinct_ratio": 0.16,
+   "text_head": " to break off easily, and generates no in-process waste in the machine. Byrum says 3D printers have traditionally had a significant amount of in-process waste. "
+  },
+  {
+   "p": 389,
+   "emitted": 256,
+   "arms": {
+    "live": 229,
+    "longterm": 27,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 6,
+   "distinct_ratio": 0.023,
+   "text_head": "The best data that\u201cThe best data that\u201cThe best data that\u201cThe best data that\u201cThe best data that\u201cThe best data that\u201cThe best data that\u201cThe best data that\u201c"
+  },
+  {
+   "p": 390,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 58,
+   "distinct_ratio": 0.184,
+   "text_head": " that the lifecycle of the part itself has zero carbon impact on the environment.\nSolido\u2019s 3D desktop prototype printer, the SD300 Pro 3D printer, enables users"
+  },
+  {
+   "p": 391,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 26,
+   "distinct_ratio": 0.094,
+   "text_head": ", it has a 2- or 4-gal. water level and selectable cycle lengths.\nSMART Supports from Stratas, it has a 2- or 4-gal. water level and selectable cycle lengths.\nS"
+  },
+  {
+   "p": 392,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 0.9799,
+   "longest_verbatim": 8,
+   "loop_period": 46,
+   "distinct_ratio": 0.156,
+   "text_head": " models of letters and clamping systems, as well as for other uses.\nManufacturers are also sensitive to recycling issues. Most note when their materials are rec"
+  },
+  {
+   "p": 393,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 56,
+   "distinct_ratio": 0.199,
+   "text_head": ", Solido has a recycling program where every SD300 Pro 3D printer shipped will include a pre-paid pouch for sending back excess material and consumables contain"
+  },
+  {
+   "p": 394,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 28,
+   "distinct_ratio": 0.109,
+   "text_head": "Tuck says that in terms of machinery, AM uses very little energy during processing compared to traditional manufacturing on a per-hour basis.\nTuck says that in "
+  },
+  {
+   "p": 395,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 3,
+    "pool": 0
+   },
+   "novel8": 0.9679,
+   "longest_verbatim": 9,
+   "loop_period": 60,
+   "distinct_ratio": 0.184,
+   "text_head": " to achieve the need for a heater in the machine. In addition, the company has changed motors.\n\u201cThere\u2019s a big blower motor inside that creates the vacuum that w"
+  },
+  {
+   "p": 396,
+   "emitted": 256,
+   "arms": {
+    "live": 250,
+    "longterm": 6,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 15,
+   "distinct_ratio": 0.055,
+   "text_head": " won\u2019s expert in rapid technologies and has been immersed in the tech won\u2019s expert in rapid technologies and has been immersed in the tech won\u2019s expert in rapid"
+  },
+  {
+   "p": 397,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 45,
+   "distinct_ratio": 0.152,
+   "text_head": " largest free-weight activity is usually a fairly straightforward (manual) task, which adds value to the overall workout data set.Nuclear Power Is the Future\nNu"
+  },
+  {
+   "p": 398,
+   "emitted": 256,
+   "arms": {
+    "live": 247,
+    "longterm": 9,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 11,
+   "distinct_ratio": 0.039,
+   "text_head": " be used in the nuclear portion of the plant began to be used in the nuclear portion of the plant began to be used in the nuclear portion of the plant began to "
+  },
+  {
+   "p": 399,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 59,
+   "distinct_ratio": 0.199,
+   "text_head": ", and construction pipeline were canceled in the aftermath of Three Mile Island. So complete was this rout that not a single new nuclear power plant has been or"
+  },
+  {
+   "p": 400,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 49,
+   "distinct_ratio": 0.148,
+   "text_head": "000-megawatt nuclear power plants to the U.S. power supplysystem.\nWhile the United States has been suffering its crisis of confidence about nuclear energy, much"
+  },
+  {
+   "p": 401,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 28,
+   "distinct_ratio": 0.105,
+   "text_head": " to answer these questions adequately could imperil the nuclear revival so many have proclaimed isnigh.\nThe beauty of nuclear fission is its ability to answer t"
+  },
+  {
+   "p": 402,
+   "emitted": 256,
+   "arms": {
+    "live": 242,
+    "longterm": 14,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 5,
+   "distinct_ratio": 0.02,
+   "text_head": " Act of the Atomic Energy Act of the Atomic Energy Act of the Atomic Energy Act of the Atomic Energy Act of the Atomic Energy Act of the Atomic Energy Act of th"
+  },
+  {
+   "p": 403,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 48,
+   "distinct_ratio": 0.148,
+   "text_head": " speed of a conventional reactor is 40 to 60 years, perhapslonger\u2014the price of fuel is close to irrelevant in figuring the cost of electricity. The nuclear indu"
+  },
+  {
+   "p": 404,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 61,
+   "distinct_ratio": 0.211,
+   "text_head": " generated by natural gas. (Worldwide, nuclear power provides 16 percent of all electricity.) Hydropower accounts for about six percent. Fashionable but unecono"
+  },
+  {
+   "p": 405,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 44,
+   "distinct_ratio": 0.156,
+   "text_head": " we are surprised that our nation \u201cmove beyond apetroleum-based economy.\u201d Oil will remain critical to the energy economy for as long as anyone can foresee, sinc"
+  },
+  {
+   "p": 406,
+   "emitted": 256,
+   "arms": {
+    "live": 250,
+    "longterm": 6,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 25,
+   "distinct_ratio": 0.094,
+   "text_head": " one has really endangered. The massive concrete containment structures that are standard on almost all nuclear reactors did their job and ensured that no one h"
+  },
+  {
+   "p": 407,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 40,
+   "distinct_ratio": 0.148,
+   "text_head": " system, and nuclearknow-how are by no means unfounded. And for all of the nuclear industry\u2019s protestations about its safety record amassed almost 3,000 years o"
+  },
+  {
+   "p": 408,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 17,
+   "distinct_ratio": 0.066,
+   "text_head": ", an international consortium explicitly devoted to fostering technologies that limit proliferationrisks.\nMeanwhile, an international consortium explicitly devo"
+  },
+  {
+   "p": 409,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 9,
+   "distinct_ratio": 0.035,
+   "text_head": " the material suitable for use as nuclear fuel but the material suitable for use as nuclear fuel but the material suitable for use as nuclear fuel but the mater"
+  },
+  {
+   "p": 410,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 44,
+   "distinct_ratio": 0.152,
+   "text_head": " a postwar era. Nor was it much on the radar screen in the 1970s when concerns about global cooling were in vogue. And even those who have raised the specter of"
+  },
+  {
+   "p": 411,
+   "emitted": 256,
+   "arms": {
+    "live": 250,
+    "longterm": 6,
+    "pool": 0
+   },
+   "novel8": 0.9799,
+   "longest_verbatim": 8,
+   "loop_period": 48,
+   "distinct_ratio": 0.172,
+   "text_head": "\u00e7eff Carroff of nuclear energy\u2019s apparent advantages (even when weighed against its risks), its renaissance faces several challenges. The chief question is what"
+  },
+  {
+   "p": 412,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 57,
+   "distinct_ratio": 0.172,
+   "text_head": " the developing world will greatly benefit if granted access to cheap, reliable sources of energy. According to the United Nations, 2.4 billion people lack acce"
+  },
+  {
+   "p": 413,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 11,
+   "distinct_ratio": 0.039,
+   "text_head": " studies published by MIT in 2003 and by the University of studies published by MIT in 2003 and by the University of studies published by MIT in 2003 and by the"
+  },
+  {
+   "p": 414,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 54,
+   "distinct_ratio": 0.199,
+   "text_head": " example to a level that would make them economically competitive with new nuclearplants.\nSchulz deals with reactor safety by saying: \u201cGod willing, Three Mile I"
+  },
+  {
+   "p": 415,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 16,
+   "distinct_ratio": 0.055,
+   "text_head": "\nSchulz never once addresses the issue of the proliferation risk of uranium enrichment.\nSchulz never once addresses the issue of the proliferation risk of urani"
+  },
+  {
+   "p": 416,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 33,
+   "distinct_ratio": 0.121,
+   "text_head": ", which used a small commercial reprocessing plant to become a nuclear weapon state. It had already credibly claimed to be one at the time he wrote his article,"
+  },
+  {
+   "p": 417,
+   "emitted": 256,
+   "arms": {
+    "live": 248,
+    "longterm": 8,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 16,
+   "distinct_ratio": 0.062,
+   "text_head": " challenges political leaders and created an expensive mess that will endure for many generations. It challenges political leaders and created an expensive mess"
+  },
+  {
+   "p": 418,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 44,
+   "distinct_ratio": 0.148,
+   "text_head": " people below the poverty level: 4.9 percent\nPersons who speak a language other than English at home: 32.9\n- More facts and stats\nFairfax County operates under "
+  },
+  {
+   "p": 419,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 62,
+   "distinct_ratio": 0.188,
+   "text_head": " in the county may vote for the Chairman. The Board elects the Vice Chairman annually from among its members at its first meeting in January.\nBoard members are "
+  },
+  {
+   "p": 420,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 3,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 12,
+   "distinct_ratio": 0.047,
+   "text_head": " and empower people to form their own opinions on the climate change and empower people to form their own opinions on the climate change and empower people to f"
+  },
+  {
+   "p": 421,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 48,
+   "distinct_ratio": 0.152,
+   "text_head": " behind climate change and understand how to reduce personal impact. With educational resources covering topics such as the greenhouse effect, Arctic sea ice de"
+  },
+  {
+   "p": 422,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 65,
+   "distinct_ratio": 0.215,
+   "text_head": " new study from the most finely targeted areas. In addition to serving free online weather information to millions of unique users every month, Weather Undergro"
+  },
+  {
+   "p": 423,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 46,
+   "distinct_ratio": 0.141,
+   "text_head": ", the illness is a major cause of heart disease in children. About 1,800 new cases are diagnosed in the US each year, and the incidence is on the rise. Kawasaki"
+  },
+  {
+   "p": 424,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 34,
+   "distinct_ratio": 0.105,
+   "text_head": "owai River, less than 2 percent of persons with Kawasaki disease develop the disease more than once.|\nWhy is Kawasaki disease a concern?\n|Kowai River, less than"
+  },
+  {
+   "p": 425,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 23,
+   "distinct_ratio": 0.082,
+   "text_head": " the effects on the heart caused by Kawasaki disease are temporary, and resolve within five or six weeks. However, the effects on the heart caused by Kawasaki d"
+  },
+  {
+   "p": 426,
+   "emitted": 256,
+   "arms": {
+    "live": 240,
+    "longterm": 16,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 2,
+   "distinct_ratio": 0.008,
+   "text_head": " as well as well as well as well as well as well as well as well as well as well as well as well as well as well as well as well as well as well as well as well"
+  },
+  {
+   "p": 427,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 12,
+   "distinct_ratio": 0.047,
+   "text_head": "or Volts): Unit of measure for electromotive force (or Volts): Unit of measure for electromotive force (or Volts): Unit of measure for electromotive force (or V"
+  },
+  {
+   "p": 428,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 36,
+   "distinct_ratio": 0.129,
+   "text_head": " a two-part series.\nThousands of coal miners continued to suffer and die from black lung during the 40 years that tough new limits on exposure to coal dust were"
+  },
+  {
+   "p": 429,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 26,
+   "distinct_ratio": 0.094,
+   "text_head": ", a 47-year-old former coal miner from Pounding Mill, Va., who worked 21 years underground.\nMcCowan, a 47-year-old former coal miner from Pounding Mill, Va., wh"
+  },
+  {
+   "p": 430,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 33,
+   "distinct_ratio": 0.109,
+   "text_head": "Va., says he has tested 40,000 coal miners in the last 50 years.\nDonald Rasmussen, 84, a pulmonologist in Beckley, W.Va., says he has tested 40,000 coal miners "
+  },
+  {
+   "p": 431,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 3,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 47,
+   "distinct_ratio": 0.168,
+   "text_head": " played Peter.\nIn 1991, the Labor Department levied civil fines of more than $6.5 million against about 500 coal mines for tampering with mine dust samples.\nThe"
+  },
+  {
+   "p": 432,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 29,
+   "distinct_ratio": 0.105,
+   "text_head": ".\n\"If I would have [worn] a dust pump 50 percent of the time, they would have shut down,\" Wriston says.\n\"If I would have [worn] a dust pump 50 percent of the ti"
+  },
+  {
+   "p": 433,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 20,
+   "distinct_ratio": 0.078,
+   "text_head": ". In some cases, sampling was considered so egregiously deficient that MSHA withdrew dust-testing certification. In some cases, sampling was considered so egreg"
+  },
+  {
+   "p": 434,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 11,
+   "distinct_ratio": 0.043,
+   "text_head": ".\nDespite those differences and the record of fraudulent industry.\nDespite those differences and the record of fraudulent industry.\nDespite those differences an"
+  },
+  {
+   "p": 435,
+   "emitted": 256,
+   "arms": {
+    "live": 245,
+    "longterm": 11,
+    "pool": 0
+   },
+   "novel8": 0.9237,
+   "longest_verbatim": 12,
+   "loop_period": 64,
+   "distinct_ratio": 0.219,
+   "text_head": ", but in others fully formed froglets emerge from the government assume that role would be a big one.\"\nO'Dell of the mine workers union believes MSHA has no cho"
+  },
+  {
+   "p": 436,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 3,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 12,
+   "distinct_ratio": 0.047,
+   "text_head": " and are in need of reform,\" says mine safety chief Joe and are in need of reform,\" says mine safety chief Joe and are in need of reform,\" says mine safety chie"
+  },
+  {
+   "p": 437,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 51,
+   "distinct_ratio": 0.172,
+   "text_head": "\n\"We need to get to a point where we remove this cloud of controversy and instill in the minds of everyone that the samples are accurate,\" Watzman adds. \"The be"
+  },
+  {
+   "p": 438,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 31,
+   "distinct_ratio": 0.113,
+   "text_head": ". The original typeface was called Haas Grotesk, and was designed in 1957 by Max Miedinger for the Haas\u2019sche Schriftg. The original typeface was called Haas Gro"
+  },
+  {
+   "p": 439,
+   "emitted": 256,
+   "arms": {
+    "live": 242,
+    "longterm": 14,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 5,
+   "distinct_ratio": 0.02,
+   "text_head": " view, on the amazing view, on the amazing view, on the amazing view, on the amazing view, on the amazing view, on the amazing view, on the amazing view, on the"
+  },
+  {
+   "p": 440,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 24,
+   "distinct_ratio": 0.086,
+   "text_head": " character.\nHow does Shakespeare do this? If we examine the script we will often find that our whole understanding of the character.\nHow does Shakespeare do thi"
+  },
+  {
+   "p": 441,
+   "emitted": 256,
+   "arms": {
+    "live": 246,
+    "longterm": 10,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 26,
+   "distinct_ratio": 0.074,
+   "text_head": " native plant database:\nShared Visions Unlimited\nExploring Literature | Knowledge Explorer\nCenter | Shared Visions Unlimited\nSearch native plant database:\nShare"
+  },
+  {
+   "p": 442,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 59,
+   "distinct_ratio": 0.203,
+   "text_head": ", who is CEO of the UK-based Faith Regen Foundation, says that as many as 100 million plastic water bottles were dumped by pilgrims during Hajj last year, accor"
+  },
+  {
+   "p": 443,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 10,
+   "distinct_ratio": 0.039,
+   "text_head": " of the network. It is a multi-faith of the network. It is a multi-faith of the network. It is a multi-faith of the network. It is a multi-faith of the network."
+  },
+  {
+   "p": 444,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 26,
+   "distinct_ratio": 0.086,
+   "text_head": " the network within the next couple of years.\nTo join the network, he says, a city's municipal authority must undertake to the network within the next couple of"
+  },
+  {
+   "p": 445,
+   "emitted": 256,
+   "arms": {
+    "live": 236,
+    "longterm": 20,
+    "pool": 0
+   },
+   "novel8": 0.8996,
+   "longest_verbatim": 8,
+   "loop_period": 10,
+   "distinct_ratio": 0.039,
+   "text_head": " a cure for every disease, and Allah has appointed a cure for every disease, and Allah has appointed a cure for every disease, and Allah has appointed a cure fo"
+  },
+  {
+   "p": 446,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 56,
+   "distinct_ratio": 0.172,
+   "text_head": " coli cases appearing to slow down in Europe, the outbreak could soon end without health experts identifying the cause.\nLast updated on: June 07, 2011 8:00 PM\nF"
+  },
+  {
+   "p": 447,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 59,
+   "distinct_ratio": 0.184,
+   "text_head": " wrong. And then, which manufacturer made the salsa? Where did they get the tomatoes from? Who was the wholesaler? How many different growers provided tomatoes "
+  },
+  {
+   "p": 448,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 30,
+   "distinct_ratio": 0.086,
+   "text_head": " the end of the day, no idea what the product was. It's clearly gone. The outbreak ends. It's very frustrating. But, whatever the end of the day, no idea what t"
+  },
+  {
+   "p": 449,
+   "emitted": 256,
+   "arms": {
+    "live": 248,
+    "longterm": 8,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 9,
+   "distinct_ratio": 0.031,
+   "text_head": " bulbs of low-cost and long-life bulbs of low-cost and long-life bulbs of low-cost and long-life bulbs of low-cost and long-life bulbs of low-cost and long-life"
+  },
+  {
+   "p": 450,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 27,
+   "distinct_ratio": 0.086,
+   "text_head": "oru to learn new and innovative ways to teach and share important Digital Citizenship topics to students and parents. You'll get an introduction to Gooru to lea"
+  },
+  {
+   "p": 451,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 42,
+   "distinct_ratio": 0.148,
+   "text_head": "namurti, and distorted colors. But we deal with them because we don't have any good alternative, if we're looking to take pictures when it's dark out. Maybe not"
+  },
+  {
+   "p": 452,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 51,
+   "distinct_ratio": 0.164,
+   "text_head": " the post-flash images. One example: Freckles.\nBut there's clearly promise in the technology. The work will be presented in August's Siggraph conference  in New"
+  },
+  {
+   "p": 453,
+   "emitted": 256,
+   "arms": {
+    "live": 250,
+    "longterm": 6,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 31,
+   "distinct_ratio": 0.109,
+   "text_head": " inadequately trained judiciary, but Wells, having coined the phrase \"the war that will end war\" to describe World War I, became increasingly disillusioned and "
+  },
+  {
+   "p": 454,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 62,
+   "distinct_ratio": 0.199,
+   "text_head": "As a series of great and malleable pop-cultural ideas, it's hard to find anything to compare it to. Perhaps Ira Levin's A Kiss Before Dying, Rosemary's Baby, Th"
+  },
+  {
+   "p": 455,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 9,
+   "distinct_ratio": 0.027,
+   "text_head": " in the direction of the glint of fire in the direction of the glint of fire in the direction of the glint of fire in the direction of the glint of fire in the "
+  },
+  {
+   "p": 456,
+   "emitted": 256,
+   "arms": {
+    "live": 250,
+    "longterm": 6,
+    "pool": 0
+   },
+   "novel8": 0.988,
+   "longest_verbatim": 8,
+   "loop_period": 67,
+   "distinct_ratio": 0.207,
+   "text_head": " Fermi liquid picture.\nThe Island of Dr Moreau is, in my opinion, the best written and most carefully crafted of these stories. It has moments of unapologetical"
+  },
+  {
+   "p": 457,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 43,
+   "distinct_ratio": 0.152,
+   "text_head": " fait accompli right from the start, if only we knew. Deus ex machina always makes for a poor hero.\nThe thing is, the lowliest paid script doctor at Disney coul"
+  },
+  {
+   "p": 458,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 31,
+   "distinct_ratio": 0.105,
+   "text_head": ", of course, whether they fought for the union or the confederacy. I was surprised to find ancestors from the south that were fighting union regiments, of cours"
+  },
+  {
+   "p": 459,
+   "emitted": 256,
+   "arms": {
+    "live": 240,
+    "longterm": 16,
+    "pool": 0
+   },
+   "novel8": 0.8635,
+   "longest_verbatim": 9,
+   "loop_period": 14,
+   "distinct_ratio": 0.055,
+   "text_head": "Norman Clyde was attracted to use in many different applications.\u201cNorman Clyde was attracted to use in many different applications.\u201cNorman Clyde was attracted t"
+  },
+  {
+   "p": 460,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 23,
+   "distinct_ratio": 0.082,
+   "text_head": " see whether polymers of one blend move away from each other, or whether, by contrast they become adhered to see whether polymers of one blend move away from ea"
+  },
+  {
+   "p": 461,
+   "emitted": 256,
+   "arms": {
+    "live": 248,
+    "longterm": 8,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 8,
+   "distinct_ratio": 0.031,
+   "text_head": " areas are better solvents that large areas are better solvents that large areas are better solvents that large areas are better solvents that large areas are b"
+  },
+  {
+   "p": 462,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 23,
+   "distinct_ratio": 0.082,
+   "text_head": " desired moment.\u201cBut that\u2019s still a long way off.We have studied what happens in the desired moment.\u201cBut that\u2019s still a long way off.We have studied what happen"
+  },
+  {
+   "p": 463,
+   "emitted": 256,
+   "arms": {
+    "live": 238,
+    "longterm": 18,
+    "pool": 0
+   },
+   "novel8": 0.751,
+   "longest_verbatim": 12,
+   "loop_period": 20,
+   "distinct_ratio": 0.078,
+   "text_head": "The current study suggests that DksA is Niven Professor of Humane Letters at Columbia University.\nThe current study suggests that DksA is Niven Professor of Hum"
+  },
+  {
+   "p": 464,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 38,
+   "distinct_ratio": 0.141,
+   "text_head": " be called forward to desire and emotions were both involved in self-control. The question was whether people who quickly grabbed for the marshmallow \u2014 the \u201clow"
+  },
+  {
+   "p": 465,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 37,
+   "distinct_ratio": 0.129,
+   "text_head": " \u201cThis is the first time we have located the specific brain areas related to delayed gratification. This could have major implications in the treatment of obesi"
+  },
+  {
+   "p": 466,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 22,
+   "distinct_ratio": 0.078,
+   "text_head": " ideas to /tmp on the remote machine ssh.domain.com, as user silver. Here are some more ideas to /tmp on the remote machine ssh.domain.com, as user silver. Here"
+  },
+  {
+   "p": 467,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 36,
+   "distinct_ratio": 0.07,
+   "text_head": "usr/local/share $ cd - /home/kiwi kiwi@localhost: ~ $ cd - /usr/local/share kiwi@localhost: /usr/local/share $ cd - /home/ki"
+  },
+  {
+   "p": 468,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 18,
+   "distinct_ratio": 0.051,
+   "text_head": " /tmp $ pushd /lib /lib /tmp ~ kiwi@localhost: /tmp $ pushd /lib /lib /tmp ~ kiwi@localhost: /tmp $ pushd /lib /lib /tmp ~"
+  },
+  {
+   "p": 469,
+   "emitted": 256,
+   "arms": {
+    "live": 250,
+    "longterm": 6,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 15,
+   "distinct_ratio": 0.055,
+   "text_head": " also use ALT+Backspace to backspace entire words. You can also use ALT+Backspace to backspace entire words. You can also use ALT+Backspace to backspace entire "
+  },
+  {
+   "p": 470,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 23,
+   "distinct_ratio": 0.066,
+   "text_head": ")\n$ unzip archive-with-a-long-ambiguous-name-03092009-59)\n$ unzip archive-with-a-long-ambiguous-name-03092009-59)\n"
+  },
+  {
+   "p": 471,
+   "emitted": 256,
+   "arms": {
+    "live": 253,
+    "longterm": 2,
+    "pool": 1
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 42,
+   "distinct_ratio": 0.129,
+   "text_head": "-based, and you wish you were in your text editor.\nFirst make sure your default editor is set. This is either in $EDITOR (export EDITOR=/usr/local/bin/vim-based"
+  },
+  {
+   "p": 472,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 62,
+   "distinct_ratio": 0.211,
+   "text_head": " especially when I\u2019m trying to write a for loop or any ugly multiline Bash code.\nIMPORTANT: Whatever you type in your editor is executed automatically after you"
+  },
+  {
+   "p": 473,
+   "emitted": 256,
+   "arms": {
+    "live": 243,
+    "longterm": 13,
+    "pool": 0
+   },
+   "novel8": 0.8675,
+   "longest_verbatim": 15,
+   "loop_period": 62,
+   "distinct_ratio": 0.203,
+   "text_head": " the result of the 'cross-pollination' method, you get a text file that has weird ^M characters in it. These are due to a difference in how Unix and Windows sys"
+  },
+  {
+   "p": 474,
+   "emitted": 256,
+   "arms": {
+    "live": 236,
+    "longterm": 20,
+    "pool": 0
+   },
+   "novel8": 0.7631,
+   "longest_verbatim": 11,
+   "loop_period": 17,
+   "distinct_ratio": 0.066,
+   "text_head": " and the government generally respected this right in practice.log $ echo \"look ma, and the government generally respected this right in practice.log $ echo \"lo"
+  },
+  {
+   "p": 475,
+   "emitted": 256,
+   "arms": {
+    "live": 251,
+    "longterm": 5,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 57,
+   "distinct_ratio": 0.18,
+   "text_head": "\nSystematic errors are the basics. We\u2019re concerned with 2 I/O streams: STDOUT and STDERR. STDOUT has a value of 1, and it is the screen. If a program writes to "
+  },
+  {
+   "p": 476,
+   "emitted": 256,
+   "arms": {
+    "live": 229,
+    "longterm": 27,
+    "pool": 0
+   },
+   "novel8": 0.5743,
+   "longest_verbatim": 15,
+   "loop_period": 19,
+   "distinct_ratio": 0.074,
+   "text_head": "ivative of this?\n- Well, you might be tempted to file and redirect stderivative of this?\n- Well, you might be tempted to file and redirect stderivative of this?"
+  },
+  {
+   "p": 477,
+   "emitted": 256,
+   "arms": {
+    "live": 249,
+    "longterm": 7,
+    "pool": 0
+   },
+   "novel8": 0.9839,
+   "longest_verbatim": 8,
+   "loop_period": 61,
+   "distinct_ratio": 0.172,
+   "text_head": "s Parents Forum, who helped to workaround the infamous FF memory leak (ugly) # alias swapoff='sudo swapoff' # alias swapon='sudo swapon' # Going places. This + "
+  },
+  {
+   "p": 478,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 13,
+   "distinct_ratio": 0.043,
+   "text_head": " bash 2.x/3.x\n- Getting Started with bash 2.x/3.x\n- Getting Started with bash 2.x/3.x\n- Getting Started with bash 2.x/3.x\n"
+  },
+  {
+   "p": 479,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 52,
+   "distinct_ratio": 0.18,
+   "text_head": " to more than 10 billion, and each of these \u201cterminals\u201d represents a powerful computer capable of creating and sending large amounts of data.\nThe world\u2019s 4 bill"
+  },
+  {
+   "p": 480,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 20,
+   "distinct_ratio": 0.07,
+   "text_head": " productivity.\u2019 Manufacturers, in particular, stand to benefit greatly from the ability to harness and productivity.\u2019 Manufacturers, in particular, stand to ben"
+  },
+  {
+   "p": 481,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 19,
+   "distinct_ratio": 0.074,
+   "text_head": " Poland\nFischel was the oldest of seven children in a Yiddish-speaking, Poland\nFischel was the oldest of seven children in a Yiddish-speaking, Poland\nFischel wa"
+  },
+  {
+   "p": 482,
+   "emitted": 256,
+   "arms": {
+    "live": 248,
+    "longterm": 8,
+    "pool": 0
+   },
+   "novel8": 0.9478,
+   "longest_verbatim": 11,
+   "loop_period": 70,
+   "distinct_ratio": 0.23,
+   "text_head": " common physical characteristics of Ecophon products: For almost two years, Fischel managed to keep his carpentry workshop open although Sokolow Podlaski was oc"
+  },
+  {
+   "p": 483,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 53,
+   "distinct_ratio": 0.18,
+   "text_head": " the single-celled parasite that causes malaria. ...\nTo continue reading this article, subscribe to receive access to all of newscientist.com, including 20 year"
+  },
+  {
+   "p": 484,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 35,
+   "distinct_ratio": 0.113,
+   "text_head": "\nThe following is a look at the three men that have gone beyond the box score and into society.\nThe National Archives carry teaching documents that cover the hi"
+  },
+  {
+   "p": 485,
+   "emitted": 256,
+   "arms": {
+    "live": 248,
+    "longterm": 8,
+    "pool": 0
+   },
+   "novel8": 0.9398,
+   "longest_verbatim": 9,
+   "loop_period": 35,
+   "distinct_ratio": 0.133,
+   "text_head": " and Sumac\u00e1rcel over \"Baseball's Great Experiment,\" Dr. Martin Luther King Jr. told Dodgers pitcher Don Newcombe, who along with Roy Campanella and Sumac\u00e1rcel o"
+  },
+  {
+   "p": 486,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 39,
+   "distinct_ratio": 0.137,
+   "text_head": " the way his generation had.\nRobinson didn't forget about strides that needed to be made in baseball, either. In 1969, Robinson refused to participate in an old"
+  },
+  {
+   "p": 487,
+   "emitted": 256,
+   "arms": {
+    "live": 252,
+    "longterm": 4,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 34,
+   "distinct_ratio": 0.129,
+   "text_head": "orosmarty.\n\"'Lawrence,' -- he's the only person who called me Lawrence -- 'you are going to be part of history,'\" Doby said Vorosmarty.\n\"'Lawrence,' -- he's the"
+  },
+  {
+   "p": 488,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 54,
+   "distinct_ratio": 0.176,
+   "text_head": ".\nIn one of his last interviews, published by the Web site JockBio.com, Doby noted that an opposing shortstop once spit on him when he slid into second base.\nBu"
+  },
+  {
+   "p": 489,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 61,
+   "distinct_ratio": 0.188,
+   "text_head": ", 2006 article in the Contra Costa Times recalled Robinson's words from early in his playing career:\n\"If you can't swing the bat and run the bases and catch the"
+  },
+  {
+   "p": 490,
+   "emitted": 256,
+   "arms": {
+    "live": 250,
+    "longterm": 6,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 16,
+   "distinct_ratio": 0.062,
+   "text_head": " know about.\nWhen he was hired to manage the Indians, Robinson didn't know about.\nWhen he was hired to manage the Indians, Robinson didn't know about.\nWhen he w"
+  },
+  {
+   "p": 491,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 27,
+   "distinct_ratio": 0.098,
+   "text_head": " and therefore researchers have been looking for specific genes that propel metastasis. If they can identify distinctive metastatic gene programs for different "
+  },
+  {
+   "p": 492,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 0.9679,
+   "longest_verbatim": 9,
+   "loop_period": 54,
+   "distinct_ratio": 0.184,
+   "text_head": ".\n\u201cBy contrast, there has been recent evidence that primary tumors that go on to develop metastases already possess a `poor prognosis signature' involving a gro"
+  },
+  {
+   "p": 493,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 38,
+   "distinct_ratio": 0.133,
+   "text_head": "ia-metastasis genes were among the genes previously identified as part of the `poor prognosis signature,' and the answer was zero, not a one,\u201d said Massagu\u00e9ia-m"
+  },
+  {
+   "p": 494,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 38,
+   "distinct_ratio": 0.121,
+   "text_head": " the genes they had identified as being necessary for metastasis to bone. They found that cells in which more of the genes were overexpressed showed more aggres"
+  },
+  {
+   "p": 495,
+   "emitted": 256,
+   "arms": {
+    "live": 234,
+    "longterm": 22,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 6,
+   "distinct_ratio": 0.023,
+   "text_head": "asis)\n-metastasis)\n-metastasis)\n-metastasis)\n-metastasis)\n-metastasis)\n-metastasis)\n-metastasis)\n-metast"
+  },
+  {
+   "p": 496,
+   "emitted": 256,
+   "arms": {
+    "live": 255,
+    "longterm": 1,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 57,
+   "distinct_ratio": 0.164,
+   "text_head": ", the Article shows that the law first granted some exclusive rights in the Middle Ages, when musicians' guilds enjoyed the exclusive right to perform music in "
+  },
+  {
+   "p": 497,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 11,
+   "distinct_ratio": 0.043,
+   "text_head": " jinns do not have any true knowledge of the jinns do not have any true knowledge of the jinns do not have any true knowledge of the jinns do not have any true "
+  },
+  {
+   "p": 498,
+   "emitted": 256,
+   "arms": {
+    "live": 256,
+    "longterm": 0,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 53,
+   "distinct_ratio": 0.156,
+   "text_head": " average amount of time children spend watching TV is 2 hours and 45 minutes.\n- In 60% of U.S. homes, the TV is on during mealtimes - breakfast, lunch or dinner"
+  },
+  {
+   "p": 499,
+   "emitted": 256,
+   "arms": {
+    "live": 254,
+    "longterm": 2,
+    "pool": 0
+   },
+   "novel8": 1.0,
+   "longest_verbatim": 0,
+   "loop_period": 27,
+   "distinct_ratio": 0.102,
+   "text_head": " the Henry J. Kaiser Family Foundation, and Advocates for Children & Youth TV Campaign.Alexander Runciman was a Scottish painter of the Henry J. Kaiser Family F"
+  }
+ ]
+}

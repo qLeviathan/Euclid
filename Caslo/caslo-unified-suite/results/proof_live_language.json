@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "prompt": "Alice ",
+  "generated": "was begi",
+  "generated_token_ids": [
+    119,
+    97,
+    115,
+    32,
+    98,
+    101,
+    103,
+    105
+  ],
+  "parity_steps": 15,
+  "parity_failures": 0,
+  "device_audit_ok": true,
+  "device_trace_records": 132,
+  "audit_error": null,
+  "memory_nodes": 3251,
+  "note": "Device is SimulatedDevice in this runtime. Replace with SerialDevice for physical FPGA parity."
+}

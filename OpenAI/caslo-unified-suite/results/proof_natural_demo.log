@@ -1,19 +1,19 @@
 {
-  "context_tokens": 23672,
-  "recall_distance": 23672,
-  "generated_text": "and of having nothing to do: once or",
+  "context_tokens": 10791,
+  "recall_distance": 10791,
+  "generated_text": "and of having nothing ",
   "exact": true,
   "physical_replay_exact": true,
   "hierarchy": {
-    "tokens": 23672,
-    "templates": 5,
-    "document_instances": 5,
-    "paragraph_nodes": 689,
-    "sentence_nodes": 1081,
-    "total_nodes": 1775,
-    "paragraph_anchors": 165,
-    "sentence_anchors": 124,
+    "tokens": 10791,
+    "templates": 2,
+    "document_instances": 2,
+    "paragraph_nodes": 468,
+    "sentence_nodes": 543,
+    "total_nodes": 1013,
+    "paragraph_anchors": 41,
+    "sentence_anchors": 13,
     "anchor_len": 31
   },
-  "out": "/mnt/data/caslo-semantic-work/caslo-unified-suite/results/proof_natural_demo.json"
+  "out": "/mnt/data/caslo-recursive-work/caslo-unified-suite/results/proof_natural_demo.json"
 }

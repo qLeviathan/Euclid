@@ -1,6 +1,6 @@
 {
  "train_lines": 36,
- "train_tokens": 662,
+ "train_tokens": 432,
  "holdout": [
   17,
   23,
@@ -12,7 +12,7 @@
    "question": "F(17)+F(18)=",
    "expected": "F(19).",
    "memory": {
-    "text": "F(17)+F(",
+    "text": "F(18)=F(18)=",
     "correct": false
    },
    "fabric": {
@@ -21,6 +21,13 @@
     "carries": 1,
     "splits": 0,
     "gates_exact": true
+   },
+   "fabric_hw": {
+    "text": null,
+    "correct": null,
+    "fires": [],
+    "frames": [],
+    "error": "hardware unavailable"
    },
    "combined": {
     "text": "F(19).",
@@ -33,7 +40,7 @@
    "question": "F(23)+F(24)=",
    "expected": "F(25).",
    "memory": {
-    "text": "F(23)+F(",
+    "text": "F(24)=F(24)=",
     "correct": false
    },
    "fabric": {
@@ -42,6 +49,13 @@
     "carries": 1,
     "splits": 0,
     "gates_exact": true
+   },
+   "fabric_hw": {
+    "text": null,
+    "correct": null,
+    "fires": [],
+    "frames": [],
+    "error": "hardware unavailable"
    },
    "combined": {
     "text": "F(25).",
@@ -54,7 +68,7 @@
    "question": "F(31)+F(32)=",
    "expected": "F(33).",
    "memory": {
-    "text": "F(31)+F(",
+    "text": "F(32)=F(32)=",
     "correct": false
    },
    "fabric": {
@@ -63,6 +77,13 @@
     "carries": 1,
     "splits": 0,
     "gates_exact": true
+   },
+   "fabric_hw": {
+    "text": null,
+    "correct": null,
+    "fires": [],
+    "frames": [],
+    "error": "hardware unavailable"
    },
    "combined": {
     "text": "F(33).",
@@ -74,6 +95,8 @@
  "score": {
   "memory": 0,
   "fabric": 3,
+  "fabric_hw": 0,
+  "fabric_hw_na": 3,
   "combined": 3
  }
 }

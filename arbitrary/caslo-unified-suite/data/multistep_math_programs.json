@@ -1,0 +1,128 @@
+{
+  "programs": [
+    {
+      "id": "ticket_bundle_coupon_four_cases",
+      "question": "Rollins adult admission is $7 and senior/student admission is $5. If a MicroCenter coupon is worth $15, how much larger is the coupon than the two admissions combined, and what is that gap across four equal cases?",
+      "leaves": [
+        {"id":"adult","subject":"Rollins College Athletics","predicate":"adult_price_dollars","unit":"dollars"},
+        {"id":"senior","subject":"Rollins College Athletics","predicate":"senior_student_price_dollars","unit":"dollars"},
+        {"id":"coupon","subject":"MicroCenter coupon","predicate":"maximum_value_dollars","unit":"dollars"},
+        {"id":"cases","value":4,"unit":"scalar"}
+      ],
+      "steps": [
+        {"id":"ticket_sum","op":"add","inputs":["adult","senior"]},
+        {"id":"coupon_gap","op":"difference","inputs":["coupon","ticket_sum"]},
+        {"id":"four_case_gap","op":"multiply","inputs":["coupon_gap","cases"]}
+      ],
+      "output":"four_case_gap",
+      "answer_template":"The two Rollins admissions sum to ${ticket_sum}; the $15 coupon is ${coupon_gap} larger, and across four equal cases that gap totals ${four_case_gap}."
+    },
+    {
+      "id": "percentage_gap_of_gaps",
+      "question": "What is the numerical difference between the private-vs-public central-city percentage-point gap and the Ewatches-vs-cancer-risk percentage-point gap?",
+      "leaves": [
+        {"id":"private","subject":"private schools","predicate":"central_city_share_percent","unit":"percent"},
+        {"id":"public","subject":"public schools","predicate":"central_city_share_percent","unit":"percent"},
+        {"id":"discount","subject":"Ewatches","predicate":"maximum_discount_percent","unit":"percent"},
+        {"id":"risk","subject":"WCRF/AICR lifestyle recommendations","predicate":"cancer_death_risk_reduction_percent","unit":"percent"}
+      ],
+      "steps": [
+        {"id":"school_gap","op":"difference","inputs":["private","public"]},
+        {"id":"other_gap","op":"difference","inputs":["discount","risk"]},
+        {"id":"gap_difference","op":"difference","inputs":["other_gap","school_gap"]}
+      ],
+      "output":"gap_difference",
+      "answer_template":"The school-location gap is {school_gap} percentage points and the second numeric gap is {other_gap}; the difference between those gaps is {gap_difference} percentage points."
+    },
+    {
+      "id": "miracle_pneumonia_pairings",
+      "question": "How many date-by-scoring-system pairings are possible from the corroborated Miracle Worker dates and the pneumonia severity systems named in both shards?",
+      "leaves": [
+        {"id":"dates","subject":"The Miracle Worker","predicate":"scheduled_date","aggregate":"count_unique_objects","unit":"dates"},
+        {"id":"systems","subject":"pneumonia severity","predicate":"uses_score","aggregate":"count_unique_objects","unit":"systems"}
+      ],
+      "steps": [
+        {"id":"pairings","op":"multiply","inputs":["dates","systems"]}
+      ],
+      "output":"pairings",
+      "answer_template":"There are {dates} unique corroborated dates and {systems} unique scoring systems, giving {pairings} date-system pairings."
+    },
+    {
+      "id": "polymer_experiment_date_slots",
+      "question": "If each Magic School Bus polymer experiment were scheduled on each corroborated Miracle Worker date, how many experiment-date slots would there be?",
+      "leaves": [
+        {"id":"experiments","subject":"Magic School Bus polymer science kit","predicate":"experiment_count","unit":"experiments"},
+        {"id":"dates","subject":"The Miracle Worker","predicate":"scheduled_date","aggregate":"count_unique_objects","unit":"dates"}
+      ],
+      "steps": [
+        {"id":"slots","op":"multiply","inputs":["experiments","dates"]}
+      ],
+      "output":"slots",
+      "answer_template":"The kit has {experiments} experiments and there are {dates} corroborated dates, so the Cartesian experiment-date schedule has {slots} slots."
+    },
+    {
+      "id": "summit_experiment_gap_doubled",
+      "question": "How large is the count gap between Nuclear Security Summit nations and polymer-kit experiments, and what is twice that gap?",
+      "leaves": [
+        {"id":"nations","subject":"Nuclear Security Summit","predicate":"participant_nations","unit":"count"},
+        {"id":"experiments","subject":"Magic School Bus polymer science kit","predicate":"experiment_count","unit":"count"},
+        {"id":"two","value":2,"unit":"scalar"}
+      ],
+      "steps": [
+        {"id":"gap","op":"difference","inputs":["nations","experiments"]},
+        {"id":"double_gap","op":"multiply","inputs":["gap","two"]}
+      ],
+      "output":"double_gap",
+      "answer_template":"The count gap is {gap}; twice that gap is {double_gap}."
+    },
+    {
+      "id": "pedrosa_race_count_scaled",
+      "question": "Add the reported Repsol Honda season wins to races remaining, then triple that combined count as an arithmetic control.",
+      "leaves": [
+        {"id":"wins","subject":"Repsol Honda rider","predicate":"season_wins","unit":"races"},
+        {"id":"remaining","subject":"Repsol Honda rider","predicate":"races_remaining","unit":"races"},
+        {"id":"three","value":3,"unit":"scalar"}
+      ],
+      "steps": [
+        {"id":"combined_races","op":"add","inputs":["wins","remaining"]},
+        {"id":"scaled","op":"multiply","inputs":["combined_races","three"]}
+      ],
+      "output":"scaled",
+      "answer_template":"The reported counts sum to {combined_races} races; tripling that arithmetic control gives {scaled}."
+    },
+    {
+      "id": "currency_nested_control",
+      "question": "Find the difference between the MicroCenter coupon and Rollins adult admission, then add that difference to the steer sale price.",
+      "leaves": [
+        {"id":"coupon","subject":"MicroCenter coupon","predicate":"maximum_value_dollars","unit":"dollars"},
+        {"id":"adult","subject":"Rollins College Athletics","predicate":"adult_price_dollars","unit":"dollars"},
+        {"id":"steer_sale","subject":"Grand Champion Steer","predicate":"sold_for_dollars","unit":"dollars"}
+      ],
+      "steps": [
+        {"id":"small_gap","op":"difference","inputs":["coupon","adult"]},
+        {"id":"adjusted_sale","op":"add","inputs":["steer_sale","small_gap"]}
+      ],
+      "output":"adjusted_sale",
+      "answer_template":"The coupon-admission difference is ${small_gap}; adding it to the $20,000 steer sale gives ${adjusted_sale}."
+    },
+    {
+      "id": "deep_cross_evidence_control",
+      "question": "Compute the school central-city percentage gap, triple it, compute the Ewatches-vs-risk percentage gap, then find the difference between those derived quantities.",
+      "leaves": [
+        {"id":"private","subject":"private schools","predicate":"central_city_share_percent","unit":"percent"},
+        {"id":"public","subject":"public schools","predicate":"central_city_share_percent","unit":"percent"},
+        {"id":"discount","subject":"Ewatches","predicate":"maximum_discount_percent","unit":"percent"},
+        {"id":"risk","subject":"WCRF/AICR lifestyle recommendations","predicate":"cancer_death_risk_reduction_percent","unit":"percent"},
+        {"id":"three","value":3,"unit":"scalar"}
+      ],
+      "steps": [
+        {"id":"school_gap","op":"difference","inputs":["private","public"]},
+        {"id":"triple_school_gap","op":"multiply","inputs":["school_gap","three"]},
+        {"id":"other_gap","op":"difference","inputs":["discount","risk"]},
+        {"id":"final_gap","op":"difference","inputs":["other_gap","triple_school_gap"]}
+      ],
+      "output":"final_gap",
+      "answer_template":"The school gap is {school_gap}; tripled it is {triple_school_gap}. The second gap is {other_gap}, leaving a final difference of {final_gap} percentage points."
+    }
+  ]
+}

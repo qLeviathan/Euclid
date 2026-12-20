@@ -1,0 +1,949 @@
+{
+  "format": "caslo-m2cplus-pack-v1",
+  "docsep": 65535,
+  "records": [
+    {
+      "record_id": "fineweb-motorcycle",
+      "title": "Unique Motorcycle Trick",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_sample.json",
+      "shard_id": "fineweb-viewer-cached",
+      "metadata": {
+        "source_line": "turn632441view0:L144-L145"
+      }
+    },
+    {
+      "record_id": "fineweb-49ers",
+      "title": "Spencer Done",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_sample.json",
+      "shard_id": "fineweb-viewer-cached",
+      "metadata": {
+        "source_line": "turn632441view0:L126-L127"
+      }
+    },
+    {
+      "record_id": "fineweb-insurance",
+      "title": "Insurance Company Declares Living Man Dead",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_sample.json",
+      "shard_id": "fineweb-viewer-cached",
+      "metadata": {
+        "source_line": "turn632441view0:L150-L151"
+      }
+    },
+    {
+      "record_id": "fineweb-clara",
+      "title": "Car Wash For Clara",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_sample.json",
+      "shard_id": "fineweb-viewer-cached",
+      "metadata": {
+        "source_line": "turn632441view0:L102-L103"
+      }
+    },
+    {
+      "record_id": "fineweb-preview-kstate",
+      "title": "K-State poll result",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_news.json",
+      "shard_id": "fineweb-viewer-preview-news",
+      "metadata": {
+        "derived_summary": true,
+        "source_lines": "turn511808view0:L109-L110"
+      }
+    },
+    {
+      "record_id": "fineweb-preview-nuclear",
+      "title": "Nuclear Security Summit",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_news.json",
+      "shard_id": "fineweb-viewer-preview-news",
+      "metadata": {
+        "derived_summary": true,
+        "source_lines": "turn511808view1:L190-L191"
+      }
+    },
+    {
+      "record_id": "fineweb-preview-johnson",
+      "title": "Milton Johnson obituary",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_news.json",
+      "shard_id": "fineweb-viewer-preview-news",
+      "metadata": {
+        "derived_summary": true,
+        "source_lines": "turn511808view1:L212-L213"
+      }
+    },
+    {
+      "record_id": "fineweb-preview-walmart",
+      "title": "Bella Vista rezoning",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_news.json",
+      "shard_id": "fineweb-viewer-preview-news",
+      "metadata": {
+        "derived_summary": true,
+        "source_lines": "turn511808view0:L140-L141"
+      }
+    },
+    {
+      "record_id": "fineweb-preview-kilimanjaro",
+      "title": "Spencer West climb",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_science_tech.json",
+      "shard_id": "fineweb-viewer-preview-science-tech",
+      "metadata": {
+        "derived_summary": true,
+        "source_lines": "turn511808view1:L192-L193"
+      }
+    },
+    {
+      "record_id": "fineweb-preview-rx",
+      "title": "Reactive Extensions",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_science_tech.json",
+      "shard_id": "fineweb-viewer-preview-science-tech",
+      "metadata": {
+        "derived_summary": true,
+        "source_lines": "turn511808view1:L202-L203"
+      }
+    },
+    {
+      "record_id": "fineweb-preview-pneumonia",
+      "title": "Pneumonia severity scores",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_science_tech.json",
+      "shard_id": "fineweb-viewer-preview-science-tech",
+      "metadata": {
+        "derived_summary": true,
+        "source_lines": "turn511808view1:L210-L211"
+      }
+    },
+    {
+      "record_id": "fineweb-preview-acem",
+      "title": "Acem beginner course",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_lifestyle.json",
+      "shard_id": "fineweb-viewer-preview-lifestyle",
+      "metadata": {
+        "derived_summary": true,
+        "source_lines": "turn511808view1:L216-L217"
+      }
+    },
+    {
+      "record_id": "fineweb-preview-gymbag",
+      "title": "Nylon gym bag",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_lifestyle.json",
+      "shard_id": "fineweb-viewer-preview-lifestyle",
+      "metadata": {
+        "derived_summary": true,
+        "source_lines": "turn511808view1:L200-L201"
+      }
+    },
+    {
+      "record_id": "fineweb-preview-whiskey",
+      "title": "Whiskey stories",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_lifestyle.json",
+      "shard_id": "fineweb-viewer-preview-lifestyle",
+      "metadata": {
+        "derived_summary": true,
+        "source_lines": "turn511808view1:L214-L215"
+      }
+    },
+    {
+      "record_id": "derived:2505093815804187023",
+      "title": "Monroe Miracle Worker",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_science_health.json",
+      "shard_id": "fineweb-runtime-science_health",
+      "metadata": {
+        "url": "http://monroe.patch.com/groups/events/p/ev--miracle-worker-at-jockey-hollow",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:192920961997299665",
+      "title": "Cancer findings",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_science_health.json",
+      "shard_id": "fineweb-runtime-science_health",
+      "metadata": {
+        "url": "http://news.cancerconnect.com/",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:6308744409492460257",
+      "title": "Biomedical imaging review",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_science_health.json",
+      "shard_id": "fineweb-runtime-science_health",
+      "metadata": {
+        "url": "http://public.csr.nih.gov/studysections/integratedreviewgroups/sbibirg/bmit/Pages/default.aspx",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:6648785950641521362",
+      "title": "Statin drugs",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_science_health.json",
+      "shard_id": "fineweb-runtime-science_health",
+      "metadata": {
+        "url": "http://www.bostonglobe.com/lifestyle/health-wellness/2012/11/08/new-drugs-lower-cholesterol-horizon/MPkppCSbhQw3otUhEwEThL/story.html",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:8621149213766735305",
+      "title": "Magic School Bus polymers",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_science_health.json",
+      "shard_id": "fineweb-runtime-science_health",
+      "metadata": {
+        "url": "http://www.scientificsonline.com/review/product/list/id/10939/",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:4768098793947942126",
+      "title": "Daniel Beard elbow",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_science_health.json",
+      "shard_id": "fineweb-runtime-science_health",
+      "metadata": {
+        "url": "http://www.uwhealth.org/orthopedic-surgery-rehab/orthopedics-and-rehabilitation-patient-stories-daniel-beard/31473",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:8637982978550069962",
+      "title": "Tanning skin risk",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_science_health.json",
+      "shard_id": "fineweb-runtime-science_health",
+      "metadata": {
+        "url": "http://www.skinstore.com/nuxe-prodigieux.aspx",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:4376911001221027389",
+      "title": "Pneumonia scoring context",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_science_health.json",
+      "shard_id": "fineweb-runtime-science_health",
+      "metadata": {
+        "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:1213359042053268061",
+      "title": "Moussaka oven",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_science_health.json",
+      "shard_id": "fineweb-runtime-science_health",
+      "metadata": {
+        "url": "http://realfood.tesco.com/recipes/moussaka-stuffed-aubergines.html",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:6346881262999425183",
+      "title": "ATV crash",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_science_health.json",
+      "shard_id": "fineweb-runtime-science_health",
+      "metadata": {
+        "url": "http://detroit.cbslocal.com/2010/08/15/atv-crash-kills-11-year-old/",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:1431301561090456020",
+      "title": "OpenTripPlanner app",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_tech_infrastructure.json",
+      "shard_id": "fineweb-runtime-tech_infrastructure",
+      "metadata": {
+        "url": "http://gis.stackexchange.com/questions/tagged/tomcat?sort=faq&pagesize=30",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:3405850279003023220",
+      "title": "Indian Railways portal",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_tech_infrastructure.json",
+      "shard_id": "fineweb-runtime-tech_infrastructure",
+      "metadata": {
+        "url": "http://indianrailways.gov.in/railwayboard/view_section.jsp?lang=0&id=0,5,1112,1184",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:3754723256509536958",
+      "title": "DV-IP Decoder",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_tech_infrastructure.json",
+      "shard_id": "fineweb-runtime-tech_infrastructure",
+      "metadata": {
+        "url": "http://www.dedicatedmicrosus.com/?id=186",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:6856804431600070652",
+      "title": "ECMA PTNA-2",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_tech_infrastructure.json",
+      "shard_id": "fineweb-runtime-tech_infrastructure",
+      "metadata": {
+        "url": "http://www.ecma-international.org/publications/standards/Ecma-155.htm",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:899958165571888634",
+      "title": "Linux site",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_tech_infrastructure.json",
+      "shard_id": "fineweb-runtime-tech_infrastructure",
+      "metadata": {
+        "url": "http://www.ugu.com/sui/ugu/showclassic?I=linux&F=1110101101&G=Y",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:8578318216722577625",
+      "title": "SportTechie internet",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_tech_infrastructure.json",
+      "shard_id": "fineweb-runtime-tech_infrastructure",
+      "metadata": {
+        "url": "http://www.sporttechie.com/2012/05/25/sports-technology-week-in-review-123/",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:4108639193539282955",
+      "title": "Symantec monitor packs",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_tech_infrastructure.json",
+      "shard_id": "fineweb-runtime-tech_infrastructure",
+      "metadata": {
+        "url": "http://www.symantec.com/business/support/index?page=content&id=TECH154597&key=56043",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:2269130822985675022",
+      "title": "Philadelphia transit battery",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_tech_infrastructure.json",
+      "shard_id": "fineweb-runtime-tech_infrastructure",
+      "metadata": {
+        "url": "http://green.blogs.nytimes.com/tag/voltage/",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:1016597800382048009",
+      "title": "Rapid Recall Exchange",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_tech_infrastructure.json",
+      "shard_id": "fineweb-runtime-tech_infrastructure",
+      "metadata": {
+        "url": "http://supermarketnews.com/food-safety/more-suppliers-sought-rapid-recall-exchange",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:3574024390360463858",
+      "title": "Ohio infrastructure",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_tech_infrastructure.json",
+      "shard_id": "fineweb-runtime-tech_infrastructure",
+      "metadata": {
+        "url": "http://www.asce.org/Press-Releases/2012/New-Data-Finds-Closing-the-Surface-Transportation-Infrastructure-Investment-Gap-Will-Keep-Ohio-s-Economoy-Growing,-Save-Jobs-and-Protect-Personal-Income/",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:8250869308525059931",
+      "title": "Seahawks rookie awards",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_sports_events.json",
+      "shard_id": "fineweb-runtime-sports_events",
+      "metadata": {
+        "url": "http://bleacherreport.com/articles/1516181-seattle-seahawks-did-russell-wilson-and-bobby-wagner-deserve-roy-awards",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:6886911548629930109",
+      "title": "ESPN NBA coverage",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_sports_events.json",
+      "shard_id": "fineweb-runtime-sports_events",
+      "metadata": {
+        "url": "http://tv.espn.co.uk/oo/espl/sports-on-espn/basketball/american-basketball-nba",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:1262984197785569345",
+      "title": "Pedrosa Brno victory",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_sports_events.json",
+      "shard_id": "fineweb-runtime-sports_events",
+      "metadata": {
+        "url": "http://www.foxsportsasia.com/motorsport/moto-grand-prix/news/detail/item845146/Pedrosa-in-control-with-Brno-victory/",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:3729361597626584988",
+      "title": "Rollins admission",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_sports_events.json",
+      "shard_id": "fineweb-runtime-sports_events",
+      "metadata": {
+        "url": "http://www.rollinssports.tv/ViewArticle.dbml?DB_OEM_ID=19500&ATCLID=1594825",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:6647917802337991339",
+      "title": "Matt Bowman honor",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_sports_events.json",
+      "shard_id": "fineweb-runtime-sports_events",
+      "metadata": {
+        "url": "http://www.augustana.edu/x22236.xml",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:1019729071262503444",
+      "title": "Tien Fu-chen solo",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_sports_events.json",
+      "shard_id": "fineweb-runtime-sports_events",
+      "metadata": {
+        "url": "http://www.taipeitimes.com/News/feat/archives/2010/10/11/2003485068",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:7571390182646426617",
+      "title": "Left Forum attendance",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_sports_events.json",
+      "shard_id": "fineweb-runtime-sports_events",
+      "metadata": {
+        "url": "http://jari.podbean.com/category/economy/",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:8042843151650742778",
+      "title": "Knaus television",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_sports_events.json",
+      "shard_id": "fineweb-runtime-sports_events",
+      "metadata": {
+        "url": "http://dalyplanet.blogspot.com/2008/09/knaus-continues-to-learn-tv-game.html",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:2379424257209850022",
+      "title": "Battleship review",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_sports_events.json",
+      "shard_id": "fineweb-runtime-sports_events",
+      "metadata": {
+        "url": "http://www.sandiegoreader.com/movies/battleship/",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:1294684812998991573",
+      "title": "Miracle Worker dates",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_sports_events.json",
+      "shard_id": "fineweb-runtime-sports_events",
+      "metadata": {
+        "url": "http://monroe.patch.com/groups/events/p/ev--miracle-worker-at-jockey-hollow",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:887935598082329668",
+      "title": "Ewatches discounts",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_business_consumer.json",
+      "shard_id": "fineweb-runtime-business_consumer",
+      "metadata": {
+        "url": "http://bensbargains.net/deal/up-to-90-off-select-watches-at-ewatches-268006/",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:9052551271948743976",
+      "title": "MicroCenter coupon",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_business_consumer.json",
+      "shard_id": "fineweb-runtime-business_consumer",
+      "metadata": {
+        "url": "http://deals.woot.com/deals/details/fa8ea436-18c0-4ba5-a138-bca6460ef521/15-coupon-for-microcenter-no-minimum-purchase",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:6435996873323916988",
+      "title": "Compass Self Storage",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_business_consumer.json",
+      "shard_id": "fineweb-runtime-business_consumer",
+      "metadata": {
+        "url": "http://www.compassselfstorage.com/self_storage/Shelby_Township_MI/zip_48317/compass_self_storage/4378",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:2046196438415919030",
+      "title": "Climber coffee tables",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_business_consumer.json",
+      "shard_id": "fineweb-runtime-business_consumer",
+      "metadata": {
+        "url": "http://www.dailytonic.com/tag/chrome/",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:6394378560840814308",
+      "title": "Philadelphia with Cadbury",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_business_consumer.json",
+      "shard_id": "fineweb-runtime-business_consumer",
+      "metadata": {
+        "url": "http://www.fdin.org.uk/2012/01/kraft-launches-new-philadelphia-with-cadbury/",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:4675172671407434838",
+      "title": "Costco Hyatt code",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_business_consumer.json",
+      "shard_id": "fineweb-runtime-business_consumer",
+      "metadata": {
+        "url": "http://www.innitforthepoints.com/tag/park-hyatt/",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:971880896367210864",
+      "title": "JUKI store",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_business_consumer.json",
+      "shard_id": "fineweb-runtime-business_consumer",
+      "metadata": {
+        "url": "http://www.juki.com/bookstore/products.php?product=LK%252d1903-BR%252d25-Engineer%27s-Manual",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:3349004215942410962",
+      "title": "Amani Duncan promotion",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_business_consumer.json",
+      "shard_id": "fineweb-runtime-business_consumer",
+      "metadata": {
+        "url": "http://www.martinguitar.com/news/37-main-site/press-release-archive-2012/720-cf-martin-a-co-announces-the-promotion-of-amani-duncan-to-vice-president-of-brand-marketing.html",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:1588343226762722879",
+      "title": "Aston Martin Casino Royale",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_business_consumer.json",
+      "shard_id": "fineweb-runtime-business_consumer",
+      "metadata": {
+        "url": "http://www.carscoops.com/2012/05/anderson-germany-aston-martin-casino.html",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:3393898616261364606",
+      "title": "Hotel Bahnhof eco rating",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_business_consumer.json",
+      "shard_id": "fineweb-runtime-business_consumer",
+      "metadata": {
+        "url": "http://www.istaygreen.org/hotel.cfm/hid/237069",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:3561421136399039394",
+      "title": "Amnesty membership",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_civic_education.json",
+      "shard_id": "fineweb-runtime-civic_education",
+      "metadata": {
+        "url": "http://amnesty.org/en/join?destination=node/6569",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:3950215712402881359",
+      "title": "Student funding ALF",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_civic_education.json",
+      "shard_id": "fineweb-runtime-civic_education",
+      "metadata": {
+        "url": "http://www.birmingham.ac.uk/students/support/moneyadvice/alf.aspx",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:5234917978196350037",
+      "title": "Texas AgriLife Extension",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_civic_education.json",
+      "shard_id": "fineweb-runtime-civic_education",
+      "metadata": {
+        "url": "http://www.mysoutex.com/pages/full_story_landing/push?article-Agrilife+strives+to+improve+life-+health-+prosperity",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:8568460512156314353",
+      "title": "Nicholls budget challenges",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_civic_education.json",
+      "shard_id": "fineweb-runtime-civic_education",
+      "metadata": {
+        "url": "http://www.nicholls.edu/president/category/2010-2011/",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:2464199470942932476",
+      "title": "Okanagan arts directory",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_civic_education.json",
+      "shard_id": "fineweb-runtime-civic_education",
+      "metadata": {
+        "url": "http://www.okanaganarts.com/directory/",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:1014772738956224480",
+      "title": "Free speech caricatures",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_civic_education.json",
+      "shard_id": "fineweb-runtime-civic_education",
+      "metadata": {
+        "url": "http://www.onlineopinion.com.au/view.asp?article=4178",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:8414481820691779976",
+      "title": "Net neutrality repeal",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_civic_education.json",
+      "shard_id": "fineweb-runtime-civic_education",
+      "metadata": {
+        "url": "http://www.redstate.com/neil_stevens/tag/heath-shuler/",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:2436018330101960223",
+      "title": "GSA reform",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_civic_education.json",
+      "shard_id": "fineweb-runtime-civic_education",
+      "metadata": {
+        "url": "http://fcw.com/articles/2012/08/15/buzz-dan-tangherlini-gsa-lasting-change.aspx",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:8363049125845913980",
+      "title": "Migrants returned home",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_civic_education.json",
+      "shard_id": "fineweb-runtime-civic_education",
+      "metadata": {
+        "url": "http://www.wisbechstandard.co.uk/news/councillor_tells_migrant_troublemakers_i_ll_drive_you_myself_to_victoria_if_you_want_to_go_home_1_1509188",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "derived:464354870055858836",
+      "title": "OpenWetWare login",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_civic_education.json",
+      "shard_id": "fineweb-runtime-civic_education",
+      "metadata": {
+        "url": "http://openwetware.org/index.php?title=Special:UserLogin",
+        "viewer_config": "sample-100BT",
+        "crawl": "CC-MAIN-2013-20",
+        "derived_from_viewer_snippet": true
+      }
+    },
+    {
+      "record_id": "fw100bt:bikefest",
+      "title": "Bicycle film festivals",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_public_100bt20.json",
+      "shard_id": "fineweb-runtime-public-100bt20",
+      "metadata": {
+        "viewer_uuid": "35e5f7b3-b786-4465-9db4-ca7bb71d6f3a"
+      }
+    },
+    {
+      "record_id": "fw100bt:soundscape",
+      "title": "Soundscape class project",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_public_100bt20.json",
+      "shard_id": "fineweb-runtime-public-100bt20",
+      "metadata": {
+        "viewer_uuid": "a151667f-e477-4f12-bd28-0b0195d610e5"
+      }
+    },
+    {
+      "record_id": "fw100bt:scarjo",
+      "title": "Johansson and Gordon-Levitt",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_public_100bt20.json",
+      "shard_id": "fineweb-runtime-public-100bt20",
+      "metadata": {
+        "viewer_uuid": "21fe8597-b386-4f11-bc9d-920721e8b4f8"
+      }
+    },
+    {
+      "record_id": "fw100bt:ryan",
+      "title": "Paul Ryan convention speech",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_public_100bt20.json",
+      "shard_id": "fineweb-runtime-public-100bt20",
+      "metadata": {
+        "viewer_uuid": "ae353496-2fa8-48b1-8f39-1cc1704267a7"
+      }
+    },
+    {
+      "record_id": "fw100bt:steer",
+      "title": "Missouri champion steer",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_public_100bt20.json",
+      "shard_id": "fineweb-runtime-public-100bt20",
+      "metadata": {
+        "viewer_uuid": "0f9c3af0-10fa-4bb0-8b4e-a8f12567b24a"
+      }
+    },
+    {
+      "record_id": "fw100bt:fabric",
+      "title": "Tangerine fabric dress",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_public_100bt20.json",
+      "shard_id": "fineweb-runtime-public-100bt20",
+      "metadata": {
+        "viewer_uuid": "a53c32c7-73ca-4628-8c17-ff60ec4aa917"
+      }
+    },
+    {
+      "record_id": "fw100bt:rails",
+      "title": "Rails developer experience",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_public_100bt20.json",
+      "shard_id": "fineweb-runtime-public-100bt20",
+      "metadata": {
+        "viewer_uuid": "b4f1849a-24b5-491a-bad7-9f3c3dd4a4ae"
+      }
+    },
+    {
+      "record_id": "fw100bt:rodneyking",
+      "title": "Rodney King verdict context",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_public_100bt20.json",
+      "shard_id": "fineweb-runtime-public-100bt20",
+      "metadata": {
+        "viewer_uuid": "39cdcea8-56e2-401e-b043-1e4e16645913"
+      }
+    },
+    {
+      "record_id": "fw100bt:wisconsin",
+      "title": "Wisconsin Wofford football",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_public_100bt20.json",
+      "shard_id": "fineweb-runtime-public-100bt20",
+      "metadata": {
+        "viewer_uuid": "06ca6a4b-1208-4ae8-97ca-dc83dde6108e"
+      }
+    },
+    {
+      "record_id": "fw100bt:binarytree",
+      "title": "Binary Tree software",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_public_100bt20.json",
+      "shard_id": "fineweb-runtime-public-100bt20",
+      "metadata": {
+        "viewer_uuid": "72872077-bfcc-42fa-b3be-1c8e278dc2f5"
+      }
+    },
+    {
+      "record_id": "fw100bt:schools",
+      "title": "Private and public school locations",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_public_100bt20.json",
+      "shard_id": "fineweb-runtime-public-100bt20",
+      "metadata": {
+        "viewer_uuid": "700680b4-7ce1-472b-af82-33bd71cae337"
+      }
+    },
+    {
+      "record_id": "fw100bt:orchard",
+      "title": "Orchard Street store",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_public_100bt20.json",
+      "shard_id": "fineweb-runtime-public-100bt20",
+      "metadata": {
+        "viewer_uuid": "55230cff-a008-4a9d-86ec-cafb6cb9786a"
+      }
+    },
+    {
+      "record_id": "fw100bt:saks",
+      "title": "Saks Canada shipping offer",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_public_100bt20.json",
+      "shard_id": "fineweb-runtime-public-100bt20",
+      "metadata": {
+        "viewer_uuid": "0feda5e1-3611-453f-a993-0c015651797b"
+      }
+    },
+    {
+      "record_id": "fw100bt:nairobi",
+      "title": "Nairobi arrival",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_public_100bt20.json",
+      "shard_id": "fineweb-runtime-public-100bt20",
+      "metadata": {
+        "viewer_uuid": "cc82b0e3-ef66-4e60-a73c-07e110168d19"
+      }
+    },
+    {
+      "record_id": "fw100bt:knox",
+      "title": "Knox College Lincoln history",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_public_100bt20.json",
+      "shard_id": "fineweb-runtime-public-100bt20",
+      "metadata": {
+        "viewer_uuid": "d58953a0-aa1e-4414-b811-700e6f180f90"
+      }
+    },
+    {
+      "record_id": "fw100bt:intel",
+      "title": "Intel wireless electricity",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_public_100bt20.json",
+      "shard_id": "fineweb-runtime-public-100bt20",
+      "metadata": {
+        "viewer_uuid": "43d4b460-a138-4381-addd-d0464250f94f"
+      }
+    },
+    {
+      "record_id": "fw100bt:redcross",
+      "title": "Philadelphia Red Cross",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_public_100bt20.json",
+      "shard_id": "fineweb-runtime-public-100bt20",
+      "metadata": {
+        "viewer_uuid": "c4ac8957-506f-4ec3-9d3a-a3ca0f3ae956"
+      }
+    },
+    {
+      "record_id": "fw100bt:saatva",
+      "title": "Saatva mattress model",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_public_100bt20.json",
+      "shard_id": "fineweb-runtime-public-100bt20",
+      "metadata": {
+        "viewer_uuid": "7e0ceb66-d553-4f0e-8a69-aa6f4214ab8a"
+      }
+    },
+    {
+      "record_id": "fw100bt:stamps",
+      "title": "Online stamp fraud concern",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_public_100bt20.json",
+      "shard_id": "fineweb-runtime-public-100bt20",
+      "metadata": {
+        "viewer_uuid": "5f4b03cf-18f5-466e-8a85-54472f40342d"
+      }
+    },
+    {
+      "record_id": "fw100bt:china",
+      "title": "Hunter Levan in China",
+      "source": "/mnt/data/caslo-m2cplus-work/caslo-unified-suite/data/fineweb_viewer_shards/runtime_public_100bt20.json",
+      "shard_id": "fineweb-runtime-public-100bt20",
+      "metadata": {
+        "viewer_uuid": "0c4d491e-9c8a-4a4d-acff-a3a109429160"
+      }
+    }
+  ],
+  "stats": {
+    "records": 84,
+    "shards": 10,
+    "tokens_including_docsep": 3668,
+    "lexical_tokens": 3584,
+    "vocab_size": 1169,
+    "docsep": 65535,
+    "tape_dtype": "uint16",
+    "source_utf8_bytes": 11229,
+    "forward": {
+      "tokens_bytes": 14672,
+      "sa_bytes": 29352,
+      "bwt_bytes": 29352,
+      "rank_position_bytes": 29352,
+      "total_runtime_bytes": 102728
+    },
+    "reverse": {
+      "tokens_bytes": 14672,
+      "sa_bytes": 29352,
+      "bwt_bytes": 29352,
+      "rank_position_bytes": 29352,
+      "total_runtime_bytes": 102728
+    },
+    "runtime_index_bytes": 198120,
+    "runtime_bytes_per_lexical_token": 55.279017857142854
+  },
+  "source_text_embedded": false
+}

@@ -1,0 +1,15 @@
+{
+  "tools": {
+    "iverilog": null,
+    "verilator": null,
+    "yosys": null,
+    "nvidia-smi": null
+  },
+  "modules": {
+    "torch": true,
+    "fastapi": true,
+    "uvicorn": true,
+    "serial": false,
+    "datasets": false
+  }
+}

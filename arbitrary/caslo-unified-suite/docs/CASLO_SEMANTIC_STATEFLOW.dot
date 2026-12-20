@@ -1,0 +1,59 @@
+digraph CASLO {
+  graph [rankdir=TB, bgcolor="white", pad=0.25, nodesep=0.25, ranksep=0.42, fontname="Arial"];
+  node [shape=box, style="rounded,filled", fillcolor="#f7f7f7", color="#555555", fontname="Arial", fontsize=10, margin="0.12,0.08"];
+  edge [color="#666666", fontname="Arial", fontsize=9, arrowsize=0.7];
+
+  subgraph cluster_obs { label="OBSERVATION / MEMORY CONSTRUCTION"; color="#aaaaaa";
+    fw [label="FineWeb source records\n(real Dataset Viewer examples)"];
+    filler [label="Long context stream\nCASLO technical prose"];
+    tok [label="ExactLexicalTokenizer\nfit / encode / decode"];
+    prep [label="prepare_document()\ndocument → paragraph → sentence spans"];
+    hier [label="NaturalHierarchyMemory.observe_document()\ninstance provenance + Zeck node addresses"];
+    templates [label="PreparedDocument templates\ntext/token sequence stored once"];
+    sem [label="StructuralSemanticIndex.build()\nunique sentence/paragraph structures"];
+    inv [label="inverted indices\ncontent terms + named spans"];
+    local [label="CompactNGramMemory.observe()\nLOCAL CONTROL ONLY\nFineWeb targets excluded"];
+    fw -> tok; filler -> tok; tok -> prep; prep -> hier; prep -> templates; hier -> sem; sem -> inv; filler -> local;
+  }
+
+  subgraph cluster_query { label="NON-EXACT QUERY / RETRIEVAL"; color="#aaaaaa";
+    q [label="Paraphrase query\nnever observed verbatim"];
+    exact [label="lookup_anchor()\nEXACT PREFIX GATE"];
+    fail [label="exact anchor = FALSE", fillcolor="#fff3f3"];
+    feat [label="derive query evidence\nterms · entities · numbers\nbigrams · relative order"];
+    retrieve [label="StructuralSemanticIndex.retrieve()\ninteger scoring over candidate records"];
+    match [label="SemanticLookup\nnode + hierarchy path + score\nsemantic_depth"];
+    cont [label="continuation_after_match()\nstart after matched sentence"];
+    cursor [label="RecallCursor\nsequence + offset + base_depth"];
+    q -> exact -> fail; q -> feat -> retrieve; inv -> retrieve; retrieve -> match -> cont -> cursor;
+  }
+
+  subgraph cluster_gen { label="CASLO GENERATION STEP"; color="#aaaaaa";
+    tail [label="bounded live tail"];
+    locret [label="CompactNGramMemory.retrieve()\nlocal candidates"];
+    merge [label="merge candidate set\nsemantic + local"];
+    interact [label="interact_candidate()\nN + token Δ"];
+    sched [label="compare_schedules()\nsimultaneous / low→high / high→low"];
+    res [label="resolve()\ndepth → support → physical work\n→ cycles → token id"];
+    commit [label="_commit()\nwinning token + schedule"];
+    canon [label="Canonicalizer.inject*()\nSPLIT / CARRY frontier"];
+    state [label="canonical N'\nsemantic destination"];
+    trace [label="TraceEvents + state_hash32\nreplay / audit"];
+    emit [label="emitted token → recursive next step"];
+    local -> locret; tail -> locret; locret -> merge; cursor -> merge; merge -> interact -> sched -> res -> commit -> canon -> state; canon -> trace; state -> emit; emit -> tail;
+  }
+
+  subgraph cluster_hw { label="HARDWARE / PARITY REALIZATIONS"; color="#aaaaaa";
+    ref [label="reference sparse frontier"];
+    ahl [label="Ahlbach three-pass automaton"];
+    tensor [label="integer tensor realization"];
+    rtl [label="RTL canonicalizer / resolver"];
+    uart [label="trace FIFO → CRC → UART"];
+    fpga [label="physical FPGA trace"];
+    parity [label="REQUIRE SAME N'\nReference = Tensor = RTL = FPGA"];
+    interact -> ref; interact -> ahl; interact -> tensor; ref -> parity; ahl -> parity; tensor -> parity; parity -> rtl -> uart -> fpga;
+  }
+
+  ex [shape=note, fillcolor="#eef7ff", label="MEASURED 64M EXAMPLE\ncontext: 64,003,135 lexical tokens\nquery: paraphrase; exact anchor FALSE\nsource: token 0 FineWeb paragraph\nretrieval score: 6285 · depth 16\nfirst emitted token: Or\nbest schedule: high→low\nactivity 13 · cycles 2 · rules 2 · touched 5\n72/72 continuation tokens exact\nphysical replay exact"];
+  match -> ex [style=dashed]; state -> ex [style=dashed];
+}

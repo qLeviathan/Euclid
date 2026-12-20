@@ -1,0 +1,52 @@
+project: CASLO Monolithic Three-Domain Runtime
+version: 0.12.0-monolith
+ledger_date: 2026-08-25
+controller:
+  main: caslo.py
+  config: configs/monolith.json
+  commands: [ingest, build, inspect, ask, math, generate, bench, serve, request, fpga-plan]
+state_law:
+  canonical: N_next = Can(N + D)
+  physical_rules: [R1_carry, R3_split]
+corpus:
+  default: data/fineweb_runtime84_manifest.json
+  adapters: [manifest, json, jsonl, text, directory, inline, optional_huggingface_stream]
+  tokenizers: [lexical, byte]
+  compiled_contract: DOCSEP tape + bidirectional FM + locators
+memory_domains:
+  F: exact mmap corpus pack
+  H: hierarchy / structure; source-mounted path today, compiled snapshot next proposition
+  R: mmap typed relation store
+  P: provenance/source locators + proof DAG
+reasoning:
+  typed: compact parent-pointer proof nodes
+  math_ops: [add, difference, multiply, sum, compare, min, max]
+  realizations: [unit_F2_walk, zeck_chunk]
+  current_parity: 8_of_8_programs_same_output
+persistence:
+  bundle: caslo-monolith-bundle-v1
+  startup: saved_BWT_and_rank_postings_mmap_no_FM_rebuild
+  relation_startup: compiled_numeric_columns_plus_sorted_indexes
+  serving: persistent_unix_or_http_daemon
+fpga:
+  split: host_FHRP_plus_FPGA_hot_state_transition_kernel
+  transport_reference: bounded_W64_candidate_work_packet
+  preferred_fast_path: udp_rgmii_when_board_phy_is_confirmed
+  debug_path: uart
+  energy_gate: synchronized_ECP5_vs_iCE40_measurement
+status:
+  tests: 55_passed_as_23_plus_16_plus_16_bounded_gates
+  sealed_fixture_records: 84
+  sealed_fixture_relations: 484
+  multistep_programs: 8_of_8
+  unit_vs_chunk_parity: 8_of_8
+  measured_fixture_bundle_load_ms: 8.48
+  measured_fixture_warm_typed_mean_ms: 1.746
+scientific_boundary:
+  - fixture timings are not FineWeb-scale forecasts
+  - logical cycles/rules/touched are not joules
+  - free-run attractor remains open
+  - open-domain relation extraction remains open
+next_proposition: >-
+  Compile the monolithic sealed F/H/R/P model over the estate DOCSEP FineWeb stream,
+  then run proof-depth and math-state scaling while preserving exact reference/tensor/RTL/FPGA landing parity.

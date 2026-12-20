@@ -1,0 +1,877 @@
+{
+  "graph": {
+    "relations": 484,
+    "subjects": 103,
+    "objects": 367,
+    "predicates": 49,
+    "shards": 10,
+    "source_records": 84
+  },
+  "result": {
+    "question": "What did Knox College host in the Lincoln-Douglas story, when did it honor Lincoln, and who directs its Lincoln Studies Center?",
+    "supported": true,
+    "answer": "Knox College hosted the fifth Lincoln-Douglas debate, honored Abraham Lincoln in 1860, and houses the Lincoln Studies Center, directed by Rodney Davis, Douglas Wilson.",
+    "proof_kind": "typed_multihop",
+    "relations": [
+      {
+        "subject": "Knox College",
+        "predicate": "hosted",
+        "object": "fifth Lincoln-Douglas debate",
+        "subject_type": "college",
+        "object_type": "event",
+        "record_id": "fw100bt:knox",
+        "shard_id": "fineweb-runtime-public-100bt20",
+        "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+        "relation_id": 1787835607895085837,
+        "state_bits": "1000000000001010000100001010100000100000010000010010010000101001010010000100001000000010"
+      },
+      {
+        "subject": "Knox College",
+        "predicate": "honored",
+        "object": "Abraham Lincoln",
+        "subject_type": "college",
+        "object_type": "person",
+        "record_id": "fw100bt:knox",
+        "shard_id": "fineweb-runtime-public-100bt20",
+        "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+        "relation_id": 670444874252077452,
+        "state_bits": "1010101000101000101010100100000010101010001010100000010010000000010001000000101010010"
+      },
+      {
+        "subject": "Knox College",
+        "predicate": "honor_year",
+        "object": "1860",
+        "subject_type": "college",
+        "object_type": "year",
+        "record_id": "fw100bt:knox",
+        "shard_id": "fineweb-runtime-public-100bt20",
+        "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+        "relation_id": 585027497732507791,
+        "state_bits": "1010000000100100001010010000100010000010100000000001010010100010000010010010001010000"
+      },
+      {
+        "subject": "Knox College",
+        "predicate": "houses",
+        "object": "Lincoln Studies Center",
+        "subject_type": "college",
+        "object_type": "organization",
+        "record_id": "fw100bt:knox",
+        "shard_id": "fineweb-runtime-public-100bt20",
+        "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+        "relation_id": 359560632161293981,
+        "state_bits": "101000000000010010100010100000100000101001010000101010100100001010100010000100000000"
+      },
+      {
+        "subject": "Lincoln Studies Center",
+        "predicate": "directed_by",
+        "object": "Rodney Davis",
+        "subject_type": "organization",
+        "object_type": "person",
+        "record_id": "fw100bt:knox",
+        "shard_id": "fineweb-runtime-public-100bt20",
+        "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+        "relation_id": 361931584487297455,
+        "state_bits": "101000000010100010000001001010100101010000000000001010100000001000100100010001001000"
+      },
+      {
+        "subject": "Lincoln Studies Center",
+        "predicate": "directed_by",
+        "object": "Douglas Wilson",
+        "subject_type": "organization",
+        "object_type": "person",
+        "record_id": "fw100bt:knox",
+        "shard_id": "fineweb-runtime-public-100bt20",
+        "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+        "relation_id": 883796154442721933,
+        "state_bits": "10010010000101010101010000101010101001010010010000000101010010101001000000001010100100"
+      }
+    ],
+    "branches": [],
+    "recursive_state": {
+      "relation_count": 6,
+      "semantic_structural_id": 6,
+      "semantic_state_bits": "1001",
+      "proof_nodes": [
+        {
+          "node_id": 1,
+          "parent_node_id": 0,
+          "relation_id": 1787835607895085837,
+          "relation": {
+            "subject": "Knox College",
+            "predicate": "hosted",
+            "object": "fifth Lincoln-Douglas debate",
+            "subject_type": "college",
+            "object_type": "event",
+            "record_id": "fw100bt:knox",
+            "shard_id": "fineweb-runtime-public-100bt20",
+            "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+            "relation_id": 1787835607895085837,
+            "state_bits": "1000000000001010000100001010100000100000010000010010010000101001010010000100001000000010"
+          }
+        },
+        {
+          "node_id": 2,
+          "parent_node_id": 1,
+          "relation_id": 670444874252077452,
+          "relation": {
+            "subject": "Knox College",
+            "predicate": "honored",
+            "object": "Abraham Lincoln",
+            "subject_type": "college",
+            "object_type": "person",
+            "record_id": "fw100bt:knox",
+            "shard_id": "fineweb-runtime-public-100bt20",
+            "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+            "relation_id": 670444874252077452,
+            "state_bits": "1010101000101000101010100100000010101010001010100000010010000000010001000000101010010"
+          }
+        },
+        {
+          "node_id": 3,
+          "parent_node_id": 2,
+          "relation_id": 585027497732507791,
+          "relation": {
+            "subject": "Knox College",
+            "predicate": "honor_year",
+            "object": "1860",
+            "subject_type": "college",
+            "object_type": "year",
+            "record_id": "fw100bt:knox",
+            "shard_id": "fineweb-runtime-public-100bt20",
+            "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+            "relation_id": 585027497732507791,
+            "state_bits": "1010000000100100001010010000100010000010100000000001010010100010000010010010001010000"
+          }
+        },
+        {
+          "node_id": 4,
+          "parent_node_id": 3,
+          "relation_id": 359560632161293981,
+          "relation": {
+            "subject": "Knox College",
+            "predicate": "houses",
+            "object": "Lincoln Studies Center",
+            "subject_type": "college",
+            "object_type": "organization",
+            "record_id": "fw100bt:knox",
+            "shard_id": "fineweb-runtime-public-100bt20",
+            "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+            "relation_id": 359560632161293981,
+            "state_bits": "101000000000010010100010100000100000101001010000101010100100001010100010000100000000"
+          }
+        },
+        {
+          "node_id": 5,
+          "parent_node_id": 4,
+          "relation_id": 361931584487297455,
+          "relation": {
+            "subject": "Lincoln Studies Center",
+            "predicate": "directed_by",
+            "object": "Rodney Davis",
+            "subject_type": "organization",
+            "object_type": "person",
+            "record_id": "fw100bt:knox",
+            "shard_id": "fineweb-runtime-public-100bt20",
+            "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+            "relation_id": 361931584487297455,
+            "state_bits": "101000000010100010000001001010100101010000000000001010100000001000100100010001001000"
+          }
+        },
+        {
+          "node_id": 6,
+          "parent_node_id": 5,
+          "relation_id": 883796154442721933,
+          "relation": {
+            "subject": "Lincoln Studies Center",
+            "predicate": "directed_by",
+            "object": "Douglas Wilson",
+            "subject_type": "organization",
+            "object_type": "person",
+            "record_id": "fw100bt:knox",
+            "shard_id": "fineweb-runtime-public-100bt20",
+            "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+            "relation_id": 883796154442721933,
+            "state_bits": "10010010000101010101010000101010101001010010010000000101010010101001000000001010100100"
+          }
+        }
+      ],
+      "physical_final_bits": "100100100001010101010100001010101010010100100100000001010100101010010000000010101001000000000000001010000000101000100000010010101001010100000000000010101000000010001001000100010010000000000000001010000000000100101000101000001000001010010100001010101001000010101000100001000000000000000000010100000001001000010100100001000100000101000000000010100101000100000100100100010100000000000000010101010001010001010101001000000101010100010101000000100100000000100010000001010100100000000010000000000010100001000010101000001000000100000100100100001010010100100001000010000000100000000000000000000000000000000000000000000000000000000000000000",
+      "cycles": 0,
+      "rules": 0,
+      "touched_sum": 139,
+      "addressing_law": "compact proof-node address + ordered parent-pointer provenance"
+    },
+    "recursive_steps": [
+      {
+        "depth": 0,
+        "relation": {
+          "subject": "Knox College",
+          "predicate": "hosted",
+          "object": "fifth Lincoln-Douglas debate",
+          "subject_type": "college",
+          "object_type": "event",
+          "record_id": "fw100bt:knox",
+          "shard_id": "fineweb-runtime-public-100bt20",
+          "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+          "relation_id": 1787835607895085837,
+          "state_bits": "1000000000001010000100001010100000100000010000010010010000101001010010000100001000000010"
+        },
+        "semantic_state_bits": "1",
+        "physical_before_bits": "0",
+        "physical_after_bits": "10000000000010100001000010101000001000000100000100100100001010010100100001000010000000100000000000000000000000000000000000000000000000000000000000000000",
+        "cycles": 0,
+        "rules": 0,
+        "touched": 20
+      },
+      {
+        "depth": 1,
+        "relation": {
+          "subject": "Knox College",
+          "predicate": "honored",
+          "object": "Abraham Lincoln",
+          "subject_type": "college",
+          "object_type": "person",
+          "record_id": "fw100bt:knox",
+          "shard_id": "fineweb-runtime-public-100bt20",
+          "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+          "relation_id": 670444874252077452,
+          "state_bits": "1010101000101000101010100100000010101010001010100000010010000000010001000000101010010"
+        },
+        "semantic_state_bits": "10",
+        "physical_before_bits": "10000000000010100001000010101000001000000100000100100100001010010100100001000010000000100000000000000000000000000000000000000000000000000000000000000000",
+        "physical_after_bits": "10101010001010001010101001000000101010100010101000000100100000000100010000001010100100000000010000000000010100001000010101000001000000100000100100100001010010100100001000010000000100000000000000000000000000000000000000000000000000000000000000000",
+        "cycles": 0,
+        "rules": 0,
+        "touched": 26
+      },
+      {
+        "depth": 2,
+        "relation": {
+          "subject": "Knox College",
+          "predicate": "honor_year",
+          "object": "1860",
+          "subject_type": "college",
+          "object_type": "year",
+          "record_id": "fw100bt:knox",
+          "shard_id": "fineweb-runtime-public-100bt20",
+          "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+          "relation_id": 585027497732507791,
+          "state_bits": "1010000000100100001010010000100010000010100000000001010010100010000010010010001010000"
+        },
+        "semantic_state_bits": "100",
+        "physical_before_bits": "10101010001010001010101001000000101010100010101000000100100000000100010000001010100100000000010000000000010100001000010101000001000000100000100100100001010010100100001000010000000100000000000000000000000000000000000000000000000000000000000000000",
+        "physical_after_bits": "10100000001001000010100100001000100000101000000000010100101000100000100100100010100000000000000010101010001010001010101001000000101010100010101000000100100000000100010000001010100100000000010000000000010100001000010101000001000000100000100100100001010010100100001000010000000100000000000000000000000000000000000000000000000000000000000000000",
+        "cycles": 0,
+        "rules": 0,
+        "touched": 21
+      },
+      {
+        "depth": 3,
+        "relation": {
+          "subject": "Knox College",
+          "predicate": "houses",
+          "object": "Lincoln Studies Center",
+          "subject_type": "college",
+          "object_type": "organization",
+          "record_id": "fw100bt:knox",
+          "shard_id": "fineweb-runtime-public-100bt20",
+          "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+          "relation_id": 359560632161293981,
+          "state_bits": "101000000000010010100010100000100000101001010000101010100100001010100010000100000000"
+        },
+        "semantic_state_bits": "101",
+        "physical_before_bits": "10100000001001000010100100001000100000101000000000010100101000100000100100100010100000000000000010101010001010001010101001000000101010100010101000000100100000000100010000001010100100000000010000000000010100001000010101000001000000100000100100100001010010100100001000010000000100000000000000000000000000000000000000000000000000000000000000000",
+        "physical_after_bits": "1010000000000100101000101000001000001010010100001010101001000010101000100001000000000000000000010100000001001000010100100001000100000101000000000010100101000100000100100100010100000000000000010101010001010001010101001000000101010100010101000000100100000000100010000001010100100000000010000000000010100001000010101000001000000100000100100100001010010100100001000010000000100000000000000000000000000000000000000000000000000000000000000000",
+        "cycles": 0,
+        "rules": 0,
+        "touched": 22
+      },
+      {
+        "depth": 4,
+        "relation": {
+          "subject": "Lincoln Studies Center",
+          "predicate": "directed_by",
+          "object": "Rodney Davis",
+          "subject_type": "organization",
+          "object_type": "person",
+          "record_id": "fw100bt:knox",
+          "shard_id": "fineweb-runtime-public-100bt20",
+          "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+          "relation_id": 361931584487297455,
+          "state_bits": "101000000010100010000001001010100101010000000000001010100000001000100100010001001000"
+        },
+        "semantic_state_bits": "1000",
+        "physical_before_bits": "1010000000000100101000101000001000001010010100001010101001000010101000100001000000000000000000010100000001001000010100100001000100000101000000000010100101000100000100100100010100000000000000010101010001010001010101001000000101010100010101000000100100000000100010000001010100100000000010000000000010100001000010101000001000000100000100100100001010010100100001000010000000100000000000000000000000000000000000000000000000000000000000000000",
+        "physical_after_bits": "1010000000101000100000010010101001010100000000000010101000000010001001000100010010000000000000001010000000000100101000101000001000001010010100001010101001000010101000100001000000000000000000010100000001001000010100100001000100000101000000000010100101000100000100100100010100000000000000010101010001010001010101001000000101010100010101000000100100000000100010000001010100100000000010000000000010100001000010101000001000000100000100100100001010010100100001000010000000100000000000000000000000000000000000000000000000000000000000000000",
+        "cycles": 0,
+        "rules": 0,
+        "touched": 21
+      },
+      {
+        "depth": 5,
+        "relation": {
+          "subject": "Lincoln Studies Center",
+          "predicate": "directed_by",
+          "object": "Douglas Wilson",
+          "subject_type": "organization",
+          "object_type": "person",
+          "record_id": "fw100bt:knox",
+          "shard_id": "fineweb-runtime-public-100bt20",
+          "evidence": "Knox College hosted the fifth Lincoln-Douglas debate, honored Lincoln in 1860, and houses the Lincoln Studies Center directed by Rodney Davis and Douglas Wilson.",
+          "relation_id": 883796154442721933,
+          "state_bits": "10010010000101010101010000101010101001010010010000000101010010101001000000001010100100"
+        },
+        "semantic_state_bits": "1001",
+        "physical_before_bits": "1010000000101000100000010010101001010100000000000010101000000010001001000100010010000000000000001010000000000100101000101000001000001010010100001010101001000010101000100001000000000000000000010100000001001000010100100001000100000101000000000010100101000100000100100100010100000000000000010101010001010001010101001000000101010100010101000000100100000000100010000001010100100000000010000000000010100001000010101000001000000100000100100100001010010100100001000010000000100000000000000000000000000000000000000000000000000000000000000000",
+        "physical_after_bits": "100100100001010101010100001010101010010100100100000001010100101010010000000010101001000000000000001010000000101000100000010010101001010100000000000010101000000010001001000100010010000000000000001010000000000100101000101000001000001010010100001010101001000010101000100001000000000000000000010100000001001000010100100001000100000101000000000010100101000100000100100100010100000000000000010101010001010001010101001000000101010100010101000000100100000000100010000001010100100000000010000000000010100001000010101000001000000100000100100100001010010100100001000010000000100000000000000000000000000000000000000000000000000000000000000000",
+        "cycles": 0,
+        "rules": 0,
+        "touched": 29
+      }
+    ],
+    "numeric_state": {},
+    "answer_recursion": [
+      {
+        "depth": 0,
+        "token_text": "Knox",
+        "schedule": "simultaneous",
+        "before_bits": "0",
+        "after_bits": "10000010000101000000000000000000000000000000000",
+        "cycles": 0,
+        "rules": 0,
+        "touched": 4
+      },
+      {
+        "depth": 1,
+        "token_text": " ",
+        "schedule": "simultaneous",
+        "before_bits": "10000010000101000000000000000000000000000000000",
+        "after_bits": "10000010001000010000000000000000000000000000000",
+        "cycles": 2,
+        "rules": 2,
+        "touched": 5
+      },
+      {
+        "depth": 2,
+        "token_text": "College",
+        "schedule": "simultaneous",
+        "before_bits": "10000010001000010000000000000000000000000000000",
+        "after_bits": "100000010001010010000000000000000000000000000000",
+        "cycles": 1,
+        "rules": 1,
+        "touched": 4
+      },
+      {
+        "depth": 3,
+        "token_text": " ",
+        "schedule": "simultaneous",
+        "before_bits": "100000010001010010000000000000000000000000000000",
+        "after_bits": "100000010010000010000000000000000000000000000000",
+        "cycles": 2,
+        "rules": 2,
+        "touched": 5
+      },
+      {
+        "depth": 4,
+        "token_text": "hosted",
+        "schedule": "high_to_low",
+        "before_bits": "100000010010000010000000000000000000000000000000",
+        "after_bits": "1000000101001000010000000000000000000000000000000",
+        "cycles": 3,
+        "rules": 3,
+        "touched": 9
+      },
+      {
+        "depth": 5,
+        "token_text": " ",
+        "schedule": "simultaneous",
+        "before_bits": "1000000101001000010000000000000000000000000000000",
+        "after_bits": "1000000101001001010000000000000000000000000000000",
+        "cycles": 0,
+        "rules": 0,
+        "touched": 1
+      },
+      {
+        "depth": 6,
+        "token_text": "the",
+        "schedule": "low_to_high",
+        "before_bits": "1000000101001001010000000000000000000000000000000",
+        "after_bits": "1000001000100000010000000000000000000000000000000",
+        "cycles": 5,
+        "rules": 5,
+        "touched": 10
+      },
+      {
+        "depth": 7,
+        "token_text": " ",
+        "schedule": "simultaneous",
+        "before_bits": "1000001000100000010000000000000000000000000000000",
+        "after_bits": "1000001000100001010000000000000000000000000000000",
+        "cycles": 0,
+        "rules": 0,
+        "touched": 1
+      },
+      {
+        "depth": 8,
+        "token_text": "fifth",
+        "schedule": "simultaneous",
+        "before_bits": "1000001000100001010000000000000000000000000000000",
+        "after_bits": "1010001010101010010000000000000000000000000000000",
+        "cycles": 2,
+        "rules": 2,
+        "touched": 7
+      },
+      {
+        "depth": 9,
+        "token_text": " ",
+        "schedule": "simultaneous",
+        "before_bits": "1010001010101010010000000000000000000000000000000",
+        "after_bits": "1010010000000000010000000000000000000000000000000",
+        "cycles": 5,
+        "rules": 5,
+        "touched": 11
+      },
+      {
+        "depth": 10,
+        "token_text": "Lincoln",
+        "schedule": "simultaneous",
+        "before_bits": "1010010000000000010000000000000000000000000000000",
+        "after_bits": "10001000010001001010000000000000000000000000000000",
+        "cycles": 2,
+        "rules": 3,
+        "touched": 10
+      },
+      {
+        "depth": 11,
+        "token_text": "-",
+        "schedule": "high_to_low",
+        "before_bits": "10001000010001001010000000000000000000000000000000",
+        "after_bits": "10001001001000101000000000000000000000000000000000",
+        "cycles": 4,
+        "rules": 5,
+        "touched": 12
+      },
+      {
+        "depth": 12,
+        "token_text": "Douglas",
+        "schedule": "high_to_low",
+        "before_bits": "10001001001000101000000000000000000000000000000000",
+        "after_bits": "10100010000010100000000000000000000000000000000000",
+        "cycles": 5,
+        "rules": 5,
+        "touched": 13
+      },
+      {
+        "depth": 13,
+        "token_text": " ",
+        "schedule": "simultaneous",
+        "before_bits": "10100010000010100000000000000000000000000000000000",
+        "after_bits": "10100010000010101000000000000000000000000000000000",
+        "cycles": 0,
+        "rules": 0,
+        "touched": 1
+      },
+      {
+        "depth": 14,
+        "token_text": "debate",
+        "schedule": "low_to_high",
+        "before_bits": "10100010000010101000000000000000000000000000000000",
+        "after_bits": "100000010010101010000000000000000000000000000000000",
+        "cycles": 5,
+        "rules": 5,
+        "touched": 13
+      },
+      {
+        "depth": 15,
+        "token_text": ",",
+        "schedule": "low_to_high",
+        "before_bits": "100000010010101010000000000000000000000000000000000",
+        "after_bits": "100000010100101000000000000000000000000000000000000",
+        "cycles": 4,
+        "rules": 4,
+        "touched": 9
+      },
+      {
+        "depth": 16,
+        "token_text": " ",
+        "schedule": "simultaneous",
+        "before_bits": "100000010100101000000000000000000000000000000000000",
+        "after_bits": "100000010100101001000000000000000000000000000000000",
+        "cycles": 0,
+        "rules": 0,
+        "touched": 1
+      },
+      {
+        "depth": 17,
+        "token_text": "honored",
+        "schedule": "simultaneous",
+        "before_bits": "100000010100101001000000000000000000000000000000000",
+        "after_bits": "100010100001001001000000000000000000000000000000000",
+        "cycles": 2,
+        "rules": 4,
+        "touched": 10
+      },
+      {
+        "depth": 18,
+        "token_text": " ",
+        "schedule": "simultaneous",
+        "before_bits": "100010100001001001000000000000000000000000000000000",
+        "after_bits": "100010100001001010010000000000000000000000000000000",
+        "cycles": 1,
+        "rules": 1,
+        "touched": 3
+      },
+      {
+        "depth": 19,
+        "token_text": "Abraham",
+        "schedule": "low_to_high",
+        "before_bits": "100010100001001010010000000000000000000000000000000",
+        "after_bits": "101000000000010010000000000000000000000000000000000",
+        "cycles": 8,
+        "rules": 8,
+        "touched": 17
+      },
+      {
+        "depth": 20,
+        "token_text": " ",
+        "schedule": "simultaneous",
+        "before_bits": "101000000000010010000000000000000000000000000000000",
+        "after_bits": "101000000000010100000000000000000000000000000000000",
+        "cycles": 1,
+        "rules": 1,
+        "touched": 3
+      },
+      {
+        "depth": 21,
+        "token_text": "Lincoln",
+        "schedule": "simultaneous",
+        "before_bits": "101000000000010100000000000000000000000000000000000",
+        "after_bits": "101010000010100101000000000000000000000000000000000",
+        "cycles": 2,
+        "rules": 2,
+        "touched": 7
+      },
+      {
+        "depth": 22,
+        "token_text": " ",
+        "schedule": "simultaneous",
+        "before_bits": "101010000010100101000000000000000000000000000000000",
+        "after_bits": "101010000010101000010000000000000000000000000000000",
+        "cycles": 2,
+        "rules": 2,
+        "touched": 5
+      },
+      {
+        "depth": 23,
+        "token_text": "in",
+        "schedule": "low_to_high",
+        "before_bits": "101010000010101000010000000000000000000000000000000",
+        "after_bits": "101010000101000010010000000000000000000000000000000",
+        "cycles": 3,
+        "rules": 3,
+        "touched": 7
+      },
+      {
+        "depth": 24,
+        "token_text": " ",
+        "schedule": "simultaneous",
+        "before_bits": "101010000101000010010000000000000000000000000000000",
+        "after_bits": "101010000101000100010000000000000000000000000000000",
+        "cycles": 1,
+        "rules": 1,
+        "touched": 3
+      },
+      {
+        "depth": 25,
+        "token_text": "1860",
+        "schedule": "simultaneous",
+        "before_bits": "101010000101000100010000000000000000000000000000000",
+        "after_bits": "1000000101001010101000000000000000000000000000000000",
+        "cycles": 3,
+        "rules": 6,
+        "touched": 15
+      },
+      {
+        "depth": 26,
+        "token_text": ",",
+        "schedule": "low_to_high",
+        "before_bits": "1000000101001010101000000000000000000000000000000000",
+        "after_bits": "1000000101010101000010000000000000000000000000000000",
+        "cycles": 4,
+        "rules": 4,
+        "touched": 9
+      },
+      {
+        "depth": 27,
+        "token_text": " ",
+        "schedule": "simultaneous",
+        "before_bits": "1000000101010101000010000000000000000000000000000000",
+        "after_bits": "1000000101010101001010000000000000000000000000000000",
+        "cycles": 0,
+        "rules": 0,
+        "touched": 1
+      },
+      {
+        "depth": 28,
+        "token_text": "and",
+        "schedule": "low_to_high",
+        "before_bits": "1000000101010101001010000000000000000000000000000000",
+        "after_bits": "1000001001001000000010000000000000000000000000000000",
+        "cycles": 6,
+        "rules": 6,
+        "touched": 13
+      },
+      {
+        "depth": 29,
+        "token_text": " ",
+        "schedule": "simultaneous",
+        "before_bits": "1000001001001000000010000000000000000000000000000000",
+        "after_bits": "1000001001001000001010000000000000000000000000000000",
+        "cycles": 0,
+        "rules": 0,
+        "touched": 1
+      },
+      {
+        "depth": 30,
+        "token_text": "houses",
+        "schedule": "simultaneous",
+        "before_bits": "1000001001001000001010000000000000000000000000000000",
+        "after_bits": "1000100010000010010100100000000000000000000000000000",
+        "cycles": 2,
+        "rules": 5,
+        "touched": 14
+      },
+      {
+        "depth": 31,
+        "token_text": " ",
+        "schedule": "simultaneous",
+        "before_bits": "1000100010000010010100100000000000000000000000000000",
+        "after_bits": "1000100010000010100100100000000000000000000000000000",
+        "cycles": 2,
+        "rules": 2,
+        "touched": 4
+      },
+      {
+        "depth": 32,
+        "token_text": "the",
+        "schedule": "high_to_low",
+        "before_bits": "1000100010000010100100100000000000000000000000000000",
+        "after_bits": "1000100010001010010100100000000000000000000000000000",
+        "cycles": 2,
+        "rules": 2,
+        "touched": 6
+      },
+      {
+        "depth": 33,
+        "token_text": " ",
+        "schedule": "simultaneous",
+        "before_bits": "1000100010001010010100100000000000000000000000000000",
+        "after_bits": "1000100010001010100100100000000000000000000000000000",
+        "cycles": 2,
+        "rules": 2,
+        "touched": 4
+      },
+      {
+        "depth": 34,
+        "token_text": "Lincoln",
+        "schedule": "simultaneous",
+        "before_bits": "1000100010001010100100100000000000000000000000000000",
+        "after_bits": "1001000010100101000000100000000000000000000000000000",
+        "cycles": 3,
+        "rules": 6,
+        "touched": 13
+      },
+      {
+        "depth": 35,
+        "token_text": " ",
+        "schedule": "simultaneous",
+        "before_bits": "1001000010100101000000100000000000000000000000000000",
+        "after_bits": "1001000010100101001000100000000000000000000000000000",
+        "cycles": 0,
+        "rules": 0,
+        "touched": 1
+      },
+      {
+        "depth": 36,
+        "token_text": "Studies",
+        "schedule": "simultaneous",
+        "before_bits": "1001000010100101001000100000000000000000000000000000",
+        "after_bits": "1001010100001010000000100000000000000000000000000000",
+        "cycles": 3,
+        "rules": 6,
+        "touched": 13
+      },
+      {
+        "depth": 37,
+        "token_text": " ",
+        "schedule": "simultaneous",
+        "before_bits": "1001010100001010000000100000000000000000000000000000",
+        "after_bits": "1001010100001010001000100000000000000000000000000000",
+        "cycles": 0,
+        "rules": 0,
+        "touched": 1
+      },
+      {
+        "depth": 38,
+        "token_text": "Center",
+        "schedule": "simultaneous",
+        "before_bits": "1001010100001010001000100000000000000000000000000000",
+        "after_bits": "1010001010000101010000100000000000000000000000000000",
+        "cycles": 4,
+        "rules": 10,
+        "touched": 18
+      },
+      {
+        "depth": 39,
+        "token_text": ",",
+        "schedule": "low_to_high",
+        "before_bits": "1010001010000101010000100000000000000000000000000000",
+        "after_bits": "1010001010010001000000100000000000000000000000000000",
+        "cycles": 4,
+        "rules": 4,
+        "touched": 8
+      },
+      {
+        "depth": 40,
+        "token_text": " ",
+        "schedule": "simultaneous",
+        "before_bits": "1010001010010001000000100000000000000000000000000000",
+        "after_bits": "1010001010010001001000100000000000000000000000000000",
+        "cycles": 0,
+        "rules": 0,
+        "touched": 1
+      },
+      {
+        "depth": 41,
+        "token_text": "directed",
+        "schedule": "high_to_low",
+        "before_bits": "1010001010010001001000100000000000000000000000000000",
+        "after_bits": "1010100010101010001000100000000000000000000000000000",
+        "cycles": 5,
+        "rules": 5,
+        "touched": 10
+      },
+      {
+        "depth": 42,
+        "token_text": " ",
+        "schedule": "simultaneous",
+        "before_bits": "1010100010101010001000100000000000000000000000000000",
+        "after_bits": "1010100010101010010010100000000000000000000000000000",
+        "cycles": 1,
+        "rules": 1,
+        "touched": 3
+      },
+      {
+        "depth": 43,
+        "token_text": "by",
+        "schedule": "high_to_low",
+        "before_bits": "1010100010101010010010100000000000000000000000000000",
+        "after_bits": "1010101010101010000000100000000000000000000000000000",
+        "cycles": 7,
+        "rules": 7,
+        "touched": 15
+      },
+      {
+        "depth": 44,
+        "token_text": " ",
+        "schedule": "simultaneous",
+        "before_bits": "1010101010101010000000100000000000000000000000000000",
+        "after_bits": "1010101010101010001000100000000000000000000000000000",
+        "cycles": 0,
+        "rules": 0,
+        "touched": 1
+      },
+      {
+        "depth": 45,
+        "token_text": "Rodney",
+        "schedule": "low_to_high",
+        "before_bits": "1010101010101010001000100000000000000000000000000000",
+        "after_bits": "10000010000000010000000100000000000000000000000000000",
+        "cycles": 10,
+        "rules": 10,
+        "touched": 21
+      },
+      {
+        "depth": 46,
+        "token_text": " ",
+        "schedule": "simultaneous",
+        "before_bits": "10000010000000010000000100000000000000000000000000000",
+        "after_bits": "10000010000000010001000100000000000000000000000000000",
+        "cycles": 0,
+        "rules": 0,
+        "touched": 1
+      },
+      {
+        "depth": 47,
+        "token_text": "Davis",
+        "schedule": "low_to_high",
+        "before_bits": "10000010000000010001000100000000000000000000000000000",
+        "after_bits": "10000100100100000000000100000000000000000000000000000",
+        "cycles": 6,
+        "rules": 6,
+        "touched": 13
+      },
+      {
+        "depth": 48,
+        "token_text": ",",
+        "schedule": "simultaneous",
+        "before_bits": "10000100100100000000000100000000000000000000000000000",
+        "after_bits": "10000100100100101001000100000000000000000000000000000",
+        "cycles": 0,
+        "rules": 0,
+        "touched": 3
+      },
+      {
+        "depth": 49,
+        "token_text": " ",
+        "schedule": "simultaneous",
+        "before_bits": "10000100100100101001000100000000000000000000000000000",
+        "after_bits": "10000100100100101010010100000000000000000000000000000",
+        "cycles": 1,
+        "rules": 1,
+        "touched": 3
+      },
+      {
+        "depth": 50,
+        "token_text": "Douglas",
+        "schedule": "simultaneous",
+        "before_bits": "10000100100100101010010100000000000000000000000000000",
+        "after_bits": "10001000101001001001000100000000000000000000000000000",
+        "cycles": 4,
+        "rules": 8,
+        "touched": 15
+      },
+      {
+        "depth": 51,
+        "token_text": " ",
+        "schedule": "simultaneous",
+        "before_bits": "10001000101001001001000100000000000000000000000000000",
+        "after_bits": "10001000101001001010010100000000000000000000000000000",
+        "cycles": 1,
+        "rules": 1,
+        "touched": 3
+      },
+      {
+        "depth": 52,
+        "token_text": "Wilson",
+        "schedule": "low_to_high",
+        "before_bits": "10001000101001001010010100000000000000000000000000000",
+        "after_bits": "10001010001000001001000100000000000000000000000000000",
+        "cycles": 9,
+        "rules": 10,
+        "touched": 16
+      },
+      {
+        "depth": 53,
+        "token_text": ".",
+        "schedule": "high_to_low",
+        "before_bits": "10001010001000001001000100000000000000000000000000000",
+        "after_bits": "10001010001001000000100100000000000000000000000000000",
+        "cycles": 3,
+        "rules": 3,
+        "touched": 8
+      }
+    ],
+    "reason": "six typed relations recursively folded"
+  }
+}

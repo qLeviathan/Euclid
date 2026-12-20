@@ -1,0 +1,3163 @@
+{
+  "bundle_load_ms": 8.571028999995178,
+  "prewarm": "metadata",
+  "math": [
+    {
+      "program": "ticket_bundle_coupon_four_cases",
+      "mode": "recursive_math",
+      "result": {
+        "program_id": "ticket_bundle_coupon_four_cases",
+        "question": "Rollins adult admission is $7 and senior/student admission is $5. If a MicroCenter coupon is worth $15, how much larger is the coupon than the two admissions combined, and what is that gap across four equal cases?",
+        "supported": true,
+        "answer": "The two Rollins admissions sum to $12; the $15 coupon is $3 larger, and across four equal cases that gap totals $12.",
+        "leaves": [
+          {
+            "subject": "Rollins College Athletics",
+            "predicate": "adult_price_dollars",
+            "object": "7",
+            "subject_type": "organization",
+            "object_type": "quantity",
+            "record_id": "derived:3729361597626584988",
+            "shard_id": "fineweb-runtime-sports_events",
+            "evidence": "Rollins College Athletics charged adults 7 dollars, seniors and students 5 dollars, and children under 12 were admitted free for listed ticketed sports.",
+            "relation_id": 228,
+            "state_bits": "10101010000"
+          },
+          {
+            "subject": "Rollins College Athletics",
+            "predicate": "senior_student_price_dollars",
+            "object": "5",
+            "subject_type": "organization",
+            "object_type": "quantity",
+            "record_id": "derived:3729361597626584988",
+            "shard_id": "fineweb-runtime-sports_events",
+            "evidence": "Rollins College Athletics charged adults 7 dollars, seniors and students 5 dollars, and children under 12 were admitted free for listed ticketed sports.",
+            "relation_id": 229,
+            "state_bits": "10101010001"
+          },
+          {
+            "subject": "MicroCenter coupon",
+            "predicate": "maximum_value_dollars",
+            "object": "15",
+            "subject_type": "offer",
+            "object_type": "quantity",
+            "record_id": "derived:9052551271948743976",
+            "shard_id": "fineweb-runtime-business_consumer",
+            "evidence": "A deal post described a MicroCenter coupon that could make an item up to 15 dollars free or take 15 dollars off a more expensive item, for in-store use.",
+            "relation_id": 288,
+            "state_bits": "100100000000"
+          }
+        ],
+        "proof_state": {
+          "relation_count": 3,
+          "semantic_structural_id": 3,
+          "semantic_state_bits": "100",
+          "proof_nodes": [
+            {
+              "node_id": 1,
+              "parent_node_id": 0,
+              "relation_id": 228,
+              "relation": {
+                "subject": "Rollins College Athletics",
+                "predicate": "adult_price_dollars",
+                "object": "7",
+                "subject_type": "organization",
+                "object_type": "quantity",
+                "record_id": "derived:3729361597626584988",
+                "shard_id": "fineweb-runtime-sports_events",
+                "evidence": "Rollins College Athletics charged adults 7 dollars, seniors and students 5 dollars, and children under 12 were admitted free for listed ticketed sports.",
+                "relation_id": 228,
+                "state_bits": "10101010000"
+              }
+            },
+            {
+              "node_id": 2,
+              "parent_node_id": 1,
+              "relation_id": 229,
+              "relation": {
+                "subject": "Rollins College Athletics",
+                "predicate": "senior_student_price_dollars",
+                "object": "5",
+                "subject_type": "organization",
+                "object_type": "quantity",
+                "record_id": "derived:3729361597626584988",
+                "shard_id": "fineweb-runtime-sports_events",
+                "evidence": "Rollins College Athletics charged adults 7 dollars, seniors and students 5 dollars, and children under 12 were admitted free for listed ticketed sports.",
+                "relation_id": 229,
+                "state_bits": "10101010001"
+              }
+            },
+            {
+              "node_id": 3,
+              "parent_node_id": 2,
+              "relation_id": 288,
+              "relation": {
+                "subject": "MicroCenter coupon",
+                "predicate": "maximum_value_dollars",
+                "object": "15",
+                "subject_type": "offer",
+                "object_type": "quantity",
+                "record_id": "derived:9052551271948743976",
+                "shard_id": "fineweb-runtime-business_consumer",
+                "evidence": "A deal post described a MicroCenter coupon that could make an item up to 15 dollars free or take 15 dollars off a more expensive item, for in-store use.",
+                "relation_id": 288,
+                "state_bits": "100100000000"
+              }
+            }
+          ],
+          "physical_final_bits": "1000101001010100000000",
+          "cycles": 9,
+          "rules": 14,
+          "touched_sum": 23,
+          "addressing_law": "compact proof-node address + ordered parent-pointer provenance"
+        },
+        "math": {
+          "program_id": "ticket_bundle_coupon_four_cases",
+          "output_name": "four_case_gap",
+          "output": {
+            "name": "four_case_gap",
+            "value": 12,
+            "bits": "10101",
+            "unit": "dollars",
+            "provenance": {
+              "op": "multiply",
+              "parents": [
+                "coupon_gap",
+                "cases"
+              ],
+              "repetitions": 3
+            }
+          },
+          "steps": [
+            {
+              "step_id": "ticket_sum",
+              "op": "add",
+              "inputs": [
+                {
+                  "name": "adult",
+                  "value": 7,
+                  "bits": "1010",
+                  "unit": "dollars",
+                  "provenance": {
+                    "relation_id": 228,
+                    "subject": "Rollins College Athletics",
+                    "predicate": "adult_price_dollars",
+                    "object": "7",
+                    "record_id": "derived:3729361597626584988",
+                    "shard_id": "fineweb-runtime-sports_events",
+                    "evidence": "Rollins College Athletics charged adults 7 dollars, seniors and students 5 dollars, and children under 12 were admitted free for listed ticketed sports."
+                  }
+                },
+                {
+                  "name": "senior",
+                  "value": 5,
+                  "bits": "1000",
+                  "unit": "dollars",
+                  "provenance": {
+                    "relation_id": 229,
+                    "subject": "Rollins College Athletics",
+                    "predicate": "senior_student_price_dollars",
+                    "object": "5",
+                    "record_id": "derived:3729361597626584988",
+                    "shard_id": "fineweb-runtime-sports_events",
+                    "evidence": "Rollins College Athletics charged adults 7 dollars, seniors and students 5 dollars, and children under 12 were admitted free for listed ticketed sports."
+                  }
+                }
+              ],
+              "output": {
+                "name": "ticket_sum",
+                "value": 12,
+                "bits": "10101",
+                "unit": "dollars",
+                "provenance": {
+                  "op": "add",
+                  "parents": [
+                    "adult",
+                    "senior"
+                  ]
+                }
+              },
+              "transitions": [
+                {
+                  "label": "ticket_sum:add",
+                  "fibonacci_position": 3,
+                  "before_bits": "1010",
+                  "after_bits": "10101",
+                  "before_value": 7,
+                  "after_value": 12,
+                  "rules": 2,
+                  "cycles": 2,
+                  "touched": 5
+                }
+              ],
+              "note": "recursive Zeckendorf-component addition"
+            },
+            {
+              "step_id": "coupon_gap",
+              "op": "difference",
+              "inputs": [
+                {
+                  "name": "coupon",
+                  "value": 15,
+                  "bits": "100010",
+                  "unit": "dollars",
+                  "provenance": {
+                    "relation_id": 288,
+                    "subject": "MicroCenter coupon",
+                    "predicate": "maximum_value_dollars",
+                    "object": "15",
+                    "record_id": "derived:9052551271948743976",
+                    "shard_id": "fineweb-runtime-business_consumer",
+                    "evidence": "A deal post described a MicroCenter coupon that could make an item up to 15 dollars free or take 15 dollars off a more expensive item, for in-store use."
+                  }
+                },
+                {
+                  "name": "ticket_sum",
+                  "value": 12,
+                  "bits": "10101",
+                  "unit": "dollars",
+                  "provenance": {
+                    "op": "add",
+                    "parents": [
+                      "adult",
+                      "senior"
+                    ]
+                  }
+                }
+              ],
+              "output": {
+                "name": "coupon_gap",
+                "value": 3,
+                "bits": "100",
+                "unit": "dollars",
+                "provenance": {
+                  "op": "difference",
+                  "parents": [
+                    "coupon",
+                    "ticket_sum"
+                  ],
+                  "larger": 15
+                }
+              },
+              "transitions": [
+                {
+                  "depth": 0,
+                  "fibonacci_position": 2,
+                  "cursor_before_bits": "10101",
+                  "cursor_after_bits": "100010",
+                  "difference_before_bits": "0",
+                  "difference_after_bits": "100",
+                  "cursor_after_value": 15,
+                  "difference_after_value": 3,
+                  "rules": 3,
+                  "cycles": 2,
+                  "touched": 7
+                }
+              ],
+              "note": "Zeckendorf-chunk recursive difference walk"
+            },
+            {
+              "step_id": "four_case_gap",
+              "op": "multiply",
+              "inputs": [
+                {
+                  "name": "coupon_gap",
+                  "value": 3,
+                  "bits": "100",
+                  "unit": "dollars",
+                  "provenance": {
+                    "op": "difference",
+                    "parents": [
+                      "coupon",
+                      "ticket_sum"
+                    ],
+                    "larger": 15
+                  }
+                },
+                {
+                  "name": "cases",
+                  "value": 4,
+                  "bits": "101",
+                  "unit": "scalar",
+                  "provenance": {
+                    "literal": true,
+                    "source": "program"
+                  }
+                }
+              ],
+              "output": {
+                "name": "four_case_gap",
+                "value": 12,
+                "bits": "10101",
+                "unit": "dollars",
+                "provenance": {
+                  "op": "multiply",
+                  "parents": [
+                    "coupon_gap",
+                    "cases"
+                  ],
+                  "repetitions": 3
+                }
+              },
+              "transitions": [
+                {
+                  "label": "four_case_gap:mul[0]",
+                  "fibonacci_position": 2,
+                  "before_bits": "0",
+                  "after_bits": "100",
+                  "before_value": 0,
+                  "after_value": 3,
+                  "rules": 0,
+                  "cycles": 0,
+                  "touched": 1,
+                  "repeat": 0
+                },
+                {
+                  "label": "four_case_gap:mul[0]",
+                  "fibonacci_position": 0,
+                  "before_bits": "100",
+                  "after_bits": "101",
+                  "before_value": 3,
+                  "after_value": 4,
+                  "rules": 0,
+                  "cycles": 0,
+                  "touched": 1,
+                  "repeat": 0
+                },
+                {
+                  "label": "four_case_gap:mul[1]",
+                  "fibonacci_position": 2,
+                  "before_bits": "101",
+                  "after_bits": "1010",
+                  "before_value": 4,
+                  "after_value": 7,
+                  "rules": 2,
+                  "cycles": 2,
+                  "touched": 4,
+                  "repeat": 1
+                },
+                {
+                  "label": "four_case_gap:mul[1]",
+                  "fibonacci_position": 0,
+                  "before_bits": "1010",
+                  "after_bits": "10000",
+                  "before_value": 7,
+                  "after_value": 8,
+                  "rules": 2,
+                  "cycles": 2,
+                  "touched": 5,
+                  "repeat": 1
+                },
+                {
+                  "label": "four_case_gap:mul[2]",
+                  "fibonacci_position": 2,
+                  "before_bits": "10000",
+                  "after_bits": "10100",
+                  "before_value": 8,
+                  "after_value": 11,
+                  "rules": 0,
+                  "cycles": 0,
+                  "touched": 1,
+                  "repeat": 2
+                },
+                {
+                  "label": "four_case_gap:mul[2]",
+                  "fibonacci_position": 0,
+                  "before_bits": "10100",
+                  "after_bits": "10101",
+                  "before_value": 11,
+                  "after_value": 12,
+                  "rules": 0,
+                  "cycles": 0,
+                  "touched": 1,
+                  "repeat": 2
+                }
+              ],
+              "note": "repeated CASLO addition; smaller operand is repetition count"
+            }
+          ]
+        },
+        "answer_recursion": [],
+        "reason": "typed quantity leaves -> recursive integer state program -> recursively committed answer"
+      },
+      "latency_ms": 5.6633789999978035
+    },
+    {
+      "program": "percentage_gap_of_gaps",
+      "mode": "recursive_math",
+      "result": {
+        "program_id": "percentage_gap_of_gaps",
+        "question": "What is the numerical difference between the private-vs-public central-city percentage-point gap and the Ewatches-vs-cancer-risk percentage-point gap?",
+        "supported": true,
+        "answer": "The school-location gap is 18 percentage points and the second numeric gap is 70; the difference between those gaps is 52 percentage points.",
+        "leaves": [
+          {
+            "subject": "private schools",
+            "predicate": "central_city_share_percent",
+            "object": "42",
+            "subject_type": "school_group",
+            "object_type": "quantity",
+            "record_id": "fw100bt:schools",
+            "shard_id": "fineweb-runtime-public-100bt20",
+            "evidence": "Private schools were 42 percent central-city and public schools 24 percent central-city.",
+            "relation_id": 425,
+            "state_bits": "1000010100001"
+          },
+          {
+            "subject": "public schools",
+            "predicate": "central_city_share_percent",
+            "object": "24",
+            "subject_type": "school_group",
+            "object_type": "quantity",
+            "record_id": "fw100bt:schools",
+            "shard_id": "fineweb-runtime-public-100bt20",
+            "evidence": "Private schools were 42 percent central-city and public schools 24 percent central-city.",
+            "relation_id": 426,
+            "state_bits": "1000010100010"
+          },
+          {
+            "subject": "Ewatches",
+            "predicate": "maximum_discount_percent",
+            "object": "90",
+            "subject_type": "company",
+            "object_type": "quantity",
+            "record_id": "derived:887935598082329668",
+            "shard_id": "fineweb-runtime-business_consumer",
+            "evidence": "Ewatches advertised discounts of up to 90 percent on selected watches, free shipping, and additional order discounts through Google Checkout.",
+            "relation_id": 282,
+            "state_bits": "100010100010"
+          },
+          {
+            "subject": "WCRF/AICR lifestyle recommendations",
+            "predicate": "cancer_death_risk_reduction_percent",
+            "object": "20",
+            "subject_type": "recommendation",
+            "object_type": "quantity",
+            "record_id": "derived:192920961997299665",
+            "shard_id": "fineweb-runtime-science_health",
+            "evidence": "A two-step immunotherapy approach showed clinically beneficial responses in advanced ovarian cancer. Following WCRF and AICR lifestyle recommendations was associated with a 20 percent lower risk of cancer death.",
+            "relation_id": 103,
+            "state_bits": "1000100001"
+          }
+        ],
+        "proof_state": {
+          "relation_count": 4,
+          "semantic_structural_id": 4,
+          "semantic_state_bits": "101",
+          "proof_nodes": [
+            {
+              "node_id": 1,
+              "parent_node_id": 0,
+              "relation_id": 425,
+              "relation": {
+                "subject": "private schools",
+                "predicate": "central_city_share_percent",
+                "object": "42",
+                "subject_type": "school_group",
+                "object_type": "quantity",
+                "record_id": "fw100bt:schools",
+                "shard_id": "fineweb-runtime-public-100bt20",
+                "evidence": "Private schools were 42 percent central-city and public schools 24 percent central-city.",
+                "relation_id": 425,
+                "state_bits": "1000010100001"
+              }
+            },
+            {
+              "node_id": 2,
+              "parent_node_id": 1,
+              "relation_id": 426,
+              "relation": {
+                "subject": "public schools",
+                "predicate": "central_city_share_percent",
+                "object": "24",
+                "subject_type": "school_group",
+                "object_type": "quantity",
+                "record_id": "fw100bt:schools",
+                "shard_id": "fineweb-runtime-public-100bt20",
+                "evidence": "Private schools were 42 percent central-city and public schools 24 percent central-city.",
+                "relation_id": 426,
+                "state_bits": "1000010100010"
+              }
+            },
+            {
+              "node_id": 3,
+              "parent_node_id": 2,
+              "relation_id": 282,
+              "relation": {
+                "subject": "Ewatches",
+                "predicate": "maximum_discount_percent",
+                "object": "90",
+                "subject_type": "company",
+                "object_type": "quantity",
+                "record_id": "derived:887935598082329668",
+                "shard_id": "fineweb-runtime-business_consumer",
+                "evidence": "Ewatches advertised discounts of up to 90 percent on selected watches, free shipping, and additional order discounts through Google Checkout.",
+                "relation_id": 282,
+                "state_bits": "100010100010"
+              }
+            },
+            {
+              "node_id": 4,
+              "parent_node_id": 3,
+              "relation_id": 103,
+              "relation": {
+                "subject": "WCRF/AICR lifestyle recommendations",
+                "predicate": "cancer_death_risk_reduction_percent",
+                "object": "20",
+                "subject_type": "recommendation",
+                "object_type": "quantity",
+                "record_id": "derived:192920961997299665",
+                "shard_id": "fineweb-runtime-science_health",
+                "evidence": "A two-step immunotherapy approach showed clinically beneficial responses in advanced ovarian cancer. Following WCRF and AICR lifestyle recommendations was associated with a 20 percent lower risk of cancer death.",
+                "relation_id": 103,
+                "state_bits": "1000100001"
+              }
+            }
+          ],
+          "physical_final_bits": "10010000010010000000000",
+          "cycles": 10,
+          "rules": 16,
+          "touched_sum": 37,
+          "addressing_law": "compact proof-node address + ordered parent-pointer provenance"
+        },
+        "math": {
+          "program_id": "percentage_gap_of_gaps",
+          "output_name": "gap_difference",
+          "output": {
+            "name": "gap_difference",
+            "value": 52,
+            "bits": "10101000",
+            "unit": "percent",
+            "provenance": {
+              "op": "difference",
+              "parents": [
+                "other_gap",
+                "school_gap"
+              ],
+              "larger": 70
+            }
+          },
+          "steps": [
+            {
+              "step_id": "school_gap",
+              "op": "difference",
+              "inputs": [
+                {
+                  "name": "private",
+                  "value": 42,
+                  "bits": "10010000",
+                  "unit": "percent",
+                  "provenance": {
+                    "relation_id": 425,
+                    "subject": "private schools",
+                    "predicate": "central_city_share_percent",
+                    "object": "42",
+                    "record_id": "fw100bt:schools",
+                    "shard_id": "fineweb-runtime-public-100bt20",
+                    "evidence": "Private schools were 42 percent central-city and public schools 24 percent central-city."
+                  }
+                },
+                {
+                  "name": "public",
+                  "value": 24,
+                  "bits": "1000100",
+                  "unit": "percent",
+                  "provenance": {
+                    "relation_id": 426,
+                    "subject": "public schools",
+                    "predicate": "central_city_share_percent",
+                    "object": "24",
+                    "record_id": "fw100bt:schools",
+                    "shard_id": "fineweb-runtime-public-100bt20",
+                    "evidence": "Private schools were 42 percent central-city and public schools 24 percent central-city."
+                  }
+                }
+              ],
+              "output": {
+                "name": "school_gap",
+                "value": 18,
+                "bits": "101000",
+                "unit": "percent",
+                "provenance": {
+                  "op": "difference",
+                  "parents": [
+                    "private",
+                    "public"
+                  ],
+                  "larger": 42
+                }
+              },
+              "transitions": [
+                {
+                  "depth": 0,
+                  "fibonacci_position": 5,
+                  "cursor_before_bits": "1000100",
+                  "cursor_after_bits": "10000100",
+                  "difference_before_bits": "0",
+                  "difference_after_bits": "100000",
+                  "cursor_after_value": 37,
+                  "difference_after_value": 13,
+                  "rules": 1,
+                  "cycles": 1,
+                  "touched": 4
+                },
+                {
+                  "depth": 1,
+                  "fibonacci_position": 3,
+                  "cursor_before_bits": "10000100",
+                  "cursor_after_bits": "10010000",
+                  "difference_before_bits": "100000",
+                  "difference_after_bits": "101000",
+                  "cursor_after_value": 42,
+                  "difference_after_value": 18,
+                  "rules": 1,
+                  "cycles": 1,
+                  "touched": 4
+                }
+              ],
+              "note": "Zeckendorf-chunk recursive difference walk"
+            },
+            {
+              "step_id": "other_gap",
+              "op": "difference",
+              "inputs": [
+                {
+                  "name": "discount",
+                  "value": 90,
+                  "bits": "1000000001",
+                  "unit": "percent",
+                  "provenance": {
+                    "relation_id": 282,
+                    "subject": "Ewatches",
+                    "predicate": "maximum_discount_percent",
+                    "object": "90",
+                    "record_id": "derived:887935598082329668",
+                    "shard_id": "fineweb-runtime-business_consumer",
+                    "evidence": "Ewatches advertised discounts of up to 90 percent on selected watches, free shipping, and additional order discounts through Google Checkout."
+                  }
+                },
+                {
+                  "name": "risk",
+                  "value": 20,
+                  "bits": "101010",
+                  "unit": "percent",
+                  "provenance": {
+                    "relation_id": 103,
+                    "subject": "WCRF/AICR lifestyle recommendations",
+                    "predicate": "cancer_death_risk_reduction_percent",
+                    "object": "20",
+                    "record_id": "derived:192920961997299665",
+                    "shard_id": "fineweb-runtime-science_health",
+                    "evidence": "A two-step immunotherapy approach showed clinically beneficial responses in advanced ovarian cancer. Following WCRF and AICR lifestyle recommendations was associated with a 20 percent lower risk of cancer death."
+                  }
+                }
+              ],
+              "output": {
+                "name": "other_gap",
+                "value": 70,
+                "bits": "100100010",
+                "unit": "percent",
+                "provenance": {
+                  "op": "difference",
+                  "parents": [
+                    "discount",
+                    "risk"
+                  ],
+                  "larger": 90
+                }
+              },
+              "transitions": [
+                {
+                  "depth": 0,
+                  "fibonacci_position": 8,
+                  "cursor_before_bits": "101010",
+                  "cursor_after_bits": "100101010",
+                  "difference_before_bits": "0",
+                  "difference_after_bits": "100000000",
+                  "cursor_after_value": 75,
+                  "difference_after_value": 55,
+                  "rules": 0,
+                  "cycles": 0,
+                  "touched": 2
+                },
+                {
+                  "depth": 1,
+                  "fibonacci_position": 5,
+                  "cursor_before_bits": "100101010",
+                  "cursor_after_bits": "101010101",
+                  "difference_before_bits": "100000000",
+                  "difference_after_bits": "100100000",
+                  "cursor_after_value": 88,
+                  "difference_after_value": 68,
+                  "rules": 3,
+                  "cycles": 3,
+                  "touched": 8
+                },
+                {
+                  "depth": 2,
+                  "fibonacci_position": 1,
+                  "cursor_before_bits": "101010101",
+                  "cursor_after_bits": "1000000001",
+                  "difference_before_bits": "100100000",
+                  "difference_after_bits": "100100010",
+                  "cursor_after_value": 90,
+                  "difference_after_value": 70,
+                  "rules": 5,
+                  "cycles": 5,
+                  "touched": 11
+                }
+              ],
+              "note": "Zeckendorf-chunk recursive difference walk"
+            },
+            {
+              "step_id": "gap_difference",
+              "op": "difference",
+              "inputs": [
+                {
+                  "name": "other_gap",
+                  "value": 70,
+                  "bits": "100100010",
+                  "unit": "percent",
+                  "provenance": {
+                    "op": "difference",
+                    "parents": [
+                      "discount",
+                      "risk"
+                    ],
+                    "larger": 90
+                  }
+                },
+                {
+                  "name": "school_gap",
+                  "value": 18,
+                  "bits": "101000",
+                  "unit": "percent",
+                  "provenance": {
+                    "op": "difference",
+                    "parents": [
+                      "private",
+                      "public"
+                    ],
+                    "larger": 42
+                  }
+                }
+              ],
+              "output": {
+                "name": "gap_difference",
+                "value": 52,
+                "bits": "10101000",
+                "unit": "percent",
+                "provenance": {
+                  "op": "difference",
+                  "parents": [
+                    "other_gap",
+                    "school_gap"
+                  ],
+                  "larger": 70
+                }
+              },
+              "transitions": [
+                {
+                  "depth": 0,
+                  "fibonacci_position": 7,
+                  "cursor_before_bits": "101000",
+                  "cursor_after_bits": "10101000",
+                  "difference_before_bits": "0",
+                  "difference_after_bits": "10000000",
+                  "cursor_after_value": 52,
+                  "difference_after_value": 34,
+                  "rules": 0,
+                  "cycles": 0,
+                  "touched": 2
+                },
+                {
+                  "depth": 1,
+                  "fibonacci_position": 5,
+                  "cursor_before_bits": "10101000",
+                  "cursor_after_bits": "100010010",
+                  "difference_before_bits": "10000000",
+                  "difference_after_bits": "10100000",
+                  "cursor_after_value": 65,
+                  "difference_after_value": 47,
+                  "rules": 3,
+                  "cycles": 2,
+                  "touched": 8
+                },
+                {
+                  "depth": 2,
+                  "fibonacci_position": 3,
+                  "cursor_before_bits": "100010010",
+                  "cursor_after_bits": "100100010",
+                  "difference_before_bits": "10100000",
+                  "difference_after_bits": "10101000",
+                  "cursor_after_value": 70,
+                  "difference_after_value": 52,
+                  "rules": 1,
+                  "cycles": 1,
+                  "touched": 4
+                }
+              ],
+              "note": "Zeckendorf-chunk recursive difference walk"
+            }
+          ]
+        },
+        "answer_recursion": [],
+        "reason": "typed quantity leaves -> recursive integer state program -> recursively committed answer"
+      },
+      "latency_ms": 3.1778709999343846
+    },
+    {
+      "program": "miracle_pneumonia_pairings",
+      "mode": "recursive_math",
+      "result": {
+        "program_id": "miracle_pneumonia_pairings",
+        "question": "How many date-by-scoring-system pairings are possible from the corroborated Miracle Worker dates and the pneumonia severity systems named in both shards?",
+        "supported": true,
+        "answer": "There are 3 unique corroborated dates and 3 unique scoring systems, giving 9 date-system pairings.",
+        "leaves": [
+          {
+            "subject": "The Miracle Worker",
+            "predicate": "scheduled_date",
+            "object": "November 8",
+            "subject_type": "production",
+            "object_type": "date",
+            "record_id": "derived:2505093815804187023",
+            "shard_id": "fineweb-runtime-science_health",
+            "evidence": "Students in Monroe grades 6 through 8 were scheduled to present The Miracle Worker on November 8, 9, and 10.",
+            "relation_id": 95,
+            "state_bits": "1000001001"
+          },
+          {
+            "subject": "The Miracle Worker",
+            "predicate": "scheduled_date",
+            "object": "November 9",
+            "subject_type": "production",
+            "object_type": "date",
+            "record_id": "derived:2505093815804187023",
+            "shard_id": "fineweb-runtime-science_health",
+            "evidence": "Students in Monroe grades 6 through 8 were scheduled to present The Miracle Worker on November 8, 9, and 10.",
+            "relation_id": 96,
+            "state_bits": "1000001010"
+          },
+          {
+            "subject": "The Miracle Worker",
+            "predicate": "scheduled_date",
+            "object": "November 10",
+            "subject_type": "production",
+            "object_type": "date",
+            "record_id": "derived:2505093815804187023",
+            "shard_id": "fineweb-runtime-science_health",
+            "evidence": "Students in Monroe grades 6 through 8 were scheduled to present The Miracle Worker on November 8, 9, and 10.",
+            "relation_id": 97,
+            "state_bits": "1000010000"
+          },
+          {
+            "subject": "The Miracle Worker",
+            "predicate": "scheduled_date",
+            "object": "November 8",
+            "subject_type": "production",
+            "object_type": "date",
+            "record_id": "derived:1294684812998991573",
+            "shard_id": "fineweb-runtime-sports_events",
+            "evidence": "The Miracle Worker student production was planned for three dates: November 8, November 9, and November 10.",
+            "relation_id": 273,
+            "state_bits": "100010001001"
+          },
+          {
+            "subject": "The Miracle Worker",
+            "predicate": "scheduled_date",
+            "object": "November 9",
+            "subject_type": "production",
+            "object_type": "date",
+            "record_id": "derived:1294684812998991573",
+            "shard_id": "fineweb-runtime-sports_events",
+            "evidence": "The Miracle Worker student production was planned for three dates: November 8, November 9, and November 10.",
+            "relation_id": 274,
+            "state_bits": "100010001010"
+          },
+          {
+            "subject": "The Miracle Worker",
+            "predicate": "scheduled_date",
+            "object": "November 10",
+            "subject_type": "production",
+            "object_type": "date",
+            "record_id": "derived:1294684812998991573",
+            "shard_id": "fineweb-runtime-sports_events",
+            "evidence": "The Miracle Worker student production was planned for three dates: November 8, November 9, and November 10.",
+            "relation_id": 275,
+            "state_bits": "100010010000"
+          },
+          {
+            "subject": "pneumonia severity",
+            "predicate": "uses_score",
+            "object": "Pneumonia Severity Index",
+            "subject_type": "clinical_problem",
+            "object_type": "scoring_system",
+            "record_id": "fineweb-preview-pneumonia",
+            "shard_id": "fineweb-viewer-preview-science-tech",
+            "evidence": "Clinicians may use the Pneumonia Severity Index, CURB-65, or SMART-COP when assessing pneumonia severity.",
+            "relation_id": 73,
+            "state_bits": "100101000"
+          },
+          {
+            "subject": "pneumonia severity",
+            "predicate": "uses_score",
+            "object": "CURB-65",
+            "subject_type": "clinical_problem",
+            "object_type": "scoring_system",
+            "record_id": "fineweb-preview-pneumonia",
+            "shard_id": "fineweb-viewer-preview-science-tech",
+            "evidence": "Clinicians may use the Pneumonia Severity Index, CURB-65, or SMART-COP when assessing pneumonia severity.",
+            "relation_id": 74,
+            "state_bits": "100101001"
+          },
+          {
+            "subject": "pneumonia severity",
+            "predicate": "uses_score",
+            "object": "SMART-COP",
+            "subject_type": "clinical_problem",
+            "object_type": "scoring_system",
+            "record_id": "fineweb-preview-pneumonia",
+            "shard_id": "fineweb-viewer-preview-science-tech",
+            "evidence": "Clinicians may use the Pneumonia Severity Index, CURB-65, or SMART-COP when assessing pneumonia severity.",
+            "relation_id": 75,
+            "state_bits": "100101010"
+          },
+          {
+            "subject": "pneumonia severity",
+            "predicate": "uses_score",
+            "object": "Pneumonia Severity Index",
+            "subject_type": "clinical_problem",
+            "object_type": "scoring_system",
+            "record_id": "derived:4376911001221027389",
+            "shard_id": "fineweb-runtime-science_health",
+            "evidence": "Clinical pneumonia severity can be assessed with structured scoring systems such as the Pneumonia Severity Index, CURB-65, or SMART-COP.",
+            "relation_id": 132,
+            "state_bits": "1010010001"
+          },
+          {
+            "subject": "pneumonia severity",
+            "predicate": "uses_score",
+            "object": "CURB-65",
+            "subject_type": "clinical_problem",
+            "object_type": "scoring_system",
+            "record_id": "derived:4376911001221027389",
+            "shard_id": "fineweb-runtime-science_health",
+            "evidence": "Clinical pneumonia severity can be assessed with structured scoring systems such as the Pneumonia Severity Index, CURB-65, or SMART-COP.",
+            "relation_id": 133,
+            "state_bits": "1010010010"
+          },
+          {
+            "subject": "pneumonia severity",
+            "predicate": "uses_score",
+            "object": "SMART-COP",
+            "subject_type": "clinical_problem",
+            "object_type": "scoring_system",
+            "record_id": "derived:4376911001221027389",
+            "shard_id": "fineweb-runtime-science_health",
+            "evidence": "Clinical pneumonia severity can be assessed with structured scoring systems such as the Pneumonia Severity Index, CURB-65, or SMART-COP.",
+            "relation_id": 134,
+            "state_bits": "1010010100"
+          }
+        ],
+        "proof_state": {
+          "relation_count": 12,
+          "semantic_structural_id": 12,
+          "semantic_state_bits": "10101",
+          "proof_nodes": [
+            {
+              "node_id": 1,
+              "parent_node_id": 0,
+              "relation_id": 95,
+              "relation": {
+                "subject": "The Miracle Worker",
+                "predicate": "scheduled_date",
+                "object": "November 8",
+                "subject_type": "production",
+                "object_type": "date",
+                "record_id": "derived:2505093815804187023",
+                "shard_id": "fineweb-runtime-science_health",
+                "evidence": "Students in Monroe grades 6 through 8 were scheduled to present The Miracle Worker on November 8, 9, and 10.",
+                "relation_id": 95,
+                "state_bits": "1000001001"
+              }
+            },
+            {
+              "node_id": 2,
+              "parent_node_id": 1,
+              "relation_id": 96,
+              "relation": {
+                "subject": "The Miracle Worker",
+                "predicate": "scheduled_date",
+                "object": "November 9",
+                "subject_type": "production",
+                "object_type": "date",
+                "record_id": "derived:2505093815804187023",
+                "shard_id": "fineweb-runtime-science_health",
+                "evidence": "Students in Monroe grades 6 through 8 were scheduled to present The Miracle Worker on November 8, 9, and 10.",
+                "relation_id": 96,
+                "state_bits": "1000001010"
+              }
+            },
+            {
+              "node_id": 3,
+              "parent_node_id": 2,
+              "relation_id": 97,
+              "relation": {
+                "subject": "The Miracle Worker",
+                "predicate": "scheduled_date",
+                "object": "November 10",
+                "subject_type": "production",
+                "object_type": "date",
+                "record_id": "derived:2505093815804187023",
+                "shard_id": "fineweb-runtime-science_health",
+                "evidence": "Students in Monroe grades 6 through 8 were scheduled to present The Miracle Worker on November 8, 9, and 10.",
+                "relation_id": 97,
+                "state_bits": "1000010000"
+              }
+            },
+            {
+              "node_id": 4,
+              "parent_node_id": 3,
+              "relation_id": 273,
+              "relation": {
+                "subject": "The Miracle Worker",
+                "predicate": "scheduled_date",
+                "object": "November 8",
+                "subject_type": "production",
+                "object_type": "date",
+                "record_id": "derived:1294684812998991573",
+                "shard_id": "fineweb-runtime-sports_events",
+                "evidence": "The Miracle Worker student production was planned for three dates: November 8, November 9, and November 10.",
+                "relation_id": 273,
+                "state_bits": "100010001001"
+              }
+            },
+            {
+              "node_id": 5,
+              "parent_node_id": 4,
+              "relation_id": 274,
+              "relation": {
+                "subject": "The Miracle Worker",
+                "predicate": "scheduled_date",
+                "object": "November 9",
+                "subject_type": "production",
+                "object_type": "date",
+                "record_id": "derived:1294684812998991573",
+                "shard_id": "fineweb-runtime-sports_events",
+                "evidence": "The Miracle Worker student production was planned for three dates: November 8, November 9, and November 10.",
+                "relation_id": 274,
+                "state_bits": "100010001010"
+              }
+            },
+            {
+              "node_id": 6,
+              "parent_node_id": 5,
+              "relation_id": 275,
+              "relation": {
+                "subject": "The Miracle Worker",
+                "predicate": "scheduled_date",
+                "object": "November 10",
+                "subject_type": "production",
+                "object_type": "date",
+                "record_id": "derived:1294684812998991573",
+                "shard_id": "fineweb-runtime-sports_events",
+                "evidence": "The Miracle Worker student production was planned for three dates: November 8, November 9, and November 10.",
+                "relation_id": 275,
+                "state_bits": "100010010000"
+              }
+            },
+            {
+              "node_id": 7,
+              "parent_node_id": 6,
+              "relation_id": 73,
+              "relation": {
+                "subject": "pneumonia severity",
+                "predicate": "uses_score",
+                "object": "Pneumonia Severity Index",
+                "subject_type": "clinical_problem",
+                "object_type": "scoring_system",
+                "record_id": "fineweb-preview-pneumonia",
+                "shard_id": "fineweb-viewer-preview-science-tech",
+                "evidence": "Clinicians may use the Pneumonia Severity Index, CURB-65, or SMART-COP when assessing pneumonia severity.",
+                "relation_id": 73,
+                "state_bits": "100101000"
+              }
+            },
+            {
+              "node_id": 8,
+              "parent_node_id": 7,
+              "relation_id": 74,
+              "relation": {
+                "subject": "pneumonia severity",
+                "predicate": "uses_score",
+                "object": "CURB-65",
+                "subject_type": "clinical_problem",
+                "object_type": "scoring_system",
+                "record_id": "fineweb-preview-pneumonia",
+                "shard_id": "fineweb-viewer-preview-science-tech",
+                "evidence": "Clinicians may use the Pneumonia Severity Index, CURB-65, or SMART-COP when assessing pneumonia severity.",
+                "relation_id": 74,
+                "state_bits": "100101001"
+              }
+            },
+            {
+              "node_id": 9,
+              "parent_node_id": 8,
+              "relation_id": 75,
+              "relation": {
+                "subject": "pneumonia severity",
+                "predicate": "uses_score",
+                "object": "SMART-COP",
+                "subject_type": "clinical_problem",
+                "object_type": "scoring_system",
+                "record_id": "fineweb-preview-pneumonia",
+                "shard_id": "fineweb-viewer-preview-science-tech",
+                "evidence": "Clinicians may use the Pneumonia Severity Index, CURB-65, or SMART-COP when assessing pneumonia severity.",
+                "relation_id": 75,
+                "state_bits": "100101010"
+              }
+            },
+            {
+              "node_id": 10,
+              "parent_node_id": 9,
+              "relation_id": 132,
+              "relation": {
+                "subject": "pneumonia severity",
+                "predicate": "uses_score",
+                "object": "Pneumonia Severity Index",
+                "subject_type": "clinical_problem",
+                "object_type": "scoring_system",
+                "record_id": "derived:4376911001221027389",
+                "shard_id": "fineweb-runtime-science_health",
+                "evidence": "Clinical pneumonia severity can be assessed with structured scoring systems such as the Pneumonia Severity Index, CURB-65, or SMART-COP.",
+                "relation_id": 132,
+                "state_bits": "1010010001"
+              }
+            },
+            {
+              "node_id": 11,
+              "parent_node_id": 10,
+              "relation_id": 133,
+              "relation": {
+                "subject": "pneumonia severity",
+                "predicate": "uses_score",
+                "object": "CURB-65",
+                "subject_type": "clinical_problem",
+                "object_type": "scoring_system",
+                "record_id": "derived:4376911001221027389",
+                "shard_id": "fineweb-runtime-science_health",
+                "evidence": "Clinical pneumonia severity can be assessed with structured scoring systems such as the Pneumonia Severity Index, CURB-65, or SMART-COP.",
+                "relation_id": 133,
+                "state_bits": "1010010010"
+              }
+            },
+            {
+              "node_id": 12,
+              "parent_node_id": 11,
+              "relation_id": 134,
+              "relation": {
+                "subject": "pneumonia severity",
+                "predicate": "uses_score",
+                "object": "SMART-COP",
+                "subject_type": "clinical_problem",
+                "object_type": "scoring_system",
+                "record_id": "derived:4376911001221027389",
+                "shard_id": "fineweb-runtime-science_health",
+                "evidence": "Clinical pneumonia severity can be assessed with structured scoring systems such as the Pneumonia Severity Index, CURB-65, or SMART-COP.",
+                "relation_id": 134,
+                "state_bits": "1010010100"
+              }
+            }
+          ],
+          "physical_final_bits": "100000101001010000000000",
+          "cycles": 43,
+          "rules": 61,
+          "touched_sum": 114,
+          "addressing_law": "compact proof-node address + ordered parent-pointer provenance"
+        },
+        "math": {
+          "program_id": "miracle_pneumonia_pairings",
+          "output_name": "pairings",
+          "output": {
+            "name": "pairings",
+            "value": 9,
+            "bits": "10001",
+            "unit": "dates*systems",
+            "provenance": {
+              "op": "multiply",
+              "parents": [
+                "dates",
+                "systems"
+              ],
+              "repetitions": 3
+            }
+          },
+          "steps": [
+            {
+              "step_id": "pairings",
+              "op": "multiply",
+              "inputs": [
+                {
+                  "name": "dates",
+                  "value": 3,
+                  "bits": "100",
+                  "unit": "dates",
+                  "provenance": {
+                    "aggregate": "count_unique_objects",
+                    "subject": "The Miracle Worker",
+                    "predicate": "scheduled_date",
+                    "objects": [
+                      "November 10",
+                      "November 8",
+                      "November 9"
+                    ],
+                    "relation_ids": [
+                      95,
+                      96,
+                      97,
+                      273,
+                      274,
+                      275
+                    ]
+                  }
+                },
+                {
+                  "name": "systems",
+                  "value": 3,
+                  "bits": "100",
+                  "unit": "systems",
+                  "provenance": {
+                    "aggregate": "count_unique_objects",
+                    "subject": "pneumonia severity",
+                    "predicate": "uses_score",
+                    "objects": [
+                      "CURB-65",
+                      "Pneumonia Severity Index",
+                      "SMART-COP"
+                    ],
+                    "relation_ids": [
+                      73,
+                      74,
+                      75,
+                      132,
+                      133,
+                      134
+                    ]
+                  }
+                }
+              ],
+              "output": {
+                "name": "pairings",
+                "value": 9,
+                "bits": "10001",
+                "unit": "dates*systems",
+                "provenance": {
+                  "op": "multiply",
+                  "parents": [
+                    "dates",
+                    "systems"
+                  ],
+                  "repetitions": 3
+                }
+              },
+              "transitions": [
+                {
+                  "label": "pairings:mul[0]",
+                  "fibonacci_position": 2,
+                  "before_bits": "0",
+                  "after_bits": "100",
+                  "before_value": 0,
+                  "after_value": 3,
+                  "rules": 0,
+                  "cycles": 0,
+                  "touched": 1,
+                  "repeat": 0
+                },
+                {
+                  "label": "pairings:mul[1]",
+                  "fibonacci_position": 2,
+                  "before_bits": "100",
+                  "after_bits": "1001",
+                  "before_value": 3,
+                  "after_value": 6,
+                  "rules": 1,
+                  "cycles": 1,
+                  "touched": 3,
+                  "repeat": 1
+                },
+                {
+                  "label": "pairings:mul[2]",
+                  "fibonacci_position": 2,
+                  "before_bits": "1001",
+                  "after_bits": "10001",
+                  "before_value": 6,
+                  "after_value": 9,
+                  "rules": 1,
+                  "cycles": 1,
+                  "touched": 3,
+                  "repeat": 2
+                }
+              ],
+              "note": "repeated CASLO addition; smaller operand is repetition count"
+            }
+          ]
+        },
+        "answer_recursion": [],
+        "reason": "typed quantity leaves -> recursive integer state program -> recursively committed answer"
+      },
+      "latency_ms": 5.700308000086807
+    },
+    {
+      "program": "polymer_experiment_date_slots",
+      "mode": "recursive_math",
+      "result": {
+        "program_id": "polymer_experiment_date_slots",
+        "question": "If each Magic School Bus polymer experiment were scheduled on each corroborated Miracle Worker date, how many experiment-date slots would there be?",
+        "supported": true,
+        "answer": "The kit has 20 experiments and there are 3 corroborated dates, so the Cartesian experiment-date schedule has 60 slots.",
+        "leaves": [
+          {
+            "subject": "Magic School Bus polymer science kit",
+            "predicate": "experiment_count",
+            "object": "20",
+            "subject_type": "product",
+            "object_type": "quantity",
+            "record_id": "derived:8621149213766735305",
+            "shard_id": "fineweb-runtime-science_health",
+            "evidence": "A Magic School Bus science kit teaches children about polymers through activities such as making goop, melting snow, extracting polymers from milk, and includes 20 experiments.",
+            "relation_id": 115,
+            "state_bits": "1001001000"
+          },
+          {
+            "subject": "The Miracle Worker",
+            "predicate": "scheduled_date",
+            "object": "November 8",
+            "subject_type": "production",
+            "object_type": "date",
+            "record_id": "derived:2505093815804187023",
+            "shard_id": "fineweb-runtime-science_health",
+            "evidence": "Students in Monroe grades 6 through 8 were scheduled to present The Miracle Worker on November 8, 9, and 10.",
+            "relation_id": 95,
+            "state_bits": "1000001001"
+          },
+          {
+            "subject": "The Miracle Worker",
+            "predicate": "scheduled_date",
+            "object": "November 9",
+            "subject_type": "production",
+            "object_type": "date",
+            "record_id": "derived:2505093815804187023",
+            "shard_id": "fineweb-runtime-science_health",
+            "evidence": "Students in Monroe grades 6 through 8 were scheduled to present The Miracle Worker on November 8, 9, and 10.",
+            "relation_id": 96,
+            "state_bits": "1000001010"
+          },
+          {
+            "subject": "The Miracle Worker",
+            "predicate": "scheduled_date",
+            "object": "November 10",
+            "subject_type": "production",
+            "object_type": "date",
+            "record_id": "derived:2505093815804187023",
+            "shard_id": "fineweb-runtime-science_health",
+            "evidence": "Students in Monroe grades 6 through 8 were scheduled to present The Miracle Worker on November 8, 9, and 10.",
+            "relation_id": 97,
+            "state_bits": "1000010000"
+          },
+          {
+            "subject": "The Miracle Worker",
+            "predicate": "scheduled_date",
+            "object": "November 8",
+            "subject_type": "production",
+            "object_type": "date",
+            "record_id": "derived:1294684812998991573",
+            "shard_id": "fineweb-runtime-sports_events",
+            "evidence": "The Miracle Worker student production was planned for three dates: November 8, November 9, and November 10.",
+            "relation_id": 273,
+            "state_bits": "100010001001"
+          },
+          {
+            "subject": "The Miracle Worker",
+            "predicate": "scheduled_date",
+            "object": "November 9",
+            "subject_type": "production",
+            "object_type": "date",
+            "record_id": "derived:1294684812998991573",
+            "shard_id": "fineweb-runtime-sports_events",
+            "evidence": "The Miracle Worker student production was planned for three dates: November 8, November 9, and November 10.",
+            "relation_id": 274,
+            "state_bits": "100010001010"
+          },
+          {
+            "subject": "The Miracle Worker",
+            "predicate": "scheduled_date",
+            "object": "November 10",
+            "subject_type": "production",
+            "object_type": "date",
+            "record_id": "derived:1294684812998991573",
+            "shard_id": "fineweb-runtime-sports_events",
+            "evidence": "The Miracle Worker student production was planned for three dates: November 8, November 9, and November 10.",
+            "relation_id": 275,
+            "state_bits": "100010010000"
+          }
+        ],
+        "proof_state": {
+          "relation_count": 7,
+          "semantic_structural_id": 7,
+          "semantic_state_bits": "1010",
+          "proof_nodes": [
+            {
+              "node_id": 1,
+              "parent_node_id": 0,
+              "relation_id": 115,
+              "relation": {
+                "subject": "Magic School Bus polymer science kit",
+                "predicate": "experiment_count",
+                "object": "20",
+                "subject_type": "product",
+                "object_type": "quantity",
+                "record_id": "derived:8621149213766735305",
+                "shard_id": "fineweb-runtime-science_health",
+                "evidence": "A Magic School Bus science kit teaches children about polymers through activities such as making goop, melting snow, extracting polymers from milk, and includes 20 experiments.",
+                "relation_id": 115,
+                "state_bits": "1001001000"
+              }
+            },
+            {
+              "node_id": 2,
+              "parent_node_id": 1,
+              "relation_id": 95,
+              "relation": {
+                "subject": "The Miracle Worker",
+                "predicate": "scheduled_date",
+                "object": "November 8",
+                "subject_type": "production",
+                "object_type": "date",
+                "record_id": "derived:2505093815804187023",
+                "shard_id": "fineweb-runtime-science_health",
+                "evidence": "Students in Monroe grades 6 through 8 were scheduled to present The Miracle Worker on November 8, 9, and 10.",
+                "relation_id": 95,
+                "state_bits": "1000001001"
+              }
+            },
+            {
+              "node_id": 3,
+              "parent_node_id": 2,
+              "relation_id": 96,
+              "relation": {
+                "subject": "The Miracle Worker",
+                "predicate": "scheduled_date",
+                "object": "November 9",
+                "subject_type": "production",
+                "object_type": "date",
+                "record_id": "derived:2505093815804187023",
+                "shard_id": "fineweb-runtime-science_health",
+                "evidence": "Students in Monroe grades 6 through 8 were scheduled to present The Miracle Worker on November 8, 9, and 10.",
+                "relation_id": 96,
+                "state_bits": "1000001010"
+              }
+            },
+            {
+              "node_id": 4,
+              "parent_node_id": 3,
+              "relation_id": 97,
+              "relation": {
+                "subject": "The Miracle Worker",
+                "predicate": "scheduled_date",
+                "object": "November 10",
+                "subject_type": "production",
+                "object_type": "date",
+                "record_id": "derived:2505093815804187023",
+                "shard_id": "fineweb-runtime-science_health",
+                "evidence": "Students in Monroe grades 6 through 8 were scheduled to present The Miracle Worker on November 8, 9, and 10.",
+                "relation_id": 97,
+                "state_bits": "1000010000"
+              }
+            },
+            {
+              "node_id": 5,
+              "parent_node_id": 4,
+              "relation_id": 273,
+              "relation": {
+                "subject": "The Miracle Worker",
+                "predicate": "scheduled_date",
+                "object": "November 8",
+                "subject_type": "production",
+                "object_type": "date",
+                "record_id": "derived:1294684812998991573",
+                "shard_id": "fineweb-runtime-sports_events",
+                "evidence": "The Miracle Worker student production was planned for three dates: November 8, November 9, and November 10.",
+                "relation_id": 273,
+                "state_bits": "100010001001"
+              }
+            },
+            {
+              "node_id": 6,
+              "parent_node_id": 5,
+              "relation_id": 274,
+              "relation": {
+                "subject": "The Miracle Worker",
+                "predicate": "scheduled_date",
+                "object": "November 9",
+                "subject_type": "production",
+                "object_type": "date",
+                "record_id": "derived:1294684812998991573",
+                "shard_id": "fineweb-runtime-sports_events",
+                "evidence": "The Miracle Worker student production was planned for three dates: November 8, November 9, and November 10.",
+                "relation_id": 274,
+                "state_bits": "100010001010"
+              }
+            },
+            {
+              "node_id": 7,
+              "parent_node_id": 6,
+              "relation_id": 275,
+              "relation": {
+                "subject": "The Miracle Worker",
+                "predicate": "scheduled_date",
+                "object": "November 10",
+                "subject_type": "production",
+                "object_type": "date",
+                "record_id": "derived:1294684812998991573",
+                "shard_id": "fineweb-runtime-sports_events",
+                "evidence": "The Miracle Worker student production was planned for three dates: November 8, November 9, and November 10.",
+                "relation_id": 275,
+                "state_bits": "100010010000"
+              }
+            }
+          ],
+          "physical_final_bits": "10010000000100000000000",
+          "cycles": 20,
+          "rules": 32,
+          "touched_sum": 63,
+          "addressing_law": "compact proof-node address + ordered parent-pointer provenance"
+        },
+        "math": {
+          "program_id": "polymer_experiment_date_slots",
+          "output_name": "slots",
+          "output": {
+            "name": "slots",
+            "value": 60,
+            "bits": "100001000",
+            "unit": "experiments*dates",
+            "provenance": {
+              "op": "multiply",
+              "parents": [
+                "experiments",
+                "dates"
+              ],
+              "repetitions": 3
+            }
+          },
+          "steps": [
+            {
+              "step_id": "slots",
+              "op": "multiply",
+              "inputs": [
+                {
+                  "name": "experiments",
+                  "value": 20,
+                  "bits": "101010",
+                  "unit": "experiments",
+                  "provenance": {
+                    "relation_id": 115,
+                    "subject": "Magic School Bus polymer science kit",
+                    "predicate": "experiment_count",
+                    "object": "20",
+                    "record_id": "derived:8621149213766735305",
+                    "shard_id": "fineweb-runtime-science_health",
+                    "evidence": "A Magic School Bus science kit teaches children about polymers through activities such as making goop, melting snow, extracting polymers from milk, and includes 20 experiments."
+                  }
+                },
+                {
+                  "name": "dates",
+                  "value": 3,
+                  "bits": "100",
+                  "unit": "dates",
+                  "provenance": {
+                    "aggregate": "count_unique_objects",
+                    "subject": "The Miracle Worker",
+                    "predicate": "scheduled_date",
+                    "objects": [
+                      "November 10",
+                      "November 8",
+                      "November 9"
+                    ],
+                    "relation_ids": [
+                      95,
+                      96,
+                      97,
+                      273,
+                      274,
+                      275
+                    ]
+                  }
+                }
+              ],
+              "output": {
+                "name": "slots",
+                "value": 60,
+                "bits": "100001000",
+                "unit": "experiments*dates",
+                "provenance": {
+                  "op": "multiply",
+                  "parents": [
+                    "experiments",
+                    "dates"
+                  ],
+                  "repetitions": 3
+                }
+              },
+              "transitions": [
+                {
+                  "label": "slots:mul[0]",
+                  "fibonacci_position": 5,
+                  "before_bits": "0",
+                  "after_bits": "100000",
+                  "before_value": 0,
+                  "after_value": 13,
+                  "rules": 0,
+                  "cycles": 0,
+                  "touched": 1,
+                  "repeat": 0
+                },
+                {
+                  "label": "slots:mul[0]",
+                  "fibonacci_position": 3,
+                  "before_bits": "100000",
+                  "after_bits": "101000",
+                  "before_value": 13,
+                  "after_value": 18,
+                  "rules": 0,
+                  "cycles": 0,
+                  "touched": 1,
+                  "repeat": 0
+                },
+                {
+                  "label": "slots:mul[0]",
+                  "fibonacci_position": 1,
+                  "before_bits": "101000",
+                  "after_bits": "101010",
+                  "before_value": 18,
+                  "after_value": 20,
+                  "rules": 0,
+                  "cycles": 0,
+                  "touched": 1,
+                  "repeat": 0
+                },
+                {
+                  "label": "slots:mul[1]",
+                  "fibonacci_position": 5,
+                  "before_bits": "101010",
+                  "after_bits": "1010101",
+                  "before_value": 20,
+                  "after_value": 33,
+                  "rules": 3,
+                  "cycles": 3,
+                  "touched": 7,
+                  "repeat": 1
+                },
+                {
+                  "label": "slots:mul[1]",
+                  "fibonacci_position": 3,
+                  "before_bits": "1010101",
+                  "after_bits": "10000101",
+                  "before_value": 33,
+                  "after_value": 38,
+                  "rules": 3,
+                  "cycles": 3,
+                  "touched": 6,
+                  "repeat": 1
+                },
+                {
+                  "label": "slots:mul[1]",
+                  "fibonacci_position": 1,
+                  "before_bits": "10000101",
+                  "after_bits": "10001001",
+                  "before_value": 38,
+                  "after_value": 40,
+                  "rules": 2,
+                  "cycles": 2,
+                  "touched": 4,
+                  "repeat": 1
+                },
+                {
+                  "label": "slots:mul[2]",
+                  "fibonacci_position": 5,
+                  "before_bits": "10001001",
+                  "after_bits": "10101001",
+                  "before_value": 40,
+                  "after_value": 53,
+                  "rules": 0,
+                  "cycles": 0,
+                  "touched": 1,
+                  "repeat": 2
+                },
+                {
+                  "label": "slots:mul[2]",
+                  "fibonacci_position": 3,
+                  "before_bits": "10101001",
+                  "after_bits": "100000100",
+                  "before_value": 53,
+                  "after_value": 58,
+                  "rules": 4,
+                  "cycles": 3,
+                  "touched": 9,
+                  "repeat": 2
+                },
+                {
+                  "label": "slots:mul[2]",
+                  "fibonacci_position": 1,
+                  "before_bits": "100000100",
+                  "after_bits": "100001000",
+                  "before_value": 58,
+                  "after_value": 60,
+                  "rules": 1,
+                  "cycles": 1,
+                  "touched": 3,
+                  "repeat": 2
+                }
+              ],
+              "note": "repeated CASLO addition; smaller operand is repetition count"
+            }
+          ]
+        },
+        "answer_recursion": [],
+        "reason": "typed quantity leaves -> recursive integer state program -> recursively committed answer"
+      },
+      "latency_ms": 6.509148000077403
+    },
+    {
+      "program": "summit_experiment_gap_doubled",
+      "mode": "recursive_math",
+      "result": {
+        "program_id": "summit_experiment_gap_doubled",
+        "question": "How large is the count gap between Nuclear Security Summit nations and polymer-kit experiments, and what is twice that gap?",
+        "supported": true,
+        "answer": "The count gap is 27; twice that gap is 54.",
+        "leaves": [
+          {
+            "subject": "Nuclear Security Summit",
+            "predicate": "participant_nations",
+            "object": "47",
+            "subject_type": "event",
+            "object_type": "quantity",
+            "record_id": "fineweb-preview-nuclear",
+            "shard_id": "fineweb-viewer-preview-news",
+            "evidence": "World leaders from 47 nations convened in Washington, D.C. for the Nuclear Security Summit about nuclear security threats.",
+            "relation_id": 40,
+            "state_bits": "10001001"
+          },
+          {
+            "subject": "Magic School Bus polymer science kit",
+            "predicate": "experiment_count",
+            "object": "20",
+            "subject_type": "product",
+            "object_type": "quantity",
+            "record_id": "derived:8621149213766735305",
+            "shard_id": "fineweb-runtime-science_health",
+            "evidence": "A Magic School Bus science kit teaches children about polymers through activities such as making goop, melting snow, extracting polymers from milk, and includes 20 experiments.",
+            "relation_id": 115,
+            "state_bits": "1001001000"
+          }
+        ],
+        "proof_state": {
+          "relation_count": 2,
+          "semantic_structural_id": 2,
+          "semantic_state_bits": "10",
+          "proof_nodes": [
+            {
+              "node_id": 1,
+              "parent_node_id": 0,
+              "relation_id": 40,
+              "relation": {
+                "subject": "Nuclear Security Summit",
+                "predicate": "participant_nations",
+                "object": "47",
+                "subject_type": "event",
+                "object_type": "quantity",
+                "record_id": "fineweb-preview-nuclear",
+                "shard_id": "fineweb-viewer-preview-news",
+                "evidence": "World leaders from 47 nations convened in Washington, D.C. for the Nuclear Security Summit about nuclear security threats.",
+                "relation_id": 40,
+                "state_bits": "10001001"
+              }
+            },
+            {
+              "node_id": 2,
+              "parent_node_id": 1,
+              "relation_id": 115,
+              "relation": {
+                "subject": "Magic School Bus polymer science kit",
+                "predicate": "experiment_count",
+                "object": "20",
+                "subject_type": "product",
+                "object_type": "quantity",
+                "record_id": "derived:8621149213766735305",
+                "shard_id": "fineweb-runtime-science_health",
+                "evidence": "A Magic School Bus science kit teaches children about polymers through activities such as making goop, melting snow, extracting polymers from milk, and includes 20 experiments.",
+                "relation_id": 115,
+                "state_bits": "1001001000"
+              }
+            }
+          ],
+          "physical_final_bits": "1000001010000000000",
+          "cycles": 2,
+          "rules": 4,
+          "touched_sum": 13,
+          "addressing_law": "compact proof-node address + ordered parent-pointer provenance"
+        },
+        "math": {
+          "program_id": "summit_experiment_gap_doubled",
+          "output_name": "double_gap",
+          "output": {
+            "name": "double_gap",
+            "value": 54,
+            "bits": "10101010",
+            "unit": "count",
+            "provenance": {
+              "op": "multiply",
+              "parents": [
+                "gap",
+                "two"
+              ],
+              "repetitions": 2
+            }
+          },
+          "steps": [
+            {
+              "step_id": "gap",
+              "op": "difference",
+              "inputs": [
+                {
+                  "name": "nations",
+                  "value": 47,
+                  "bits": "10100000",
+                  "unit": "count",
+                  "provenance": {
+                    "relation_id": 40,
+                    "subject": "Nuclear Security Summit",
+                    "predicate": "participant_nations",
+                    "object": "47",
+                    "record_id": "fineweb-preview-nuclear",
+                    "shard_id": "fineweb-viewer-preview-news",
+                    "evidence": "World leaders from 47 nations convened in Washington, D.C. for the Nuclear Security Summit about nuclear security threats."
+                  }
+                },
+                {
+                  "name": "experiments",
+                  "value": 20,
+                  "bits": "101010",
+                  "unit": "count",
+                  "provenance": {
+                    "relation_id": 115,
+                    "subject": "Magic School Bus polymer science kit",
+                    "predicate": "experiment_count",
+                    "object": "20",
+                    "record_id": "derived:8621149213766735305",
+                    "shard_id": "fineweb-runtime-science_health",
+                    "evidence": "A Magic School Bus science kit teaches children about polymers through activities such as making goop, melting snow, extracting polymers from milk, and includes 20 experiments."
+                  }
+                }
+              ],
+              "output": {
+                "name": "gap",
+                "value": 27,
+                "bits": "1001001",
+                "unit": "count",
+                "provenance": {
+                  "op": "difference",
+                  "parents": [
+                    "nations",
+                    "experiments"
+                  ],
+                  "larger": 47
+                }
+              },
+              "transitions": [
+                {
+                  "depth": 0,
+                  "fibonacci_position": 6,
+                  "cursor_before_bits": "101010",
+                  "cursor_after_bits": "10001010",
+                  "difference_before_bits": "0",
+                  "difference_after_bits": "1000000",
+                  "cursor_after_value": 41,
+                  "difference_after_value": 21,
+                  "rules": 1,
+                  "cycles": 1,
+                  "touched": 4
+                },
+                {
+                  "depth": 1,
+                  "fibonacci_position": 3,
+                  "cursor_before_bits": "10001010",
+                  "cursor_after_bits": "10010101",
+                  "difference_before_bits": "1000000",
+                  "difference_after_bits": "1001000",
+                  "cursor_after_value": 46,
+                  "difference_after_value": 26,
+                  "rules": 2,
+                  "cycles": 2,
+                  "touched": 6
+                },
+                {
+                  "depth": 2,
+                  "fibonacci_position": 0,
+                  "cursor_before_bits": "10010101",
+                  "cursor_after_bits": "10100000",
+                  "difference_before_bits": "1001000",
+                  "difference_after_bits": "1001001",
+                  "cursor_after_value": 47,
+                  "difference_after_value": 27,
+                  "rules": 3,
+                  "cycles": 3,
+                  "touched": 7
+                }
+              ],
+              "note": "Zeckendorf-chunk recursive difference walk"
+            },
+            {
+              "step_id": "double_gap",
+              "op": "multiply",
+              "inputs": [
+                {
+                  "name": "gap",
+                  "value": 27,
+                  "bits": "1001001",
+                  "unit": "count",
+                  "provenance": {
+                    "op": "difference",
+                    "parents": [
+                      "nations",
+                      "experiments"
+                    ],
+                    "larger": 47
+                  }
+                },
+                {
+                  "name": "two",
+                  "value": 2,
+                  "bits": "10",
+                  "unit": "scalar",
+                  "provenance": {
+                    "literal": true,
+                    "source": "program"
+                  }
+                }
+              ],
+              "output": {
+                "name": "double_gap",
+                "value": 54,
+                "bits": "10101010",
+                "unit": "count",
+                "provenance": {
+                  "op": "multiply",
+                  "parents": [
+                    "gap",
+                    "two"
+                  ],
+                  "repetitions": 2
+                }
+              },
+              "transitions": [
+                {
+                  "label": "double_gap:mul[0]",
+                  "fibonacci_position": 6,
+                  "before_bits": "0",
+                  "after_bits": "1000000",
+                  "before_value": 0,
+                  "after_value": 21,
+                  "rules": 0,
+                  "cycles": 0,
+                  "touched": 1,
+                  "repeat": 0
+                },
+                {
+                  "label": "double_gap:mul[0]",
+                  "fibonacci_position": 3,
+                  "before_bits": "1000000",
+                  "after_bits": "1001000",
+                  "before_value": 21,
+                  "after_value": 26,
+                  "rules": 0,
+                  "cycles": 0,
+                  "touched": 1,
+                  "repeat": 0
+                },
+                {
+                  "label": "double_gap:mul[0]",
+                  "fibonacci_position": 0,
+                  "before_bits": "1001000",
+                  "after_bits": "1001001",
+                  "before_value": 26,
+                  "after_value": 27,
+                  "rules": 0,
+                  "cycles": 0,
+                  "touched": 1,
+                  "repeat": 0
+                },
+                {
+                  "label": "double_gap:mul[1]",
+                  "fibonacci_position": 6,
+                  "before_bits": "1001001",
+                  "after_bits": "10100001",
+                  "before_value": 27,
+                  "after_value": 48,
+                  "rules": 2,
+                  "cycles": 2,
+                  "touched": 5,
+                  "repeat": 1
+                },
+                {
+                  "label": "double_gap:mul[1]",
+                  "fibonacci_position": 3,
+                  "before_bits": "10100001",
+                  "after_bits": "10101001",
+                  "before_value": 48,
+                  "after_value": 53,
+                  "rules": 0,
+                  "cycles": 0,
+                  "touched": 1,
+                  "repeat": 1
+                },
+                {
+                  "label": "double_gap:mul[1]",
+                  "fibonacci_position": 0,
+                  "before_bits": "10101001",
+                  "after_bits": "10101010",
+                  "before_value": 53,
+                  "after_value": 54,
+                  "rules": 1,
+                  "cycles": 1,
+                  "touched": 2,
+                  "repeat": 1
+                }
+              ],
+              "note": "repeated CASLO addition; smaller operand is repetition count"
+            }
+          ]
+        },
+        "answer_recursion": [],
+        "reason": "typed quantity leaves -> recursive integer state program -> recursively committed answer"
+      },
+      "latency_ms": 1.967166999975234
+    },
+    {
+      "program": "pedrosa_race_count_scaled",
+      "mode": "recursive_math",
+      "result": {
+        "program_id": "pedrosa_race_count_scaled",
+        "question": "Add the reported Repsol Honda season wins to races remaining, then triple that combined count as an arithmetic control.",
+        "supported": true,
+        "answer": "The reported counts sum to 9 races; tripling that arithmetic control gives 27.",
+        "leaves": [
+          {
+            "subject": "Repsol Honda rider",
+            "predicate": "season_wins",
+            "object": "3",
+            "subject_type": "person_role",
+            "object_type": "quantity",
+            "record_id": "derived:1262984197785569345",
+            "shard_id": "fineweb-runtime-sports_events",
+            "evidence": "A Repsol Honda rider beat Yamaha rider Jorge Lorenzo at the final corner for his third win of the season and then trailed Lorenzo by 13 points with six races remaining.",
+            "relation_id": 219,
+            "state_bits": "10100101010"
+          },
+          {
+            "subject": "Repsol Honda rider",
+            "predicate": "races_remaining",
+            "object": "6",
+            "subject_type": "person_role",
+            "object_type": "quantity",
+            "record_id": "derived:1262984197785569345",
+            "shard_id": "fineweb-runtime-sports_events",
+            "evidence": "A Repsol Honda rider beat Yamaha rider Jorge Lorenzo at the final corner for his third win of the season and then trailed Lorenzo by 13 points with six races remaining.",
+            "relation_id": 221,
+            "state_bits": "10101000001"
+          }
+        ],
+        "proof_state": {
+          "relation_count": 2,
+          "semantic_structural_id": 2,
+          "semantic_state_bits": "10",
+          "proof_nodes": [
+            {
+              "node_id": 1,
+              "parent_node_id": 0,
+              "relation_id": 219,
+              "relation": {
+                "subject": "Repsol Honda rider",
+                "predicate": "season_wins",
+                "object": "3",
+                "subject_type": "person_role",
+                "object_type": "quantity",
+                "record_id": "derived:1262984197785569345",
+                "shard_id": "fineweb-runtime-sports_events",
+                "evidence": "A Repsol Honda rider beat Yamaha rider Jorge Lorenzo at the final corner for his third win of the season and then trailed Lorenzo by 13 points with six races remaining.",
+                "relation_id": 219,
+                "state_bits": "10100101010"
+              }
+            },
+            {
+              "node_id": 2,
+              "parent_node_id": 1,
+              "relation_id": 221,
+              "relation": {
+                "subject": "Repsol Honda rider",
+                "predicate": "races_remaining",
+                "object": "6",
+                "subject_type": "person_role",
+                "object_type": "quantity",
+                "record_id": "derived:1262984197785569345",
+                "shard_id": "fineweb-runtime-sports_events",
+                "evidence": "A Repsol Honda rider beat Yamaha rider Jorge Lorenzo at the final corner for his third win of the season and then trailed Lorenzo by 13 points with six races remaining.",
+                "relation_id": 221,
+                "state_bits": "10101000001"
+              }
+            }
+          ],
+          "physical_final_bits": "100010001000000000000",
+          "cycles": 6,
+          "rules": 12,
+          "touched_sum": 18,
+          "addressing_law": "compact proof-node address + ordered parent-pointer provenance"
+        },
+        "math": {
+          "program_id": "pedrosa_race_count_scaled",
+          "output_name": "scaled",
+          "output": {
+            "name": "scaled",
+            "value": 27,
+            "bits": "1001001",
+            "unit": "races",
+            "provenance": {
+              "op": "multiply",
+              "parents": [
+                "combined_races",
+                "three"
+              ],
+              "repetitions": 3
+            }
+          },
+          "steps": [
+            {
+              "step_id": "combined_races",
+              "op": "add",
+              "inputs": [
+                {
+                  "name": "wins",
+                  "value": 3,
+                  "bits": "100",
+                  "unit": "races",
+                  "provenance": {
+                    "relation_id": 219,
+                    "subject": "Repsol Honda rider",
+                    "predicate": "season_wins",
+                    "object": "3",
+                    "record_id": "derived:1262984197785569345",
+                    "shard_id": "fineweb-runtime-sports_events",
+                    "evidence": "A Repsol Honda rider beat Yamaha rider Jorge Lorenzo at the final corner for his third win of the season and then trailed Lorenzo by 13 points with six races remaining."
+                  }
+                },
+                {
+                  "name": "remaining",
+                  "value": 6,
+                  "bits": "1001",
+                  "unit": "races",
+                  "provenance": {
+                    "relation_id": 221,
+                    "subject": "Repsol Honda rider",
+                    "predicate": "races_remaining",
+                    "object": "6",
+                    "record_id": "derived:1262984197785569345",
+                    "shard_id": "fineweb-runtime-sports_events",
+                    "evidence": "A Repsol Honda rider beat Yamaha rider Jorge Lorenzo at the final corner for his third win of the season and then trailed Lorenzo by 13 points with six races remaining."
+                  }
+                }
+              ],
+              "output": {
+                "name": "combined_races",
+                "value": 9,
+                "bits": "10001",
+                "unit": "races",
+                "provenance": {
+                  "op": "add",
+                  "parents": [
+                    "wins",
+                    "remaining"
+                  ]
+                }
+              },
+              "transitions": [
+                {
+                  "label": "combined_races:add",
+                  "fibonacci_position": 3,
+                  "before_bits": "100",
+                  "after_bits": "10000",
+                  "before_value": 3,
+                  "after_value": 8,
+                  "rules": 1,
+                  "cycles": 1,
+                  "touched": 3
+                },
+                {
+                  "label": "combined_races:add",
+                  "fibonacci_position": 0,
+                  "before_bits": "10000",
+                  "after_bits": "10001",
+                  "before_value": 8,
+                  "after_value": 9,
+                  "rules": 0,
+                  "cycles": 0,
+                  "touched": 1
+                }
+              ],
+              "note": "recursive Zeckendorf-component addition"
+            },
+            {
+              "step_id": "scaled",
+              "op": "multiply",
+              "inputs": [
+                {
+                  "name": "combined_races",
+                  "value": 9,
+                  "bits": "10001",
+                  "unit": "races",
+                  "provenance": {
+                    "op": "add",
+                    "parents": [
+                      "wins",
+                      "remaining"
+                    ]
+                  }
+                },
+                {
+                  "name": "three",
+                  "value": 3,
+                  "bits": "100",
+                  "unit": "scalar",
+                  "provenance": {
+                    "literal": true,
+                    "source": "program"
+                  }
+                }
+              ],
+              "output": {
+                "name": "scaled",
+                "value": 27,
+                "bits": "1001001",
+                "unit": "races",
+                "provenance": {
+                  "op": "multiply",
+                  "parents": [
+                    "combined_races",
+                    "three"
+                  ],
+                  "repetitions": 3
+                }
+              },
+              "transitions": [
+                {
+                  "label": "scaled:mul[0]",
+                  "fibonacci_position": 4,
+                  "before_bits": "0",
+                  "after_bits": "10000",
+                  "before_value": 0,
+                  "after_value": 8,
+                  "rules": 0,
+                  "cycles": 0,
+                  "touched": 1,
+                  "repeat": 0
+                },
+                {
+                  "label": "scaled:mul[0]",
+                  "fibonacci_position": 0,
+                  "before_bits": "10000",
+                  "after_bits": "10001",
+                  "before_value": 8,
+                  "after_value": 9,
+                  "rules": 0,
+                  "cycles": 0,
+                  "touched": 1,
+                  "repeat": 0
+                },
+                {
+                  "label": "scaled:mul[1]",
+                  "fibonacci_position": 4,
+                  "before_bits": "10001",
+                  "after_bits": "100101",
+                  "before_value": 9,
+                  "after_value": 17,
+                  "rules": 1,
+                  "cycles": 1,
+                  "touched": 3,
+                  "repeat": 1
+                },
+                {
+                  "label": "scaled:mul[1]",
+                  "fibonacci_position": 0,
+                  "before_bits": "100101",
+                  "after_bits": "101000",
+                  "before_value": 17,
+                  "after_value": 18,
+                  "rules": 2,
+                  "cycles": 2,
+                  "touched": 4,
+                  "repeat": 1
+                },
+                {
+                  "label": "scaled:mul[2]",
+                  "fibonacci_position": 4,
+                  "before_bits": "101000",
+                  "after_bits": "1001000",
+                  "before_value": 18,
+                  "after_value": 26,
+                  "rules": 2,
+                  "cycles": 2,
+                  "touched": 4,
+                  "repeat": 2
+                },
+                {
+                  "label": "scaled:mul[2]",
+                  "fibonacci_position": 0,
+                  "before_bits": "1001000",
+                  "after_bits": "1001001",
+                  "before_value": 26,
+                  "after_value": 27,
+                  "rules": 0,
+                  "cycles": 0,
+                  "touched": 1,
+                  "repeat": 2
+                }
+              ],
+              "note": "repeated CASLO addition; smaller operand is repetition count"
+            }
+          ]
+        },
+        "answer_recursion": [],
+        "reason": "typed quantity leaves -> recursive integer state program -> recursively committed answer"
+      },
+      "latency_ms": 1.6997479999645293
+    },
+    {
+      "program": "currency_nested_control",
+      "mode": "recursive_math",
+      "result": {
+        "program_id": "currency_nested_control",
+        "question": "Find the difference between the MicroCenter coupon and Rollins adult admission, then add that difference to the steer sale price.",
+        "supported": true,
+        "answer": "The coupon-admission difference is $8; adding it to the $20,000 steer sale gives $20008.",
+        "leaves": [
+          {
+            "subject": "MicroCenter coupon",
+            "predicate": "maximum_value_dollars",
+            "object": "15",
+            "subject_type": "offer",
+            "object_type": "quantity",
+            "record_id": "derived:9052551271948743976",
+            "shard_id": "fineweb-runtime-business_consumer",
+            "evidence": "A deal post described a MicroCenter coupon that could make an item up to 15 dollars free or take 15 dollars off a more expensive item, for in-store use.",
+            "relation_id": 288,
+            "state_bits": "100100000000"
+          },
+          {
+            "subject": "Rollins College Athletics",
+            "predicate": "adult_price_dollars",
+            "object": "7",
+            "subject_type": "organization",
+            "object_type": "quantity",
+            "record_id": "derived:3729361597626584988",
+            "shard_id": "fineweb-runtime-sports_events",
+            "evidence": "Rollins College Athletics charged adults 7 dollars, seniors and students 5 dollars, and children under 12 were admitted free for listed ticketed sports.",
+            "relation_id": 228,
+            "state_bits": "10101010000"
+          },
+          {
+            "subject": "Grand Champion Steer",
+            "predicate": "sold_for_dollars",
+            "object": "20000",
+            "subject_type": "animal",
+            "object_type": "quantity",
+            "record_id": "fw100bt:steer",
+            "shard_id": "fineweb-runtime-public-100bt20",
+            "evidence": "Bailey Dent exhibited a 1,325-pound steer sold for $20,000 to Edward Jones & Associates and donated to the University of Missouri-Columbia.",
+            "relation_id": 399,
+            "state_bits": "1000001000001"
+          }
+        ],
+        "proof_state": {
+          "relation_count": 3,
+          "semantic_structural_id": 3,
+          "semantic_state_bits": "100",
+          "proof_nodes": [
+            {
+              "node_id": 1,
+              "parent_node_id": 0,
+              "relation_id": 288,
+              "relation": {
+                "subject": "MicroCenter coupon",
+                "predicate": "maximum_value_dollars",
+                "object": "15",
+                "subject_type": "offer",
+                "object_type": "quantity",
+                "record_id": "derived:9052551271948743976",
+                "shard_id": "fineweb-runtime-business_consumer",
+                "evidence": "A deal post described a MicroCenter coupon that could make an item up to 15 dollars free or take 15 dollars off a more expensive item, for in-store use.",
+                "relation_id": 288,
+                "state_bits": "100100000000"
+              }
+            },
+            {
+              "node_id": 2,
+              "parent_node_id": 1,
+              "relation_id": 228,
+              "relation": {
+                "subject": "Rollins College Athletics",
+                "predicate": "adult_price_dollars",
+                "object": "7",
+                "subject_type": "organization",
+                "object_type": "quantity",
+                "record_id": "derived:3729361597626584988",
+                "shard_id": "fineweb-runtime-sports_events",
+                "evidence": "Rollins College Athletics charged adults 7 dollars, seniors and students 5 dollars, and children under 12 were admitted free for listed ticketed sports.",
+                "relation_id": 228,
+                "state_bits": "10101010000"
+              }
+            },
+            {
+              "node_id": 3,
+              "parent_node_id": 2,
+              "relation_id": 399,
+              "relation": {
+                "subject": "Grand Champion Steer",
+                "predicate": "sold_for_dollars",
+                "object": "20000",
+                "subject_type": "animal",
+                "object_type": "quantity",
+                "record_id": "fw100bt:steer",
+                "shard_id": "fineweb-runtime-public-100bt20",
+                "evidence": "Bailey Dent exhibited a 1,325-pound steer sold for $20,000 to Edward Jones & Associates and donated to the University of Missouri-Columbia.",
+                "relation_id": 399,
+                "state_bits": "1000001000001"
+              }
+            }
+          ],
+          "physical_final_bits": "1010010010010100000000",
+          "cycles": 5,
+          "rules": 8,
+          "touched_sum": 22,
+          "addressing_law": "compact proof-node address + ordered parent-pointer provenance"
+        },
+        "math": {
+          "program_id": "currency_nested_control",
+          "output_name": "adjusted_sale",
+          "output": {
+            "name": "adjusted_sale",
+            "value": 20008,
+            "bits": "100001010001000000001",
+            "unit": "dollars",
+            "provenance": {
+              "op": "add",
+              "parents": [
+                "steer_sale",
+                "small_gap"
+              ]
+            }
+          },
+          "steps": [
+            {
+              "step_id": "small_gap",
+              "op": "difference",
+              "inputs": [
+                {
+                  "name": "coupon",
+                  "value": 15,
+                  "bits": "100010",
+                  "unit": "dollars",
+                  "provenance": {
+                    "relation_id": 288,
+                    "subject": "MicroCenter coupon",
+                    "predicate": "maximum_value_dollars",
+                    "object": "15",
+                    "record_id": "derived:9052551271948743976",
+                    "shard_id": "fineweb-runtime-business_consumer",
+                    "evidence": "A deal post described a MicroCenter coupon that could make an item up to 15 dollars free or take 15 dollars off a more expensive item, for in-store use."
+                  }
+                },
+                {
+                  "name": "adult",
+                  "value": 7,
+                  "bits": "1010",
+                  "unit": "dollars",
+                  "provenance": {
+                    "relation_id": 228,
+                    "subject": "Rollins College Athletics",
+                    "predicate": "adult_price_dollars",
+                    "object": "7",
+                    "record_id": "derived:3729361597626584988",
+                    "shard_id": "fineweb-runtime-sports_events",
+                    "evidence": "Rollins College Athletics charged adults 7 dollars, seniors and students 5 dollars, and children under 12 were admitted free for listed ticketed sports."
+                  }
+                }
+              ],
+              "output": {
+                "name": "small_gap",
+                "value": 8,
+                "bits": "10000",
+                "unit": "dollars",
+                "provenance": {
+                  "op": "difference",
+                  "parents": [
+                    "coupon",
+                    "adult"
+                  ],
+                  "larger": 15
+                }
+              },
+              "transitions": [
+                {
+                  "depth": 0,
+                  "fibonacci_position": 4,
+                  "cursor_before_bits": "1010",
+                  "cursor_after_bits": "100010",
+                  "difference_before_bits": "0",
+                  "difference_after_bits": "10000",
+                  "cursor_after_value": 15,
+                  "difference_after_value": 8,
+                  "rules": 1,
+                  "cycles": 1,
+                  "touched": 4
+                }
+              ],
+              "note": "Zeckendorf-chunk recursive difference walk"
+            },
+            {
+              "step_id": "adjusted_sale",
+              "op": "add",
+              "inputs": [
+                {
+                  "name": "steer_sale",
+                  "value": 20000,
+                  "bits": "100001010000101001001",
+                  "unit": "dollars",
+                  "provenance": {
+                    "relation_id": 399,
+                    "subject": "Grand Champion Steer",
+                    "predicate": "sold_for_dollars",
+                    "object": "20000",
+                    "record_id": "fw100bt:steer",
+                    "shard_id": "fineweb-runtime-public-100bt20",
+                    "evidence": "Bailey Dent exhibited a 1,325-pound steer sold for $20,000 to Edward Jones & Associates and donated to the University of Missouri-Columbia."
+                  }
+                },
+                {
+                  "name": "small_gap",
+                  "value": 8,
+                  "bits": "10000",
+                  "unit": "dollars",
+                  "provenance": {
+                    "op": "difference",
+                    "parents": [
+                      "coupon",
+                      "adult"
+                    ],
+                    "larger": 15
+                  }
+                }
+              ],
+              "output": {
+                "name": "adjusted_sale",
+                "value": 20008,
+                "bits": "100001010001000000001",
+                "unit": "dollars",
+                "provenance": {
+                  "op": "add",
+                  "parents": [
+                    "steer_sale",
+                    "small_gap"
+                  ]
+                }
+              },
+              "transitions": [
+                {
+                  "label": "adjusted_sale:add",
+                  "fibonacci_position": 4,
+                  "before_bits": "100001010000101001001",
+                  "after_bits": "100001010001000000001",
+                  "before_value": 20000,
+                  "after_value": 20008,
+                  "rules": 3,
+                  "cycles": 3,
+                  "touched": 7
+                }
+              ],
+              "note": "recursive Zeckendorf-component addition"
+            }
+          ]
+        },
+        "answer_recursion": [],
+        "reason": "typed quantity leaves -> recursive integer state program -> recursively committed answer"
+      },
+      "latency_ms": 1.5942370000630035
+    },
+    {
+      "program": "deep_cross_evidence_control",
+      "mode": "recursive_math",
+      "result": {
+        "program_id": "deep_cross_evidence_control",
+        "question": "Compute the school central-city percentage gap, triple it, compute the Ewatches-vs-risk percentage gap, then find the difference between those derived quantities.",
+        "supported": true,
+        "answer": "The school gap is 18; tripled it is 54. The second gap is 70, leaving a final difference of 16 percentage points.",
+        "leaves": [
+          {
+            "subject": "private schools",
+            "predicate": "central_city_share_percent",
+            "object": "42",
+            "subject_type": "school_group",
+            "object_type": "quantity",
+            "record_id": "fw100bt:schools",
+            "shard_id": "fineweb-runtime-public-100bt20",
+            "evidence": "Private schools were 42 percent central-city and public schools 24 percent central-city.",
+            "relation_id": 425,
+            "state_bits": "1000010100001"
+          },
+          {
+            "subject": "public schools",
+            "predicate": "central_city_share_percent",
+            "object": "24",
+            "subject_type": "school_group",
+            "object_type": "quantity",
+            "record_id": "fw100bt:schools",
+            "shard_id": "fineweb-runtime-public-100bt20",
+            "evidence": "Private schools were 42 percent central-city and public schools 24 percent central-city.",
+            "relation_id": 426,
+            "state_bits": "1000010100010"
+          },
+          {
+            "subject": "Ewatches",
+            "predicate": "maximum_discount_percent",
+            "object": "90",
+            "subject_type": "company",
+            "object_type": "quantity",
+            "record_id": "derived:887935598082329668",
+            "shard_id": "fineweb-runtime-business_consumer",
+            "evidence": "Ewatches advertised discounts of up to 90 percent on selected watches, free shipping, and additional order discounts through Google Checkout.",
+            "relation_id": 282,
+            "state_bits": "100010100010"
+          },
+          {
+            "subject": "WCRF/AICR lifestyle recommendations",
+            "predicate": "cancer_death_risk_reduction_percent",
+            "object": "20",
+            "subject_type": "recommendation",
+            "object_type": "quantity",
+            "record_id": "derived:192920961997299665",
+            "shard_id": "fineweb-runtime-science_health",
+            "evidence": "A two-step immunotherapy approach showed clinically beneficial responses in advanced ovarian cancer. Following WCRF and AICR lifestyle recommendations was associated with a 20 percent lower risk of cancer death.",
+            "relation_id": 103,
+            "state_bits": "1000100001"
+          }
+        ],
+        "proof_state": {
+          "relation_count": 4,
+          "semantic_structural_id": 4,
+          "semantic_state_bits": "101",
+          "proof_nodes": [
+            {
+              "node_id": 1,
+              "parent_node_id": 0,
+              "relation_id": 425,
+              "relation": {
+                "subject": "private schools",
+                "predicate": "central_city_share_percent",
+                "object": "42",
+                "subject_type": "school_group",
+                "object_type": "quantity",
+                "record_id": "fw100bt:schools",
+                "shard_id": "fineweb-runtime-public-100bt20",
+                "evidence": "Private schools were 42 percent central-city and public schools 24 percent central-city.",
+                "relation_id": 425,
+                "state_bits": "1000010100001"
+              }
+            },
+            {
+              "node_id": 2,
+              "parent_node_id": 1,
+              "relation_id": 426,
+              "relation": {
+                "subject": "public schools",
+                "predicate": "central_city_share_percent",
+                "object": "24",
+                "subject_type": "school_group",
+                "object_type": "quantity",
+                "record_id": "fw100bt:schools",
+                "shard_id": "fineweb-runtime-public-100bt20",
+                "evidence": "Private schools were 42 percent central-city and public schools 24 percent central-city.",
+                "relation_id": 426,
+                "state_bits": "1000010100010"
+              }
+            },
+            {
+              "node_id": 3,
+              "parent_node_id": 2,
+              "relation_id": 282,
+              "relation": {
+                "subject": "Ewatches",
+                "predicate": "maximum_discount_percent",
+                "object": "90",
+                "subject_type": "company",
+                "object_type": "quantity",
+                "record_id": "derived:887935598082329668",
+                "shard_id": "fineweb-runtime-business_consumer",
+                "evidence": "Ewatches advertised discounts of up to 90 percent on selected watches, free shipping, and additional order discounts through Google Checkout.",
+                "relation_id": 282,
+                "state_bits": "100010100010"
+              }
+            },
+            {
+              "node_id": 4,
+              "parent_node_id": 3,
+              "relation_id": 103,
+              "relation": {
+                "subject": "WCRF/AICR lifestyle recommendations",
+                "predicate": "cancer_death_risk_reduction_percent",
+                "object": "20",
+                "subject_type": "recommendation",
+                "object_type": "quantity",
+                "record_id": "derived:192920961997299665",
+                "shard_id": "fineweb-runtime-science_health",
+                "evidence": "A two-step immunotherapy approach showed clinically beneficial responses in advanced ovarian cancer. Following WCRF and AICR lifestyle recommendations was associated with a 20 percent lower risk of cancer death.",
+                "relation_id": 103,
+                "state_bits": "1000100001"
+              }
+            }
+          ],
+          "physical_final_bits": "10010000010010000000000",
+          "cycles": 10,
+          "rules": 16,
+          "touched_sum": 37,
+          "addressing_law": "compact proof-node address + ordered parent-pointer provenance"
+        },
+        "math": {
+          "program_id": "deep_cross_evidence_control",
+          "output_name": "final_gap",
+          "output": {
+            "name": "final_gap",
+            "value": 16,
+            "bits": "100100",
+            "unit": "percent",
+            "provenance": {
+              "op": "difference",
+              "parents": [
+                "other_gap",
+                "triple_school_gap"
+              ],
+              "larger": 70
+            }
+          },
+          "steps": [
+            {
+              "step_id": "school_gap",
+              "op": "difference",
+              "inputs": [
+                {
+                  "name": "private",
+                  "value": 42,
+                  "bits": "10010000",
+                  "unit": "percent",
+                  "provenance": {
+                    "relation_id": 425,
+                    "subject": "private schools",
+                    "predicate": "central_city_share_percent",
+                    "object": "42",
+                    "record_id": "fw100bt:schools",
+                    "shard_id": "fineweb-runtime-public-100bt20",
+                    "evidence": "Private schools were 42 percent central-city and public schools 24 percent central-city."
+                  }
+                },
+                {
+                  "name": "public",
+                  "value": 24,
+                  "bits": "1000100",
+                  "unit": "percent",
+                  "provenance": {
+                    "relation_id": 426,
+                    "subject": "public schools",
+                    "predicate": "central_city_share_percent",
+                    "object": "24",
+                    "record_id": "fw100bt:schools",
+                    "shard_id": "fineweb-runtime-public-100bt20",
+                    "evidence": "Private schools were 42 percent central-city and public schools 24 percent central-city."
+                  }
+                }
+              ],
+              "output": {
+                "name": "school_gap",
+                "value": 18,
+                "bits": "101000",
+                "unit": "percent",
+                "provenance": {
+                  "op": "difference",
+                  "parents": [
+                    "private",
+                    "public"
+                  ],
+                  "larger": 42
+                }
+              },
+              "transitions": [
+                {
+                  "depth": 0,
+                  "fibonacci_position": 5,
+                  "cursor_before_bits": "1000100",
+                  "cursor_after_bits": "10000100",
+                  "difference_before_bits": "0",
+                  "difference_after_bits": "100000",
+                  "cursor_after_value": 37,
+                  "difference_after_value": 13,
+                  "rules": 1,
+                  "cycles": 1,
+                  "touched": 4
+                },
+                {
+                  "depth": 1,
+                  "fibonacci_position": 3,
+                  "cursor_before_bits": "10000100",
+                  "cursor_after_bits": "10010000",
+                  "difference_before_bits": "100000",
+                  "difference_after_bits": "101000",
+                  "cursor_after_value": 42,
+                  "difference_after_value": 18,
+                  "rules": 1,
+                  "cycles": 1,
+                  "touched": 4
+                }
+              ],
+              "note": "Zeckendorf-chunk recursive difference walk"
+            },
+            {
+              "step_id": "triple_school_gap",
+              "op": "multiply",
+              "inputs": [
+                {
+                  "name": "school_gap",
+                  "value": 18,
+                  "bits": "101000",
+                  "unit": "percent",
+                  "provenance": {
+                    "op": "difference",
+                    "parents": [
+                      "private",
+                      "public"
+                    ],
+                    "larger": 42
+                  }
+                },
+                {
+                  "name": "three",
+                  "value": 3,
+                  "bits": "100",
+                  "unit": "scalar",
+                  "provenance": {
+                    "literal": true,
+                    "source": "program"
+                  }
+                }
+              ],
+              "output": {
+                "name": "triple_school_gap",
+                "value": 54,
+                "bits": "10101010",
+                "unit": "percent",
+                "provenance": {
+                  "op": "multiply",
+                  "parents": [
+                    "school_gap",
+                    "three"
+                  ],
+                  "repetitions": 3
+                }
+              },
+              "transitions": [
+                {
+                  "label": "triple_school_gap:mul[0]",
+                  "fibonacci_position": 5,
+                  "before_bits": "0",
+                  "after_bits": "100000",
+                  "before_value": 0,
+                  "after_value": 13,
+                  "rules": 0,
+                  "cycles": 0,
+                  "touched": 1,
+                  "repeat": 0
+                },
+                {
+                  "label": "triple_school_gap:mul[0]",
+                  "fibonacci_position": 3,
+                  "before_bits": "100000",
+                  "after_bits": "101000",
+                  "before_value": 13,
+                  "after_value": 18,
+                  "rules": 0,
+                  "cycles": 0,
+                  "touched": 1,
+                  "repeat": 0
+                },
+                {
+                  "label": "triple_school_gap:mul[1]",
+                  "fibonacci_position": 5,
+                  "before_bits": "101000",
+                  "after_bits": "1010010",
+                  "before_value": 18,
+                  "after_value": 31,
+                  "rules": 2,
+                  "cycles": 2,
+                  "touched": 5,
+                  "repeat": 1
+                },
+                {
+                  "label": "triple_school_gap:mul[1]",
+                  "fibonacci_position": 3,
+                  "before_bits": "1010010",
+                  "after_bits": "10000010",
+                  "before_value": 31,
+                  "after_value": 36,
+                  "rules": 2,
+                  "cycles": 2,
+                  "touched": 5,
+                  "repeat": 1
+                },
+                {
+                  "label": "triple_school_gap:mul[2]",
+                  "fibonacci_position": 5,
+                  "before_bits": "10000010",
+                  "after_bits": "10100010",
+                  "before_value": 36,
+                  "after_value": 49,
+                  "rules": 0,
+                  "cycles": 0,
+                  "touched": 1,
+                  "repeat": 2
+                },
+                {
+                  "label": "triple_school_gap:mul[2]",
+                  "fibonacci_position": 3,
+                  "before_bits": "10100010",
+                  "after_bits": "10101010",
+                  "before_value": 49,
+                  "after_value": 54,
+                  "rules": 0,
+                  "cycles": 0,
+                  "touched": 1,
+                  "repeat": 2
+                }
+              ],
+              "note": "repeated CASLO addition; smaller operand is repetition count"
+            },
+            {
+              "step_id": "other_gap",
+              "op": "difference",
+              "inputs": [
+                {
+                  "name": "discount",
+                  "value": 90,
+                  "bits": "1000000001",
+                  "unit": "percent",
+                  "provenance": {
+                    "relation_id": 282,
+                    "subject": "Ewatches",
+                    "predicate": "maximum_discount_percent",
+                    "object": "90",
+                    "record_id": "derived:887935598082329668",
+                    "shard_id": "fineweb-runtime-business_consumer",
+                    "evidence": "Ewatches advertised discounts of up to 90 percent on selected watches, free shipping, and additional order discounts through Google Checkout."
+                  }
+                },
+                {
+                  "name": "risk",
+                  "value": 20,
+                  "bits": "101010",
+                  "unit": "percent",
+                  "provenance": {
+                    "relation_id": 103,
+                    "subject": "WCRF/AICR lifestyle recommendations",
+                    "predicate": "cancer_death_risk_reduction_percent",
+                    "object": "20",
+                    "record_id": "derived:192920961997299665",
+                    "shard_id": "fineweb-runtime-science_health",
+                    "evidence": "A two-step immunotherapy approach showed clinically beneficial responses in advanced ovarian cancer. Following WCRF and AICR lifestyle recommendations was associated with a 20 percent lower risk of cancer death."
+                  }
+                }
+              ],
+              "output": {
+                "name": "other_gap",
+                "value": 70,
+                "bits": "100100010",
+                "unit": "percent",
+                "provenance": {
+                  "op": "difference",
+                  "parents": [
+                    "discount",
+                    "risk"
+                  ],
+                  "larger": 90
+                }
+              },
+              "transitions": [
+                {
+                  "depth": 0,
+                  "fibonacci_position": 8,
+                  "cursor_before_bits": "101010",
+                  "cursor_after_bits": "100101010",
+                  "difference_before_bits": "0",
+                  "difference_after_bits": "100000000",
+                  "cursor_after_value": 75,
+                  "difference_after_value": 55,
+                  "rules": 0,
+                  "cycles": 0,
+                  "touched": 2
+                },
+                {
+                  "depth": 1,
+                  "fibonacci_position": 5,
+                  "cursor_before_bits": "100101010",
+                  "cursor_after_bits": "101010101",
+                  "difference_before_bits": "100000000",
+                  "difference_after_bits": "100100000",
+                  "cursor_after_value": 88,
+                  "difference_after_value": 68,
+                  "rules": 3,
+                  "cycles": 3,
+                  "touched": 8
+                },
+                {
+                  "depth": 2,
+                  "fibonacci_position": 1,
+                  "cursor_before_bits": "101010101",
+                  "cursor_after_bits": "1000000001",
+                  "difference_before_bits": "100100000",
+                  "difference_after_bits": "100100010",
+                  "cursor_after_value": 90,
+                  "difference_after_value": 70,
+                  "rules": 5,
+                  "cycles": 5,
+                  "touched": 11
+                }
+              ],
+              "note": "Zeckendorf-chunk recursive difference walk"
+            },
+            {
+              "step_id": "final_gap",
+              "op": "difference",
+              "inputs": [
+                {
+                  "name": "other_gap",
+                  "value": 70,
+                  "bits": "100100010",
+                  "unit": "percent",
+                  "provenance": {
+                    "op": "difference",
+                    "parents": [
+                      "discount",
+                      "risk"
+                    ],
+                    "larger": 90
+                  }
+                },
+                {
+                  "name": "triple_school_gap",
+                  "value": 54,
+                  "bits": "10101010",
+                  "unit": "percent",
+                  "provenance": {
+                    "op": "multiply",
+                    "parents": [
+                      "school_gap",
+                      "three"
+                    ],
+                    "repetitions": 3
+                  }
+                }
+              ],
+              "output": {
+                "name": "final_gap",
+                "value": 16,
+                "bits": "100100",
+                "unit": "percent",
+                "provenance": {
+                  "op": "difference",
+                  "parents": [
+                    "other_gap",
+                    "triple_school_gap"
+                  ],
+                  "larger": 70
+                }
+              },
+              "transitions": [
+                {
+                  "depth": 0,
+                  "fibonacci_position": 5,
+                  "cursor_before_bits": "10101010",
+                  "cursor_after_bits": "100010101",
+                  "difference_before_bits": "0",
+                  "difference_after_bits": "100000",
+                  "cursor_after_value": 67,
+                  "difference_after_value": 13,
+                  "rules": 4,
+                  "cycles": 3,
+                  "touched": 10
+                },
+                {
+                  "depth": 1,
+                  "fibonacci_position": 2,
+                  "cursor_before_bits": "100010101",
+                  "cursor_after_bits": "100100010",
+                  "difference_before_bits": "100000",
+                  "difference_after_bits": "100100",
+                  "cursor_after_value": 70,
+                  "difference_after_value": 16,
+                  "rules": 3,
+                  "cycles": 2,
+                  "touched": 7
+                }
+              ],
+              "note": "Zeckendorf-chunk recursive difference walk"
+            }
+          ]
+        },
+        "answer_recursion": [],
+        "reason": "typed quantity leaves -> recursive integer state program -> recursively committed answer"
+      },
+      "latency_ms": 3.8761569999223866
+    }
+  ],
+  "typed_warm_ms": {
+    "samples": [
+      1.8048289998660039,
+      2.0161980000921176,
+      1.8410210000183724,
+      1.7644740000832826,
+      2.176289000090037,
+      2.0574669999859907,
+      1.9505640000261337,
+      1.8156959999942046,
+      1.7821530000219354,
+      1.7902350000440492,
+      2.056184999901234,
+      2.2556079998139467,
+      1.8505400000776717,
+      1.7740159998993477,
+      1.6950550000274234,
+      2.160730000014155,
+      2.287983000087479,
+      1.804551999839532,
+      2.212766999946325,
+      1.983548999987761
+    ],
+    "min": 1.6950550000274234,
+    "mean": 1.9539955499908501,
+    "max": 2.287983000087479
+  }
+}

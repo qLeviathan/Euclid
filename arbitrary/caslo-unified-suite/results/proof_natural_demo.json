@@ -1,0 +1,1031 @@
+{
+  "experiment": "natural-long-context-cascade-v1",
+  "corpus": {
+    "source": "data/alice_sample.txt",
+    "source_sha256": "0c61d4d44ca445ef0feff9457a2bd5360df05ca4df574e7f5e4b8b15e259edce",
+    "filler_files": [
+      "docs/CONSTRUCTION_SPEC.txt",
+      "DERIVATION.md",
+      "README.md",
+      "results/FINAL_REPORT.md",
+      "results/HYPERSCALE_REPORT.md",
+      "prompts/CASLO_SYSTEM_PROMPT.md",
+      "docs/FAVEL_COWORK_HANDOFF.md",
+      "docs/ZECKENDORF_SOURCE_MAP.md",
+      "docs/INTEGRATED_ARCHITECTURE.md",
+      "PRODUCTION_STATUS.md"
+    ],
+    "filler_instances": 1,
+    "filler_rounds": 1,
+    "context_tokens_before_query": 10791,
+    "query_tokens": 31,
+    "vocab_size": 2702,
+    "prime_seconds": 0.006680044999939128,
+    "prime_tokens_per_sec": 1615408.279449964
+  },
+  "hierarchy": {
+    "tokens": 10791,
+    "templates": 2,
+    "document_instances": 2,
+    "paragraph_nodes": 468,
+    "sentence_nodes": 543,
+    "total_nodes": 1013,
+    "paragraph_anchors": 41,
+    "sentence_anchors": 13,
+    "anchor_len": 31
+  },
+  "target": {
+    "node_id": 2,
+    "node_address": "100",
+    "kind": "paragraph",
+    "source_start_token": 0,
+    "source_end_token": 120,
+    "source_text": "Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it, and what is the use of a book, thought Alice, without pictures or conversations?",
+    "prompt_text": "Alice was beginning to get very tired of sitting by her sister on the bank, ",
+    "prompt_tokens": [
+      0,
+      1,
+      2,
+      1,
+      3,
+      1,
+      4,
+      1,
+      5,
+      1,
+      6,
+      1,
+      7,
+      1,
+      8,
+      1,
+      9,
+      1,
+      10,
+      1,
+      11,
+      1,
+      12,
+      1,
+      13,
+      1,
+      14,
+      1,
+      15,
+      16,
+      1
+    ],
+    "lookup": {
+      "found": true,
+      "node_id": 2,
+      "kind": "paragraph",
+      "source_position": 0,
+      "distance": 10791,
+      "hierarchy_path": [
+        2,
+        1
+      ],
+      "hierarchy_kinds": [
+        "paragraph",
+        "document"
+      ],
+      "candidate_count": 1,
+      "anchor": [
+        0,
+        1,
+        2,
+        1,
+        3,
+        1,
+        4,
+        1,
+        5,
+        1,
+        6,
+        1,
+        7,
+        1,
+        8,
+        1,
+        9,
+        1,
+        10,
+        1,
+        11,
+        1,
+        12,
+        1,
+        13,
+        1,
+        14,
+        1,
+        15,
+        16,
+        1
+      ]
+    },
+    "provenance_path": [
+      {
+        "node_id": 2,
+        "kind": "paragraph",
+        "address": "100",
+        "start_token": 0,
+        "end_token": 120,
+        "template_id": "alice-source"
+      },
+      {
+        "node_id": 1,
+        "kind": "document",
+        "address": "10",
+        "start_token": 0,
+        "end_token": 238,
+        "template_id": "alice-source"
+      }
+    ]
+  },
+  "generation": {
+    "max_new_tokens": 8,
+    "generated_tokens": [
+      17,
+      1,
+      8,
+      1,
+      18,
+      1,
+      19,
+      1
+    ],
+    "generated_text": "and of having nothing ",
+    "expected_text": "and of having nothing ",
+    "exact_source_continuation": true,
+    "generation_seconds": 0.2167117789999793,
+    "tokens_per_sec": 36.915390741177774,
+    "initial_state": "100000010000101010101001000000000010100001000000100000000000000",
+    "final_state": "100000010001000000000000010100010010100001000000100000000000000",
+    "physical_replay_exact": true,
+    "trace_steps": 8,
+    "first_step": {
+      "step": 10823,
+      "retrieval": {
+        "local": {
+          "depth": 2,
+          "candidates": [
+            {
+              "token_id": 17,
+              "support": 63
+            },
+            {
+              "token_id": 1238,
+              "support": 23
+            },
+            {
+              "token_id": 170,
+              "support": 22
+            }
+          ],
+          "contexts_touched": 3
+        },
+        "hierarchy": {
+          "found": true,
+          "node_id": 2,
+          "kind": "paragraph",
+          "source_position": 0,
+          "distance": 10791,
+          "hierarchy_path": [
+            2,
+            1
+          ],
+          "hierarchy_kinds": [
+            "paragraph",
+            "document"
+          ],
+          "candidate_count": 1,
+          "anchor": [
+            0,
+            1,
+            2,
+            1,
+            3,
+            1,
+            4,
+            1,
+            5,
+            1,
+            6,
+            1,
+            7,
+            1,
+            8,
+            1,
+            9,
+            1,
+            10,
+            1,
+            11,
+            1,
+            12,
+            1,
+            13,
+            1,
+            14,
+            1,
+            15,
+            16,
+            1
+          ],
+          "source_distance_at_generation": 10822,
+          "cursor_offset": 31,
+          "record_tokens": 120
+        },
+        "hierarchy_expected_token": 17,
+        "hierarchy_followed": true
+      },
+      "candidates": [
+        {
+          "token_id": 17,
+          "support": 63,
+          "support_address": "100010000",
+          "context_depth": 62,
+          "token_address": "101000",
+          "best_schedule": "simultaneous",
+          "activity_proxy": 4,
+          "cycles": 0,
+          "rules": 0,
+          "touched": 2,
+          "resulting_state": "100000010000101010101001010100000010100001000000100000000000000",
+          "schedules": {
+            "invariant": true,
+            "best": "simultaneous",
+            "schedules": [
+              {
+                "schedule": "simultaneous",
+                "phases": 1,
+                "cycles": 0,
+                "rules": 0,
+                "touched": 2,
+                "injections": 2,
+                "activity_proxy": 4,
+                "final_state": "100000010000101010101001010100000010100001000000100000000000000"
+              },
+              {
+                "schedule": "low_to_high",
+                "phases": 2,
+                "cycles": 0,
+                "rules": 0,
+                "touched": 2,
+                "injections": 2,
+                "activity_proxy": 4,
+                "final_state": "100000010000101010101001010100000010100001000000100000000000000"
+              },
+              {
+                "schedule": "high_to_low",
+                "phases": 2,
+                "cycles": 0,
+                "rules": 0,
+                "touched": 2,
+                "injections": 2,
+                "activity_proxy": 4,
+                "final_state": "100000010000101010101001010100000010100001000000100000000000000"
+              }
+            ]
+          },
+          "token_text": "and",
+          "source": "hierarchy"
+        },
+        {
+          "token_id": 1238,
+          "support": 23,
+          "support_address": "1000010",
+          "context_depth": 2,
+          "token_address": "100100000101001",
+          "best_schedule": "low_to_high",
+          "activity_proxy": 33,
+          "cycles": 5,
+          "rules": 5,
+          "touched": 13,
+          "resulting_state": "100000010001000010001001010100100010100001000000100000000000000",
+          "schedules": {
+            "invariant": true,
+            "best": "low_to_high",
+            "schedules": [
+              {
+                "schedule": "simultaneous",
+                "phases": 1,
+                "cycles": 6,
+                "rules": 9,
+                "touched": 16,
+                "injections": 5,
+                "activity_proxy": 45,
+                "final_state": "100000010001000010001001010100100010100001000000100000000000000"
+              },
+              {
+                "schedule": "low_to_high",
+                "phases": 5,
+                "cycles": 5,
+                "rules": 5,
+                "touched": 13,
+                "injections": 5,
+                "activity_proxy": 33,
+                "final_state": "100000010001000010001001010100100010100001000000100000000000000"
+              },
+              {
+                "schedule": "high_to_low",
+                "phases": 5,
+                "cycles": 6,
+                "rules": 9,
+                "touched": 16,
+                "injections": 5,
+                "activity_proxy": 45,
+                "final_state": "100000010001000010001001010100100010100001000000100000000000000"
+              }
+            ]
+          },
+          "token_text": "`",
+          "source": "local"
+        },
+        {
+          "token_id": 170,
+          "support": 22,
+          "support_address": "1000001",
+          "context_depth": 2,
+          "token_address": "10001001001",
+          "best_schedule": "high_to_low",
+          "activity_proxy": 37,
+          "cycles": 5,
+          "rules": 6,
+          "touched": 16,
+          "resulting_state": "100000010001000000000100100100100010100001000000100000000000000",
+          "schedules": {
+            "invariant": true,
+            "best": "high_to_low",
+            "schedules": [
+              {
+                "schedule": "simultaneous",
+                "phases": 1,
+                "cycles": 5,
+                "rules": 7,
+                "touched": 16,
+                "injections": 4,
+                "activity_proxy": 39,
+                "final_state": "100000010001000000000100100100100010100001000000100000000000000"
+              },
+              {
+                "schedule": "low_to_high",
+                "phases": 4,
+                "cycles": 6,
+                "rules": 7,
+                "touched": 16,
+                "injections": 4,
+                "activity_proxy": 40,
+                "final_state": "100000010001000000000100100100100010100001000000100000000000000"
+              },
+              {
+                "schedule": "high_to_low",
+                "phases": 4,
+                "cycles": 5,
+                "rules": 6,
+                "touched": 16,
+                "injections": 4,
+                "activity_proxy": 37,
+                "final_state": "100000010001000000000100100100100010100001000000100000000000000"
+              }
+            ]
+          },
+          "token_text": "not",
+          "source": "local"
+        }
+      ],
+      "winner": {
+        "token_id": 17,
+        "support": 63,
+        "support_address": "100010000",
+        "context_depth": 62,
+        "token_address": "101000",
+        "best_schedule": "simultaneous",
+        "activity_proxy": 4,
+        "cycles": 0,
+        "rules": 0,
+        "touched": 2,
+        "resulting_state": "100000010000101010101001010100000010100001000000100000000000000",
+        "schedules": {
+          "invariant": true,
+          "best": "simultaneous",
+          "schedules": [
+            {
+              "schedule": "simultaneous",
+              "phases": 1,
+              "cycles": 0,
+              "rules": 0,
+              "touched": 2,
+              "injections": 2,
+              "activity_proxy": 4,
+              "final_state": "100000010000101010101001010100000010100001000000100000000000000"
+            },
+            {
+              "schedule": "low_to_high",
+              "phases": 2,
+              "cycles": 0,
+              "rules": 0,
+              "touched": 2,
+              "injections": 2,
+              "activity_proxy": 4,
+              "final_state": "100000010000101010101001010100000010100001000000100000000000000"
+            },
+            {
+              "schedule": "high_to_low",
+              "phases": 2,
+              "cycles": 0,
+              "rules": 0,
+              "touched": 2,
+              "injections": 2,
+              "activity_proxy": 4,
+              "final_state": "100000010000101010101001010100000010100001000000100000000000000"
+            }
+          ]
+        },
+        "token_text": "and",
+        "source": "hierarchy"
+      },
+      "commit": {
+        "token_id": 17,
+        "token_text": "and",
+        "schedule": "simultaneous",
+        "positions": [
+          35,
+          37
+        ],
+        "before": "100000010000101010101001000000000010100001000000100000000000000",
+        "after": "100000010000101010101001010100000010100001000000100000000000000",
+        "state_hash32": 4269192579,
+        "metrics": {
+          "rules": 0,
+          "cycles": 0,
+          "touched": 2
+        },
+        "events": [
+          {
+            "seq": 0,
+            "event_id": 1,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 35,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 2,
+            "state_hash32": 426447636
+          },
+          {
+            "seq": 1,
+            "event_id": 1,
+            "cycle": 0,
+            "rule": "INJECT",
+            "position": 37,
+            "before": 0,
+            "after": 1,
+            "aux_a": 1,
+            "aux_b": 0,
+            "frontier_size": 2,
+            "state_hash32": 4269192579
+          },
+          {
+            "seq": 2,
+            "event_id": 1,
+            "cycle": 0,
+            "rule": "COMMIT",
+            "position": 35,
+            "before": 0,
+            "after": 0,
+            "aux_a": 0,
+            "aux_b": 2,
+            "frontier_size": 0,
+            "state_hash32": 4269192579
+          }
+        ]
+      },
+      "cascade_candidates": [
+        {
+          "schedule": "simultaneous",
+          "positions": [
+            35,
+            37
+          ],
+          "events": [
+            {
+              "seq": 0,
+              "event_id": 1,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 35,
+              "before": 0,
+              "after": 1,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 2,
+              "state_hash32": 426447636
+            },
+            {
+              "seq": 1,
+              "event_id": 1,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 37,
+              "before": 0,
+              "after": 1,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 2,
+              "state_hash32": 4269192579
+            },
+            {
+              "seq": 2,
+              "event_id": 1,
+              "cycle": 0,
+              "rule": "COMMIT",
+              "position": 35,
+              "before": 0,
+              "after": 0,
+              "aux_a": 0,
+              "aux_b": 2,
+              "frontier_size": 0,
+              "state_hash32": 4269192579
+            }
+          ],
+          "rules": 0,
+          "cycles": 0,
+          "touched_positions": [
+            35,
+            37
+          ],
+          "final_state": "100000010000101010101001010100000010100001000000100000000000000",
+          "token_id": 17,
+          "token_text": "and",
+          "support": 63,
+          "context_depth": 62,
+          "source": "hierarchy",
+          "activity_proxy": 4
+        },
+        {
+          "schedule": "low_to_high",
+          "positions": [
+            32,
+            35,
+            37,
+            43,
+            46
+          ],
+          "events": [
+            {
+              "seq": 0,
+              "event_id": 1,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 32,
+              "before": 0,
+              "after": 1,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 1,
+              "state_hash32": 372836056
+            },
+            {
+              "seq": 1,
+              "event_id": 1,
+              "cycle": 0,
+              "rule": "COMMIT",
+              "position": 32,
+              "before": 0,
+              "after": 0,
+              "aux_a": 0,
+              "aux_b": 1,
+              "frontier_size": 0,
+              "state_hash32": 372836056
+            },
+            {
+              "seq": 2,
+              "event_id": 2,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 35,
+              "before": 0,
+              "after": 1,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 1,
+              "state_hash32": 395115461
+            },
+            {
+              "seq": 3,
+              "event_id": 2,
+              "cycle": 0,
+              "rule": "COMMIT",
+              "position": 35,
+              "before": 0,
+              "after": 0,
+              "aux_a": 0,
+              "aux_b": 1,
+              "frontier_size": 0,
+              "state_hash32": 395115461
+            },
+            {
+              "seq": 4,
+              "event_id": 3,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 37,
+              "before": 0,
+              "after": 1,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 1,
+              "state_hash32": 4036058450
+            },
+            {
+              "seq": 5,
+              "event_id": 3,
+              "cycle": 0,
+              "rule": "COMMIT",
+              "position": 37,
+              "before": 0,
+              "after": 0,
+              "aux_a": 0,
+              "aux_b": 1,
+              "frontier_size": 0,
+              "state_hash32": 4036058450
+            },
+            {
+              "seq": 6,
+              "event_id": 4,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 43,
+              "before": 0,
+              "after": 1,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 1,
+              "state_hash32": 2515953172
+            },
+            {
+              "seq": 7,
+              "event_id": 4,
+              "cycle": 1,
+              "rule": "CARRY",
+              "position": 42,
+              "before": 1,
+              "after": 0,
+              "aux_a": 43,
+              "aux_b": 44,
+              "frontier_size": 1,
+              "state_hash32": 3424475237
+            },
+            {
+              "seq": 8,
+              "event_id": 4,
+              "cycle": 2,
+              "rule": "SPLIT",
+              "position": 44,
+              "before": 2,
+              "after": 0,
+              "aux_a": 42,
+              "aux_b": 45,
+              "frontier_size": 1,
+              "state_hash32": 3357633515
+            },
+            {
+              "seq": 9,
+              "event_id": 4,
+              "cycle": 3,
+              "rule": "CARRY",
+              "position": 45,
+              "before": 1,
+              "after": 0,
+              "aux_a": 46,
+              "aux_b": 47,
+              "frontier_size": 1,
+              "state_hash32": 247302104
+            },
+            {
+              "seq": 10,
+              "event_id": 4,
+              "cycle": 4,
+              "rule": "CARRY",
+              "position": 47,
+              "before": 1,
+              "after": 0,
+              "aux_a": 48,
+              "aux_b": 49,
+              "frontier_size": 1,
+              "state_hash32": 2216766679
+            },
+            {
+              "seq": 11,
+              "event_id": 4,
+              "cycle": 5,
+              "rule": "CARRY",
+              "position": 49,
+              "before": 1,
+              "after": 0,
+              "aux_a": 50,
+              "aux_b": 51,
+              "frontier_size": 1,
+              "state_hash32": 1595758667
+            },
+            {
+              "seq": 12,
+              "event_id": 4,
+              "cycle": 5,
+              "rule": "COMMIT",
+              "position": 43,
+              "before": 0,
+              "after": 0,
+              "aux_a": 5,
+              "aux_b": 10,
+              "frontier_size": 0,
+              "state_hash32": 1595758667
+            },
+            {
+              "seq": 13,
+              "event_id": 5,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 46,
+              "before": 0,
+              "after": 1,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 1,
+              "state_hash32": 3636171528
+            },
+            {
+              "seq": 14,
+              "event_id": 5,
+              "cycle": 0,
+              "rule": "COMMIT",
+              "position": 46,
+              "before": 0,
+              "after": 0,
+              "aux_a": 0,
+              "aux_b": 1,
+              "frontier_size": 0,
+              "state_hash32": 3636171528
+            }
+          ],
+          "rules": 5,
+          "cycles": 5,
+          "touched_positions": [
+            32,
+            35,
+            37,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ],
+          "final_state": "100000010001000010001001010100100010100001000000100000000000000",
+          "token_id": 1238,
+          "token_text": "`",
+          "support": 23,
+          "context_depth": 2,
+          "source": "local",
+          "activity_proxy": 33
+        },
+        {
+          "schedule": "high_to_low",
+          "positions": [
+            32,
+            35,
+            38,
+            42
+          ],
+          "events": [
+            {
+              "seq": 0,
+              "event_id": 1,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 42,
+              "before": 1,
+              "after": 2,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 1,
+              "state_hash32": 1673555178
+            },
+            {
+              "seq": 1,
+              "event_id": 1,
+              "cycle": 1,
+              "rule": "SPLIT",
+              "position": 42,
+              "before": 2,
+              "after": 0,
+              "aux_a": 40,
+              "aux_b": 43,
+              "frontier_size": 1,
+              "state_hash32": 2031139845
+            },
+            {
+              "seq": 2,
+              "event_id": 1,
+              "cycle": 2,
+              "rule": "CARRY",
+              "position": 39,
+              "before": 1,
+              "after": 0,
+              "aux_a": 40,
+              "aux_b": 41,
+              "frontier_size": 2,
+              "state_hash32": 700013257
+            },
+            {
+              "seq": 3,
+              "event_id": 1,
+              "cycle": 2,
+              "rule": "CARRY",
+              "position": 43,
+              "before": 1,
+              "after": 0,
+              "aux_a": 44,
+              "aux_b": 45,
+              "frontier_size": 2,
+              "state_hash32": 700013257
+            },
+            {
+              "seq": 4,
+              "event_id": 1,
+              "cycle": 3,
+              "rule": "CARRY",
+              "position": 45,
+              "before": 1,
+              "after": 0,
+              "aux_a": 46,
+              "aux_b": 47,
+              "frontier_size": 1,
+              "state_hash32": 4012226298
+            },
+            {
+              "seq": 5,
+              "event_id": 1,
+              "cycle": 4,
+              "rule": "CARRY",
+              "position": 47,
+              "before": 1,
+              "after": 0,
+              "aux_a": 48,
+              "aux_b": 49,
+              "frontier_size": 1,
+              "state_hash32": 1706630645
+            },
+            {
+              "seq": 6,
+              "event_id": 1,
+              "cycle": 5,
+              "rule": "CARRY",
+              "position": 49,
+              "before": 1,
+              "after": 0,
+              "aux_a": 50,
+              "aux_b": 51,
+              "frontier_size": 1,
+              "state_hash32": 3196414313
+            },
+            {
+              "seq": 7,
+              "event_id": 1,
+              "cycle": 5,
+              "rule": "COMMIT",
+              "position": 42,
+              "before": 0,
+              "after": 0,
+              "aux_a": 6,
+              "aux_b": 13,
+              "frontier_size": 0,
+              "state_hash32": 3196414313
+            },
+            {
+              "seq": 8,
+              "event_id": 2,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 38,
+              "before": 0,
+              "after": 1,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 1,
+              "state_hash32": 453966183
+            },
+            {
+              "seq": 9,
+              "event_id": 2,
+              "cycle": 0,
+              "rule": "COMMIT",
+              "position": 38,
+              "before": 0,
+              "after": 0,
+              "aux_a": 0,
+              "aux_b": 1,
+              "frontier_size": 0,
+              "state_hash32": 453966183
+            },
+            {
+              "seq": 10,
+              "event_id": 3,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 35,
+              "before": 0,
+              "after": 1,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 1,
+              "state_hash32": 448463994
+            },
+            {
+              "seq": 11,
+              "event_id": 3,
+              "cycle": 0,
+              "rule": "COMMIT",
+              "position": 35,
+              "before": 0,
+              "after": 0,
+              "aux_a": 0,
+              "aux_b": 1,
+              "frontier_size": 0,
+              "state_hash32": 448463994
+            },
+            {
+              "seq": 12,
+              "event_id": 4,
+              "cycle": 0,
+              "rule": "INJECT",
+              "position": 32,
+              "before": 0,
+              "after": 1,
+              "aux_a": 1,
+              "aux_b": 0,
+              "frontier_size": 1,
+              "state_hash32": 341634219
+            },
+            {
+              "seq": 13,
+              "event_id": 4,
+              "cycle": 0,
+              "rule": "COMMIT",
+              "position": 32,
+              "before": 0,
+              "after": 0,
+              "aux_a": 0,
+              "aux_b": 1,
+              "frontier_size": 0,
+              "state_hash32": 341634219
+            }
+          ],
+          "rules": 6,
+          "cycles": 5,
+          "touched_positions": [
+            32,
+            35,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ],
+          "final_state": "100000010001000000000100100100100010100001000000100000000000000",
+          "token_id": 170,
+          "token_text": "not",
+          "support": 22,
+          "context_depth": 2,
+          "source": "local",
+          "activity_proxy": 37
+        }
+      ]
+    }
+  },
+  "claims": {
+    "natural_text": true,
+    "automatic_document_paragraph_sentence_hierarchy": true,
+    "source_not_in_local_ngram_memory": true,
+    "distant_hierarchy_changed_continuation": true,
+    "fineweb_quality_claim": false,
+    "physical_energy_claim": false
+  }
+}

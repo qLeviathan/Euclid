@@ -67,3 +67,26 @@ Implemented: deterministic integer structural-semantic retrieval over deduplicat
 Measured: 4/4 real FineWeb Dataset Viewer paraphrase controls top-1 correct with exact-anchor lookup false. Largest integrated run: 64,003,135 lexical tokens, 72/72 continuation tokens exact, physical replay exact, 4,421,292 provenance nodes, 2,424 semantic records, ~2.49 GiB peak RSS.
 
 Not yet claimed: representative FineWeb shard language quality, general learned semantics, or physical FPGA energy advantage.
+
+## Evidence-first QA status
+
+Implemented in this runtime:
+
+- multi-shard `CorpusRecord` manifest loader for JSON, JSONL and local text shards;
+- public FineWeb Dataset Viewer offset-block fetcher for connected environments;
+- deterministic question-intent classification;
+- structural-semantic evidence retrieval over sentence/paragraph hierarchy;
+- extractive answer span/sentence resolution;
+- explicit unsupported-data abstention;
+- question and answer physical event sourcing through CASLO schedule/canonicalization;
+- evidence/shard provenance in every `QAResult`;
+- 17/17 curated mixed-source QA controls passing;
+- 35/35 repository tests passing after QA integration.
+
+Not yet established:
+
+- representative QA accuracy on large, diverse FineWeb parquet shards;
+- learned/general semantic embeddings (none are used now);
+- multi-hop composition across independent evidence records;
+- abstractive answer generation with clause-level evidence attribution;
+- FPGA execution of the full question/answer trace on a physical board.

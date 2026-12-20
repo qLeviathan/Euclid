@@ -71,96 +71,96 @@
    13,
    198
   ],
-  "context_text": ".\n",
+  "context_text": "\r\ufffd",
   "address_bits": "1000011000000001011",
   "address_len": 19,
   "continuations": [
    {
     "tid": 464,
     "count": 1172,
-    "text": "The"
+    "text": "<464>"
    },
    {
     "tid": 12,
     "count": 1049,
-    "text": "-"
+    "text": "\f"
    },
    {
     "tid": 818,
     "count": 350,
-    "text": "In"
+    "text": "<818>"
    },
    {
     "tid": 1,
     "count": 264,
-    "text": "\""
+    "text": "\u0001"
    },
    {
     "tid": 447,
     "count": 196,
-    "text": "\ufffd"
+    "text": "<447>"
    },
    {
     "tid": 32,
     "count": 185,
-    "text": "A"
+    "text": " "
    },
    {
     "tid": 1212,
     "count": 171,
-    "text": "This"
+    "text": "<1212>"
    },
    {
     "tid": 1026,
     "count": 110,
-    "text": "It"
+    "text": "<1026>"
    },
    {
     "tid": 1532,
     "count": 99,
-    "text": "If"
+    "text": "<1532>"
    },
    {
     "tid": 1722,
     "count": 97,
-    "text": "As"
+    "text": "<1722>"
    }
   ],
   "n_continuations": 1556,
   "total_observations": 10158,
   "order3": {
-   "context_text": " said.\n",
+   "context_text": "<531>\r\ufffd",
    "address_len": 33,
    "continuations": [
     {
      "tid": 464,
      "count": 20,
-     "text": "The"
+     "text": "<464>"
     },
     {
      "tid": 1,
      "count": 12,
-     "text": "\""
+     "text": "\u0001"
     },
     {
      "tid": 447,
      "count": 4,
-     "text": "\ufffd"
+     "text": "<447>"
     },
     {
      "tid": 1537,
      "count": 3,
-     "text": "But"
+     "text": "<1537>"
     },
     {
      "tid": 33,
      "count": 3,
-     "text": "B"
+     "text": "!"
     },
     {
      "tid": 1026,
      "count": 3,
-     "text": "It"
+     "text": "<1026>"
     }
    ],
    "n_continuations": 40
@@ -171,342 +171,211 @@
    {
     "tid": 464,
     "count": 11,
-    "text": "The"
+    "text": "<464>"
    },
    {
     "tid": 1,
     "count": 9,
-    "text": "\""
+    "text": "\u0001"
    },
    {
     "tid": 33,
     "count": 4,
-    "text": "B"
+    "text": "!"
    },
    {
     "tid": 1532,
     "count": 3,
-    "text": "If"
+    "text": "<1532>"
    },
    {
     "tid": 818,
     "count": 3,
-    "text": "In"
+    "text": "<818>"
    },
    {
     "tid": 447,
     "count": 2,
-    "text": "\ufffd"
+    "text": "<447>"
    },
    {
     "tid": 3886,
     "count": 2,
-    "text": "By"
+    "text": "<3886>"
    },
    {
     "tid": 11146,
     "count": 2,
-    "text": "Free"
+    "text": "<11146>"
    }
   ],
   "30000": [
    {
     "tid": 12,
     "count": 39,
-    "text": "-"
+    "text": "\f"
    },
    {
     "tid": 464,
     "count": 32,
-    "text": "The"
+    "text": "<464>"
    },
    {
     "tid": 1,
     "count": 10,
-    "text": "\""
+    "text": "\u0001"
    },
    {
     "tid": 1212,
     "count": 9,
-    "text": "This"
+    "text": "<1212>"
    },
    {
     "tid": 447,
     "count": 7,
-    "text": "\ufffd"
+    "text": "<447>"
    },
    {
     "tid": 1532,
     "count": 7,
-    "text": "If"
+    "text": "<1532>"
    },
    {
     "tid": 33,
     "count": 6,
-    "text": "B"
+    "text": "!"
    },
    {
     "tid": 818,
     "count": 6,
-    "text": "In"
+    "text": "<818>"
    }
   ],
   "100000": [
    {
     "tid": 12,
     "count": 131,
-    "text": "-"
+    "text": "\f"
    },
    {
     "tid": 464,
     "count": 122,
-    "text": "The"
+    "text": "<464>"
    },
    {
     "tid": 818,
     "count": 35,
-    "text": "In"
+    "text": "<818>"
    },
    {
     "tid": 1212,
     "count": 34,
-    "text": "This"
+    "text": "<1212>"
    },
    {
     "tid": 1,
     "count": 26,
-    "text": "\""
+    "text": "\u0001"
    },
    {
     "tid": 32,
     "count": 23,
-    "text": "A"
+    "text": " "
    },
    {
     "tid": 447,
     "count": 22,
-    "text": "\ufffd"
+    "text": "<447>"
    },
    {
     "tid": 1532,
     "count": 14,
-    "text": "If"
+    "text": "<1532>"
    }
   ],
   "300000": [
    {
     "tid": 12,
     "count": 370,
-    "text": "-"
+    "text": "\f"
    },
    {
     "tid": 464,
     "count": 339,
-    "text": "The"
+    "text": "<464>"
    },
    {
     "tid": 818,
     "count": 90,
-    "text": "In"
+    "text": "<818>"
    },
    {
     "tid": 447,
     "count": 83,
-    "text": "\ufffd"
+    "text": "<447>"
    },
    {
     "tid": 1,
     "count": 72,
-    "text": "\""
+    "text": "\u0001"
    },
    {
     "tid": 1212,
     "count": 69,
-    "text": "This"
+    "text": "<1212>"
    },
    {
     "tid": 32,
     "count": 53,
-    "text": "A"
+    "text": " "
    },
    {
     "tid": 1532,
     "count": 33,
-    "text": "If"
+    "text": "<1532>"
    }
   ],
   "1000000": [
    {
     "tid": 464,
     "count": 1172,
-    "text": "The"
+    "text": "<464>"
    },
    {
     "tid": 12,
     "count": 1049,
-    "text": "-"
+    "text": "\f"
    },
    {
     "tid": 818,
     "count": 350,
-    "text": "In"
+    "text": "<818>"
    },
    {
     "tid": 1,
     "count": 264,
-    "text": "\""
+    "text": "\u0001"
    },
    {
     "tid": 447,
     "count": 196,
-    "text": "\ufffd"
+    "text": "<447>"
    },
    {
     "tid": 32,
     "count": 185,
-    "text": "A"
+    "text": " "
    },
    {
     "tid": 1212,
     "count": 171,
-    "text": "This"
+    "text": "<1212>"
    },
    {
     "tid": 1026,
     "count": 110,
-    "text": "It"
+    "text": "<1026>"
    }
   ]
- },
- "probes": [
-  {
-   "context": " of the",
-   "context_tokens": [
-    286,
-    262
-   ],
-   "address_bits": "01010101000111000101000011",
-   "address_len": 26,
-   "n_continuations": 2768,
-   "total": 6109,
-   "continuations": [
-    {
-     "tid": 995,
-     "count": 76,
-     "text": " world"
-    },
-    {
-     "tid": 749,
-     "count": 76,
-     "text": " most"
-    },
-    {
-     "tid": 1578,
-     "count": 48,
-     "text": " United"
-    },
-    {
-     "tid": 717,
-     "count": 42,
-     "text": " first"
-    },
-    {
-     "tid": 2191,
-     "count": 39,
-     "text": " Act"
-    },
-    {
-     "tid": 3632,
-     "count": 34,
-     "text": " brain"
-    }
-   ]
-  },
-  {
-   "context": " in the",
-   "context_tokens": [
-    287,
-    262
-   ],
-   "address_bits": "00000000100111000101000011",
-   "address_len": 26,
-   "n_continuations": 1643,
-   "total": 3806,
-   "continuations": [
-    {
-     "tid": 1578,
-     "count": 63,
-     "text": " United"
-    },
-    {
-     "tid": 995,
-     "count": 60,
-     "text": " world"
-    },
-    {
-     "tid": 976,
-     "count": 58,
-     "text": " same"
-    },
-    {
-     "tid": 3632,
-     "count": 33,
-     "text": " brain"
-    },
-    {
-     "tid": 471,
-     "count": 32,
-     "text": " U"
-    },
-    {
-     "tid": 1613,
-     "count": 30,
-     "text": " past"
-    }
-   ]
-  },
-  {
-   "context": " is a",
-   "context_tokens": [
-    318,
-    257
-   ],
-   "address_bits": "01001010100111010001000011",
-   "address_len": 26,
-   "n_continuations": 567,
-   "total": 891,
-   "continuations": [
-    {
-     "tid": 922,
-     "count": 16,
-     "text": " good"
-    },
-    {
-     "tid": 845,
-     "count": 13,
-     "text": " very"
-    },
-    {
-     "tid": 1049,
-     "count": 11,
-     "text": " great"
-    },
-    {
-     "tid": 1402,
-     "count": 11,
-     "text": " small"
-    },
-    {
-     "tid": 3124,
-     "count": 11,
-     "text": " color"
-    },
-    {
-     "tid": 5654,
-     "count": 9,
-     "text": " scientific"
-    }
-   ]
-  }
- ]
+ }
 }

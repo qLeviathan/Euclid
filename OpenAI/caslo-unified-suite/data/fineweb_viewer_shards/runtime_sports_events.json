@@ -1,0 +1,97 @@
+{
+  "dataset": "HuggingFaceFW/fineweb",
+  "config": "sample-100BT",
+  "kind": "viewer-derived-summary",
+  "rows": [
+    {
+      "id": "derived:8250869308525059931",
+      "title": "Seahawks rookie awards",
+      "text": "Robert Griffin III and Luke Kuechly won the NFL offensive and defensive Rookie of the Year awards, while Seattle players Russell Wilson and Bobby Wagner finished behind them.",
+      "url": "http://bleacherreport.com/articles/1516181-seattle-seahawks-did-russell-wilson-and-bobby-wagner-deserve-roy-awards",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:6886911548629930109",
+      "title": "ESPN NBA coverage",
+      "text": "ESPN promoted live NBA coverage through the playoffs and the Finals in June, including Christmas Day action, All-Star Weekend, playoffs, and Finals.",
+      "url": "http://tv.espn.co.uk/oo/espl/sports-on-espn/basketball/american-basketball-nba",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:1262984197785569345",
+      "title": "Pedrosa Brno victory",
+      "text": "A Repsol Honda rider beat Yamaha rider Jorge Lorenzo at the final corner for his third win of the season and then trailed Lorenzo by 13 points with six races remaining.",
+      "url": "http://www.foxsportsasia.com/motorsport/moto-grand-prix/news/detail/item845146/Pedrosa-in-control-with-Brno-victory/",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:3729361597626584988",
+      "title": "Rollins admission",
+      "text": "Rollins College Athletics charged adults 7 dollars, seniors and students 5 dollars, and children under 12 were admitted free for listed ticketed sports.",
+      "url": "http://www.rollinssports.tv/ViewArticle.dbml?DB_OEM_ID=19500&ATCLID=1594825",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:6647917802337991339",
+      "title": "Matt Bowman honor",
+      "text": "Augustana senior Matt Bowman was named CCIW Runner of the Week after finishing fourth at the Brissman-Lundeen Invitational in Rock Island, Illinois.",
+      "url": "http://www.augustana.edu/x22236.xml",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:1019729071262503444",
+      "title": "Tien Fu-chen solo",
+      "text": "Pop singer Tien Fu-chen, known as Hebe from S.H.E, made solo appearances at sold-out concerts at Legacy Taipei.",
+      "url": "http://www.taipeitimes.com/News/feat/archives/2010/10/11/2003485068",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:7571390182646426617",
+      "title": "Left Forum attendance",
+      "text": "Four thousand people attended the seventh annual Left Forum at Pace University in lower Manhattan, with about one thousand speakers and 300 workshops, panels, and dialogues.",
+      "url": "http://jari.podbean.com/category/economy/",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:8042843151650742778",
+      "title": "Knaus television",
+      "text": "NASCAR viewers had seen Chad Knaus work with Larry McReynolds and Bootie Barker on NASCAR Performance, discussing detailed technical issues in the sport.",
+      "url": "http://dalyplanet.blogspot.com/2008/09/knaus-continues-to-learn-tv-game.html",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:2379424257209850022",
+      "title": "Battleship review",
+      "text": "A film review summarized Battleship as involving aliens arriving during a 14-nation fleet exercise off Hawaii.",
+      "url": "http://www.sandiegoreader.com/movies/battleship/",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    },
+    {
+      "id": "derived:1294684812998991573",
+      "title": "Miracle Worker dates",
+      "text": "The Miracle Worker student production was planned for three dates: November 8, November 9, and November 10.",
+      "url": "http://monroe.patch.com/groups/events/p/ev--miracle-worker-at-jockey-hollow",
+      "viewer_config": "sample-100BT",
+      "crawl": "CC-MAIN-2013-20",
+      "derived_from_viewer_snippet": true
+    }
+  ]
+}

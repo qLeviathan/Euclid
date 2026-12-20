@@ -1,0 +1,196 @@
+{
+  "corpus": {
+    "records": 20,
+    "shards": 10,
+    "shard_ids": [
+      "caslo-hyperscale",
+      "caslo-natural",
+      "caslo-production",
+      "caslo-semantic",
+      "caslo-sources",
+      "caslo-stateflow",
+      "fineweb-viewer-cached",
+      "fineweb-viewer-preview-lifestyle",
+      "fineweb-viewer-preview-news",
+      "fineweb-viewer-preview-science-tech"
+    ],
+    "hierarchy": {
+      "tokens": 15324,
+      "templates": 20,
+      "document_instances": 20,
+      "paragraph_nodes": 277,
+      "sentence_nodes": 588,
+      "total_nodes": 885,
+      "paragraph_anchors": 197,
+      "sentence_anchors": 329,
+      "anchor_len": 12
+    },
+    "semantic_index_records": 865,
+    "vocab_size": 1777
+  },
+  "result": {
+    "question": "Who climbed Mount Kilimanjaro on his hands?",
+    "supported": true,
+    "answer": "Spencer West",
+    "intent": {
+      "kind": "who",
+      "content_terms": [
+        "climb",
+        "mount",
+        "kilimanjaro",
+        "hand"
+      ],
+      "entities": [
+        "mount kilimanjaro"
+      ],
+      "numbers": [],
+      "question_text": "Who climbed Mount Kilimanjaro on his hands?"
+    },
+    "reason": "supported by indexed evidence",
+    "evidence": [
+      {
+        "rank": 1,
+        "node_id": 37,
+        "template_id": "fineweb-preview-kilimanjaro",
+        "kind": "paragraph",
+        "source_position": 447,
+        "score": 4278,
+        "semantic_depth": 12,
+        "matched_terms": [
+          "climb",
+          "hand",
+          "kilimanjaro",
+          "mount"
+        ],
+        "matched_entities": [
+          "mount kilimanjaro"
+        ],
+        "text": "Spencer West, born with sacral agenesis and later losing his legs, climbed Mount Kilimanjaro on his hands.",
+        "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_science_tech.json",
+        "shard_id": "fineweb-viewer-preview-science-tech"
+      },
+      {
+        "rank": 2,
+        "node_id": 38,
+        "template_id": "fineweb-preview-kilimanjaro",
+        "kind": "sentence",
+        "source_position": 447,
+        "score": 4278,
+        "semantic_depth": 12,
+        "matched_terms": [
+          "climb",
+          "hand",
+          "kilimanjaro",
+          "mount"
+        ],
+        "matched_entities": [
+          "mount kilimanjaro"
+        ],
+        "text": "Spencer West, born with sacral agenesis and later losing his legs, climbed Mount Kilimanjaro on his hands.",
+        "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/fineweb_viewer_shards/preview_science_tech.json",
+        "shard_id": "fineweb-viewer-preview-science-tech"
+      },
+      {
+        "rank": 3,
+        "node_id": 75,
+        "template_id": "caslo-hyperscale-report",
+        "kind": "paragraph",
+        "source_position": 2510,
+        "score": 1032,
+        "semantic_depth": 1,
+        "matched_terms": [
+          "mount"
+        ],
+        "matched_entities": [],
+        "text": "For a denser associative control, increase `--facts`. For natural-language scaling, mount a FineWeb shard and replace the synthetic relation extractor with the derived sentence/paragraph/document promotion law before interpreting results as language quality.",
+        "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/../results/HYPERSCALE_REPORT.md",
+        "shard_id": "caslo-hyperscale"
+      },
+      {
+        "rank": 4,
+        "node_id": 144,
+        "template_id": "caslo-hyperscale-report",
+        "kind": "sentence",
+        "source_position": 2530,
+        "score": 1032,
+        "semantic_depth": 1,
+        "matched_terms": [
+          "mount"
+        ],
+        "matched_entities": [],
+        "text": "For natural-language scaling, mount a FineWeb shard and replace the synthetic relation extractor with the derived sentence/paragraph/document promotion law before interpreting results as language quality.",
+        "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/../results/HYPERSCALE_REPORT.md",
+        "shard_id": "caslo-hyperscale"
+      },
+      {
+        "rank": 5,
+        "node_id": 168,
+        "template_id": "caslo-semantic-report",
+        "kind": "paragraph",
+        "source_position": 4321,
+        "score": 1032,
+        "semantic_depth": 1,
+        "matched_terms": [
+          "hand"
+        ],
+        "matched_entities": [],
+        "text": "Ingest a representative FineWeb shard, derive/promote relations without hand-selected query targets, hold out documents/continuations, and measure retrieval recall, continuation accuracy, candidate-set growth, collision classes, active memory touched, and physical candidate work as corpus/context scale increases.",
+        "source": "/mnt/data/caslo-qa-work/caslo-unified-suite/data/../results/SEMANTIC_FINEWEB_REPORT.md",
+        "shard_id": "caslo-semantic"
+      }
+    ],
+    "candidates": [
+      {
+        "answer": "Spencer West",
+        "mode": "entity-span",
+        "evidence_rank": 1,
+        "evidence_node_id": 37,
+        "semantic_score": 4278,
+        "semantic_depth": 12,
+        "type_score": 55,
+        "total_score": 4717
+      },
+      {
+        "answer": "Spencer West",
+        "mode": "entity-span",
+        "evidence_rank": 2,
+        "evidence_node_id": 38,
+        "semantic_score": 4278,
+        "semantic_depth": 12,
+        "type_score": 55,
+        "total_score": 4717
+      },
+      {
+        "answer": "FineWeb",
+        "mode": "entity-span",
+        "evidence_rank": 3,
+        "evidence_node_id": 75,
+        "semantic_score": 1032,
+        "semantic_depth": 1,
+        "type_score": 55,
+        "total_score": 1119
+      },
+      {
+        "answer": "FineWeb",
+        "mode": "entity-span",
+        "evidence_rank": 4,
+        "evidence_node_id": 144,
+        "semantic_score": 1032,
+        "semantic_depth": 1,
+        "type_score": 55,
+        "total_score": 1119
+      },
+      {
+        "answer": "Ingest",
+        "mode": "entity-span",
+        "evidence_rank": 5,
+        "evidence_node_id": 168,
+        "semantic_score": 1032,
+        "semantic_depth": 1,
+        "type_score": 55,
+        "total_score": 1119
+      }
+    ],
+    "physical_trace": []
+  }
+}
