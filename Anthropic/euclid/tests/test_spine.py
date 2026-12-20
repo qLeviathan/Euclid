@@ -42,3 +42,16 @@ def test_locate_agrees_with_scan():
             assert h in scan              # no false positives
         assert set(scan[:1]) <= set(hits) or not scan
         assert touched < len(sp.tokens)   # cheaper than reading everything
+
+
+def test_overlapping_occurrences_stay_in_their_own_document():
+    import pytest
+    sp = Spine(lambda ids: " x", vocab=3)
+    sp.add_document([1, 1, 1])
+    sp.add_document([1, 1])
+    for route in ("v0", "v1"):
+        assert sp.locate([1, 1], route)[0] == [0, 1, 3]
+        assert sp.locate([1, 1], route, early_stop=True)[0] == [0]
+        assert sp.locate([1, 1, 1, 1], route)[0] == []
+        with pytest.raises(ValueError):
+            sp.locate([], route)

@@ -1,0 +1,137 @@
+{
+  "experiment_id": "E09",
+  "date_utc": "2026-12-20",
+  "source_base": "1143b610c778027bbe31eeaaef5d0e9a69847ee4",
+  "source_identity": "Working tree additions and corrections are identified by SHA256SUMS in the private replication ZIP.",
+  "dataset": "Anthropic/euclid/rtl/vectors/golden.txt",
+  "dataset_sha256_lf": "b73d3bd4fad8918cb1d1460879b11a784f40d0f237a703347dc218daa9b9eca6",
+  "seed": 77,
+  "format": "Unsigned integers, UART 115200 8N1, one request at a time",
+  "host_timer": "monotonic_ns from before first write through last checked reply, including host comparisons",
+  "peak_memory_bytes": null,
+  "board_power_w": null,
+  "clock_measured": false,
+  "configuration": {
+    "canonicalization": "64-bit binary mask, bit i = F(i+2), highest adjacent pair first",
+    "fold": "256-bit tape OR (32-bit code << input length), plus length",
+    "resolver": "8 lanes, max count, min distance, min ID, min lane"
+  },
+  "physical": {
+    "boards": 4,
+    "cases_per_board": 260,
+    "unique_inputs": 257,
+    "counts_per_board": {
+      "CAN": 120,
+      "FLD": 60,
+      "RSV": 80
+    },
+    "transactions": 1040,
+    "mismatches": 0,
+    "identical_result_payloads": 260,
+    "concurrent": false
+  },
+  "boards": {
+    "A": {
+      "image": "i9",
+      "capture": "captures/A.json",
+      "idcode": "0x41112043",
+      "probe": "DAPLink CMSIS-DAP",
+      "programming": "ecpdap 0.4.0 SRAM only"
+    },
+    "B": {
+      "image": "i9",
+      "capture": "captures/B.json",
+      "idcode": "0x41112043",
+      "probe": "DAPLink CMSIS-DAP",
+      "programming": "ecpdap 0.4.0 SRAM only"
+    },
+    "C": {
+      "image": "i9",
+      "capture": "captures/C.json",
+      "idcode": "0x41112043",
+      "probe": "DAPLink CMSIS-DAP",
+      "programming": "ecpdap 0.4.0 SRAM only"
+    },
+    "D": {
+      "image": "up5k",
+      "capture": "captures/D.json",
+      "usb_product": "UPduino v3.1",
+      "programming": "temporary 128 KiB prefix"
+    },
+    "D-HC": {
+      "image": "hc",
+      "capture": "captures/hc/D.json",
+      "usb_product": "UPduino v3.1",
+      "programming": "previously installed",
+      "counts": {
+        "edge": 91,
+        "seed1": 2000,
+        "shared": 109
+      },
+      "seed": 1,
+      "mismatches": 0
+    }
+  },
+  "build_system": "Ubuntu 22.04.5 on WSL",
+  "oss_cad_suite": {
+    "yosys": "0.45+139 4d581a97d",
+    "nextpnr": "0.7-71-g4b63b111",
+    "ecppack": "1.4-66-g2dab009",
+    "iverilog": "13.0 devel s20221226-554-g25a84d5cf",
+    "seed": 1
+  },
+  "builds": {
+    "i9": {
+      "device": "LFE5U-45F CABGA381 speed 6",
+      "board_profile": "Colorlight i9 v7.2",
+      "clock_mhz": 25,
+      "route_fmax_mhz": 47.94783,
+      "comb": 2958,
+      "flip_flops": 1453,
+      "bytes": 204968,
+      "sha256": "7de1e66ad4e6458206009c6859cd03f3555cce04de8ec292d595a4ff0fc16bf0"
+    },
+    "up5k": {
+      "device": "iCE40UP5K SG48",
+      "clock_nominal_mhz": 6,
+      "route_fmax_mhz": 8.18304,
+      "margin_check_mhz": 6.6,
+      "logic_cells": 3182,
+      "bytes": 104090,
+      "sha256": "e5909cd015387624ec7ea134bc713afcbd3d71b47f1f512e491b6e0650496c5f",
+      "rejected_build": {
+        "clock_nominal_mhz": 12,
+        "route_fmax_mhz": 8.19,
+        "loaded": false
+      }
+    },
+    "hc": {
+      "device": "iCE40UP5K SG48",
+      "clock_nominal_mhz": 12,
+      "route_fmax_mhz": 18.89,
+      "yosys": "0.9 1979e0b",
+      "nextpnr_ice40": "0.1-1",
+      "icepack_executable_sha256": "0e902d366e5393658f322d8d7b903998f2ed936591c4774a7770b5e519302a80",
+      "bytes": 104090,
+      "sha256": "6790937d6902ce781f2212f14c68e59d532c29b4b3a398dd7d4fbbcc7233875d"
+    }
+  },
+  "flash_D": {
+    "jedec": "EF 40 16",
+    "total_bytes": 4194304,
+    "affected_prefix_bytes": 131072,
+    "matching_backups": 2,
+    "original_sha256": "3ba8580f1e695a4031bd83d31e95b8929b01f72a9f0a2e23d4b51c741776fcfc",
+    "temporary_readback_sha256": "734a19b1fc9bf1ecb783fdc615c8433a45c7805eddb59bd17ce1205514e676ee",
+    "restored_sha256": "3ba8580f1e695a4031bd83d31e95b8929b01f72a9f0a2e23d4b51c741776fcfc",
+    "restored_bytes_compared": 4194304,
+    "configuration_done": true
+  },
+  "simulation": {
+    "iverilog": "11.0",
+    "tb_all": 260,
+    "tb_selftest": 120,
+    "rom_firings": 71,
+    "uart_frames_div8": 260
+  }
+}

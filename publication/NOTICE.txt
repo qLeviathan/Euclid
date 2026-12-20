@@ -1,0 +1,10 @@
+Euclid — Four-board parity study
+Copyright © 2026 Marc Castillo. All rights reserved.
+
+This publication contains a research summary and aggregate measurements.
+It grants no license to CASLO software, hardware designs, patents or trademarks.
+No open-source license is offered.
+
+For commercial licensing or access to implementation materials, contact the
+rights holder separately. This notice does not limit rights available under
+applicable law or the terms of the hosting platform.

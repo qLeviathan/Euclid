@@ -1,0 +1,4 @@
+# UPduino v3.x, iCE40UP5K-SG48. Serial over the on-board FT232H.
+set_io uart_tx 14
+set_io uart_rx 15
+set_io spi_ss  16

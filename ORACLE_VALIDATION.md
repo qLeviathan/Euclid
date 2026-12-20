@@ -1,5 +1,7 @@
 # ORACLE_VALIDATION — CASLO arithmetic / trace cross-validation
 
+> **Historical record.** For the 20 December 2026 physical results see [E09](hardware/README.md). The new four-board run covers three deterministic RTL primitives. The older order-8, byte language model and power claims below were outside that run.
+
 Definitions first. An **oracle** is an implementation that computes the same
 answer by a mechanism sharing nothing with the implementation under test
 except the defining identities R1 (F(k)+F(k+1)=F(k+2)) and R3

@@ -177,7 +177,7 @@ class Spine:
 
     # ------------------------------------------------------------ answer
     def locate(self, query_ids, route="v1", early_stop=False):
-        """Every occurrence of an exact token span, with nodes-touched
+        """Every sentence-local occurrence of a nonempty token span, with nodes-touched
         accounting. Primitives only: sorted-array intersection, mask AND,
         span equality — each one silicon-realizable as it stands.
 
@@ -195,6 +195,8 @@ class Spine:
         verification."""
         _, _, _, sig = self.traits
         q = list(query_ids)
+        if not q:
+            raise ValueError("expected a nonempty token span")
         qsig = np.uint32(0)
         for t in q:
             qsig |= sig[t]
@@ -236,9 +238,8 @@ class Spine:
                     for off in range(len(seg) - len(q) + 1):
                         if seg[off:off + len(q)] == q:
                             hits.append(a + off)
-                            break
-                    if early_stop and hits:
-                        return hits, touched
+                            if early_stop:
+                                return hits, touched
         return hits, touched
 
     # ---------------------------------------------------------- parity

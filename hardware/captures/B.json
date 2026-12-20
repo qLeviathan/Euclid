@@ -1,0 +1,15 @@
+{
+  "board": "B",
+  "utc": "2026-12-20T22:20:39.274970+00:00",
+  "baud": 115200,
+  "bitstream_sha256": "7de1e66ad4e6458206009c6859cd03f3555cce04de8ec292d595a4ff0fc16bf0",
+  "golden_sha256": "b73d3bd4fad8918cb1d1460879b11a784f40d0f237a703347dc218daa9b9eca6",
+  "counts": {
+    "CAN": 120,
+    "FLD": 60,
+    "RSV": 80
+  },
+  "tx_sha256": "046b9c29aa8c1967352273630f02830fd8bde602462949eef11e31e644f2c62f",
+  "rx_sha256": "1276257ffeaf3c97f32628b4e8f996c3e13ae85448478eebdad229f390603f94",
+  "uart_loop_ns": 3126204228
+}

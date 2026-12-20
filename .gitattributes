@@ -1,0 +1,10 @@
+hardware/*.py text eol=lf
+hardware/**/*.sh text eol=lf
+hardware/**/*.sv text eol=lf
+hardware/**/*.lpf text eol=lf
+hardware/**/*.pcf text eol=lf
+hardware/**/*.json text eol=lf
+hardware/**/*.tx binary
+hardware/**/*.rx binary
+Anthropic/euclid/rtl/vectors/golden.txt text eol=lf
+bridge/results/generation_audit.ndjson text eol=lf
